@@ -1,0 +1,38 @@
+distortion^2 A.tree A.circle B.tree B.circle 961/256 24986/9 900 256/65
+top4 A.tree A.circle B.tree B.circle 3/4 9/16 21/32 3/4
+solo gaps 3/16 3/32
+history 1 gate 87/128 vs_tree -3/128 vs_circle 3/128 stale 165/256
+history 2 gate 357/512 vs_tree -3/512 vs_circle 21/512 stale 651/1024
+history 3 gate 1455/2048 vs_tree 15/2048 vs_circle 111/2048 stale 2577/4096
+history 4 gate 5901/8192 vs_tree 141/8192 vs_circle 525/8192 stale 10227/16384
+history 5 gate 23847/32768 vs_tree 807/32768 vs_circle 2343/32768 stale 40665/65536
+history 6 gate 96117/131072 vs_tree 3957/131072 vs_circle 10101/131072 stale 161931/262144
+history 7 gate 386655/524288 vs_tree 18015/524288 vs_circle 42591/524288 stale 645537/1048576
+history 8 gate 1553181/2097152 vs_tree 78621/2097152 vs_circle 176925/2097152 stale 2575587/4194304
+paired exact raw 1/2147483648 1/32768 1/32768 1/2147483648 322986077/1073741824 1/2147483648 258083673/1073741824 1/2147483648 9006409/536870912 1/2147483648 578015/268435456 1/2147483648 119933/268435456 1/2147483648 18989/134217728 1/2147483648 4793/134217728 1/2147483648
+permutations 10000 trace 8917592617314451720
+exceedances 0 1 0 0 3071 0 2492 0 179 0 21 0 5 0 3 0 1 0 0 1 1705 0 6907 0 5947 0 1932 0 534 0 157 0 39 0 18 0
+Holm 36/10001 36/10001 36/10001 36/10001 1 36/10001 1 36/10001 1440/10001 36/10001 242/10001 36/10001 78/10001 36/10001 56/10001 36/10001 36/10001 36/10001 36/10001 36/10001 1 36/10001 1 36/10001 1 36/10001 1 36/10001 3745/10001 36/10001 1422/10001 36/10001 400/10001 36/10001 228/10001 36/10001
+elastic first_stall=4096 square=4100/4101 rate=4100/4101 min_D_M=5/6 blocked=0 delta=1 slots=0,0,0,1 restored=1 post_min_D_M=2/3
+  before=f*4096,7*1,b*1,e*1,f*1,d*1,f*4096,7*1,b*1,e*1,f*1,d*1,f*4096,7*1,b*1,e*1,f*1,d*1
+  after=f*4096,7*1,f*8206
+elastic first_stall=8192 square=8196/8199 rate=2732/2733 min_D_M=5/8 blocked=0 delta=3 slots=0,0,0,3 restored=1 post_min_D_M=2/5
+  before=f*8192,7*1,3*1,2*1,a*1,c*1,d*2,f*8192,7*1,3*1,2*1,a*1,c*1,d*2,f*8192,7*1,3*1,2*1,a*1,c*1,d*2
+  after=f*8192,7*3,f*16402
+elastic first_stall=0 square=0/5 rate=0 min_D_M=1/2 blocked=4 delta=5 slots=0,0,0,5 restored=1 post_min_D_M=3/8
+  before=0*15
+  after=4*1,5*1,7*2,f*11
+elastic fills=144 deadlocks=2 ratios=c984e458
+sampling float32 wide=64 forced=32 lost_z=32 draws=8192 false_accept=1024 false_reject=992 digest=15038740484628770848
+sampling float32 native=1024 forced=0 inclusive_false_accept=530 strict_false_reject=382 ties=112 digest=15019503530167077210
+sampling float32 boundary_checks=10240 guard_errors=0
+sampling float32 mask_scale=27/1073741824 rounded_scale=-1/8388608
+sampling bfloat16 wide=64 forced=32 lost_z=32 draws=8192 false_accept=1024 false_reject=992 digest=15038740484628770848
+sampling bfloat16 native=1024 forced=0 inclusive_false_accept=480 strict_false_reject=432 ties=112 digest=9877498856577550320
+sampling bfloat16 boundary_checks=10240 guard_errors=0
+sampling bfloat16 mask_scale=27/16384 rounded_scale=-1/128
+sampling q15 tickets=32768 accepted=29795 z=2973 residual=0,0,500,2473 alias_tickets=11892
+sampling marked tickets=64 accepted=52 z=12 residual=6,0,6,0 alias_tickets=48
+sampling identity tickets=64 accepted=64 z=0 residual=0,0,0,0 alias_tickets=0
+elastic count=1000000 checksum=6072014561921476142
+sampling count=8388608 checksum=12764909045914584064
