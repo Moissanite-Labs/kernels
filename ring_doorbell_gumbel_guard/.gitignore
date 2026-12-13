@@ -1,0 +1,7 @@
+.lake/
+__pycache__/
+*.pyc
+verify_c
+verify_c_*
+*.o
+*.out
