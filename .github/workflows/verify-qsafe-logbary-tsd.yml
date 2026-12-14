@@ -1,0 +1,108 @@
+name: Verify Q_safe Log-Barycenter & DetReduce-TSD
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "qsafe_logbary_tsd/**"
+      - ".github/workflows/verify-qsafe-logbary-tsd.yml"
+  pull_request:
+    paths:
+      - "qsafe_logbary_tsd/**"
+      - ".github/workflows/verify-qsafe-logbary-tsd.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-qsafe-logbary-tsd:
+    name: 3-Mode Isolated Python Oracle, Stress Suite & Hygiene
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 3-mode isolated exact-Z/Q cross-oracle parity
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          out_b="$(mktemp)"
+          out_ob="$(mktemp)"
+          out_we="$(mktemp)"
+          trap 'rm -f "$out_b" "$out_ob" "$out_we"' EXIT
+          python3 -I -B qsafe_logbary_tsd/verify_exact_oracle.py > "$out_b"
+          python3 -I -O -B qsafe_logbary_tsd/verify_exact_oracle.py > "$out_ob"
+          python3 -I -B -W error qsafe_logbary_tsd/verify_exact_oracle.py > "$out_we"
+          cmp -s "$out_b" "$out_ob"
+          cmp -s "$out_b" "$out_we"
+          cat "$out_b"
+
+      - name: Run 3-mode isolated stress & invariance suite parity
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          out_b="$(mktemp)"
+          out_ob="$(mktemp)"
+          out_we="$(mktemp)"
+          trap 'rm -f "$out_b" "$out_ob" "$out_we"' EXIT
+          python3 -I -B qsafe_logbary_tsd/test_qsafe_logbary_tsd.py > "$out_b"
+          python3 -I -O -B qsafe_logbary_tsd/test_qsafe_logbary_tsd.py > "$out_ob"
+          python3 -I -B -W error qsafe_logbary_tsd/test_qsafe_logbary_tsd.py > "$out_we"
+          cmp -s "$out_b" "$out_ob"
+          cmp -s "$out_b" "$out_we"
+          cat "$out_b"
+
+      - name: Fail-closed hygiene, AST assert, and clean-tree check
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          python3 -I -B - <<'PY'
+          import ast
+          from pathlib import Path
+          import re
+          import sys
+
+          slash = chr(47)
+          rx_home = re.compile("(?:" + slash + "ho" + "me" + slash + "|" + slash + "Us" + "ers" + slash + r")[A-Za-z0-9._-]+")
+          expected = [
+              Path("qsafe_logbary_tsd/__init__.py"),
+              Path("qsafe_logbary_tsd/detreduce_tsd.py"),
+              Path("qsafe_logbary_tsd/log_barycenter_kbias.py"),
+              Path("qsafe_logbary_tsd/triton_kernels.py"),
+              Path("qsafe_logbary_tsd/verify_exact_oracle.py"),
+              Path("qsafe_logbary_tsd/test_qsafe_logbary_tsd.py"),
+              Path("qsafe_logbary_tsd/test_torch_triton_parity.py"),
+              Path("qsafe_logbary_tsd/README.md"),
+              Path("qsafe_logbary_tsd/FINDINGS.md"),
+              Path(".github/workflows/verify-qsafe-logbary-tsd.yml"),
+          ]
+          for p in expected:
+              if not p.is_file() or p.is_symlink():
+                  sys.exit(f"ERROR: missing or symlinked file: {p}")
+              raw = p.read_bytes()
+              if b"\r" in raw:
+                  sys.exit(f"ERROR: CRLF forbidden: {p}")
+              txt = raw.decode("utf-8")
+              if rx_home.search(txt):
+                  sys.exit(f"ERROR: host path forbidden in {p}")
+              if p.suffix == ".py":
+                  tree = ast.parse(txt, filename=str(p))
+                  for n in ast.walk(tree):
+                      if isinstance(n, ast.Assert):
+                          sys.exit(f"ERROR: bare assert in {p}:{getattr(n, 'lineno', 0)}")
+          print("QSAFE_LOGBARY_TSD_HYGIENE_PASS=1")
+          PY
+          test -z "$(git status --porcelain --untracked-files=all)"
