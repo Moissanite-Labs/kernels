@@ -1,0 +1,19 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "n_pairs": 8388608,
+  "benchmarks": [
+    {"phase": "det_f32_nat_fma", "dtype": "fp32", "workload": "natural", "kernel": "k_det2x2_fma_default_f32", "n_pairs": 8388608, "iters": 8931, "total_ms": 1996.41406, "ms_per_call": 0.22354, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.53226, "overhead_vs_fma_pct": 0.00000},
+    {"phase": "det_f32_nat_nofma", "dtype": "fp32", "workload": "natural", "kernel": "k_det2x2_strict_nofma_f32", "n_pairs": 8388608, "iters": 8943, "total_ms": 1999.05298, "ms_per_call": 0.22353, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.54861, "overhead_vs_fma_pct": -0.00218},
+    {"phase": "det_f32_nat_kahan", "dtype": "fp32", "workload": "natural", "kernel": "k_det2x2_kahan_fma_f32", "n_pairs": 8388608, "iters": 8939, "total_ms": 1998.16455, "ms_per_call": 0.22353, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.54646, "overhead_vs_fma_pct": -0.00189},
+    {"phase": "det_f32_nat_dekker2t", "dtype": "fp32", "workload": "natural", "kernel": "k_det2x2_dekker_twotier_f32", "n_pairs": 8388608, "iters": 8939, "total_ms": 1998.31604, "ms_per_call": 0.22355, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.48957, "overhead_vs_fma_pct": 0.00569},
+    {"phase": "det_f32_nat_dekkeralw", "dtype": "fp32", "workload": "natural", "kernel": "k_det2x2_dekker_always_f32", "n_pairs": 8388608, "iters": 8937, "total_ms": 1997.76526, "ms_per_call": 0.22354, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.52852, "overhead_vs_fma_pct": 0.00050},
+    {"phase": "det_f32_adv_dekker2t", "dtype": "fp32", "workload": "adversarial_tube100", "kernel": "k_det2x2_dekker_twotier_f32", "n_pairs": 8388608, "iters": 8936, "total_ms": 1997.80078, "ms_per_call": 0.22357, "ns_per_det": 0.02665, "bytes_moved": 167772160, "eff_gbps": 750.43119, "overhead_vs_fma_pct": 0.01347},
+    {"phase": "det_f64_nat_fma", "dtype": "fp64", "workload": "natural", "kernel": "k_det2x2_fma_default_f64", "n_pairs": 8388608, "iters": 4474, "total_ms": 1999.10645, "ms_per_call": 0.44683, "ns_per_det": 0.05327, "bytes_moved": 335544320, "eff_gbps": 750.94815, "overhead_vs_fma_pct": 0.00000},
+    {"phase": "det_f64_nat_nofma", "dtype": "fp64", "workload": "natural", "kernel": "k_det2x2_strict_nofma_f64", "n_pairs": 8388608, "iters": 4474, "total_ms": 1999.15784, "ms_per_call": 0.44684, "ns_per_det": 0.05327, "bytes_moved": 335544320, "eff_gbps": 750.92885, "overhead_vs_fma_pct": 0.00257},
+    {"phase": "det_f64_nat_kahan", "dtype": "fp64", "workload": "natural", "kernel": "k_det2x2_kahan_fma_f64", "n_pairs": 8388608, "iters": 4474, "total_ms": 1999.25720, "ms_per_call": 0.44686, "ns_per_det": 0.05327, "bytes_moved": 335544320, "eff_gbps": 750.89152, "overhead_vs_fma_pct": 0.00754},
+    {"phase": "det_f64_nat_dekker2t", "dtype": "fp64", "workload": "natural", "kernel": "k_det2x2_dekker_twotier_f64", "n_pairs": 8388608, "iters": 4472, "total_ms": 1998.54968, "ms_per_call": 0.44690, "ns_per_det": 0.05327, "bytes_moved": 335544320, "eff_gbps": 750.82156, "overhead_vs_fma_pct": 0.01686},
+    {"phase": "det_f64_nat_dekkeralw", "dtype": "fp64", "workload": "natural", "kernel": "k_det2x2_dekker_always_f64", "n_pairs": 8388608, "iters": 4193, "total_ms": 2033.11035, "ms_per_call": 0.48488, "ns_per_det": 0.05780, "bytes_moved": 335544320, "eff_gbps": 692.01228, "overhead_vs_fma_pct": 8.51659},
+    {"phase": "det_f64_adv_dekker2t", "dtype": "fp64", "workload": "adversarial_tube100", "kernel": "k_det2x2_dekker_twotier_f64", "n_pairs": 8388608, "iters": 3621, "total_ms": 1998.50513, "ms_per_call": 0.55192, "ns_per_det": 0.06579, "bytes_moved": 335544320, "eff_gbps": 607.95740, "overhead_vs_fma_pct": 23.51986}
+  ]
+}

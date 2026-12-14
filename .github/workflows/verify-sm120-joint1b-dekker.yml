@@ -1,0 +1,77 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Verify Blackwell sm_120a Joint1b x 4/6 & Equivariant Dekker det2x2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "studies/sm120_joint1b_fouroversix_dekker/**"
+      - ".github/workflows/verify-sm120-joint1b-dekker.yml"
+  pull_request:
+    paths:
+      - "studies/sm120_joint1b_fouroversix_dekker/**"
+      - ".github/workflows/verify-sm120-joint1b-dekker.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-sm120-joint1b-dekker:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Verify SHA256SUMS manifest
+        working-directory: studies/sm120_joint1b_fouroversix_dekker/receipts
+        run: sha256sum -c SHA256SUMS
+
+      - name: Fail-closed hygiene & zero bare-assert gate
+        run: |
+          set -euo pipefail
+          set +e
+          grep -rnE '[/]home/|[/]Users/|hf_[A-Za-z0-9]{20}|ghp_[A-Za-z0-9]{20}|gho_[A-Za-z0-9]{20}|sk-(proj-)?[A-Za-z0-9_-]{20}|AKIA[0-9A-Z]{16}' \
+            studies/sm120_joint1b_fouroversix_dekker/ .github/workflows/verify-sm120-joint1b-dekker.yml
+          rc=$?
+          set -e
+          if [ "$rc" -eq 0 ]; then
+            echo "ERROR: host path or secret leak detected" >&2
+            exit 1
+          elif [ "$rc" -ne 1 ]; then
+            echo "ERROR: hygiene grep failed with exit code $rc" >&2
+            exit "$rc"
+          fi
+          python3 -I -B -W error - << 'PY'
+          import ast, pathlib, sys
+          root = pathlib.Path("studies/sm120_joint1b_fouroversix_dekker")
+          bad = []
+          for p in sorted(root.rglob("*.py")):
+              tree = ast.parse(p.read_text(encoding="utf-8"), filename=str(p))
+              for node in ast.walk(tree):
+                  if isinstance(node, ast.Assert):
+                      bad.append(f"{p}:{node.lineno}")
+          if bad:
+              sys.stderr.write("ERROR: bare assert statements found: " + ", ".join(bad) + "\n")
+              sys.exit(1)
+          print("AST_ZERO_BARE_ASSERT=PASS")
+          PY
+
+      - name: Three-mode Python parity verification & mutation suite
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          V="studies/sm120_joint1b_fouroversix_dekker/verify/verify_sm120_joint1b_dekker.py"
+          T="studies/sm120_joint1b_fouroversix_dekker/tests/test_sm120_joint1b_dekker_mutations.py"
+          for flags in "-I -B" "-I -O -B" "-I -B -W error"; do
+            echo "=== Running verifier with flags: ${flags} ==="
+            python3 ${flags} "${V}"
+            echo "=== Running mutation suite with flags: ${flags} ==="
+            python3 ${flags} "${T}"
+          done

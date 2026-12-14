@@ -1,0 +1,15 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "shape": {"M": 8192, "K": 4096, "n_blocks": 2097152},
+  "benchmarks": [
+    {"phase": "j1b_plain", "kernel": "k_plain_nvfp4", "regime": "mixed_transformer_layer_50_50", "bpw": 4.5000, "iters": 10750, "total_ms": 2198.3113, "ms_per_call": 0.2045, "bytes_moved": 153092096, "eff_gbps": 748.6383, "overhead_vs_plain_pct": 0.0000, "overhead_vs_46_pct": 0.0000},
+    {"phase": "j1b_fouroversix", "kernel": "k_fouroversix_nvfp4", "regime": "mixed_transformer_layer_50_50", "bpw": 4.5000, "iters": 10732, "total_ms": 2197.9167, "ms_per_call": 0.2048, "bytes_moved": 153092096, "eff_gbps": 747.5189, "overhead_vs_plain_pct": 0.1497, "overhead_vs_46_pct": 0.0000},
+    {"phase": "j1b_mcfwht16", "kernel": "k_mcfwht16_nvfp4", "regime": "mixed_transformer_layer_50_50", "bpw": 5.5000, "iters": 10425, "total_ms": 2197.8325, "ms_per_call": 0.2108, "bytes_moved": 157286400, "eff_gbps": 746.0581, "overhead_vs_plain_pct": 3.0950, "overhead_vs_46_pct": 2.9409},
+    {"phase": "j1b_crest_46", "kernel": "k_adaptive_crest_mcfwht_46", "regime": "mixed_transformer_layer_50_50", "bpw": 5.5625, "iters": 10271, "total_ms": 2202.9673, "ms_per_call": 0.2145, "bytes_moved": 157548544, "eff_gbps": 734.5461, "overhead_vs_plain_pct": 4.8853, "overhead_vs_46_pct": 4.7285},
+    {"phase": "j1b_joint_mixed", "kernel": "k_joint1b_mcfwht_46", "regime": "mixed_transformer_layer_50_50", "bpw": 5.5625, "iters": 8550, "total_ms": 2204.7268, "ms_per_call": 0.2579, "bytes_moved": 157548544, "eff_gbps": 610.9782, "overhead_vs_plain_pct": 26.0979, "overhead_vs_46_pct": 25.9094},
+    {"phase": "j1b_joint_dequant", "kernel": "k_joint1b_mcfwht_46_dequant", "regime": "mixed_transformer_layer_50_50", "bpw": 5.5625, "iters": 10028, "total_ms": 2200.1797, "ms_per_call": 0.2194, "bytes_moved": 157548544, "eff_gbps": 718.0763, "overhead_vs_plain_pct": 7.2910, "overhead_vs_46_pct": 7.1305},
+    {"phase": "j1b_joint_llm", "kernel": "k_joint1b_mcfwht_46", "regime": "realistic_llm_dc_shifted", "bpw": 5.5625, "iters": 9097, "total_ms": 2359.9565, "ms_per_call": 0.2594, "bytes_moved": 157548544, "eff_gbps": 607.3074, "overhead_vs_plain_pct": 26.8601, "overhead_vs_46_pct": 26.6704},
+    {"phase": "j1b_joint_sink", "kernel": "k_joint1b_mcfwht_46", "regime": "attention_sink_1sparse", "bpw": 5.5625, "iters": 8753, "total_ms": 2250.1328, "ms_per_call": 0.2571, "bytes_moved": 157548544, "eff_gbps": 612.8627, "overhead_vs_plain_pct": 25.7102, "overhead_vs_46_pct": 25.5222}
+  ]
+}
