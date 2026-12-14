@@ -1,0 +1,4 @@
+========= COMPUTE-SANITIZER
+[GPU] NVIDIA RTX PRO 6000 Blackwell Server Edition cc=12.0 SMs=188 mem_bw_est=1597.6 GB/s mode=sanitizer_smoke
+[SANITIZER_SMOKE] PASS sm_count=188
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

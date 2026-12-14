@@ -1,0 +1,8 @@
+name = "k8v4_softmax_tube_law"
+defaultTargets = ["K8V4SoftmaxTubeLaw", "VerifyK8V4SoftmaxTubeLawAxioms"]
+
+[[lean_lib]]
+name = "K8V4SoftmaxTubeLaw"
+
+[[lean_lib]]
+name = "VerifyK8V4SoftmaxTubeLawAxioms"

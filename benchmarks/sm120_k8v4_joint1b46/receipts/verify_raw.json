@@ -1,0 +1,25 @@
+{
+  "fp4_codec_mismatches": 0,
+  "fwht128_involution_max_abs": 2.843614197e-07,
+  "fwht128_inner_prod_max_abs": 0,
+  "attention_parity": [
+    {"arm": "bf16", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 2.959826316e-07, "max_abs_vs_f64": 1.859664917e-05, "nonfinite": 0, "pass": true},
+    {"arm": "k8v8_fp8", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 0.0001652298297, "max_abs_vs_f64": 0.01225662231, "nonfinite": 0, "pass": true},
+    {"arm": "k4v4", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 0.0001319867109, "max_abs_vs_f64": 0.00841999054, "nonfinite": 0, "pass": true},
+    {"arm": "k4v8_swapped", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 0.0001055481936, "max_abs_vs_f64": 0.007257461548, "nonfinite": 0, "pass": true},
+    {"arm": "k8v4", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 0.000109828251, "max_abs_vs_f64": 0.004978179932, "nonfinite": 0, "pass": true},
+    {"arm": "k8v4_fwht", "B": 2, "L": 257, "S": 4, "rel_l2_vs_f64": 0.0001687664686, "max_abs_vs_f64": 0.004499435425, "nonfinite": 0, "pass": true},
+    {"arm": "bf16", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 4.747930342e-07, "max_abs_vs_f64": 1.001358032e-05, "nonfinite": 0, "pass": true},
+    {"arm": "k8v8_fp8", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 8.160770426e-05, "max_abs_vs_f64": 0.00176525116, "nonfinite": 0, "pass": true},
+    {"arm": "k4v4", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 7.429914116e-05, "max_abs_vs_f64": 0.002521038055, "nonfinite": 0, "pass": true},
+    {"arm": "k4v8_swapped", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 9.609496689e-05, "max_abs_vs_f64": 0.003560066223, "nonfinite": 0, "pass": true},
+    {"arm": "k8v4", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 0.0001154861758, "max_abs_vs_f64": 0.005048751831, "nonfinite": 0, "pass": true},
+    {"arm": "k8v4_fwht", "B": 1, "L": 2048, "S": 23, "rel_l2_vs_f64": 9.417488457e-05, "max_abs_vs_f64": 0.0007538795471, "nonfinite": 0, "pass": true}
+  ],
+  "joint1b_parity": [
+    {"shape": "6144x4096", "B": 1, "path": "simt", "rel_l2_vs_f64": 0.0003847065798, "max_abs_vs_f64": 0.002146986768, "nonfinite": 0, "pass": true},
+    {"shape": "6144x4096", "B": 8, "path": "tc_hmma", "rel_l2_vs_f64": 0.000107634047, "max_abs_vs_f64": 0.0007168362993, "nonfinite": 0, "pass": true},
+    {"shape": "6144x4096", "B": 16, "path": "tc_hmma", "rel_l2_vs_f64": 0.0001631443277, "max_abs_vs_f64": 0.0009623196255, "nonfinite": 0, "pass": true}
+  ],
+  "all_pass": true
+}
