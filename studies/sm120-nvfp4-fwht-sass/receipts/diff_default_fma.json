@@ -1,0 +1,13 @@
+{
+  "mode": "default_fma_O3",
+  "total_differential_cases": 12000,
+  "families": {
+    "schur_fp32": {"total":2000,"sign_flips":766,"collapsed_to_zero":38,"false_nonzero":119,"any_sign_mismatch":923,"antisym_violations":1805,"witness":{"case":2,"a":16391,"b":16390,"c":16394,"d":16393,"exact":3,"gpu":-1,"gpu_hex":"0xbf800000","gpu_swap":-4}},
+    "schur_fp64": {"total":2000,"sign_flips":637,"collapsed_to_zero":74,"false_nonzero":150,"any_sign_mismatch":861,"antisym_violations":1725,"witness":{"case":1,"a":268435463,"b":268435464,"c":268435465,"d":268435466,"exact":-2,"gpu":6,"gpu_hex":"0x4018000000000000","gpu_swap":8}},
+    "kuramoto_fp32": {"total":1500,"sign_flips":570,"collapsed_to_zero":180,"false_nonzero":0,"any_sign_mismatch":750,"antisym_violations":0,"witness":{"case":2,"K":16396,"w1":16412,"w2":17,"c0":32790,"exact":1,"gpu":-6}},
+    "orbital_fp32": {"total":1500,"sign_flips":225,"collapsed_to_zero":295,"false_nonzero":0,"any_sign_mismatch":520,"antisym_violations":0,"witness":{"case":47,"L":3073,"r":85,"mu":469,"E0":648,"exact_num":-1,"gpu":0,"gpu_hex":"0x00000000"}},
+    "fwht16_uncentered_fp32": {"total":3000,"sign_flips":0,"collapsed_to_zero":1400,"false_nonzero":0,"any_sign_mismatch":1400,"antisym_violations":0,"witness":{"case":1,"target_idx":2,"exact_unscaled":-1,"gpu":0}},
+    "fwht16_mc_fp32": {"total":3000,"sign_flips":0,"collapsed_to_zero":0,"false_nonzero":0,"any_sign_mismatch":0,"antisym_violations":0,"witness":null},
+    "dot_margin_fp32": {"total":2000,"sign_flips":562,"collapsed_to_zero":125,"false_nonzero":0,"any_sign_mismatch":687,"antisym_violations":0,"witness":{"case":0,"exact":1,"gpu":0,"gpu_hex":"0x00000000"}}
+  }
+}

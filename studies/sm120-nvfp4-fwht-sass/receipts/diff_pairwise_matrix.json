@@ -1,0 +1,298 @@
+{
+  "cpu_ieee_nofma__vs__gpu_strict_nofma_O0": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 0,
+    "total_opposite_sign_flips": 0,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      }
+    }
+  },
+  "gpu_strict_nofma_O0__vs__gpu_default_fma_O3": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 4435,
+    "total_opposite_sign_flips": 659,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 1767,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 1651,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 375,
+        "opposite_sign_flips": 285
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 143,
+        "opposite_sign_flips": 0
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 499,
+        "opposite_sign_flips": 374
+      }
+    }
+  },
+  "gpu_default_fma_O3__vs__gpu_fastmath_O3": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 194,
+    "total_opposite_sign_flips": 156,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 194,
+        "opposite_sign_flips": 156
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      }
+    }
+  },
+  "gpu_strict_nofma_O0__vs__gpu_fastmath_O3": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 4593,
+    "total_opposite_sign_flips": 797,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 1767,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 1651,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 375,
+        "opposite_sign_flips": 285
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 301,
+        "opposite_sign_flips": 138
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 0,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 499,
+        "opposite_sign_flips": 374
+      }
+    }
+  },
+  "exact_i128__vs__cpu_ieee_nofma": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 6140,
+    "total_opposite_sign_flips": 1067,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 1686,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 1575,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 751,
+        "opposite_sign_flips": 661
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 540,
+        "opposite_sign_flips": 218
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 1400,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 188,
+        "opposite_sign_flips": 188
+      }
+    }
+  },
+  "exact_i128__vs__gpu_strict_nofma_O0": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 6140,
+    "total_opposite_sign_flips": 1067,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 1686,
+        "opposite_sign_flips": 0
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 1575,
+        "opposite_sign_flips": 0
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 751,
+        "opposite_sign_flips": 661
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 540,
+        "opposite_sign_flips": 218
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 1400,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 188,
+        "opposite_sign_flips": 188
+      }
+    }
+  },
+  "exact_i128__vs__gpu_default_fma_O3": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 5141,
+    "total_opposite_sign_flips": 2760,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 923,
+        "opposite_sign_flips": 766
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 861,
+        "opposite_sign_flips": 637
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 750,
+        "opposite_sign_flips": 570
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 520,
+        "opposite_sign_flips": 225
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 1400,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 687,
+        "opposite_sign_flips": 562
+      }
+    }
+  },
+  "exact_i128__vs__gpu_fastmath_O3": {
+    "total_cases": 12000,
+    "total_sign_mismatches": 5138,
+    "total_opposite_sign_flips": 2779,
+    "by_family": {
+      "schur_fp32": {
+        "n": 2000,
+        "sign_mismatches": 923,
+        "opposite_sign_flips": 766
+      },
+      "schur_fp64": {
+        "n": 2000,
+        "sign_mismatches": 861,
+        "opposite_sign_flips": 637
+      },
+      "kuramoto_fp32": {
+        "n": 1500,
+        "sign_mismatches": 750,
+        "opposite_sign_flips": 570
+      },
+      "orbital_fp32": {
+        "n": 1500,
+        "sign_mismatches": 517,
+        "opposite_sign_flips": 244
+      },
+      "fwht16_uncentered_fp32": {
+        "n": 3000,
+        "sign_mismatches": 1400,
+        "opposite_sign_flips": 0
+      },
+      "dot_margin_fp32": {
+        "n": 2000,
+        "sign_mismatches": 687,
+        "opposite_sign_flips": 562
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "nvml_overall": {
+    "samples": 553,
+    "duration_s": 55.199992,
+    "nvml_avg_power_w": 137.0728,
+    "nvml_min_power_w": 19.0,
+    "nvml_peak_power_w": 168.761,
+    "energy_j": 7576.771939,
+    "energy_wh_run": 2.10465887,
+    "avg_sm_clock_mhz": 2016.57,
+    "max_temp_c": 63,
+    "avg_gpu_util_pct": 82.92,
+    "sampling_hz_actual": 10.0
+  },
+  "energy_disclaimer": "Board-level GPU power sampled at ~10 Hz via NVML (libnvidia-ml.so.1) reflects total board rail draw including idle/static leakage, VRAM/GDDR7 rails, PCIe/fan/VRM losses, and sensor averaging latency. Values report board-level empirical energy telemetry, not isolated on-die logic or Landauer energy.",
+  "kernels": {
+    "quant_plain": {
+      "ms_per_call": 0.204687,
+      "nvml_avg_power_w": 164.9672,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.03376664,
+      "energy_wh_phase": 0.10997783,
+      "energy_j_per_tok": 4.1219e-06,
+      "energy_tok_per_j": 242606.3029,
+      "energy_tax_pct": 0.0
+    },
+    "quant_fwht16_uncentered": {
+      "ms_per_call": 0.205183,
+      "nvml_avg_power_w": 164.997,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.03385458,
+      "energy_wh_phase": 0.10999845,
+      "energy_j_per_tok": 4.1326e-06,
+      "energy_tok_per_j": 241976.1265,
+      "energy_tax_pct": 0.2596
+    },
+    "quant_fwht16_mc_pre": {
+      "ms_per_call": 0.219263,
+      "nvml_avg_power_w": 165.014,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.03618146,
+      "energy_wh_phase": 0.11000968,
+      "energy_j_per_tok": 4.4167e-06,
+      "energy_tok_per_j": 226414.2724,
+      "energy_tax_pct": 7.152
+    },
+    "quant_fwht16_mc_fused": {
+      "ms_per_call": 0.216939,
+      "nvml_avg_power_w": 165.0328,
+      "nvml_samples": 24,
+      "energy_j_per_call": 0.03580205,
+      "energy_wh_phase": 0.10543717,
+      "energy_j_per_tok": 4.3704e-06,
+      "energy_tok_per_j": 228813.7094,
+      "energy_tax_pct": 6.0288
+    },
+    "quant_fwht64_mc_fused": {
+      "ms_per_call": 0.214526,
+      "nvml_avg_power_w": 165.0066,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.03539821,
+      "energy_wh_phase": 0.11000524,
+      "energy_j_per_tok": 4.3211e-06,
+      "energy_tok_per_j": 231424.1583,
+      "energy_tax_pct": 4.8327
+    },
+    "gemm_bf16_wmma": {
+      "ms_per_call": 0.711287,
+      "nvml_avg_power_w": 129.4311,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.09206266,
+      "energy_wh_phase": 0.08628716,
+      "energy_j_per_gflop": 0.005358752,
+      "energy_gflop_per_j": 186.6106
+    },
+    "gemm_fp16_wmma": {
+      "ms_per_call": 0.714559,
+      "nvml_avg_power_w": 133.1813,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.0951659,
+      "energy_wh_phase": 0.08878864,
+      "energy_j_per_gflop": 0.0055393842,
+      "energy_gflop_per_j": 180.5255
+    },
+    "gemm_nvfp4_wmma_plain": {
+      "ms_per_call": 1.527846,
+      "nvml_avg_power_w": 165.1056,
+      "nvml_samples": 28,
+      "energy_j_per_call": 0.25225593,
+      "energy_wh_phase": 0.12383391,
+      "energy_j_per_gflop": 0.0146832277,
+      "energy_gflop_per_j": 68.1049
+    },
+    "gemm_nvfp4_wmma_mc16": {
+      "ms_per_call": 3.167747,
+      "nvml_avg_power_w": 164.978,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.52260856,
+      "energy_wh_phase": 0.10998494,
+      "energy_j_per_gflop": 0.0304198221,
+      "energy_gflop_per_j": 32.8733
+    },
+    "gemm_nvfp4_wmma_mc64": {
+      "ms_per_call": 2.34213,
+      "nvml_avg_power_w": 165.066,
+      "nvml_samples": 25,
+      "energy_j_per_call": 0.38660603,
+      "energy_wh_phase": 0.11004474,
+      "energy_j_per_gflop": 0.0225034327,
+      "energy_gflop_per_j": 44.4377
+    }
+  }
+}
