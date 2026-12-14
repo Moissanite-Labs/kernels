@@ -1,0 +1,38 @@
+{
+  "fits": {
+    "e12zero_d128D": {
+      "sha256": "6b0aac65403e4f052120a7983c8798fc45b5bea77adeeb2c765ab619854ffa82",
+      "size": 20528640
+    },
+    "e12zero_d128L": {
+      "sha256": "f82047c1b0b9eff88e302f3ddafc15cc37aa981c39a061f20dbc99d2c540cb62",
+      "size": 20528640
+    },
+    "e12zero_d128N": {
+      "sha256": "3b179b5cb1d8d961baf4be944b51e9207e167d3120c27e320df88d0090d848c0",
+      "size": 20528640
+    },
+    "e12zero_d128S": {
+      "sha256": "095caad7cbab2db5c19add3848f9d89378758a293138187bf7f4c28b8da254a7",
+      "size": 20528640
+    },
+    "e15zero_d128D": {
+      "sha256": "8af0cb8e796535a9018f188724fefcec164df4e5a9922825a5eee2d3cc56943f",
+      "size": 25505280
+    },
+    "e15zero_d128L": {
+      "sha256": "4bf58bc1cd53277c98467c4f8c205bcc068ed6358094aefd31e8d04f8a28f405",
+      "size": 25505280
+    },
+    "e15zero_d128N": {
+      "sha256": "526fc70ff898fc175a6597f21ab2b3d82f28b5e369a425c4f21b8d529aa53a14",
+      "size": 25505280
+    },
+    "e15zero_d128S": {
+      "sha256": "a761debb4f0d04c76b20b84fd928b9f421c3518ccbeb0357441835f6098f9d6a",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 163572
+}

@@ -1,0 +1,38 @@
+{
+  "fits": {
+    "int2_r64L": {
+      "sha256": "99b6f53eb600dcef95b50235764ab5d0a29c99882b3e1c2f82a23b0f8531f103",
+      "size": 27164160
+    },
+    "int2_r64S": {
+      "sha256": "ee58e0b9a552dc390cafe201817c21ce3fd40a19b90fa9e198c3614f9898eb6b",
+      "size": 27164160
+    },
+    "mix12_r64L": {
+      "sha256": "4bac5a24a732a85253b02925c4468d955a532233854af0839b3ad7dd3a48e005",
+      "size": 20528640
+    },
+    "mix12_r64S": {
+      "sha256": "69d99928d3b6951f9be98d7ea1daab67f3926b2c2aa1fbef5cec616d8f63b9e8",
+      "size": 20528640
+    },
+    "mix15_r64L": {
+      "sha256": "aa216bcfb9d2d42dc81d004cea7a74f358b885abca646ee1fee6239f6a419842",
+      "size": 25505280
+    },
+    "mix15_r64S": {
+      "sha256": "ae3ca722a9ca219bfeadc611652e52d1a94bdba47e1b7ee41a0be70a7e975ced",
+      "size": 25505280
+    },
+    "trit_r64L": {
+      "sha256": "9af45a4226bc7b807d1471c1f20c1585203de84eb1fa7f63e51823689e994493",
+      "size": 21980160
+    },
+    "trit_r64S": {
+      "sha256": "f60d9cbe8facdf4916ee7e10e4f5677eaad41b148c768ea81365b35ba83a5b47",
+      "size": 21980160
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 163572
+}

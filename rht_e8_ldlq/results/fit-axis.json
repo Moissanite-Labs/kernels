@@ -1,0 +1,22 @@
+{
+  "fits": {
+    "e12zero_i64L": {
+      "sha256": "6abdd995df4b492cf2554eec1498d1d6257f16852551f219767d7a6008b3541c",
+      "size": 20528640
+    },
+    "e12zero_i64S": {
+      "sha256": "a885eba4b34eda89ee26f641b8840c0bd60c3d17cb2425c8ab881325bbc5aa11",
+      "size": 20528640
+    },
+    "e15zero_i64L": {
+      "sha256": "e6a5162a7f6197c2b4a5ad66de8b65dc34f7f3e3cdcc4737b3eb511fee3029a5",
+      "size": 25505280
+    },
+    "e15zero_i64S": {
+      "sha256": "3f06ac0ad03de0a2d4b8d31a1c3edde54ae4e32089e5bd30f9096030dba81070",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 163572
+}

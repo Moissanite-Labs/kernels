@@ -1,0 +1,3 @@
+79ac7aeca3d7eec65b205d9ce87e82f4084b4a269cd50cc69cfaaf7b8995ec6d  build/normal.txt
+79ac7aeca3d7eec65b205d9ce87e82f4084b4a269cd50cc69cfaaf7b8995ec6d  build/optimized.txt
+79ac7aeca3d7eec65b205d9ce87e82f4084b4a269cd50cc69cfaaf7b8995ec6d  build/warnings.txt

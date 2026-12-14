@@ -1,0 +1,245 @@
+{
+  "fits": {
+    "e15c": {
+      "centered": false,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.15,
+      "schur": 260036,
+      "sha256": "f5e729a1e8af0332d19e308bc2e82b3453669cd6f0df8cc2fa9a978823810e93",
+      "size": 25525920,
+      "sweep": 1168117
+    },
+    "e15c_01": {
+      "centered": false,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.01,
+      "schur": 841762,
+      "sha256": "70107e14c368265f4bbe92a15aa2c181de14312bc2865afd484f71ecfe6d3de1",
+      "size": 25525920,
+      "sweep": 2993143
+    },
+    "e15c_05": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.05,
+      "schur": 463309,
+      "sha256": "3879185343058ba3753f63946bd46782b151507ef674b20973119117dcd35899",
+      "size": 25525920,
+      "sweep": 1882289
+    },
+    "e15c_1e3": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.001,
+      "schur": 1158283,
+      "sha256": "d3e424b844447ac849ec656a65278961e9d7881809be9f246699146e0b848252",
+      "size": 25525920,
+      "sweep": 3786353
+    },
+    "e15c_1e4": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.0001,
+      "schur": 1227611,
+      "sha256": "86116df9e47a84a2ae279ca15ba45c6fa2870d06089b80f3140672d8feee845b",
+      "size": 25525920,
+      "sweep": 3935780
+    },
+    "e15c_1e5": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 1e-05,
+      "schur": 1243612,
+      "sha256": "73923e554c685c9c81706b91250551f76c6fa36ea0258d6feb36c358c8e041d0",
+      "size": 25525920,
+      "sweep": 3957925
+    },
+    "e15c_cent01": {
+      "centered": true,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.01,
+      "schur": 685801,
+      "sha256": "1ce2c745c6c605fed5c8a3dca740488fa8406c4b38b8b68bccad4e8f32bdebe7",
+      "size": 25525920,
+      "sweep": 2693638
+    },
+    "e15c_cent05": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.05,
+      "schur": 356201,
+      "sha256": "b052fa9e201964a8f15a70a81a6841f062907a916f62e43049e77a5ab0918e36",
+      "size": 25525920,
+      "sweep": 1644807
+    },
+    "e15c_cent15": {
+      "centered": true,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.15,
+      "schur": 190858,
+      "sha256": "ddee58f03dd89983740ca84fb96a6d44bf921a086764ba877951865d5cb479e7",
+      "size": 25525920,
+      "sweep": 992042
+    },
+    "e15c_cent1e3": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.001,
+      "schur": 981794,
+      "sha256": "9a55257dddc3f28cb677a14e1002411f93b6255eadd3c2d1ea67d818d1cfc0c5",
+      "size": 25525920,
+      "sweep": 3471885
+    },
+    "e15c_cent1e4": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.0001,
+      "schur": 1044769,
+      "sha256": "e7ddc80e7b6a8d1a82820507f10275cb2f95c3f6d94cbf72f2215c7c2665bae1",
+      "size": 25525920,
+      "sweep": 3623980
+    },
+    "e15c_cent1e5": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 1e-05,
+      "schur": 1064216,
+      "sha256": "dcd62f912f3155c7bcd858726b48decb32a05c80ff0306b59987d0c7ef2f48a6",
+      "size": 25525920,
+      "sweep": 3645928
+    },
+    "e15w": {
+      "centered": false,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.15,
+      "schur": 282343,
+      "sha256": "8c6fd4dad14437367d577cf7f6b1e09e1e9f22952607845d2e3c635e675402c4",
+      "size": 26234880,
+      "sweep": 1189907
+    },
+    "e15w_01": {
+      "centered": false,
+      "errors": 0,
+      "origin": "W3B",
+      "ridge": 0.01,
+      "schur": 859062,
+      "sha256": "da6424c7226747979c19c21025f3f1e746acd144ef2d4420f1fbdd150b353133",
+      "size": 26234880,
+      "sweep": 3002224
+    },
+    "e15w_05": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.05,
+      "schur": 483710,
+      "sha256": "dbab22d7410d8e16ec467513b1e4851df087b338fe697bca7f6a0412eb567855",
+      "size": 26234880,
+      "sweep": 1899120
+    },
+    "e15w_1e3": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.001,
+      "schur": 1173188,
+      "sha256": "9608c36e666ac5174834680dfe75878412866b3785cae87da5b1c0fb04a4a0a8",
+      "size": 26234880,
+      "sweep": 3789756
+    },
+    "e15w_1e4": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.0001,
+      "schur": 1242118,
+      "sha256": "77aa7cf1f710f69a017503eba8fdc7cbb513e4db7fbc75f524f4323c666a137c",
+      "size": 26234880,
+      "sweep": 3938255
+    },
+    "e15w_1e5": {
+      "centered": false,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 1e-05,
+      "schur": 1258093,
+      "sha256": "257c8848a9f1aee930dc0eb86b13bf4ab9a86ae26dec2e16f101fd64bb7db35a",
+      "size": 26234880,
+      "sweep": 3960321
+    },
+    "e15w_cent01": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.01,
+      "schur": 703912,
+      "sha256": "ff866709edab221aa6a7f0e486d6e4e3ee30c0533f324da128c7562ed4c4a94f",
+      "size": 26234880,
+      "sweep": 2704593
+    },
+    "e15w_cent05": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.05,
+      "schur": 377567,
+      "sha256": "fc83a83b17ca387f253b53cf698bfb7fc0a307a4e2e7ec62b0882d171b2c2735",
+      "size": 26234880,
+      "sweep": 1663251
+    },
+    "e15w_cent15": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.15,
+      "schur": 213804,
+      "sha256": "34dfd428907e3d286c8a47edd422708d2e2b18b487e681789d186ae2e86dcc78",
+      "size": 26234880,
+      "sweep": 1015215
+    },
+    "e15w_cent1e3": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.001,
+      "schur": 997599,
+      "sha256": "42d2e21e96ada13e88999de25174d90558ed8cea51c06ff83a1c4de73dfed365",
+      "size": 26234880,
+      "sweep": 3477078
+    },
+    "e15w_cent1e4": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 0.0001,
+      "schur": 1060147,
+      "sha256": "803682b10d5393fb1fde12003f212bc96f9fe5dde8560474672039eb5a2a5e95",
+      "size": 26234880,
+      "sweep": 3628072
+    },
+    "e15w_cent1e5": {
+      "centered": true,
+      "errors": 0,
+      "origin": "refit",
+      "ridge": 1e-05,
+      "schur": 1079554,
+      "sha256": "5cd9662ed1ab22488469f7f41201a5a739979a4b2abdd3469b61d36c2c360b60",
+      "size": 26234880,
+      "sweep": 3649944
+    }
+  },
+  "rss_kib": 71852
+}

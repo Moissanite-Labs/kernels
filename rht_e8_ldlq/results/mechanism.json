@@ -1,0 +1,141 @@
+{
+  "observations": [
+    {
+      "channel": 1229,
+      "channel_weight_sse": 1.5094304243169008,
+      "diagonal_contribution": 66574.6022108033,
+      "layer": 11,
+      "method": "e15zero_r64D",
+      "sse": 107928.87788266319,
+      "total_weight_sse": 23242.85713107552,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 1229,
+      "channel_weight_sse": 23.057756868061492,
+      "delta_cross": 697568.5656897496,
+      "delta_quadratic": 1177667.3017002302,
+      "diagonal_contribution": 1016980.2904690425,
+      "layer": 11,
+      "method": "e15zero_r64L",
+      "sse": 1983164.7452726439,
+      "total_weight_sse": 13786.14663210239,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 1229,
+      "channel_weight_sse": 0.058681729167549435,
+      "delta_cross": -215122.02299462142,
+      "delta_quadratic": 107483.94865746466,
+      "diagonal_contribution": 2588.2032808101753,
+      "layer": 11,
+      "method": "e15zero_r64G",
+      "sse": 290.803545506397,
+      "total_weight_sse": 17598.627033403238,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 1229,
+      "channel_weight_sse": 0.4027830349759458,
+      "diagonal_contribution": 17765.058858488934,
+      "layer": 11,
+      "method": "e15zero_d64D",
+      "sse": 4223.153632263093,
+      "total_weight_sse": 33159.860556728134,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 1229,
+      "channel_weight_sse": 10.638751911589914,
+      "delta_cross": 28910.574078049012,
+      "delta_quadratic": 863583.2280189621,
+      "diagonal_contribution": 469230.42302797944,
+      "layer": 11,
+      "method": "e15zero_d64L",
+      "sse": 896716.9557292744,
+      "total_weight_sse": 18355.038252161998,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 1229,
+      "channel_weight_sse": 0.1625055994858864,
+      "delta_cross": -7278.634514277948,
+      "delta_quadratic": 3540.184777856737,
+      "diagonal_contribution": 7167.43578803712,
+      "layer": 11,
+      "method": "e15zero_d64G",
+      "sse": 484.7038958418784,
+      "total_weight_sse": 29450.1862476589,
+      "trace_fraction": 0.8726569187929094
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 14.105336815632901,
+      "diagonal_contribution": 754566.4255255524,
+      "layer": 28,
+      "method": "e15zero_r64D",
+      "sse": 755263.6727582292,
+      "total_weight_sse": 15209.32980738708,
+      "trace_fraction": 0.9417751050082372
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 26.094529745963573,
+      "delta_cross": 595553.3708298731,
+      "delta_quadratic": 130758.54985392009,
+      "diagonal_contribution": 1395929.5189859986,
+      "layer": 28,
+      "method": "e15zero_r64L",
+      "sse": 1481575.5934420223,
+      "total_weight_sse": 11447.693736146208,
+      "trace_fraction": 0.9417751050082372
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 0.08036975781618594,
+      "delta_cross": -1500267.338921293,
+      "delta_quadratic": 750036.5378789493,
+      "diagonal_contribution": 4299.388356930395,
+      "layer": 28,
+      "method": "e15zero_r64G",
+      "sse": 5032.871715885804,
+      "total_weight_sse": 13188.2361052341,
+      "trace_fraction": 0.9417751050082372
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 0.3547069221429415,
+      "diagonal_contribution": 18975.082824958437,
+      "layer": 28,
+      "method": "e15zero_d64D",
+      "sse": 9192.293879509307,
+      "total_weight_sse": 17760.55089006333,
+      "trace_fraction": 0.9417751050082372
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 4.581321789504537,
+      "delta_cross": 4381.847663565466,
+      "delta_quadratic": 240841.82987253903,
+      "diagonal_contribution": 245078.27442003947,
+      "layer": 28,
+      "method": "e15zero_d64L",
+      "sse": 254415.97141561384,
+      "total_weight_sse": 13062.030326646585,
+      "trace_fraction": 0.9417751050082372
+    },
+    {
+      "channel": 678,
+      "channel_weight_sse": 0.16634055148239213,
+      "delta_cross": -5392.968500335266,
+      "delta_quadratic": 2606.0027924073906,
+      "diagonal_contribution": 8898.404695512827,
+      "layer": 28,
+      "method": "e15zero_d64G",
+      "sse": 6405.328171581432,
+      "total_weight_sse": 16657.01470794015,
+      "trace_fraction": 0.9417751050082372
+    }
+  ],
+  "rss_kib": 371120
+}

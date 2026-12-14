@@ -1,0 +1,22 @@
+{
+  "fits": {
+    "mix12_r128G": {
+      "sha256": "5dd2ba87ef36bda9b05c340db3028b32575ee2ff816e3a77f250e387a7d70e05",
+      "size": 20528640
+    },
+    "mix12_r64G": {
+      "sha256": "270f0fcef3808a5a18ca1a514efca28a4c714b87d8a11d36720cafda0e681acd",
+      "size": 20528640
+    },
+    "mix15_r128G": {
+      "sha256": "4a10fb066f5d48a4478d95cc9226b51821c094b7fbbfbbbecb69bcf4218e4766",
+      "size": 25505280
+    },
+    "mix15_r64G": {
+      "sha256": "da9ddfb66a882657ac4cc966d646580e91d7b46cb86cd00c6da4a20d163a90f6",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 150444
+}

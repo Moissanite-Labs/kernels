@@ -1,0 +1,67 @@
+{
+  "asan_ubsan": true,
+  "checkpoint_sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+  "methods": {
+    "e12zero_r64G": {
+      "compared_per_thread": {
+        "ids": 3,
+        "logits": 147456,
+        "raw": 466560,
+        "rotated": 293760,
+        "step": 360,
+        "ticks": 293760
+      },
+      "hashes": {
+        "ids": "4ced51766827a5e24d0d009262d08da70c2340cba22d1e707c53edd35b45d5da",
+        "logits": "d82ce8484aad9b5047cc116b1f9972b5a3b7fae6f524270a32737cb79cd2bc72",
+        "raw": "318c8f8dfe5cc795277e4ae749c6ea547051535379cc39f5a485fca05f26060c",
+        "rotated": "4e2f9e5e442002a2411dd571bf7f004e9c0b9d211aa75889684092fd88d9154a",
+        "step": "3192f0422eaf976bb48783612c8d3e5716dd2b295bfca4d31bfa073481488cf8",
+        "ticks": "feabddc7009feb8f636a1bf4ba82c12c6d1c6bda3975b43ecdf717c0b5de79eb"
+      },
+      "max_ulp": 0,
+      "mismatches": 0,
+      "prefix2_sha256": "a70919213a3af04072ae51e13a91e8d7da8b7b2e40394cb97c60606241ea2d4a",
+      "projections": 210,
+      "sha256": "3e1b7d9e96fbfa3d72f59b8ba0d6beac7b0f4c5fecd3852d32d3449e6cc8e9df",
+      "steps": 3,
+      "threads": [
+        1,
+        8
+      ]
+    },
+    "e15zero_r64G": {
+      "compared_per_thread": {
+        "ids": 3,
+        "logits": 147456,
+        "raw": 466560,
+        "rotated": 293760,
+        "step": 360,
+        "ticks": 293760
+      },
+      "hashes": {
+        "ids": "898f5be8d671cf40a3a9ef167f702d7c94487fe2144da440f1becee9da0965b1",
+        "logits": "155ad8de7fa11b85995d8333830fc035506961f0989d98f7b1077e1829055a7c",
+        "raw": "3c6fc95cd42e92b86d1206c457454478b54aa0454f2c5bb82ecc1796bc942d69",
+        "rotated": "ad824f7d6c75778df832c7787ddd80ba762839127c25464eae8ab274f68d092e",
+        "step": "81c733afa1dd39839c8ff19d662518dd39a1539e21509b54b5be7de345f69470",
+        "ticks": "4e508383bc4271d15a1d01f1e0957db096a258621693055f903212f1c85fb683"
+      },
+      "max_ulp": 0,
+      "mismatches": 0,
+      "prefix2_sha256": "d4df04f0496c5af50015ba1cb1e695c7d8fccbb10f14ce3f810196bdea3263e3",
+      "projections": 210,
+      "sha256": "6f0ab0090db67a82dd40aa48cdae706b6aa2c7160cc45e7da01eb2dde79f671c",
+      "steps": 3,
+      "threads": [
+        1,
+        8
+      ]
+    }
+  },
+  "prompt": [
+    1116,
+    446
+  ],
+  "rss_kib": 246960
+}

@@ -1,0 +1,38 @@
+{
+  "fits": {
+    "e12zero_d64G": {
+      "sha256": "04d8ffc193f132e19f8ced5072dfc734b22d8dafb51e88ac9df13b8a1948d9a3",
+      "size": 20528640
+    },
+    "e12zero_d64P": {
+      "sha256": "b0dc00f6aee272797e2d6ea60bd12d7084643f4355523d8634a3949dde0f714f",
+      "size": 20528640
+    },
+    "e12zero_r64G": {
+      "sha256": "3e1b7d9e96fbfa3d72f59b8ba0d6beac7b0f4c5fecd3852d32d3449e6cc8e9df",
+      "size": 20528640
+    },
+    "e12zero_r64P": {
+      "sha256": "702e65b65c9c4011cd3814dde53f8a589d37159d6dc935c4a823e966371b389e",
+      "size": 20528640
+    },
+    "e15zero_d64G": {
+      "sha256": "d1745b7f2c4e43e82ade12eca216346b982e8ccc6e42329a16621dc167476115",
+      "size": 25505280
+    },
+    "e15zero_d64P": {
+      "sha256": "6fd6bc7f86cf967728d77299c578ff44acd2fd1c79d012937a169c24513ac956",
+      "size": 25505280
+    },
+    "e15zero_r64G": {
+      "sha256": "6f0ab0090db67a82dd40aa48cdae706b6aa2c7160cc45e7da01eb2dde79f671c",
+      "size": 25505280
+    },
+    "e15zero_r64P": {
+      "sha256": "f196be50022974a0d22423d3b1d99d8c5aaf1baca292e8cbd31d8197c8753b48",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 156868
+}

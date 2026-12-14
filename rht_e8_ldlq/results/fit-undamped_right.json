@@ -1,0 +1,10 @@
+{
+  "fits": {
+    "e15zero_r64Z": {
+      "sha256": "90533812adf60c2fd6811790d7b8ca5c94d0987a786eba51da9c1dcf63421efc",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0,
+  "rss_kib": 153688
+}

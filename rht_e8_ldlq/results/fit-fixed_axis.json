@@ -1,0 +1,14 @@
+{
+  "fits": {
+    "e12zero_i64D": {
+      "sha256": "b1dae882881f75f6540e1acd9d1d1cd488aa0932493d47a102731c420b6103d2",
+      "size": 20528640
+    },
+    "e15zero_i64D": {
+      "sha256": "a99935c094f0417a72af1053d4fd5d9121ec2ff2f5dfdf4f4e316d1fcd5338a9",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 139672
+}

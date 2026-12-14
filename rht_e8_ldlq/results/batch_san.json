@@ -1,0 +1,7 @@
+{
+  "asan_ubsan": true,
+  "mismatches": 0,
+  "outputs": 1244160,
+  "projections": 210,
+  "rss_kib": 102968
+}

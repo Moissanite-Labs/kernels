@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="458" viewBox="0 0 1152 458" role="img">
+<title>E15 right H64. Perplexity by scale objective and linear speed under contention</title>
+<rect width="1152" height="458" fill="#f8fafc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#14283e">
+<text x="30" y="38" font-size="22" fill="#14283e" font-weight="700" text-anchor="start">E15  /  right H64</text>
+<text x="1120" y="38" font-size="16" fill="#52657a" font-weight="600" text-anchor="end">SmolLM2-135M    •    1.921875 bpw    •    zero escapes</text>
+<path d="M30.00 60.00 L1122.00 60.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<path d="M586.00 85.00 L586.00 425.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="30" y="107" font-size="20" fill="#14283e" font-weight="700" text-anchor="start">Scale choice and feedback</text>
+<text x="30" y="136" font-size="15" fill="#52657a" font-weight="400" text-anchor="start">FP32-activation perplexity    ·    lower is better</text>
+<text x="612" y="107" font-size="20" fill="#14283e" font-weight="700" text-anchor="start">Linear speed under load</text>
+<text x="612" y="136" font-size="15" fill="#52657a" font-weight="400" text-anchor="start">Fixed scale + LDLQ    ·    higher is better</text>
+<path d="M201.00 165.00 L201.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="201.0" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">100</text>
+<path d="M269.00 165.00 L269.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="269.0" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">1,000</text>
+<path d="M337.00 165.00 L337.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="337.0" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">10,000</text>
+<path d="M405.00 165.00 L405.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="405.0" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">100,000</text>
+<text x="30" y="193" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">Nearest</text>
+<path d="M201.00 188.00 L438.95 188.00" stroke="#52657a" stroke-width="3" fill="none"/>
+<circle cx="438.95" cy="188.00" r="6.5" fill="#52657a" stroke="#fff" stroke-width="1.5"/>
+<text x="564" y="193" font-size="15" fill="#52657a" font-weight="600" text-anchor="end">315,718.33</text>
+<text x="30" y="243" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">LDLQ fixed</text>
+<path d="M201.00 238.00 L254.09 238.00" stroke="#2453a5" stroke-width="3" fill="none"/>
+<circle cx="254.09" cy="238.00" r="6.5" fill="#2453a5" stroke="#fff" stroke-width="1.5"/>
+<text x="564" y="243" font-size="15" fill="#2453a5" font-weight="600" text-anchor="end">603.62</text>
+<text x="30" y="293" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">LDLQ row LS</text>
+<path d="M201.00 288.00 L359.94 288.00" stroke="#b14427" stroke-width="3" fill="none"/>
+<circle cx="359.94" cy="288.00" r="6.5" fill="#b14427" stroke="#fff" stroke-width="1.5"/>
+<text x="564" y="293" font-size="15" fill="#b14427" font-weight="600" text-anchor="end">21,742.92</text>
+<text x="30" y="343" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">LDLQ Gram</text>
+<path d="M201.00 338.00 L223.41 338.00" stroke="#057c70" stroke-width="3" fill="none"/>
+<circle cx="223.41" cy="338.00" r="6.5" fill="#057c70" stroke="#fff" stroke-width="1.5"/>
+<text x="564" y="343" font-size="15" fill="#057c70" font-weight="600" text-anchor="end">213.57</text>
+<text x="30" y="421" font-size="14" fill="#52657a" font-weight="400" text-anchor="start">Log scale    ·    4,064 test labels    ·    25,505,280 linear B</text>
+<path d="M742.00 165.00 L742.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="742" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">0</text>
+<path d="M838.00 165.00 L838.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="838" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">100</text>
+<path d="M934.00 165.00 L934.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="934" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">200</text>
+<path d="M1030.00 165.00 L1030.00 358.00" stroke="#d5dfe8" stroke-width="1" fill="none"/>
+<text x="1030" y="380" font-size="13" fill="#52657a" font-weight="400" text-anchor="middle">300</text>
+<text x="612" y="185" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">1 thread</text>
+<path d="M794.21 180.00 L800.41 180.00" stroke="#2453a5" stroke-width="3" fill="none"/>
+<path d="M794.21 174.00 L794.21 186.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<path d="M800.41 174.00 L800.41 186.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<circle cx="797.58" cy="180.00" r="6.5" fill="#2453a5" stroke="#fff" stroke-width="1.5"/>
+<text x="1120" y="185" font-size="15" fill="#2453a5" font-weight="600" text-anchor="end">57.90</text>
+<text x="612" y="226" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">2 threads</text>
+<path d="M819.26 221.00 L834.82 221.00" stroke="#2453a5" stroke-width="3" fill="none"/>
+<path d="M819.26 215.00 L819.26 227.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<path d="M834.82 215.00 L834.82 227.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<circle cx="827.17" cy="221.00" r="6.5" fill="#2453a5" stroke="#fff" stroke-width="1.5"/>
+<text x="1120" y="226" font-size="15" fill="#2453a5" font-weight="600" text-anchor="end">88.72</text>
+<text x="612" y="267" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">4 threads</text>
+<path d="M833.64 262.00 L886.14 262.00" stroke="#2453a5" stroke-width="3" fill="none"/>
+<path d="M833.64 256.00 L833.64 268.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<path d="M886.14 256.00 L886.14 268.00" stroke="#2453a5" stroke-width="2" fill="none"/>
+<circle cx="866.87" cy="262.00" r="6.5" fill="#2453a5" stroke="#fff" stroke-width="1.5"/>
+<text x="1120" y="267" font-size="15" fill="#2453a5" font-weight="600" text-anchor="end">130.08</text>
+<text x="612" y="308" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">8 threads</text>
+<path d="M878.68 303.00 L973.06 303.00" stroke="#057c70" stroke-width="3" fill="none"/>
+<path d="M878.68 297.00 L878.68 309.00" stroke="#057c70" stroke-width="2" fill="none"/>
+<path d="M973.06 297.00 L973.06 309.00" stroke="#057c70" stroke-width="2" fill="none"/>
+<circle cx="955.85" cy="303.00" r="6.5" fill="#057c70" stroke="#fff" stroke-width="1.5"/>
+<text x="1120" y="308" font-size="15" fill="#057c70" font-weight="600" text-anchor="end">222.76</text>
+<text x="612" y="349" font-size="15" fill="#14283e" font-weight="600" text-anchor="start">8 static</text>
+<path d="M752.87 344.00 L767.83 344.00" stroke="#b14427" stroke-width="3" fill="none"/>
+<path d="M752.87 338.00 L752.87 350.00" stroke="#b14427" stroke-width="2" fill="none"/>
+<path d="M767.83 338.00 L767.83 350.00" stroke="#b14427" stroke-width="2" fill="none"/>
+<circle cx="760.60" cy="344.00" r="6.5" fill="#b14427" stroke="#fff" stroke-width="1.5"/>
+<text x="1120" y="349" font-size="15" fill="#b14427" font-weight="600" text-anchor="end">19.37</text>
+<text x="612" y="421" font-size="14" fill="#52657a" font-weight="400" text-anchor="start">Linear tok/s    ·    median and Q1–Q3    ·    seven trials</text>
+</g></svg>

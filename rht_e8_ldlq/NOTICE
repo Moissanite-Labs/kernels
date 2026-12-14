@@ -1,0 +1,6 @@
+SmolLM2-135M Hadamard-Rotated E8-LDLQ uses the finite E8 construction and signed-orbit
+search from e8-wishart-codebook (Apache-2.0). quant.c changes target arithmetic, ties and
+feedback. Native kernels build from silikernels cpu/e8 (Apache-2.0).
+The streaming model, original Wishart-Schur fits, Q2_K reference and decoder
+derive from the unrotated E8 baseline. See README.md and results/inputs.json.
+No model, tokenizer, dataset or packed checkpoint is included.
