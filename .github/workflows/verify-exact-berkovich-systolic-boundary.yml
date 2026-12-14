@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Exact routing, FIFO and sampling checks
+
+on:
+  pull_request:
+    paths:
+      - 'studies/exact-berkovich-systolic-boundary/**'
+      - '.github/workflows/verify-exact-berkovich-systolic-boundary.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'studies/exact-berkovich-systolic-boundary/**'
+      - '.github/workflows/verify-exact-berkovich-systolic-boundary.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Compare three isolated oracles and both C11 builds
+        run: |
+          sh studies/exact-berkovich-systolic-boundary/check.sh
+          test -z "$(git status --porcelain --untracked-files=all)"
