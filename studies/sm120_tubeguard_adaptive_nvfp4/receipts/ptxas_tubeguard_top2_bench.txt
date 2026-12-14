@@ -1,0 +1,66 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z30k_tubeguard_top2_splitv_stage1IfEvPKT_P4Top2iii' for 'sm_120a'
+ptxas info    : Function properties for _Z30k_tubeguard_top2_splitv_stage1IfEvPKT_P4Top2iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 33 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 48.863 ms
+ptxas info    : Compiling entry function '_Z27k_unfused_pass2_top2_marginIfEvPKT_PK4Top1P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_unfused_pass2_top2_marginIfEvPKT_PK4Top1P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 26.670 ms
+ptxas info    : Compiling entry function '_Z30k_tubeguard_top2_splitv_stage1I13__nv_bfloat16EvPKT_P4Top2iii' for 'sm_120a'
+ptxas info    : Function properties for _Z30k_tubeguard_top2_splitv_stage1I13__nv_bfloat16EvPKT_P4Top2iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 55.248 ms
+ptxas info    : Compiling entry function '_Z27k_unfused_pass2_top2_marginI13__nv_bfloat16EvPKT_PK4Top1P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_unfused_pass2_top2_marginI13__nv_bfloat16EvPKT_PK4Top1P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 30.231 ms
+ptxas info    : Compiling entry function '_Z30k_tubeguard_top2_splitv_stage1I6__halfEvPKT_P4Top2iii' for 'sm_120a'
+ptxas info    : Function properties for _Z30k_tubeguard_top2_splitv_stage1I6__halfEvPKT_P4Top2iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 53.991 ms
+ptxas info    : Compiling entry function '_Z23k_tubeguard_top2_marginIfEvPKT_P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z23k_tubeguard_top2_marginIfEvPKT_P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 57.657 ms
+ptxas info    : Compiling entry function '_Z13k_argmax_onlyIfEvPKT_P4Top1ii' for 'sm_120a'
+ptxas info    : Function properties for _Z13k_argmax_onlyIfEvPKT_P4Top1ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 19.688 ms
+ptxas info    : Compiling entry function '_Z23k_tubeguard_top2_marginI13__nv_bfloat16EvPKT_P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z23k_tubeguard_top2_marginI13__nv_bfloat16EvPKT_P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 70.883 ms
+ptxas info    : Compiling entry function '_Z13k_argmax_onlyI13__nv_bfloat16EvPKT_P4Top1ii' for 'sm_120a'
+ptxas info    : Function properties for _Z13k_argmax_onlyI13__nv_bfloat16EvPKT_P4Top1ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 22.749 ms
+ptxas info    : Compiling entry function '_Z23k_tubeguard_top2_marginI6__halfEvPKT_P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z23k_tubeguard_top2_marginI6__halfEvPKT_P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 256 bytes smem
+ptxas info    : Compile time = 68.105 ms
+ptxas info    : Compiling entry function '_Z27k_unfused_pass2_top2_marginI6__halfEvPKT_PK4Top1P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_unfused_pass2_top2_marginI6__halfEvPKT_PK4Top1P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 30.354 ms
+ptxas info    : Compiling entry function '_Z13k_argmax_onlyI6__halfEvPKT_P4Top1ii' for 'sm_120a'
+ptxas info    : Function properties for _Z13k_argmax_onlyI6__halfEvPKT_P4Top1ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 1 barriers, 128 bytes smem
+ptxas info    : Compile time = 22.764 ms
+ptxas info    : Compiling entry function '_Z30k_tubeguard_top2_splitv_stage2PK4Top2P12TubeGuardOutiiff' for 'sm_120a'
+ptxas info    : Function properties for _Z30k_tubeguard_top2_splitv_stage2PK4Top2P12TubeGuardOutiiff
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers
+ptxas info    : Compile time = 23.960 ms

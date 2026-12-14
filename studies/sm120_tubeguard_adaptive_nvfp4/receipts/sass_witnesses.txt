@@ -1,0 +1,56 @@
+=== tubeguard_top2_bench ===
+Kernel: _Z13k_argmax_onlyI13__nv_bfloat16EvPKT_P4Top1ii | insts=840 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z13k_argmax_onlyI6__halfEvPKT_P4Top1ii | insts=836 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z13k_argmax_onlyIfEvPKT_P4Top1ii | insts=718 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z23k_tubeguard_top2_marginI13__nv_bfloat16EvPKT_P12TubeGuardOutiiff | insts=2349 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z23k_tubeguard_top2_marginI6__halfEvPKT_P12TubeGuardOutiiff | insts=2345 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z23k_tubeguard_top2_marginIfEvPKT_P12TubeGuardOutiiff | insts=2081 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z27k_unfused_pass2_top2_marginI13__nv_bfloat16EvPKT_PK4Top1P12TubeGuardOutiiff | insts=1003 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z27k_unfused_pass2_top2_marginI6__halfEvPKT_PK4Top1P12TubeGuardOutiiff | insts=999 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z27k_unfused_pass2_top2_marginIfEvPKT_PK4Top1P12TubeGuardOutiiff | insts=880 LDL=0 STL=0 SHFL=18 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z30k_tubeguard_top2_splitv_stage1I13__nv_bfloat16EvPKT_P4Top2iii | insts=2136 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z30k_tubeguard_top2_splitv_stage1I6__halfEvPKT_P4Top2iii | insts=2132 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z30k_tubeguard_top2_splitv_stage1IfEvPKT_P4Top2iii | insts=1870 LDL=0 STL=0 SHFL=36 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z30k_tubeguard_top2_splitv_stage2PK4Top2P12TubeGuardOutiiff | insts=872 LDL=0 STL=0 SHFL=20 VOTE=0 F2FP=0 E2M1=0
+=== adaptive_mcfwht_nvfp4_bench ===
+Kernel: _Z15k_verify_codecsPKfiS0_iPiS1_ | insts=147 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=3 E2M1=2
+  [E2M1] /*0260*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R7, R6, RZ ;    /* 0x000000060703723e */
+  [E2M1] /*0480*/                   F2FP.F16.E2M1.UNPACK_B R3, R10 ;                            /* 0x0000000aff03723e */
+Kernel: _Z16k_nvfp4_plain_v4PKfPhS1_fi | insts=135 LDL=0 STL=0 SHFL=2 VOTE=0 F2FP=4 E2M1=2
+  [E2M1] /*0440*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;    /* 0x000000060706723e */
+  [E2M1] /*0450*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R5, R4, RZ ;    /* 0x000000040504723e */
+Kernel: _Z19k_nvfp4_mcfwht16_v4PKfPhS1_Pffi | insts=178 LDL=0 STL=0 SHFL=10 VOTE=0 F2FP=4 E2M1=2
+  [E2M1] /*06b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R9, R10, R9, RZ ;   /* 0x000000090a09723e */
+  [E2M1] /*06c0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R0, R0, R11, RZ ;   /* 0x0000000b0000723e */
+Kernel: _Z21k_linear_proj_fp64accPKfS0_Pdiii | insts=173 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0
+Kernel: _Z21k_nvfp4_fwht16_unc_v4PKfPhS1_fi | insts=171 LDL=0 STL=0 SHFL=10 VOTE=0 F2FP=4 E2M1=2
+  [E2M1] /*0680*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R8, R9, R8, RZ ;    /* 0x000000080908723e */
+  [E2M1] /*0690*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;    /* 0x000000060706723e */
+Kernel: _Z23k_adaptive_mcfwht_nvfp4PKfPhS1_PfS1_fi | insts=237 LDL=0 STL=0 SHFL=16 VOTE=1 F2FP=4 E2M1=2
+  [E2M1] /*0910*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;    /* 0x000000060706723e */
+  [E2M1] /*0930*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R5, R4, RZ ;    /* 0x000000040504723e */
+Kernel: _Z24k_nvfp4_dequant_plain_v4PKhS0_Pffi | insts=37 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=3 E2M1=2
+  [E2M1] /*0160*/                   F2FP.F16.E2M1.UNPACK_B R3, R4 ;                             /* 0x00000004ff03723e */
+  [E2M1] /*0170*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                             /* 0x00000008ff08723e */
+Kernel: _Z24k_random_gate_null_nvfp4PKfPKhPhS3_Pffi | insts=203 LDL=0 STL=0 SHFL=12 VOTE=1 F2FP=4 E2M1=2
+  [E2M1] /*0840*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;    /* 0x000000060706723e */
+  [E2M1] /*0850*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R5, R4, RZ ;    /* 0x000000040504723e */
+Kernel: _Z25k_adaptive_mcfwht_dequantPKhS0_PKfS0_Pffi | insts=95 LDL=0 STL=0 SHFL=8 VOTE=1 F2FP=3 E2M1=2
+  [E2M1] /*0200*/                   F2FP.F16.E2M1.UNPACK_B R5, R10 ;                            /* 0x0000000aff05723e */
+  [E2M1] /*0240*/                   F2FP.F16.E2M1.UNPACK_B R9, R12 ;                            /* 0x0000000cff09723e */
+Kernel: _Z27k_nvfp4_dequant_mcfwht16_v4PKhS0_PKfPffi | insts=83 LDL=0 STL=0 SHFL=8 VOTE=0 F2FP=3 E2M1=2
+  [E2M1] /*01c0*/                   F2FP.F16.E2M1.UNPACK_B R7, R8 ;                             /* 0x00000008ff07723e */
+  [E2M1] /*01d0*/                   F2FP.F16.E2M1.UNPACK_B R5, R11 ;                            /* 0x0000000bff05723e */
+Kernel: _Z29k_nvfp4_dequant_fwht16_unc_v4PKhS0_Pffi | insts=80 LDL=0 STL=0 SHFL=8 VOTE=0 F2FP=3 E2M1=2
+  [E2M1] /*0190*/                   F2FP.F16.E2M1.UNPACK_B R5, R6 ;                             /* 0x00000006ff05723e */
+  [E2M1] /*01a0*/                   F2FP.F16.E2M1.UNPACK_B R7, R8 ;                             /* 0x00000008ff07723e */
+=== siliquant_nvfp4_mcfwht_sm120 ===
+Kernel: _Z26nvfp4_block16_quant_kernelILi0EEvPKfPhP13__nv_fp8_e4m3P6__halfi | insts=182 LDL=0 STL=0 SHFL=5 VOTE=0 F2FP=3 E2M1=1
+  [E2M1] /*0420*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R8, R9, R8, RZ ;  /* 0x000000080908723e */
+Kernel: _Z26nvfp4_block16_quant_kernelILi1EEvPKfPhP13__nv_fp8_e4m3P6__halfi | insts=198 LDL=0 STL=0 SHFL=9 VOTE=0 F2FP=3 E2M1=1
+  [E2M1] /*0520*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R8, R9, R8, RZ ;  /* 0x000000080908723e */
+Kernel: _Z26nvfp4_block16_quant_kernelILi2EEvPKfPhP13__nv_fp8_e4m3P6__halfi | insts=212 LDL=0 STL=0 SHFL=13 VOTE=0 F2FP=4 E2M1=1
+  [E2M1] /*0600*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R8, R9, R8, RZ ;  /* 0x000000080908723e */
+Kernel: _Z28nvfp4_block16_dequant_kernelILi0EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi | insts=51 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=1 E2M1=0
+Kernel: _Z28nvfp4_block16_dequant_kernelILi1EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi | insts=65 LDL=0 STL=0 SHFL=4 VOTE=0 F2FP=1 E2M1=0
+Kernel: _Z28nvfp4_block16_dequant_kernelILi2EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi | insts=69 LDL=0 STL=0 SHFL=4 VOTE=0 F2FP=1 E2M1=0

@@ -1,0 +1,49 @@
+DATE_UTC=2026-12-14T12:35:09Z
+UNAME=Linux brev-ovnt5ztcnj 6.8.0-1073-aws #79~22.04.1-Ubuntu SMP Thu Dec  3 00:34:50 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+--- nvidia-smi ---
+Mon Dec 14 12:35:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.112.13             Driver Version: 595.112.13     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 4500 Blac...    On  |   00000000:2F:00.0 Off |                    0 |
+| N/A   25C    P8             16W /  165W |       0MiB /  32623MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+--- nvidia-smi csv ---
+name, compute_cap, driver_version, memory.total [MiB], power.limit [W], clocks.max.sm [MHz], clocks.max.memory [MHz], pcie.link.gen.max, pcie.link.width.max
+NVIDIA RTX PRO 4500 Blackwell Server Edition, 12.0, 595.112.13, 32623 MiB, 165.00 W, 2415 MHz, 12501 MHz, 5, 16
+--- nvcc ---
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Mon_Mar_02_09:52:23_PM_PST_2026
+Cuda compilation tools, release 13.2, V13.2.51
+Build cuda_13.2.r13.2/compiler.37434383_0
+--- cuobjdump ---
+cuobjdump: NVIDIA (R) fat binary listing tool
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Fri_May_08_10:53:34_AM_PDT_2026
+Cuda compilation tools, release 13.2, V13.2.86
+Build cuda_13.2.r13.2/compiler.37953736_0
+--- ncu ---
+/usr/local/cuda/bin/ncu
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2026 NVIDIA Corporation
+Version 2026.1.0.0 (build 37166530) (public-release)
+--- gcc ---
+gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+Copyright (C) 2021 Free Software Foundation, Inc.
+--- cuda headers ---
+-rw-r--r-- 1 root root 13823 Dec 11 02:07 /usr/local/cuda/include/cuda_fp4.h
+-rw-r--r-- 1 root root 19143 Dec 11 02:07 /usr/local/cuda/include/cuda_fp8.h

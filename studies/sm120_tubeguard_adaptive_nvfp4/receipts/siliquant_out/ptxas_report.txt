@@ -1,0 +1,43 @@
+siliquant_bench/nvfp4_mcfwht_sm120.cu(85): warning #550-D: variable "sgn" was set but never used
+      float sgn = (lane16 & delta) ? -1.0f : 1.0f;
+            ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+siliquant_bench/nvfp4_mcfwht_sm120.cu(85): warning #550-D: variable "sgn" was set but never used
+      float sgn = (lane16 & delta) ? -1.0f : 1.0f;
+            ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z28nvfp4_block16_dequant_kernelILi2EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi' for 'sm_120a'
+ptxas info    : Function properties for _Z28nvfp4_block16_dequant_kernelILi2EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 3.492 ms
+ptxas info    : Compiling entry function '_Z26nvfp4_block16_quant_kernelILi2EEvPKfPhP13__nv_fp8_e4m3P6__halfi' for 'sm_120a'
+ptxas info    : Function properties for _Z26nvfp4_block16_quant_kernelILi2EEvPKfPhP13__nv_fp8_e4m3P6__halfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers
+ptxas info    : Compile time = 7.897 ms
+ptxas info    : Compiling entry function '_Z28nvfp4_block16_dequant_kernelILi1EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi' for 'sm_120a'
+ptxas info    : Function properties for _Z28nvfp4_block16_dequant_kernelILi1EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 2.457 ms
+ptxas info    : Compiling entry function '_Z26nvfp4_block16_quant_kernelILi1EEvPKfPhP13__nv_fp8_e4m3P6__halfi' for 'sm_120a'
+ptxas info    : Function properties for _Z26nvfp4_block16_quant_kernelILi1EEvPKfPhP13__nv_fp8_e4m3P6__halfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers
+ptxas info    : Compile time = 6.961 ms
+ptxas info    : Compiling entry function '_Z28nvfp4_block16_dequant_kernelILi0EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi' for 'sm_120a'
+ptxas info    : Function properties for _Z28nvfp4_block16_dequant_kernelILi0EEvPKhPK13__nv_fp8_e4m3PK6__halfPfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 11 registers, used 0 barriers
+ptxas info    : Compile time = 1.972 ms
+ptxas info    : Compiling entry function '_Z26nvfp4_block16_quant_kernelILi0EEvPKfPhP13__nv_fp8_e4m3P6__halfi' for 'sm_120a'
+ptxas info    : Function properties for _Z26nvfp4_block16_quant_kernelILi0EEvPKfPhP13__nv_fp8_e4m3P6__halfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 19 registers, used 0 barriers
+ptxas info    : Compile time = 6.385 ms
