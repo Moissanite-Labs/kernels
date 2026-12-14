@@ -1,0 +1,46 @@
+name: Verify looped cache, shared memory and depth mixing
+on:
+  pull_request:
+    paths:
+      - 'doorbell_expdec_dda_certs/**'
+      - '.github/workflows/verify-doorbell-expdec-dda.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'doorbell_expdec_dda_certs/**'
+      - '.github/workflows/verify-doorbell-expdec-dda.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+
+      - name: Install the pinned Lean distribution
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --proto '=https' --retry 3 \
+            -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst
+          echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum -c -
+          mkdir lean
+          tar --zstd -xf lean.tar.zst --strip-components=1 -C lean
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+
+      - name: Replay proofs and compare isolated Python and both C builds
+        working-directory: doorbell_expdec_dda_certs
+        run: |
+          python3 -I -B check.py
+          test -z "$(git status --porcelain --untracked-files=all)"
