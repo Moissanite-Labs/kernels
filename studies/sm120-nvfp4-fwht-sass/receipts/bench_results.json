@@ -1,0 +1,21 @@
+{
+  "gpu_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "sm_count": 82,
+  "fp4_hw_codec_mismatches": 0,
+  "fp8_hw_codec_mismatches": 0,
+  "quant_shape": {"tokens_M": 8192, "hidden_K": 4096, "elements": 33554432},
+  "gemm_shape": {"M": 2048, "N": 2048, "K": 2048, "flops": 17179869184.000000},
+  "kernels": {
+    "quant_plain": {"ms": 0.204687, "iters": 12200, "gb_s": 747.931436, "tokens_per_s": 40022016.035240, "transform_tax_pct": 0.0},
+    "quant_fwht16_uncentered": {"ms": 0.205183, "iters": 12170, "gb_s": 746.124794, "tokens_per_s": 39925342.137378, "transform_tax_pct": 0.242137},
+    "quant_fwht16_mc_pre": {"ms": 0.219263, "iters": 11393, "gb_s": 736.471493, "tokens_per_s": 37361581.408695, "transform_tax_pct": 7.120776},
+    "quant_fwht16_mc_fused": {"ms": 0.216939, "iters": 11505, "gb_s": 744.360869, "tokens_per_s": 37761813.551140, "transform_tax_pct": 5.985418},
+    "quant_fwht64_mc_fused": {"ms": 0.214526, "iters": 11655, "gb_s": 723.403685, "tokens_per_s": 38186427.654270, "transform_tax_pct": 4.806913},
+    "gemm_bf16_wmma": {"ms": 0.711287, "iters": 3513, "tflops": 24.153231},
+    "gemm_fp16_wmma": {"ms": 0.714559, "iters": 3497, "tflops": 24.042605},
+    "gemm_nvfp4_wmma_plain": {"ms": 1.527846, "iters": 1785, "tflops": 11.244506, "mc_overhead_pct": 0.0},
+    "gemm_nvfp4_wmma_mc16": {"ms": 3.167747, "iters": 790, "tflops": 5.423371, "mc_overhead_pct": 107.334271},
+    "gemm_nvfp4_wmma_mc64": {"ms": 2.342130, "iters": 1074, "tflops": 7.335148, "mc_overhead_pct": 53.296245}
+  }
+}
