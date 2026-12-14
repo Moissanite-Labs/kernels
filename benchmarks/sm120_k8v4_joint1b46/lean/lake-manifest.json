@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "k8v4_softmax_tube_law",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

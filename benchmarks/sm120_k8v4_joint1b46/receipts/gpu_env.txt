@@ -1,0 +1,9 @@
+utc_timestamp=2026-12-14T21:00:33Z
+kernel=Linux 6.12.115-140.210.amzn2023.x86_64 x86_64
+nvcc_version:
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+gpu_query:
+name, compute_cap, driver_version, memory.total [MiB], power.limit [W], clocks.max.sm [MHz], clocks.max.memory [MHz]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 12.0, 620.73.04, 97887 MiB, 600.00 W, 2430 MHz, 12481 MHz
