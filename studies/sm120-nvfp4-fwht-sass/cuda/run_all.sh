@@ -75,7 +75,7 @@ nvcc -O3 -std=c++17 -arch="${ARCH_FLAG}" -DMODE_TAG=\"lowprec_hw\" -DRUN_LOWPREC
     2>&1 | tee "${OUT_DIR}/ptxas_diff_lowprec.txt"
 
 gcc -O2 -std=c11 -ffp-contract=off -Wall -Wextra -Werror \
-    "${STAGE_DIR}/cpu_exact_oracle.c" -o "${OUT_DIR}/cpu_exact_oracle"
+    "${STAGE_DIR}/../oracle/cpu_exact_oracle.c" -o "${OUT_DIR}/cpu_exact_oracle"
 
 echo "=== 3. DUMP SASS VIA CUOBJDUMP ==="
 cuobjdump --dump-sass "${OUT_DIR}/nvfp4_fwht_bench" > "${OUT_DIR}/sass_nvfp4_fwht_bench.txt"

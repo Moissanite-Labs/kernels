@@ -91,7 +91,7 @@ Between the CPU strict IEEE-754 reference and GPU `strict_nofma_O0`, **0 / 12,00
 | `schur_fp64` (`2,000`) | $ad - bc$ near $2^{56}$ (FP64!) | `0` flips, `1,575` zeros, **`0` antisym viol.** | **`637` flips**, `861` total, **`1,725` (86.25%) antisym viol.** | `637` flips, `1,725` antisym viol. | — |
 | `kuramoto_fp32` (`1,500`) | $K^2 - (\omega_1 - \omega_2)^2 - c_0$ | `661` flips, `751` total | `570` flips, `750` total (`375` diverge vs strict) | `570` flips, `750` total | — |
 | `orbital_fp32` (`1,500`) | $L^2/(2r^2) - \mu/r - E_0$ | `218` flips, `540` total (`99` insts) | `225` flips, `520` total (`98` insts) | **`244` flips**, `517` total (`33` insts, `194` diverge vs default) | — |
-| `fwht16_uncentered` (`3,000`) | DC `10^8` + `±1` Walsh probe | `1,400` zeros, `0` flips | `1,400` zeros, `0` flips | `1,400` zeros, `0` flips | `3,000` / `3,000` / `2,937` (`68` flips) |
+| `fwht16_uncentered` (`3,000`) | DC $C = 2^{23} + 16k \approx 8.39\times 10^6$ (`16C ≈ 1.34×10^8` sum) + `±1` Walsh probe | `1,400` zeros, `0` flips | `1,400` zeros, `0` flips | `1,400` zeros, `0` flips | `3,000` / `3,000` / `2,937` (`68` flips) |
 | **`fwht16_mc`** (`3,000`) | Same input after block mean subtraction | **`0 / 3,000` errors** | **`0 / 3,000` errors** | **`0 / 3,000` errors** | **`0` / `0` / `0` errors across all 3** |
 | `dot_margin_fp32` (`2,000`) | $\langle x, w_1\rangle - \langle x, w_2\rangle$ (`K=16`) | `188` flips (`32 FMUL + 33 FADD`) | **`562` flips + `125` zeros = `687` (`3.65×`)** (`32 FFMA + 1 FADD`) | `562` flips, `687` total | `2,000` / `1,969` / `1,188` (`1,125` flips) |
 
