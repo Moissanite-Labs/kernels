@@ -1,0 +1,12 @@
+--- memcheck 1: 4096x4096 B=16 arm=all ---
+========= COMPUTE-SANITIZER
+[SINGLE] 4096x4096 B=16 arm=all OK
+========= ERROR SUMMARY: 0 errors
+--- memcheck 2: 151936x4096 B=32 arm=fused_lmhead_honex ---
+========= COMPUTE-SANITIZER
+[SINGLE] 151936x4096 B=32 arm=fused_lmhead_honex OK
+========= ERROR SUMMARY: 0 errors
+--- memcheck 3: 151936x4096 B=1 arm=fused_lmhead_honex ---
+========= COMPUTE-SANITIZER
+[SINGLE] 151936x4096 B=1 arm=fused_lmhead_honex OK
+========= ERROR SUMMARY: 0 errors
