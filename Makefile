@@ -197,3 +197,5 @@ clean:
 	rm -rf ./build
 
 include cpu/avx512/holosphere_v3_avx512.mk
+
+include cpu/e8/e8.mk

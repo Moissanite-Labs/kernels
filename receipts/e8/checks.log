@@ -1,0 +1,24 @@
+CPU only, GCC 16.2.1, Python 3.14.8
+make sanitize-e8 (C11 -O3 -Wall -Wextra -Werror -fsanitize=address,undefined)
+ASan + UBSan bounds smoke passed
+peak_rss_kib=34488
+make verify-e8
+-I -B passed
+-I -O -B passed
+-I -B -W error passed
+ISA=auto,scalar,avx2,avx512,vnni rank_width_pairs=35346 rejected=94 basis_rows=22621440 edge_rows=6000 total_rows=22627440 bit_mismatches=0 max_ulp=0
+ISA=auto,scalar rank_width_pairs=35346 rejected=94 basis_rows=9048576 edge_rows=1200 total_rows=9049776 bit_mismatches=0 max_ulp=0
+C mutants killed=15/15 orbit,pack,padding,capacity,coo-order,boundary,correction,scale,bias,shuffle,shift,lookup,pair,unroll,tail
+e12-dense.gguf 480 d8bab25af885f757705d1c98b38df20becc79b7278cabb62bdc7985912bc0b2e
+e12-coo.gguf 576 de90390f5e835afc7a040f1d150877f0b8d39ab6a913976e4c107eedd1c93ce0
+e15-dense.gguf 480 89e8d3878b5e88e03f87ebc7a7818cb83182346550db00a8da07c93ccab675b8
+e15-coo.gguf 576 81097067cdf3a579cab50e5c138a5ae56148e2af2419559409392069fee0247e
+Sample schema, byte accounting and report matched.
+Equal-byte performance gate **FAIL** · 25/64 comparisons meet the 5% limit. Pass counts in column order are 12/16, 0/16, 13/16, 0/16.
+make compat-e8 (optional Wave 1 study)
+E12 rows=512 stride=48 escapes=2
+E15 rows=512 stride=60 escapes=3
+Wave 1 output checks=10240 bit_mismatches=0 max_ulp=0
+gguf-py 0.19.0 reader, all four examples passed shape, byte, type and alignment checks
+Lean 4.36.0 final clean build, fresh replay and audit peak child RSS 981668 KiB
+An earlier development run reached 1976456 KiB, over the 1.5 GiB limit. The final audit narrows the Lean imports.
