@@ -160,6 +160,7 @@
         <a href="#pillars" class="hover:text-orange-300 transition">Lattice &amp; SASS Math</a>
         <a href="#proximity-lab" class="hover:text-orange-300 transition">Proximity &amp; Receipts</a>
         <a href="#atlas" class="hover:text-orange-300 transition">Repo Atlas</a>
+        <a href="#studies" class="hover:text-orange-300 transition">Merged Studies</a>
       </nav>
 
       <!-- Actions -->
@@ -811,6 +812,239 @@
       <div id="atlas-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
         <!-- Populated dynamically from exact silikernels-main.zip metadata -->
       </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 6: STUDIES MERGED SINCE THE LAUNCH SNAPSHOT                   -->
+    <!-- ===================================================================== -->
+    <section id="studies" class="scroll-mt-20 space-y-6">
+      <div>
+        <div class="text-xs font-mono uppercase tracking-widest text-orange-400 mb-1">Since the launch snapshot</div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+          Merged studies now on main
+        </h2>
+        <p class="text-sm text-slate-400 mt-1 max-w-3xl">
+          The sections above describe the code as it stood when this page was first published. The studies below merged after that snapshot. Each card links the pull request that brought the work in and the code path on main. Seven further studies sit in open pull requests under review. They are not listed here as merged work.
+        </p>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Later sm_86 and AVX-512 kernels</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Nov 26, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">HoloSphere-V3 L3-resident engine</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A C11 and AVX-512 VNNI engine that runs a recurrent language model inside a 9.010 MiB resident arena on one measured host. Scalar and vector paths agree bit for bit in the committed receipt.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/8">Pull request 8</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/cpu/avx512/holosphere_v3_avx512.c">cpu/avx512/holosphere_v3_avx512.c</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Nov 26, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">CTA-SMEM canary and folded FWHT head</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Five zero-spill sm_86 kernels. A shared-memory canary reduces error-correcting code counts with at most one system-scope atomic per drained step. Receipts come from an RTX 3080 laptop host.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/12">Pull request 12</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/cuda/sm86">cuda/sm86/</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Nov 28, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Monarch-2 FWHT head</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A 16.5 KiB Monarch factored vocabulary head with a byte-bias table in shared memory. Mean eval loss sits close to the dense baseline at a fraction of the parameters, over three seeds on a laptop GPU.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/15">Pull request 15</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/cuda/sm86/holosphere_monarch2_fwht_head_sm86.cu">cuda/sm86/holosphere_monarch2_fwht_head_sm86.cu</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Nov 28, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">V2 kernel suite</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Zero-spill sm_86 dp4a and tensor-core kernels plus an AVX-512 VNNI engine over shared contracts. Cold dispatch thresholds pick the precision tier per batch size.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/16">Pull request 16</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/include/silikernels_v2_contracts.h">include/silikernels_v2_contracts.h</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Exact CPU arithmetic</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Nov 29, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Exact-16 guard, Freivalds, and SECDED</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">An exhaustive count of every VPMADDUBSW saturation case, a modular Freivalds check over GF(2^61-1), and an Hsiao SECDED(72,64) study. All checks run on CPU in CI.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/19">Pull request 19</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/exact16_freivalds_secded">exact16_freivalds_secded/</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 1, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Had16.3 anti-collapse rotation</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A Sloane Hadamard matrix with exact orthogonality and LP certificates. Disjoint calibration and eval splits measure the quantization gain at 16 and 256 dimensions.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/21">Pull request 21</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/had16_avx512_rht">had16_avx512_rht/</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Lean contract</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 1, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">V720 packet and LUT contract</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A pure-Init Lean 4 contract with no external dependencies and no axioms. It proves a 64-byte packet alignment and a 30-fold register pressure bound for the token-transposed layout.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/22">Pull request 22</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/lean/SixHundredCellPacketLUT.lean">lean/SixHundredCellPacketLUT.lean</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Deterministic reduction</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">DetReduce-Core Fix A</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">An int64 tree reduction whose results do not depend on batch grouping or permutation. The MUFU.EX2 numbers come from a labelled perturbation model, not hardware output.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/23">Pull request 23</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/detreduce_core">detreduce_core/</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Q_safe log-barycenter</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">An exact rational oracle checks the kernel witnesses bit for bit. Measured GPU scope is sm_86. The same algorithm also lives in the DetReduce-Core directory above, and consolidation is still an open decision.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/25">Pull request 25</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/qsafe_logbary_tsd">qsafe_logbary_tsd/</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Routing and dispatch certificates</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Berkovich routing and sampling guards</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Exact paired enumeration over 2^32 assignments gives routing nulls with no sampling error. Elastic array certificates and a speculative sampling guard ship with a replay file that CI checks byte for byte.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/29">Pull request 29</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/studies/exact-berkovich-systolic-boundary">studies/exact-berkovich-systolic-boundary/</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Stale loop-pass reads</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A guarded cache checked against a serial oracle while a faulty shared-address cache runs the same traces. Depth-mixing results are synthetic and labelled as such in the study.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/30">Pull request 30</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/doorbell_expdec_dda_certs">doorbell_expdec_dda_certs/</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-display text-lg font-bold text-white">Blackwell sm_120a studies</h3>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">NVFP4, FWHT, and SASS audit</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">A live integer oracle compiled in CI agrees with the GPU strict receipt on all 12,000 cases. FMA contraction flips are counted against an exact rational replay.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/32">Pull request 32</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/studies/sm120-nvfp4-fwht-sass">studies/sm120-nvfp4-fwht-sass/</a>
+          </div>
+        </div>
+
+        <div class="glass-panel rounded-2xl p-4 flex flex-col justify-between gap-2.5 hover:border-slate-600 transition">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-mono border text-orange-300 bg-orange-500/15 border-orange-500/30">Merged</span>
+              <span class="text-[11px] font-mono text-slate-400">Dec 14, 2026</span>
+            </div>
+            <div class="text-sm text-white font-semibold">Joint 1-bit and 4/6 NVFP4 with Dekker det2x2</div>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">GPU witness blocks replay offline through an independent model, and Dekker witnesses check against exact integer products. Timing and energy figures rest on the committed GPU receipts.</p>
+          </div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1 text-xs font-mono">
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pull/34">Pull request 34</a>
+            <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/tree/main/studies/sm120_joint1b_fouroversix_dekker">studies/sm120_joint1b_fouroversix_dekker/</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-sm text-slate-400">
+        Open pull requests under review are listed on the
+        <a class="text-orange-300 hover:underline" href="https://github.com/Moissanite-Labs/silikernels/pulls">repository pulls page</a>.
+      </p>
     </section>
 
   </main>
