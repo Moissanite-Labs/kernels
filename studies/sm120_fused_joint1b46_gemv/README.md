@@ -1,10 +1,10 @@
 # Blackwell `sm_120a` Fused `Joint1b x 4/6` Dual-Projection Decode GEMV and Single-Pass `TubeGuard` LM-Head
 
-Because the 16-point Walsh–Hadamard transform is symmetric ($H_{16}^\top = H_{16}$), a mean-centred Hadamard-quantised weight block $\hat{w} = \mu\mathbf{1} + H_{16}\hat{z}$ never needs to be inverted inside the $O(NK)$ decode GEMV loop:
+Because the 16-point Walsh–Hadamard transform is symmetric ($H_{16}^\top = H_{16}$), a mean-centred Hadamard-quantised weight block $\hat{w} = \mu\mathbf{1} + \tilde{H}_{16}\hat{z}$ (where $\tilde{H}_{16} = \tfrac{1}{4}H_{16}$ is the orthonormal symmetric involution, $\tilde{H}_{16}^2 = I_{16}$; the integer Lean 4 certificate clears the factor $4$ on both sides and proves the exact identity over $\mathbb{Z}$ for the unnormalised $\pm 1$ matrix $H_{16}$ with $H_{16}^2 = 16 I_{16}$) never needs to be inverted inside the $O(NK)$ decode GEMV loop:
 
-$$(\mu\mathbf{1} + H_{16}\hat{z})^\top x = \mu(\mathbf{1}^\top x) + \hat{z}^\top(H_{16}x).$$
+$$(\mu\mathbf{1} + \tilde{H}_{16}\hat{z})^\top x = \mu(\mathbf{1}^\top x) + \hat{z}^\top(\tilde{H}_{16}x).$$
 
-Precomputing $(x_{\text{raw}}, x_{\text{fwht}} = H_{16}x, x_{\text{sum}} = \mathbf{1}^\top x)$ once per activation vector costs $O(BK)$ ($\approx 2.9\text{--}3.2\,\mu\text{s}$ across $K \in \{4096, 8192, 14336\}$) and amortises across all $N \in \{4096, \dots, 151936\}$ output rows. Inside the inner loop of `Joint1b x 4/6` ($5.5625\text{ bpw}$, $2.876\times$ weight compression over `BF16`), the per-block transform gate collapses to a single predicated pointer select (`gate ? x_fwht : x_raw`) and one scalar FMA (`+ mu * x_sum`), with zero Hadamard butterflies, zero shared memory, and zero local register spills.
+Precomputing $(x_{\text{raw}}, x_{\text{fwht}} = \tilde{H}_{16}x, x_{\text{sum}} = \mathbf{1}^\top x)$ once per activation vector costs $O(BK)$ ($\approx 2.9\text{--}3.2\,\mu\text{s}$ across $K \in \{4096, 8192, 14336\}$) and amortises across all $N \in \{4096, \dots, 151936\}$ output rows. Inside the inner loop of `Joint1b x 4/6` ($5.5625\text{ bpw}$, $2.876\times$ weight compression over `BF16`), the per-block transform gate collapses to a single predicated pointer select (`gate ? x_fwht : x_raw`) and one scalar FMA (`+ mu * x_sum`), with zero Hadamard butterflies, zero shared memory, and zero local register spills.
 
 Measured on an NVIDIA RTX PRO 4500 Blackwell Server Edition (`sm_120a`, 82 SMs, 32 GiB GDDR7, 165 W power limit, CUDA 13.2.51, driver 595.112.13) across five realistic LLM decode shapes and three batch sizes ($B \in \{1, 4, 8\}$), this kernel saturates GDDR7 up to `95.42%` DRAM speed-of-light (`762.85 GB/s`) at $B=1$, beating tuned `cuBLASLt BF16` by `2.42x–2.84x` in latency and cutting board-rail energy to `0.3525x–0.4868x` `J/tok`. Fusing the single-pass in-register `TubeGuard` top-2 margin epilogue directly into the `151936x4096` LM-Head adds `2.39%` over the bare `Joint1b x 4/6` LM-Head while still beating `cuBLASLt BF16` by `2.78x` (`0.3609x` `J/tok`). On the same hardware, the $B \in \{4, 8\}$ sweep cleanly locates the regime boundary where SIMT `HFMA2` decode kernels become instruction-issue-bound (`12.9%` DRAM SOL at $B=8$) and `cuBLASLt` Tensor-Core kernels overtake them.
 
@@ -96,7 +96,7 @@ At $B = 4$, `Plain NVFP4` and `Adaptive 4/6` remain at latency parity (`0.95x–
 
 ## Compiler (`ptxas`), SASS (`cuobjdump`), and Nsight Compute (`ncu`) Telemetry
 
-All 22 compiled entry kernels target `sm_120a` with `0 bytes spill stores` and `0 bytes spill loads`; every benchmark and helper kernel has `0 bytes stack frame` and `0/0` SASS `LDL`/`STL` instructions.
+All 22 compiled entry kernels target `sm_120a` with `0 bytes spill stores`, `0 bytes spill loads`, and `0/0` SASS `LDL`/`STL` instructions; all 21 benchmark, quantisation, pre-transform, and verification kernels also have `0 bytes stack frame` (the synthetic weight-generator init kernel `k_init_mixed_weights_and_bf16`, outside all timed arms, uses a `96 B` stack frame with `0/0` spills).
 
 | Kernel (`sm_120a`) | Regs | Static SMEM | Stack / Spills | SASS Ins | `LDL` / `STL` | `SHFL` | `F2FP` (`E2M1`) | `HFMA2` |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
