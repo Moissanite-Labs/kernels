@@ -1,0 +1,56 @@
+ptxas info    : 32 bytes gmem
+ptxas info    : Compiling entry function '_Z21k_linear_proj_fp64accPKfS0_Pdiii' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_linear_proj_fp64accPKfS0_Pdiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 6.538 ms
+ptxas info    : Compiling entry function '_Z27k_joint1b_mcfwht_46_dequantPKhS0_PKtS0_Pfffi' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_joint1b_mcfwht_46_dequantPKhS0_PKtS0_Pfffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 0 barriers
+ptxas info    : Compile time = 4.185 ms
+ptxas info    : Compiling entry function '_Z18k_dequant_mcfwht16PKhS0_PKtPffi' for 'sm_120a'
+ptxas info    : Function properties for _Z18k_dequant_mcfwht16PKhS0_PKtPffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 3.358 ms
+ptxas info    : Compiling entry function '_Z15k_dequant_plainPKhS0_Pffi' for 'sm_120a'
+ptxas info    : Function properties for _Z15k_dequant_plainPKhS0_Pffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 1.652 ms
+ptxas info    : Compiling entry function '_Z16k_random_null_46PKfPKhPhS3_Ptffi' for 'sm_120a'
+ptxas info    : Function properties for _Z16k_random_null_46PKfPKhPhS3_Ptffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 11.889 ms
+ptxas info    : Compiling entry function '_Z19k_joint1b_mcfwht_46PKfPhS1_PtS1_S1_ffi' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_joint1b_mcfwht_46PKfPhS1_PtS1_S1_ffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 16.794 ms
+ptxas info    : Compiling entry function '_Z26k_adaptive_crest_mcfwht_46PKfPhS1_PtS1_S1_ffi' for 'sm_120a'
+ptxas info    : Function properties for _Z26k_adaptive_crest_mcfwht_46PKfPhS1_PtS1_S1_ffi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 33 registers, used 0 barriers
+ptxas info    : Compile time = 13.259 ms
+ptxas info    : Compiling entry function '_Z16k_mcfwht16_nvfp4PKfPhS1_Ptfi' for 'sm_120a'
+ptxas info    : Function properties for _Z16k_mcfwht16_nvfp4PKfPhS1_Ptfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers
+ptxas info    : Compile time = 8.698 ms
+ptxas info    : Compiling entry function '_Z19k_fouroversix_nvfp4PKfPhS1_S1_fi' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_fouroversix_nvfp4PKfPhS1_S1_fi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers
+ptxas info    : Compile time = 9.978 ms
+ptxas info    : Compiling entry function '_Z13k_plain_nvfp4PKfPhS1_fi' for 'sm_120a'
+ptxas info    : Function properties for _Z13k_plain_nvfp4PKfPhS1_fi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 24 registers, used 0 barriers
+ptxas info    : Compile time = 6.963 ms
+ptxas info    : Compiling entry function '_Z15k_verify_codecsPKfiS0_iS0_iPiS1_S1_' for 'sm_120a'
+ptxas info    : Function properties for _Z15k_verify_codecsPKfiS0_iS0_iPiS1_S1_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 13 registers, used 0 barriers
+ptxas info    : Compile time = 6.746 ms

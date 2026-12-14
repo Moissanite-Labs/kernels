@@ -1,0 +1,51 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z26k_det2x2_dekker_always_f64PK7Mat2f64Pdi' for 'sm_120a'
+ptxas info    : Function properties for _Z26k_det2x2_dekker_always_f64PK7Mat2f64Pdi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 2.546 ms
+ptxas info    : Compiling entry function '_Z27k_det2x2_dekker_twotier_f64PK7Mat2f64Pdi' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_det2x2_dekker_twotier_f64PK7Mat2f64Pdi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 2.526 ms
+ptxas info    : Compiling entry function '_Z22k_det2x2_kahan_fma_f64PK7Mat2f64Pdi' for 'sm_120a'
+ptxas info    : Function properties for _Z22k_det2x2_kahan_fma_f64PK7Mat2f64Pdi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 1.249 ms
+ptxas info    : Compiling entry function '_Z25k_det2x2_strict_nofma_f64PK7Mat2f64Pdi' for 'sm_120a'
+ptxas info    : Function properties for _Z25k_det2x2_strict_nofma_f64PK7Mat2f64Pdi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 1.190 ms
+ptxas info    : Compiling entry function '_Z24k_det2x2_fma_default_f64PK7Mat2f64Pdi' for 'sm_120a'
+ptxas info    : Function properties for _Z24k_det2x2_fma_default_f64PK7Mat2f64Pdi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 1.132 ms
+ptxas info    : Compiling entry function '_Z26k_det2x2_dekker_always_f32PK6float4Pfi' for 'sm_120a'
+ptxas info    : Function properties for _Z26k_det2x2_dekker_always_f32PK6float4Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 1.652 ms
+ptxas info    : Compiling entry function '_Z27k_det2x2_dekker_twotier_f32PK6float4Pfi' for 'sm_120a'
+ptxas info    : Function properties for _Z27k_det2x2_dekker_twotier_f32PK6float4Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 2.204 ms
+ptxas info    : Compiling entry function '_Z22k_det2x2_kahan_fma_f32PK6float4Pfi' for 'sm_120a'
+ptxas info    : Function properties for _Z22k_det2x2_kahan_fma_f32PK6float4Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.205 ms
+ptxas info    : Compiling entry function '_Z25k_det2x2_strict_nofma_f32PK6float4Pfi' for 'sm_120a'
+ptxas info    : Function properties for _Z25k_det2x2_strict_nofma_f32PK6float4Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.133 ms
+ptxas info    : Compiling entry function '_Z24k_det2x2_fma_default_f32PK6float4Pfi' for 'sm_120a'
+ptxas info    : Function properties for _Z24k_det2x2_fma_default_f32PK6float4Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.109 ms

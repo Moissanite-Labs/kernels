@@ -1,0 +1,117 @@
+=== joint1b_fouroversix_nvfp4_bench ===
+Kernel: _Z13k_plain_nvfp4PKfPhS1_fi | insts=193 LDL=0 STL=0 SHFL=2 VOTE=0 F2FP=4 E2M1=2 FFMA=22 DFMA=0 FMUL=7 DMUL=0 FADD=2 DADD=0
+  [E2M1] /*04a0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;     /* 0x000000060706723e */
+  [E2M1] /*04b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R5, R4, RZ ;     /* 0x000000040504723e */
+Kernel: _Z15k_dequant_plainPKhS0_Pffi | insts=37 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=3 E2M1=2 FFMA=0 DFMA=0 FMUL=5 DMUL=0 FADD=0 DADD=0
+  [E2M1] /*0160*/                   F2FP.F16.E2M1.UNPACK_B R3, R4 ;                              /* 0x00000004ff03723e */
+  [E2M1] /*0170*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                              /* 0x00000008ff08723e */
+Kernel: _Z15k_verify_codecsPKfiS0_iS0_iPiS1_S1_ | insts=241 LDL=0 STL=0 SHFL=0 VOTE=3 F2FP=3 E2M1=2 FFMA=0 DFMA=0 FMUL=0 DMUL=1 FADD=0 DADD=1
+  [E2M1] /*0270*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R7, R4, RZ ;     /* 0x000000040704723e */
+  [E2M1] /*04c0*/                   F2FP.F16.E2M1.UNPACK_B R3, R9 ;                              /* 0x00000009ff03723e */
+Kernel: _Z16k_mcfwht16_nvfp4PKfPhS1_Ptfi | insts=252 LDL=0 STL=0 SHFL=12 VOTE=0 F2FP=5 E2M1=2 FFMA=22 DFMA=0 FMUL=12 DMUL=0 FADD=35 DADD=0
+  [E2M1] /*0820*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R9, R10, R9, RZ ;    /* 0x000000090a09723e */
+  [E2M1] /*0830*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R0, R0, R11, RZ ;    /* 0x0000000b0000723e */
+Kernel: _Z16k_random_null_46PKfPKhPhS3_Ptffi | insts=361 LDL=0 STL=0 SHFL=16 VOTE=1 F2FP=13 E2M1=8 FFMA=27 DFMA=0 FMUL=34 DMUL=0 FADD=53 DADD=0
+  [E2M1] /*0ae0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R0, R15, R0, RZ ;    /* 0x000000000f00723e */
+  [E2M1] /*0b10*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R17, R18, RZ ;   /* 0x000000121103723e */
+  [E2M1] /*0b40*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R15, R20, R15, RZ ;  /* 0x0000000f140f723e */
+  [E2M1] /*0b50*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R19, R22, R19, RZ ;  /* 0x000000131613723e */
+  [E2M1] /*0b60*/                   F2FP.F16.E2M1.UNPACK_B R18, R17 ;                            /* 0x00000011ff12723e */
+  [E2M1] /*0bc0*/                   F2FP.F16.E2M1.UNPACK_B R20, R3 ;                             /* 0x00000003ff14723e */
+Kernel: _Z18k_dequant_mcfwht16PKhS0_PKtPffi | insts=88 LDL=0 STL=0 SHFL=8 VOTE=0 F2FP=3 E2M1=2 FFMA=0 DFMA=0 FMUL=9 DMUL=0 FADD=28 DADD=0
+  [E2M1] /*01c0*/                   F2FP.F16.E2M1.UNPACK_B R5, R8 ;                              /* 0x00000008ff05723e */
+  [E2M1] /*01d0*/                   F2FP.F16.E2M1.UNPACK_B R7, R10 ;                             /* 0x0000000aff07723e */
+Kernel: _Z19k_fouroversix_nvfp4PKfPhS1_S1_fi | insts=307 LDL=0 STL=0 SHFL=6 VOTE=1 F2FP=12 E2M1=8 FFMA=27 DFMA=0 FMUL=29 DMUL=0 FADD=20 DADD=0
+  [E2M1] /*0630*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R0, R13, R0, RZ ;    /* 0x000000000d00723e */
+  [E2M1] /*0660*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R18, R17, RZ ;   /* 0x000000111203723e */
+  [E2M1] /*0690*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R13, R20, R13, RZ ;  /* 0x0000000d140d723e */
+  [E2M1] /*06b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R19, R22, R19, RZ ;  /* 0x000000131613723e */
+  [E2M1] /*06c0*/                   F2FP.F16.E2M1.UNPACK_B R17, R15 ;                            /* 0x0000000fff11723e */
+  [E2M1] /*0710*/                   F2FP.F16.E2M1.UNPACK_B R18, R3 ;                             /* 0x00000003ff12723e */
+Kernel: _Z19k_joint1b_mcfwht_46PKfPhS1_PtS1_S1_ffi | insts=548 LDL=0 STL=0 SHFL=23 VOTE=2 F2FP=25 E2M1=16 FFMA=42 DFMA=0 FMUL=64 DMUL=0 FADD=72 DADD=0
+  [E2M1] /*0670*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R25, R14, R25, RZ ;  /* 0x000000190e19723e */
+  [E2M1] /*06b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R30, R35, R30, RZ ;  /* 0x0000001e231e723e */
+  [E2M1] /*06c0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R28, R3, R28, RZ ;   /* 0x0000001c031c723e */
+  [E2M1] /*0850*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R14, R24, R15, RZ ;  /* 0x0000000f180e723e */
+  [E2M1] /*0890*/                   F2FP.F16.E2M1.UNPACK_B R32, R24 ;                            /* 0x00000018ff20723e */
+  [E2M1] /*0960*/                   F2FP.F16.E2M1.UNPACK_B R2, R14 ;                             /* 0x0000000eff02723e */
+Kernel: _Z21k_linear_proj_fp64accPKfS0_Pdiii | insts=173 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=15 FMUL=0 DMUL=0 FADD=0 DADD=0
+Kernel: _Z26k_adaptive_crest_mcfwht_46PKfPhS1_PtS1_S1_ffi | insts=423 LDL=0 STL=0 SHFL=20 VOTE=2 F2FP=13 E2M1=8 FFMA=27 DFMA=0 FMUL=42 DMUL=0 FADD=62 DADD=0
+  [E2M1] /*0c20*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R0, R21, R0, RZ ;    /* 0x000000001500723e */
+  [E2M1] /*0c50*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R19, R18, RZ ;   /* 0x000000121303723e */
+  [E2M1] /*0c80*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R18, R22, R21, RZ ;  /* 0x000000151612723e */
+  [E2M1] /*0ca0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R23, R24, R23, RZ ;  /* 0x000000171817723e */
+  [E2M1] /*0cc0*/                   F2FP.F16.E2M1.UNPACK_B R21, R19 ;                            /* 0x00000013ff15723e */
+  [E2M1] /*0d00*/                   F2FP.F16.E2M1.UNPACK_B R22, R3 ;                             /* 0x00000003ff16723e */
+Kernel: _Z27k_joint1b_mcfwht_46_dequantPKhS0_PKtS0_Pfffi | insts=103 LDL=0 STL=0 SHFL=8 VOTE=1 F2FP=3 E2M1=2 FFMA=0 DFMA=0 FMUL=9 DMUL=0 FADD=28 DADD=0
+  [E2M1] /*0250*/                   F2FP.F16.E2M1.UNPACK_B R9, R10 ;                             /* 0x0000000aff09723e */
+  [E2M1] /*0260*/                   F2FP.F16.E2M1.UNPACK_B R12, R12 ;                            /* 0x0000000cff0c723e */
+=== dekker_equivariant_det2x2_bench ===
+Kernel: _Z22k_det2x2_kahan_fma_f32PK6float4Pfi | insts=21 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=2 DFMA=0 FMUL=1 DMUL=0 FADD=1 DADD=0
+  [FP]   /*00e0*/                   FMUL R0, R9, R10 ;                                  /* 0x0000000a09007220 */
+  [FP]   /*00f0*/                   FFMA R9, -R9, R10, R0.reuse ;                       /* 0x0000000a09097223 */
+  [FP]   /*0100*/                   FFMA R8, R8, R11, -R0 ;                             /* 0x0000000b08087223 */
+  [FP]   /*0110*/                   FADD R9, R9, R8 ;                                   /* 0x0000000809097221 */
+Kernel: _Z22k_det2x2_kahan_fma_f64PK7Mat2f64Pdi | insts=21 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=2 FMUL=0 DMUL=1 FADD=0 DADD=1
+  [FP]   /*00c0*/                   DMUL R12, R6, R8 ;                                  /* 0x00000008060c7228 */
+  [FP]   /*0110*/                   DFMA R6, -R6, R8, R12 ;                             /* 0x000000080606722b */
+  [FP]   /*0170*/                   DFMA R4, R4, R10, -R12 ;                            /* 0x0000000a0404722b */
+  [FP]   /*01c0*/                   DADD R4, R6, R4 ;                                   /* 0x0000000006047229 */
+Kernel: _Z24k_det2x2_fma_default_f32PK6float4Pfi | insts=19 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=1 DFMA=0 FMUL=1 DMUL=0 FADD=0 DADD=0
+  [FP]   /*00e0*/                   FMUL R9, R9, R10 ;                                  /* 0x0000000a09097220 */
+  [FP]   /*00f0*/                   FFMA R9, R8, R11, -R9 ;                             /* 0x0000000b08097223 */
+Kernel: _Z24k_det2x2_fma_default_f64PK7Mat2f64Pdi | insts=19 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=1 FMUL=0 DMUL=1 FADD=0 DADD=0
+  [FP]   /*00c0*/                   DMUL R6, R6, R8 ;                                   /* 0x0000000806067228 */
+  [FP]   /*0120*/                   DFMA R4, R4, R10, -R6 ;                             /* 0x0000000a0404722b */
+Kernel: _Z25k_det2x2_strict_nofma_f32PK6float4Pfi | insts=20 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=0 FMUL=2 DMUL=0 FADD=1 DADD=0
+  [FP]   /*00e0*/                   FMUL R8, R8, R11 ;                                  /* 0x0000000b08087220 */
+  [FP]   /*00f0*/                   FMUL R9, R9, R10 ;                                  /* 0x0000000a09097220 */
+  [FP]   /*0100*/                   FADD R9, R8, -R9 ;                                  /* 0x8000000908097221 */
+Kernel: _Z25k_det2x2_strict_nofma_f64PK7Mat2f64Pdi | insts=20 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=0 FMUL=0 DMUL=2 FADD=0 DADD=1
+  [FP]   /*00c0*/                   DMUL R6, R6, R8 ;                                   /* 0x0000000806067228 */
+  [FP]   /*0120*/                   DMUL R4, R4, R10 ;                                  /* 0x0000000a04047228 */
+  [FP]   /*0170*/                   DADD R4, R4, -R6 ;                                  /* 0x0000000004047229 */
+Kernel: _Z26k_det2x2_dekker_always_f32PK6float4Pfi | insts=36 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=2 DFMA=0 FMUL=2 DMUL=0 FADD=15 DADD=0
+  [FP]   /*00c0*/                   FMUL R5, R8, R11 ;                                  /* 0x0000000b08057220 */
+  [FP]   /*00d0*/                   FMUL R0, R9, R10 ;                                  /* 0x0000000a09007220 */
+  [FP]   /*00e0*/                   FFMA R8, R8, R11, -R5 ;                             /* 0x0000000b08087223 */
+  [FP]   /*00f0*/                   FFMA R9, R9, R10, -R0.reuse ;                       /* 0x0000000a09097223 */
+  [FP]   /*0100*/                   FADD R0, R5, -R0 ;                                  /* 0x8000000005007221 */
+  [FP]   /*0120*/                   FADD R11, R8, -R9 ;                                 /* 0x80000009080b7221 */
+  [FP]   /*0130*/                   FADD R13, R0, R11.reuse ;                           /* 0x0000000b000d7221 */
+  [FP]   /*0140*/                   FADD R6, -R8, R11 ;                                 /* 0x0000000b08067221 */
+  [FP]   /*0150*/                   FADD R10, -R0, R13 ;                                /* 0x0000000d000a7221 */
+  [FP]   /*0160*/                   FADD R3, R11, -R6.reuse ;                           /* 0x800000060b037221 */
+Kernel: _Z26k_det2x2_dekker_always_f64PK7Mat2f64Pdi | insts=36 LDL=0 STL=0 SHFL=0 VOTE=0 F2FP=0 E2M1=0 FFMA=0 DFMA=2 FMUL=0 DMUL=2 FADD=0 DADD=15
+  [FP]   /*00c0*/                   DMUL R2, R4, R10 ;                                  /* 0x0000000a04027228 */
+  [FP]   /*0110*/                   DMUL R12, R6, R8 ;                                  /* 0x00000008060c7228 */
+  [FP]   /*0160*/                   DFMA R10, R4, R10, -R2 ;                            /* 0x0000000a040a722b */
+  [FP]   /*01b0*/                   DFMA R6, R6, R8, -R12 ;                             /* 0x000000080606722b */
+  [FP]   /*0200*/                   DADD R8, R10, -R6 ;                                 /* 0x000000000a087229 */
+  [FP]   /*0250*/                   DADD R12, R2, -R12 ;                                /* 0x00000000020c7229 */
+  [FP]   /*02a0*/                   DADD R14, -R10, R8 ;                                /* 0x000000000a0e7229 */
+  [FP]   /*02f0*/                   DADD R2, R12, R8 ;                                  /* 0x000000000c027229 */
+  [FP]   /*0340*/                   DADD R6, -R6, -R14 ;                                /* 0x0000000006067229 */
+  [FP]   /*0390*/                   DADD R14, R8, -R14 ;                                /* 0x00000000080e7229 */
+Kernel: _Z27k_det2x2_dekker_twotier_f32PK6float4Pfi | insts=55 LDL=0 STL=0 SHFL=0 VOTE=1 F2FP=0 E2M1=0 FFMA=2 DFMA=0 FMUL=3 DMUL=0 FADD=16 DADD=0
+  [FP]   /*0100*/                   FMUL R3, R8, R11 ;                                  /* 0x0000000b08037220 */
+  [FP]   /*0110*/                   FMUL R2, R9, R10 ;                                  /* 0x0000000a09027220 */
+  [FP]   /*0120*/                   FADD R0, |R3|.reuse, |R2|.reuse ;                   /* 0x4000000203007221 */
+  [FP]   /*0130*/                   FADD R7, R3, -R2 ;                                  /* 0x8000000203077221 */
+  [FP]   /*0140*/                   FMUL R0, R0, 4.76837158203125e-07 ;                 /* 0x3500000000007820 */
+  [FP]   /*0200*/                   FFMA R8, R8, R11, -R3 ;                             /* 0x0000000b08087223 */
+  [FP]   /*0210*/                   FFMA R9, R9, R10, -R2 ;                             /* 0x0000000a09097223 */
+  [FP]   /*0220*/                   FADD R0, R8, -R9 ;                                  /* 0x8000000908007221 */
+  [FP]   /*0230*/                   FADD R4, R7, R0.reuse ;                             /* 0x0000000007047221 */
+  [FP]   /*0240*/                   FADD R2, -R8, R0 ;                                  /* 0x0000000008027221 */
+Kernel: _Z27k_det2x2_dekker_twotier_f64PK7Mat2f64Pdi | insts=57 LDL=0 STL=0 SHFL=0 VOTE=1 F2FP=0 E2M1=0 FFMA=0 DFMA=2 FMUL=0 DMUL=3 FADD=0 DADD=16
+  [FP]   /*0120*/                   DMUL R14, R4, R10 ;                                 /* 0x0000000a040e7228 */
+  [FP]   /*0170*/                   DMUL R16, R6, R8 ;                                  /* 0x0000000806107228 */
+  [FP]   /*01c0*/                   DADD R12, |R14|, |R16| ;                            /* 0x000000000e0c7229 */
+  [FP]   /*0210*/                   DADD R2, R14, -R16 ;                                /* 0x000000000e027229 */
+  [FP]   /*0260*/                   DMUL R12, R12, 8.8817841970012523234e-16 ;          /* 0x3cd000000c0c7828 */
+  [FP]   /*0360*/                   DFMA R4, R4, R10, -R14 ;                            /* 0x0000000a0404722b */
+  [FP]   /*03b0*/                   DFMA R6, R6, R8, -R16 ;                             /* 0x000000080606722b */
+  [FP]   /*0400*/                   DADD R8, R4, -R6 ;                                  /* 0x0000000004087229 */
+  [FP]   /*0450*/                   DADD R10, -R4, R8 ;                                 /* 0x00000000040a7229 */
+  [FP]   /*04a0*/                   DADD R12, R2, R8 ;                                  /* 0x00000000020c7229 */
