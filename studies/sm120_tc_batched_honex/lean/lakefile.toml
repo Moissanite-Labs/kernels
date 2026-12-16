@@ -1,0 +1,8 @@
+name = "batched_dual_projection_honex"
+defaultTargets = ["BatchedDualProjectionHoneX", "VerifyBatchedDualProjectionHoneXAxioms"]
+
+[[lean_lib]]
+name = "BatchedDualProjectionHoneX"
+
+[[lean_lib]]
+name = "VerifyBatchedDualProjectionHoneXAxioms"

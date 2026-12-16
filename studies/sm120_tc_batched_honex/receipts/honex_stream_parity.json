@@ -1,0 +1,12 @@
+{
+  "mode": "honex_parity",
+  "state_sizeof_bytes": 24,
+  "p_star_q16": 6553,
+  "tokens_per_seq_per_batch": 12288,
+  "runs": [
+    {"B": 1, "tokens_per_seq": 12288, "total_token_steps": 12288, "regimes": ["stationary", "drift", "bursty_phase_shift"], "injected_nonfinite": 4, "nonfinite_escalations": 4, "finite_escalation_rate": 0.09687398242, "mismatches": 0, "final_seq0_tau_q32": 1232112413, "final_seq0_debt_q32": -164443717632, "final_seq0_drift_q32": -172983517, "trace_fnv1a_hex": "3c9a7679d5016919", "pass": true},
+    {"B": 8, "tokens_per_seq": 12288, "total_token_steps": 98304, "regimes": ["stationary", "drift", "bursty_phase_shift"], "injected_nonfinite": 4, "nonfinite_escalations": 4, "finite_escalation_rate": 0.09682604273, "mismatches": 0, "final_seq0_tau_q32": 1169593222, "final_seq0_debt_q32": -148552220672, "final_seq0_drift_q32": -123883514, "trace_fnv1a_hex": "33e23690cf14f0fb", "pass": true},
+    {"B": 32, "tokens_per_seq": 12288, "total_token_steps": 393216, "regimes": ["stationary", "drift", "bursty_phase_shift"], "injected_nonfinite": 4, "nonfinite_escalations": 4, "finite_escalation_rate": 0.09696296146, "mismatches": 0, "final_seq0_tau_q32": 1212494921, "final_seq0_debt_q32": -165732089856, "final_seq0_drift_q32": -164142461, "trace_fnv1a_hex": "0fd59a742b8b0b5d", "pass": true}
+  ],
+  "all_pass": true
+}
