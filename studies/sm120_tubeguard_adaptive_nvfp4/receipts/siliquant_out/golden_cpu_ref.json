@@ -1,0 +1,8 @@
+{
+  "fwht_involution_max_err": 1.1102230246251565e-16,
+  "status": "PASS",
+  "w5_gain_mc_over_unc": 384.0,
+  "w5_l2sq_fwht_unc": 0.046875,
+  "w5_l2sq_mc_fwht": 0.00012207,
+  "w5_l2sq_naive": 0.234375
+}

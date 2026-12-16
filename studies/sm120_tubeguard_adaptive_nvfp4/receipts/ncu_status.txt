@@ -1,0 +1,2 @@
+NCU_BIN=/usr/local/cuda/bin/ncu
+NCU_RC_TG=0 NCU_RC_AD=0 NCU_RC_SQ=0
