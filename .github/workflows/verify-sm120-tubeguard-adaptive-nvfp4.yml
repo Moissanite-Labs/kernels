@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
   pull_request:
+    paths:
+      - 'studies/sm120_tubeguard_adaptive_nvfp4/**'
+      - '.github/workflows/verify-sm120-tubeguard-adaptive-nvfp4.yml'
 
 permissions:
   contents: read
