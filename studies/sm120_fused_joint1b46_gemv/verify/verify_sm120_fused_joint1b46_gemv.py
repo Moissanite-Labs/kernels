@@ -304,21 +304,24 @@ def verify_silicon_correctness(receipts_dir):
         cb_rel = float(s.get("cublas_bf16_vs_cpu_f64_rel_l2", 1.0))
         check(math.isfinite(cb_rel) and 0.0 <= cb_rel <= 1e-4, f"Shape {name} cublas_bf16_vs_cpu_f64_rel_l2={cb_rel} out of bound")
         cpu_alg = float(s.get("cpu_f64_dual_vs_deq_max_abs", 1.0))
-        check(math.isfinite(cpu_alg) and 0.0 <= cpu_alg <= 1e-12, f"Shape {name} cpu_f64_dual_vs_deq_max_abs={cpu_alg} out of bound")
-        for key in (
-            "plain_vs_deq_gpu_rel_l2",
-            "fouroversix_vs_deq_gpu_rel_l2",
-            "joint1b46_dual_vs_deq_gpu_rel_l2",
-            "gpu_dual_vs_cpu_f64_deq_rel_l2",
-        ):
+        check(math.isfinite(cpu_alg) and 0.0 <= cpu_alg <= 1e-13, f"Shape {name} cpu_f64_dual_vs_deq_max_abs={cpu_alg} out of bound")
+        # Bounds track the exactness figures quoted in the README/PR body (with a small
+        # hardware-variance margin) instead of a loose 2e-3 that cannot catch a claim drift.
+        rel_l2_bounds = {
+            "plain_vs_deq_gpu_rel_l2": 2e-3,
+            "fouroversix_vs_deq_gpu_rel_l2": 2e-3,
+            "joint1b46_dual_vs_deq_gpu_rel_l2": 2.5e-4,
+            "gpu_dual_vs_cpu_f64_deq_rel_l2": 2.6e-4,
+        }
+        for key, bound in rel_l2_bounds.items():
             val = float(s.get(key, 1.0))
-            check(math.isfinite(val) and 0.0 <= val <= 2e-3, f"Shape {name} {key}={val} out of bound")
+            check(math.isfinite(val) and 0.0 <= val <= bound, f"Shape {name} {key}={val} out of bound")
         for key in (
             "joint1b46_dual_vs_deq_gpu_max_abs",
             "gpu_dual_vs_cpu_f64_deq_max_abs",
         ):
             val = float(s.get(key, 1.0))
-            check(math.isfinite(val) and 0.0 <= val <= 5e-2, f"Shape {name} {key}={val} out of bound")
+            check(math.isfinite(val) and 0.0 <= val <= 7e-3, f"Shape {name} {key}={val} out of bound")
         seen[name] = s
 
     for exp_name, exp_n, exp_k in EXPECTED_SHAPES:
