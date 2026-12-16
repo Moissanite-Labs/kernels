@@ -36,6 +36,8 @@ Candidate scores `logit_i + gumbel_i` are enclosed in signed exact rational inte
 CUDA_VISIBLE_DEVICES="" ./ring_doorbell_gumbel_guard/check.sh
 ```
 
+`check.sh` fails closed when `leanchecker` is absent, because the standalone `--fresh` kernel replay is part of the evidence. Set `ALLOW_MISSING_LEANCHECKER=1` to skip that replay explicitly (the run then no longer establishes it). The same suite runs in CI via [`.github/workflows/verify-ring-doorbell-gumbel-guard.yml`](../../.github/workflows/verify-ring-doorbell-gumbel-guard.yml).
+
 Individual steps can also be executed directly:
 
 ```bash

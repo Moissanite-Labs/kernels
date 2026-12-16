@@ -42,8 +42,12 @@ echo "== [1/4] Pure-Init Lean 4.36.0 build + axiom audit + leanchecker --fresh =
     LEAN_PATH="$SCRIPT_DIR/lean/.lake/build/lib/lean:$LEAN_LIBDIR" \
       "$LEANCHECKER_BIN" --fresh RingDoorbellGumbelGuard
     echo "leanchecker --fresh RingDoorbellGumbelGuard PASS"
+  elif [[ "${ALLOW_MISSING_LEANCHECKER:-0}" == "1" ]]; then
+    echo "NOTE: leanchecker not found on PATH; standalone replay skipped (ALLOW_MISSING_LEANCHECKER=1)"
   else
-    echo "NOTE: leanchecker not found on PATH; skipped standalone replay"
+    echo "ERROR: leanchecker not found on PATH; the standalone --fresh replay is part of the documented suite." >&2
+    echo "       Install leanchecker, set LEANCHECKER=<path>, or set ALLOW_MISSING_LEANCHECKER=1 to skip it explicitly." >&2
+    exit 1
   fi
 )
 
