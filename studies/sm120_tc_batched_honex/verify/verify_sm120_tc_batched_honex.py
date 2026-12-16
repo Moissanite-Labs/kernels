@@ -451,6 +451,36 @@ def verify_receipts_and_cross_check(study_dir: Path) -> dict[str, Any]:
         )
         total_stream_tokens += int(r["B"]) * int(r["tokens_per_seq"])
     require({1, 8, 32}.issubset(seen_batches), f"Missing required batch configs in Hone-X parity: {seen_batches}")
+    require(total_stream_tokens == 503808, f"Hone-X streamed token total {total_stream_tokens} != documented 503,808")
+
+    # Bound the per-arm parity values quoted in the README, not just `all_pass`.
+    parity_bounds = {
+        "tc_plain_rel_l2": 1.4e-6,
+        "tc_j1b_rel_l2": 1.5e-4,
+        "simt_j1b_rel_l2": 2.8e-4,
+        "tc_plain_max_abs": 7e-5,
+        "tc_j1b_max_abs": 4e-3,
+        "simt_j1b_max_abs": 7.5e-3,
+    }
+    parity_checked = 0
+    for c in verify_raw.get("checks", []):
+        require(c.get("pass") is True, f"verify_raw check not passing: {c}")
+        if "clean_mismatches" in c:
+            require(
+                int(c["clean_mismatches"]) == 0
+                and int(c["failclosed_mismatches"]) == 0
+                and float(c["max_margin_diff"]) == 0.0,
+                f"Arm 4 mismatch in {c}",
+            )
+            continue
+        for key, bound in parity_bounds.items():
+            val = float(c[key])
+            require(
+                math.isfinite(val) and 0.0 <= val <= bound,
+                f"{key}={val} out of bound for {c['shape']} B={c['B']}",
+            )
+        parity_checked += 1
+    require(parity_checked == 2 * 5, f"Expected 10 numeric FP64 parity rows, checked {parity_checked}")
 
     # Independently cross-check bench_raw + NVML against summary comparison_table
     by_cell: dict[tuple[str, int, str], dict[str, float]] = {}
@@ -522,10 +552,112 @@ def verify_receipts_and_cross_check(study_dir: Path) -> dict[str, Any]:
         summary["kill_gates"]["KG2"]["verdict"] == kg2_expected,
         f"KG2 verdict mismatch: summary={summary['kill_gates']['KG2']['verdict']} vs recomputed={kg2_expected}",
     )
+    # KG3: independently recompute the crossover map, the cuBLASLt win regime and
+    # the 32-layer 8B decode totals from bench_raw, mirroring parse_telemetry.py.
+    crossover: dict[str, int | None] = {}
+    win_regimes: list[tuple[str, int]] = []
+    for sname in ALL_5_SHAPES:
+        first_tc_beats_simt: int | None = None
+        for b_val in BATCHES:
+            c0 = by_cell[(sname, b_val, "cublas_bf16")]
+            c1 = by_cell[(sname, b_val, "simt_joint1b46")]
+            c3 = by_cell[(sname, b_val, "tc_joint1b46")]
+            if first_tc_beats_simt is None and c3["p50_us"] < c1["p50_us"]:
+                first_tc_beats_simt = b_val
+            if c0["p50_us"] < min(c1["p50_us"], c3["p50_us"]):
+                win_regimes.append((sname, b_val))
+        crossover[sname] = first_tc_beats_simt
+        require(
+            summary["crossover_B_star"][sname]["empirical_B_star_tc_beats_simt"] == first_tc_beats_simt,
+            f"Crossover B* mismatch for {sname}: summary={summary['crossover_B_star'][sname]} vs recomputed={first_tc_beats_simt}",
+        )
     require(
-        summary["kill_gates"]["KG3"]["verdict"] == "PASS"
-        and len(summary["e2e_32l_8b_tubeguard"]) == len(BATCHES),
-        "KG3 verdict or e2e table incomplete",
+        [(w["shape"], int(w["B"])) for w in summary["cublas_win_regimes"]] == win_regimes,
+        "cublas_win_regimes does not match the recomputed bench_raw cells",
+    )
+    require(
+        len(win_regimes) == int(summary["kill_gates"]["KG3"]["cublas_win_count"]),
+        "KG3 cublas_win_count mismatch",
+    )
+    require(
+        all((sname, 64) in win_regimes for sname in ALL_5_SHAPES),
+        "cuBLASLt does not win at B=64 on all five shapes (README claim)",
+    )
+
+    esc_rate = 0.0974
+    sum_e2e = {int(r["B"]): r for r in summary["e2e_32l_8b_tubeguard"]}
+    require(len(sum_e2e) == len(BATCHES), "Incomplete e2e_32l_8b_tubeguard table")
+    for b_val in BATCHES:
+        def get_us(shape: str, arm: str) -> float:
+            return by_cell[(shape, b_val, arm)]["p50_us"]
+
+        def get_j(shape: str, arm: str) -> float:
+            return by_cell[(shape, b_val, arm)]["j_per_tok"]
+
+        def best_j1b_arm(shape: str) -> str:
+            if shape == "151936x4096" and (shape, b_val, "fused_lmhead_honex") in by_cell:
+                return "fused_lmhead_honex"
+            return (
+                "tc_joint1b46"
+                if get_us(shape, "tc_joint1b46") < get_us(shape, "simt_joint1b46")
+                else "simt_joint1b46"
+            )
+
+        bf16_layer_us = (
+            2.5 * get_us("4096x4096", "cublas_bf16")
+            + 2.0 * get_us("14336x4096", "cublas_bf16")
+            + 1.0 * get_us("4096x14336", "cublas_bf16")
+        )
+        bf16_total_us = 32.0 * bf16_layer_us + get_us("151936x4096", "cublas_bf16")
+        bf16_layer_j = (
+            2.5 * get_j("4096x4096", "cublas_bf16")
+            + 2.0 * get_j("14336x4096", "cublas_bf16")
+            + 1.0 * get_j("4096x14336", "cublas_bf16")
+        )
+        bf16_total_j = 32.0 * bf16_layer_j + get_j("151936x4096", "cublas_bf16")
+        arms = {s: best_j1b_arm(s) for s in ("4096x4096", "14336x4096", "4096x14336", "151936x4096")}
+        j1b_layer_us = (
+            2.5 * get_us("4096x4096", arms["4096x4096"])
+            + 2.0 * get_us("14336x4096", arms["14336x4096"])
+            + 1.0 * get_us("4096x14336", arms["4096x14336"])
+        )
+        j1b_total_us = 32.0 * j1b_layer_us + get_us("151936x4096", arms["151936x4096"])
+        j1b_layer_j = (
+            2.5 * get_j("4096x4096", arms["4096x4096"])
+            + 2.0 * get_j("14336x4096", arms["14336x4096"])
+            + 1.0 * get_j("4096x14336", arms["4096x14336"])
+        )
+        j1b_total_j = 32.0 * j1b_layer_j + get_j("151936x4096", arms["151936x4096"])
+        tg_total_us = (1.0 - esc_rate) * j1b_total_us + esc_rate * bf16_total_us
+        tg_total_j = (1.0 - esc_rate) * j1b_total_j + esc_rate * bf16_total_j
+        row = sum_e2e[b_val]
+        recomputed = {
+            "bf16_total_ms": round(bf16_total_us / 1000.0, 4),
+            "j1b_only_total_ms": round(j1b_total_us / 1000.0, 4),
+            "tubeguard_9_74pct_ms": round(tg_total_us / 1000.0, 4),
+            "tubeguard_speedup_vs_bf16_x": round(bf16_total_us / tg_total_us, 4),
+            "tubeguard_j_per_tok": round(tg_total_j, 6),
+            "tubeguard_j_ratio_vs_bf16": round(tg_total_j / bf16_total_j, 4),
+        }
+        for key, exp in recomputed.items():
+            require(
+                abs(float(row[key]) - exp) < 1e-9,
+                f"e2e 32L B={b_val} {key}: summary={row[key]} vs recomputed={exp}",
+            )
+        require(
+            row["dispatched_arms"]
+            == {
+                "4096x4096": arms["4096x4096"],
+                "14336x4096": arms["14336x4096"],
+                "4096x14336": arms["4096x14336"],
+                "lmhead": arms["151936x4096"],
+            },
+            f"e2e 32L B={b_val} dispatched_arms mismatch",
+        )
+
+    require(
+        summary["kill_gates"]["KG3"]["verdict"] == "PASS",
+        "KG3 verdict is not PASS",
     )
 
     return {
