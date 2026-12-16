@@ -1,0 +1,4110 @@
+{
+  "gumbel_cases": [
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -42,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -43,
+          "logit_hi_den": 3,
+          "logit_hi_num": 5,
+          "logit_lo_den": 3,
+          "logit_lo_num": 4
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -38,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -39,
+          "logit_hi_den": 5,
+          "logit_hi_num": 28,
+          "logit_lo_den": 5,
+          "logit_lo_num": 26
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -66,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -67,
+          "logit_hi_den": 7,
+          "logit_hi_num": -1,
+          "logit_lo_den": 7,
+          "logit_lo_num": -2
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -78,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -79,
+          "logit_hi_den": 8,
+          "logit_hi_num": -9,
+          "logit_lo_den": 8,
+          "logit_lo_num": -10
+        }
+      ],
+      "case_id": 0,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 120,
+      "expected_min_margin_num": 559,
+      "expected_perturbation_safe": true,
+      "expected_winner": 1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -65,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -66,
+          "logit_hi_den": 5,
+          "logit_hi_num": -36,
+          "logit_lo_den": 5,
+          "logit_lo_num": -37
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -80,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -81,
+          "logit_hi_den": 7,
+          "logit_hi_num": -57,
+          "logit_lo_den": 7,
+          "logit_lo_num": -58
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -85,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -86,
+          "logit_hi_den": 8,
+          "logit_hi_num": -73,
+          "logit_lo_den": 8,
+          "logit_lo_num": -74
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -95,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -96,
+          "logit_hi_den": 11,
+          "logit_hi_num": -111,
+          "logit_lo_den": 11,
+          "logit_lo_num": -112
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -115,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -116,
+          "logit_hi_den": 13,
+          "logit_hi_num": -144,
+          "logit_lo_den": 13,
+          "logit_lo_num": -145
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -145,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -146,
+          "logit_hi_den": 16,
+          "logit_hi_num": -193,
+          "logit_lo_den": 16,
+          "logit_lo_num": -194
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -122,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -123,
+          "logit_hi_den": 17,
+          "logit_hi_num": -48,
+          "logit_lo_den": 17,
+          "logit_lo_num": -50
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 19,
+          "logit_hi_num": -134,
+          "logit_lo_den": 19,
+          "logit_lo_num": -135
+        }
+      ],
+      "case_id": 1,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 10013,
+      "expected_min_margin_num": 51504,
+      "expected_perturbation_safe": true,
+      "expected_winner": 6
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -76,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -77,
+          "logit_hi_den": 7,
+          "logit_hi_num": 132,
+          "logit_lo_den": 7,
+          "logit_lo_num": 131
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -92,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -93,
+          "logit_hi_den": 8,
+          "logit_hi_num": 143,
+          "logit_lo_den": 8,
+          "logit_lo_num": 142
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -116,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -117,
+          "logit_hi_den": 11,
+          "logit_hi_num": 186,
+          "logit_lo_den": 11,
+          "logit_lo_num": 185
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -124,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -125,
+          "logit_hi_den": 13,
+          "logit_hi_num": 207,
+          "logit_lo_den": 13,
+          "logit_lo_num": 206
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -12,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -13,
+          "logit_hi_den": 16,
+          "logit_hi_num": 239,
+          "logit_lo_den": 16,
+          "logit_lo_num": 238
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -20,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -21,
+          "logit_hi_den": 17,
+          "logit_hi_num": 356,
+          "logit_lo_den": 17,
+          "logit_lo_num": 355
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -29,
+          "logit_hi_den": 19,
+          "logit_hi_num": 379,
+          "logit_lo_den": 19,
+          "logit_lo_num": 378
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 23,
+          "logit_hi_num": 436,
+          "logit_lo_den": 23,
+          "logit_lo_num": 435
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -44,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -45,
+          "logit_hi_den": 29,
+          "logit_hi_num": 521,
+          "logit_lo_den": 29,
+          "logit_lo_num": 520
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -52,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -53,
+          "logit_hi_den": 31,
+          "logit_hi_num": 526,
+          "logit_lo_den": 31,
+          "logit_lo_num": 525
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -64,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -65,
+          "logit_hi_den": 3,
+          "logit_hi_num": 47,
+          "logit_lo_den": 3,
+          "logit_lo_num": 46
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -49,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -50,
+          "logit_hi_den": 5,
+          "logit_hi_num": 123,
+          "logit_lo_den": 5,
+          "logit_lo_num": 121
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -76,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -77,
+          "logit_hi_den": 7,
+          "logit_hi_num": 146,
+          "logit_lo_den": 7,
+          "logit_lo_num": 145
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -92,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -93,
+          "logit_hi_den": 8,
+          "logit_hi_num": 159,
+          "logit_lo_den": 8,
+          "logit_lo_num": 158
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -116,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -117,
+          "logit_hi_den": 11,
+          "logit_hi_num": 208,
+          "logit_lo_den": 11,
+          "logit_lo_num": 207
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -124,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -125,
+          "logit_hi_den": 13,
+          "logit_hi_num": 233,
+          "logit_lo_den": 13,
+          "logit_lo_num": 232
+        }
+      ],
+      "case_id": 2,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 85,
+      "expected_min_margin_num": 367,
+      "expected_perturbation_safe": true,
+      "expected_winner": 11
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -93,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -94,
+          "logit_hi_den": 8,
+          "logit_hi_num": 79,
+          "logit_lo_den": 8,
+          "logit_lo_num": 78
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -9,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -10,
+          "logit_hi_den": 11,
+          "logit_hi_num": 98,
+          "logit_lo_den": 11,
+          "logit_lo_num": 97
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 13,
+          "logit_hi_num": 103,
+          "logit_lo_den": 13,
+          "logit_lo_num": 102
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -21,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -22,
+          "logit_hi_den": 16,
+          "logit_hi_num": 111,
+          "logit_lo_den": 16,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -24,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -25,
+          "logit_hi_den": 17,
+          "logit_hi_num": 220,
+          "logit_lo_den": 17,
+          "logit_lo_num": 219
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -33,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -34,
+          "logit_hi_den": 19,
+          "logit_hi_num": 227,
+          "logit_lo_den": 19,
+          "logit_lo_num": 226
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -39,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -40,
+          "logit_hi_den": 23,
+          "logit_hi_num": 252,
+          "logit_lo_den": 23,
+          "logit_lo_num": 251
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -48,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -49,
+          "logit_hi_den": 29,
+          "logit_hi_num": 289,
+          "logit_lo_den": 29,
+          "logit_lo_num": 288
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -51,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -52,
+          "logit_hi_den": 31,
+          "logit_hi_num": 278,
+          "logit_lo_den": 31,
+          "logit_lo_num": 277
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -57,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -58,
+          "logit_hi_den": 3,
+          "logit_hi_num": 23,
+          "logit_lo_den": 3,
+          "logit_lo_num": 22
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -69,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -70,
+          "logit_hi_den": 5,
+          "logit_hi_num": 34,
+          "logit_lo_den": 5,
+          "logit_lo_num": 33
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -87,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -88,
+          "logit_hi_den": 7,
+          "logit_hi_num": 90,
+          "logit_lo_den": 7,
+          "logit_lo_num": 89
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -93,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -94,
+          "logit_hi_den": 8,
+          "logit_hi_num": 95,
+          "logit_lo_den": 8,
+          "logit_lo_num": 94
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -9,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -10,
+          "logit_hi_den": 11,
+          "logit_hi_num": 120,
+          "logit_lo_den": 11,
+          "logit_lo_num": 119
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 13,
+          "logit_hi_num": 129,
+          "logit_lo_den": 13,
+          "logit_lo_num": 128
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -21,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -22,
+          "logit_hi_den": 16,
+          "logit_hi_num": 143,
+          "logit_lo_den": 16,
+          "logit_lo_num": 142
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -14,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -15,
+          "logit_hi_den": 17,
+          "logit_hi_num": 275,
+          "logit_lo_den": 17,
+          "logit_lo_num": 273
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -33,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -34,
+          "logit_hi_den": 19,
+          "logit_hi_num": 132,
+          "logit_lo_den": 19,
+          "logit_lo_num": 131
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -39,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -40,
+          "logit_hi_den": 23,
+          "logit_hi_num": 298,
+          "logit_lo_den": 23,
+          "logit_lo_num": 297
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -48,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -49,
+          "logit_hi_den": 29,
+          "logit_hi_num": 347,
+          "logit_lo_den": 29,
+          "logit_lo_num": 346
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -51,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -52,
+          "logit_hi_den": 31,
+          "logit_hi_num": 340,
+          "logit_lo_den": 31,
+          "logit_lo_num": 339
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -57,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -58,
+          "logit_hi_den": 3,
+          "logit_hi_num": 29,
+          "logit_lo_den": 3,
+          "logit_lo_num": 28
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -69,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -70,
+          "logit_hi_den": 5,
+          "logit_hi_num": 44,
+          "logit_lo_den": 5,
+          "logit_lo_num": 43
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -87,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -88,
+          "logit_hi_den": 7,
+          "logit_hi_num": 55,
+          "logit_lo_den": 7,
+          "logit_lo_num": 54
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -93,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -94,
+          "logit_hi_den": 8,
+          "logit_hi_num": 55,
+          "logit_lo_den": 8,
+          "logit_lo_num": 54
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -9,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -10,
+          "logit_hi_den": 11,
+          "logit_hi_num": 142,
+          "logit_lo_den": 11,
+          "logit_lo_num": 141
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 13,
+          "logit_hi_num": 155,
+          "logit_lo_den": 13,
+          "logit_lo_num": 154
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -21,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -22,
+          "logit_hi_den": 16,
+          "logit_hi_num": 175,
+          "logit_lo_den": 16,
+          "logit_lo_num": 174
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -24,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -25,
+          "logit_hi_den": 17,
+          "logit_hi_num": 169,
+          "logit_lo_den": 17,
+          "logit_lo_num": 168
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -33,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -34,
+          "logit_hi_den": 19,
+          "logit_hi_num": 170,
+          "logit_lo_den": 19,
+          "logit_lo_num": 169
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -39,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -40,
+          "logit_hi_den": 23,
+          "logit_hi_num": 183,
+          "logit_lo_den": 23,
+          "logit_lo_num": 182
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -48,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -49,
+          "logit_hi_den": 29,
+          "logit_hi_num": 202,
+          "logit_lo_den": 29,
+          "logit_lo_num": 201
+        }
+      ],
+      "case_id": 3,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 3128,
+      "expected_min_margin_num": 13223,
+      "expected_perturbation_safe": true,
+      "expected_winner": 16
+    },
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -14,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -15,
+          "logit_hi_den": 11,
+          "logit_hi_num": -100,
+          "logit_lo_den": 11,
+          "logit_lo_num": -101
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -6,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -7,
+          "logit_hi_den": 13,
+          "logit_hi_num": -23,
+          "logit_lo_den": 13,
+          "logit_lo_num": -25
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -22,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -23,
+          "logit_hi_den": 16,
+          "logit_hi_num": -177,
+          "logit_lo_den": 16,
+          "logit_lo_num": -178
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -26,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -27,
+          "logit_hi_den": 17,
+          "logit_hi_num": -86,
+          "logit_lo_den": 17,
+          "logit_lo_num": -87
+        }
+      ],
+      "case_id": 4,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 1768,
+      "expected_min_margin_num": 7533,
+      "expected_perturbation_safe": true,
+      "expected_winner": 1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -14,
+          "logit_hi_den": 13,
+          "logit_hi_num": 103,
+          "logit_lo_den": 13,
+          "logit_lo_num": 102
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 16,
+          "logit_hi_num": 111,
+          "logit_lo_den": 16,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 2,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 275,
+          "logit_lo_den": 17,
+          "logit_lo_num": 273
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -20,
+          "logit_hi_den": 19,
+          "logit_hi_num": 227,
+          "logit_lo_den": 19,
+          "logit_lo_num": 226
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -24,
+          "logit_hi_den": 23,
+          "logit_hi_num": 252,
+          "logit_lo_den": 23,
+          "logit_lo_num": 251
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 29,
+          "logit_hi_num": 289,
+          "logit_lo_den": 29,
+          "logit_lo_num": 288
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 31,
+          "logit_hi_num": 278,
+          "logit_lo_den": 31,
+          "logit_lo_num": 277
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -4,
+          "logit_hi_den": 3,
+          "logit_hi_num": 23,
+          "logit_lo_den": 3,
+          "logit_lo_num": 22
+        }
+      ],
+      "case_id": 5,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 323,
+      "expected_min_margin_num": 1670,
+      "expected_perturbation_safe": true,
+      "expected_winner": 2
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 16,
+          "logit_hi_num": 271,
+          "logit_lo_den": 16,
+          "logit_lo_num": 270
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 390,
+          "logit_lo_den": 17,
+          "logit_lo_num": 389
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 19,
+          "logit_hi_num": 417,
+          "logit_lo_den": 19,
+          "logit_lo_num": 416
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 23,
+          "logit_hi_num": 482,
+          "logit_lo_den": 23,
+          "logit_lo_num": 481
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 29,
+          "logit_hi_num": 579,
+          "logit_lo_den": 29,
+          "logit_lo_num": 578
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 31,
+          "logit_hi_num": 588,
+          "logit_lo_den": 31,
+          "logit_lo_num": 587
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 3,
+          "logit_hi_num": 53,
+          "logit_lo_den": 3,
+          "logit_lo_num": 52
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 5,
+          "logit_hi_num": 84,
+          "logit_lo_den": 5,
+          "logit_lo_num": 83
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 7,
+          "logit_hi_num": 160,
+          "logit_lo_den": 7,
+          "logit_lo_num": 159
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 8,
+          "logit_hi_num": 175,
+          "logit_lo_den": 8,
+          "logit_lo_num": 174
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 11,
+          "logit_hi_num": 230,
+          "logit_lo_den": 11,
+          "logit_lo_num": 229
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 13,
+          "logit_hi_num": 259,
+          "logit_lo_den": 13,
+          "logit_lo_num": 258
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 16,
+          "logit_hi_num": 303,
+          "logit_lo_den": 16,
+          "logit_lo_num": 302
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 305,
+          "logit_lo_den": 17,
+          "logit_lo_num": 304
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 19,
+          "logit_hi_num": 322,
+          "logit_lo_den": 19,
+          "logit_lo_num": 321
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 33,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 32,
+          "logit_hi_den": 23,
+          "logit_hi_num": 601,
+          "logit_lo_den": 23,
+          "logit_lo_num": 599
+        }
+      ],
+      "case_id": 6,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 12121,
+      "expected_min_margin_num": 50115,
+      "expected_perturbation_safe": true,
+      "expected_winner": 15
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 30,
+          "logit_hi_den": 17,
+          "logit_hi_num": 237,
+          "logit_lo_den": 17,
+          "logit_lo_num": 236
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": 2,
+          "logit_hi_den": 19,
+          "logit_hi_num": 246,
+          "logit_lo_den": 19,
+          "logit_lo_num": 245
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": 4,
+          "logit_hi_den": 23,
+          "logit_hi_num": 275,
+          "logit_lo_den": 23,
+          "logit_lo_num": 274
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": 6,
+          "logit_hi_den": 29,
+          "logit_hi_num": 318,
+          "logit_lo_den": 29,
+          "logit_lo_num": 317
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 18,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 17,
+          "logit_hi_den": 31,
+          "logit_hi_num": 530,
+          "logit_lo_den": 31,
+          "logit_lo_num": 528
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": 10,
+          "logit_hi_den": 3,
+          "logit_hi_num": 26,
+          "logit_lo_den": 3,
+          "logit_lo_num": 25
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 12,
+          "logit_hi_den": 5,
+          "logit_hi_num": 39,
+          "logit_lo_den": 5,
+          "logit_lo_num": 38
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": 15,
+          "logit_hi_den": 7,
+          "logit_hi_num": 97,
+          "logit_lo_den": 7,
+          "logit_lo_num": 96
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 17,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 16,
+          "logit_hi_den": 8,
+          "logit_hi_num": 103,
+          "logit_lo_den": 8,
+          "logit_lo_num": 102
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": 18,
+          "logit_hi_den": 11,
+          "logit_hi_num": 131,
+          "logit_lo_den": 11,
+          "logit_lo_num": 130
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": 22,
+          "logit_hi_den": 13,
+          "logit_hi_num": 142,
+          "logit_lo_den": 13,
+          "logit_lo_num": 141
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": 28,
+          "logit_hi_den": 16,
+          "logit_hi_num": 159,
+          "logit_lo_den": 16,
+          "logit_lo_num": 158
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 30,
+          "logit_hi_den": 17,
+          "logit_hi_num": 152,
+          "logit_lo_den": 17,
+          "logit_lo_num": 151
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": 2,
+          "logit_hi_den": 19,
+          "logit_hi_num": 151,
+          "logit_lo_den": 19,
+          "logit_lo_num": 150
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": 4,
+          "logit_hi_den": 23,
+          "logit_hi_num": 321,
+          "logit_lo_den": 23,
+          "logit_lo_num": 320
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": 6,
+          "logit_hi_den": 29,
+          "logit_hi_num": 376,
+          "logit_lo_den": 29,
+          "logit_lo_num": 375
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 8,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 7,
+          "logit_hi_den": 31,
+          "logit_hi_num": 371,
+          "logit_lo_den": 31,
+          "logit_lo_num": 370
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": 10,
+          "logit_hi_den": 3,
+          "logit_hi_num": 32,
+          "logit_lo_den": 3,
+          "logit_lo_num": 31
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 12,
+          "logit_hi_den": 5,
+          "logit_hi_num": 49,
+          "logit_lo_den": 5,
+          "logit_lo_num": 48
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": 15,
+          "logit_hi_den": 7,
+          "logit_hi_num": 62,
+          "logit_lo_den": 7,
+          "logit_lo_num": 61
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 17,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 16,
+          "logit_hi_den": 8,
+          "logit_hi_num": 63,
+          "logit_lo_den": 8,
+          "logit_lo_num": 62
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": 18,
+          "logit_hi_den": 11,
+          "logit_hi_num": 153,
+          "logit_lo_den": 11,
+          "logit_lo_num": 152
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": 22,
+          "logit_hi_den": 13,
+          "logit_hi_num": 168,
+          "logit_lo_den": 13,
+          "logit_lo_num": 167
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": 28,
+          "logit_hi_den": 16,
+          "logit_hi_num": 191,
+          "logit_lo_den": 16,
+          "logit_lo_num": 190
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 30,
+          "logit_hi_den": 17,
+          "logit_hi_num": 186,
+          "logit_lo_den": 17,
+          "logit_lo_num": 185
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": 2,
+          "logit_hi_den": 19,
+          "logit_hi_num": 189,
+          "logit_lo_den": 19,
+          "logit_lo_num": 188
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": 4,
+          "logit_hi_den": 23,
+          "logit_hi_num": 206,
+          "logit_lo_den": 23,
+          "logit_lo_num": 205
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": 6,
+          "logit_hi_den": 29,
+          "logit_hi_num": 231,
+          "logit_lo_den": 29,
+          "logit_lo_num": 230
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 8,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 7,
+          "logit_hi_den": 31,
+          "logit_hi_num": 433,
+          "logit_lo_den": 31,
+          "logit_lo_num": 432
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": 10,
+          "logit_hi_den": 3,
+          "logit_hi_num": 38,
+          "logit_lo_den": 3,
+          "logit_lo_num": 37
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 12,
+          "logit_hi_den": 5,
+          "logit_hi_num": 59,
+          "logit_lo_den": 5,
+          "logit_lo_num": 58
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": 15,
+          "logit_hi_den": 7,
+          "logit_hi_num": 76,
+          "logit_lo_den": 7,
+          "logit_lo_num": 75
+        }
+      ],
+      "case_id": 7,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 248,
+      "expected_min_margin_num": 1039,
+      "expected_perturbation_safe": true,
+      "expected_winner": 4
+    },
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 14,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": 13,
+          "logit_hi_den": 19,
+          "logit_hi_num": 417,
+          "logit_lo_den": 19,
+          "logit_lo_num": 416
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 26,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 25,
+          "logit_hi_den": 23,
+          "logit_hi_num": 601,
+          "logit_lo_den": 23,
+          "logit_lo_num": 599
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 22,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": 21,
+          "logit_hi_den": 29,
+          "logit_hi_num": 579,
+          "logit_lo_den": 29,
+          "logit_lo_num": 578
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 26,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 25,
+          "logit_hi_den": 31,
+          "logit_hi_num": 588,
+          "logit_lo_den": 31,
+          "logit_lo_num": 587
+        }
+      ],
+      "case_id": 8,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 3496,
+      "expected_min_margin_num": 18253,
+      "expected_perturbation_safe": true,
+      "expected_winner": 1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -78,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -79,
+          "logit_hi_den": 23,
+          "logit_hi_num": 298,
+          "logit_lo_den": 23,
+          "logit_lo_num": 297
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -96,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -97,
+          "logit_hi_den": 29,
+          "logit_hi_num": 347,
+          "logit_lo_den": 29,
+          "logit_lo_num": 346
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -102,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -103,
+          "logit_hi_den": 31,
+          "logit_hi_num": 340,
+          "logit_lo_den": 31,
+          "logit_lo_num": 339
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -114,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -115,
+          "logit_hi_den": 3,
+          "logit_hi_num": 29,
+          "logit_lo_den": 3,
+          "logit_lo_num": 28
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -138,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -139,
+          "logit_hi_den": 5,
+          "logit_hi_num": 44,
+          "logit_lo_den": 5,
+          "logit_lo_num": 43
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -174,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -175,
+          "logit_hi_den": 7,
+          "logit_hi_num": 104,
+          "logit_lo_den": 7,
+          "logit_lo_num": 103
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -153,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -154,
+          "logit_hi_den": 8,
+          "logit_hi_num": 147,
+          "logit_lo_den": 8,
+          "logit_lo_num": 145
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -18,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -19,
+          "logit_hi_den": 11,
+          "logit_hi_num": 142,
+          "logit_lo_den": 11,
+          "logit_lo_num": 141
+        }
+      ],
+      "case_id": 9,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 1736,
+      "expected_min_margin_num": 7465,
+      "expected_perturbation_safe": true,
+      "expected_winner": 6
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -95,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -96,
+          "logit_hi_den": 29,
+          "logit_hi_num": 608,
+          "logit_lo_den": 29,
+          "logit_lo_num": 607
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -115,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -116,
+          "logit_hi_den": 31,
+          "logit_hi_num": 619,
+          "logit_lo_den": 31,
+          "logit_lo_num": 618
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -145,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -146,
+          "logit_hi_den": 3,
+          "logit_hi_num": 56,
+          "logit_lo_den": 3,
+          "logit_lo_num": 55
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -122,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -123,
+          "logit_hi_den": 5,
+          "logit_hi_num": 138,
+          "logit_lo_den": 5,
+          "logit_lo_num": 136
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 7,
+          "logit_hi_num": 167,
+          "logit_lo_den": 7,
+          "logit_lo_num": 166
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -25,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -26,
+          "logit_hi_den": 8,
+          "logit_hi_num": 183,
+          "logit_lo_den": 8,
+          "logit_lo_num": 182
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -35,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -36,
+          "logit_hi_den": 11,
+          "logit_hi_num": 241,
+          "logit_lo_den": 11,
+          "logit_lo_num": 240
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -40,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -41,
+          "logit_hi_den": 13,
+          "logit_hi_num": 272,
+          "logit_lo_den": 13,
+          "logit_lo_num": 271
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -55,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -56,
+          "logit_hi_den": 16,
+          "logit_hi_num": 319,
+          "logit_lo_den": 16,
+          "logit_lo_num": 318
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -65,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -66,
+          "logit_hi_den": 17,
+          "logit_hi_num": 322,
+          "logit_lo_den": 17,
+          "logit_lo_num": 321
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -80,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -81,
+          "logit_hi_den": 19,
+          "logit_hi_num": 341,
+          "logit_lo_den": 19,
+          "logit_lo_num": 340
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -85,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -86,
+          "logit_hi_den": 23,
+          "logit_hi_num": 551,
+          "logit_lo_den": 23,
+          "logit_lo_num": 550
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -95,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -96,
+          "logit_hi_den": 29,
+          "logit_hi_num": 666,
+          "logit_lo_den": 29,
+          "logit_lo_num": 665
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -115,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -116,
+          "logit_hi_den": 31,
+          "logit_hi_num": 681,
+          "logit_lo_den": 31,
+          "logit_lo_num": 680
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -145,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -146,
+          "logit_hi_den": 3,
+          "logit_hi_num": 62,
+          "logit_lo_den": 3,
+          "logit_lo_num": 61
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -155,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -156,
+          "logit_hi_den": 5,
+          "logit_hi_num": 99,
+          "logit_lo_den": 5,
+          "logit_lo_num": 98
+        }
+      ],
+      "case_id": 10,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 3565,
+      "expected_min_margin_num": 15243,
+      "expected_perturbation_safe": true,
+      "expected_winner": 3
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -124,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -125,
+          "logit_hi_den": 31,
+          "logit_hi_num": 402,
+          "logit_lo_den": 31,
+          "logit_lo_num": 401
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -12,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -13,
+          "logit_hi_den": 3,
+          "logit_hi_num": 35,
+          "logit_lo_den": 3,
+          "logit_lo_num": 34
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -20,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -21,
+          "logit_hi_den": 5,
+          "logit_hi_num": 54,
+          "logit_lo_den": 5,
+          "logit_lo_num": 53
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -29,
+          "logit_hi_den": 7,
+          "logit_hi_num": 118,
+          "logit_lo_den": 7,
+          "logit_lo_num": 117
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 8,
+          "logit_hi_num": 127,
+          "logit_lo_den": 8,
+          "logit_lo_num": 126
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -44,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -45,
+          "logit_hi_den": 11,
+          "logit_hi_num": 164,
+          "logit_lo_den": 11,
+          "logit_lo_num": 163
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -52,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -53,
+          "logit_hi_den": 13,
+          "logit_hi_num": 181,
+          "logit_lo_den": 13,
+          "logit_lo_num": 180
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -64,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -65,
+          "logit_hi_den": 16,
+          "logit_hi_num": 207,
+          "logit_lo_den": 16,
+          "logit_lo_num": 206
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -68,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -69,
+          "logit_hi_den": 17,
+          "logit_hi_num": 203,
+          "logit_lo_den": 17,
+          "logit_lo_num": 202
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -76,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -77,
+          "logit_hi_den": 19,
+          "logit_hi_num": 208,
+          "logit_lo_den": 19,
+          "logit_lo_num": 207
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -92,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -93,
+          "logit_hi_den": 23,
+          "logit_hi_num": 390,
+          "logit_lo_den": 23,
+          "logit_lo_num": 389
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -116,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -117,
+          "logit_hi_den": 29,
+          "logit_hi_num": 463,
+          "logit_lo_den": 29,
+          "logit_lo_num": 462
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -124,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -125,
+          "logit_hi_den": 31,
+          "logit_hi_num": 464,
+          "logit_lo_den": 31,
+          "logit_lo_num": 463
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -12,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -13,
+          "logit_hi_den": 3,
+          "logit_hi_num": 41,
+          "logit_lo_den": 3,
+          "logit_lo_num": 40
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -20,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -21,
+          "logit_hi_den": 5,
+          "logit_hi_num": 64,
+          "logit_lo_den": 5,
+          "logit_lo_num": 63
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -29,
+          "logit_hi_den": 7,
+          "logit_hi_num": 83,
+          "logit_lo_den": 7,
+          "logit_lo_num": 82
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 8,
+          "logit_hi_num": 87,
+          "logit_lo_den": 8,
+          "logit_lo_num": 86
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -44,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -45,
+          "logit_hi_den": 11,
+          "logit_hi_num": 186,
+          "logit_lo_den": 11,
+          "logit_lo_num": 185
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -52,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -53,
+          "logit_hi_den": 13,
+          "logit_hi_num": 207,
+          "logit_lo_den": 13,
+          "logit_lo_num": 206
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -64,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -65,
+          "logit_hi_den": 16,
+          "logit_hi_num": 239,
+          "logit_lo_den": 16,
+          "logit_lo_num": 238
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -68,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -69,
+          "logit_hi_den": 17,
+          "logit_hi_num": 237,
+          "logit_lo_den": 17,
+          "logit_lo_num": 236
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -76,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -77,
+          "logit_hi_den": 19,
+          "logit_hi_num": 246,
+          "logit_lo_den": 19,
+          "logit_lo_num": 245
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -92,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -93,
+          "logit_hi_den": 23,
+          "logit_hi_num": 275,
+          "logit_lo_den": 23,
+          "logit_lo_num": 274
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -116,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -117,
+          "logit_hi_den": 29,
+          "logit_hi_num": 318,
+          "logit_lo_den": 29,
+          "logit_lo_num": 317
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -91,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -92,
+          "logit_hi_den": 31,
+          "logit_hi_num": 623,
+          "logit_lo_den": 31,
+          "logit_lo_num": 621
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -12,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -13,
+          "logit_hi_den": 3,
+          "logit_hi_num": 47,
+          "logit_lo_den": 3,
+          "logit_lo_num": 46
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -20,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -21,
+          "logit_hi_den": 5,
+          "logit_hi_num": 74,
+          "logit_lo_den": 5,
+          "logit_lo_num": 73
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -29,
+          "logit_hi_den": 7,
+          "logit_hi_num": 97,
+          "logit_lo_den": 7,
+          "logit_lo_num": 96
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 8,
+          "logit_hi_num": 103,
+          "logit_lo_den": 8,
+          "logit_lo_num": 102
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -44,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -45,
+          "logit_hi_den": 11,
+          "logit_hi_num": 131,
+          "logit_lo_den": 11,
+          "logit_lo_num": 130
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -52,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -53,
+          "logit_hi_den": 13,
+          "logit_hi_num": 142,
+          "logit_lo_den": 13,
+          "logit_lo_num": 141
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -64,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -65,
+          "logit_hi_den": 16,
+          "logit_hi_num": 271,
+          "logit_lo_den": 16,
+          "logit_lo_num": 270
+        }
+      ],
+      "case_id": 11,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 713,
+      "expected_min_margin_num": 2929,
+      "expected_perturbation_safe": true,
+      "expected_winner": 24
+    },
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -21,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -22,
+          "logit_hi_den": 3,
+          "logit_hi_num": 32,
+          "logit_lo_den": 3,
+          "logit_lo_num": 31
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -14,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -15,
+          "logit_hi_den": 5,
+          "logit_hi_num": 98,
+          "logit_lo_den": 5,
+          "logit_lo_num": 96
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -33,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -34,
+          "logit_hi_den": 7,
+          "logit_hi_num": 111,
+          "logit_lo_den": 7,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -39,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -40,
+          "logit_hi_den": 8,
+          "logit_hi_num": 119,
+          "logit_lo_den": 8,
+          "logit_lo_num": 118
+        }
+      ],
+      "case_id": 12,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 280,
+      "expected_min_margin_num": 1251,
+      "expected_perturbation_safe": true,
+      "expected_winner": 1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -26,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -27,
+          "logit_hi_den": 5,
+          "logit_hi_num": -36,
+          "logit_lo_den": 5,
+          "logit_lo_num": -37
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 7,
+          "logit_hi_num": -8,
+          "logit_lo_den": 7,
+          "logit_lo_num": -9
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 8,
+          "logit_hi_num": 19,
+          "logit_lo_den": 8,
+          "logit_lo_num": 17
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -38,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -39,
+          "logit_hi_den": 11,
+          "logit_hi_num": -34,
+          "logit_lo_den": 11,
+          "logit_lo_num": -35
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -46,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -47,
+          "logit_hi_den": 13,
+          "logit_hi_num": -53,
+          "logit_lo_den": 13,
+          "logit_lo_num": -54
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -58,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -59,
+          "logit_hi_den": 16,
+          "logit_hi_num": -81,
+          "logit_lo_den": 16,
+          "logit_lo_num": -82
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -62,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -63,
+          "logit_hi_den": 17,
+          "logit_hi_num": -103,
+          "logit_lo_den": 17,
+          "logit_lo_num": -104
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -6,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -7,
+          "logit_hi_den": 19,
+          "logit_hi_num": -134,
+          "logit_lo_den": 19,
+          "logit_lo_num": -135
+        }
+      ],
+      "case_id": 13,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 952,
+      "expected_min_margin_num": 4119,
+      "expected_perturbation_safe": true,
+      "expected_winner": 2
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -20,
+          "logit_hi_den": 7,
+          "logit_hi_num": -64,
+          "logit_lo_den": 7,
+          "logit_lo_num": -65
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -24,
+          "logit_hi_den": 8,
+          "logit_hi_num": -81,
+          "logit_lo_den": 8,
+          "logit_lo_num": -82
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 11,
+          "logit_hi_num": -122,
+          "logit_lo_den": 11,
+          "logit_lo_num": -123
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 13,
+          "logit_hi_num": -157,
+          "logit_lo_den": 13,
+          "logit_lo_num": -158
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -4,
+          "logit_hi_den": 16,
+          "logit_hi_num": -209,
+          "logit_lo_den": 16,
+          "logit_lo_num": -210
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -6,
+          "logit_hi_den": 17,
+          "logit_hi_num": -239,
+          "logit_lo_den": 17,
+          "logit_lo_num": -240
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -8,
+          "logit_hi_den": 19,
+          "logit_hi_num": -286,
+          "logit_lo_den": 19,
+          "logit_lo_num": -287
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 2,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 1,
+          "logit_hi_den": 23,
+          "logit_hi_num": -135,
+          "logit_lo_den": 23,
+          "logit_lo_num": -137
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -12,
+          "logit_hi_den": 29,
+          "logit_hi_num": -291,
+          "logit_lo_den": 29,
+          "logit_lo_num": -292
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -14,
+          "logit_hi_den": 31,
+          "logit_hi_num": -342,
+          "logit_lo_den": 31,
+          "logit_lo_num": -343
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 3,
+          "logit_hi_num": -37,
+          "logit_lo_den": 3,
+          "logit_lo_num": -38
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -17,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -18,
+          "logit_hi_den": 5,
+          "logit_hi_num": -66,
+          "logit_lo_den": 5,
+          "logit_lo_num": -67
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -20,
+          "logit_hi_den": 7,
+          "logit_hi_num": -99,
+          "logit_lo_den": 7,
+          "logit_lo_num": -100
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -24,
+          "logit_hi_den": 8,
+          "logit_hi_num": -121,
+          "logit_lo_den": 8,
+          "logit_lo_num": -122
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 11,
+          "logit_hi_num": -100,
+          "logit_lo_den": 11,
+          "logit_lo_num": -101
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 13,
+          "logit_hi_num": -131,
+          "logit_lo_den": 13,
+          "logit_lo_num": -132
+        }
+      ],
+      "case_id": 14,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 2024,
+      "expected_min_margin_num": 8621,
+      "expected_perturbation_safe": true,
+      "expected_winner": 7
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 8,
+          "logit_hi_num": 135,
+          "logit_lo_den": 8,
+          "logit_lo_num": 134
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 11,
+          "logit_hi_num": 175,
+          "logit_lo_den": 11,
+          "logit_lo_num": 174
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 13,
+          "logit_hi_num": 194,
+          "logit_lo_den": 13,
+          "logit_lo_num": 193
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 16,
+          "logit_hi_num": 223,
+          "logit_lo_den": 16,
+          "logit_lo_num": 222
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 220,
+          "logit_lo_den": 17,
+          "logit_lo_num": 219
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 19,
+          "logit_hi_num": 227,
+          "logit_lo_den": 19,
+          "logit_lo_num": 226
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 23,
+          "logit_hi_num": 413,
+          "logit_lo_den": 23,
+          "logit_lo_num": 412
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 29,
+          "logit_hi_num": 492,
+          "logit_lo_den": 29,
+          "logit_lo_num": 491
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 31,
+          "logit_hi_num": 495,
+          "logit_lo_den": 31,
+          "logit_lo_num": 494
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 3,
+          "logit_hi_num": 44,
+          "logit_lo_den": 3,
+          "logit_lo_num": 43
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 5,
+          "logit_hi_num": 69,
+          "logit_lo_den": 5,
+          "logit_lo_num": 68
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 7,
+          "logit_hi_num": 90,
+          "logit_lo_den": 7,
+          "logit_lo_num": 89
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 33,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 32,
+          "logit_hi_den": 8,
+          "logit_hi_num": 171,
+          "logit_lo_den": 8,
+          "logit_lo_num": 169
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 11,
+          "logit_hi_num": 197,
+          "logit_lo_den": 11,
+          "logit_lo_num": 196
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 13,
+          "logit_hi_num": 220,
+          "logit_lo_den": 13,
+          "logit_lo_num": 219
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 16,
+          "logit_hi_num": 255,
+          "logit_lo_den": 16,
+          "logit_lo_num": 254
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 254,
+          "logit_lo_den": 17,
+          "logit_lo_num": 253
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 19,
+          "logit_hi_num": 265,
+          "logit_lo_den": 19,
+          "logit_lo_num": 264
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 23,
+          "logit_hi_num": 298,
+          "logit_lo_den": 23,
+          "logit_lo_num": 297
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 29,
+          "logit_hi_num": 347,
+          "logit_lo_den": 29,
+          "logit_lo_num": 346
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 31,
+          "logit_hi_num": 557,
+          "logit_lo_den": 31,
+          "logit_lo_num": 556
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 3,
+          "logit_hi_num": 50,
+          "logit_lo_den": 3,
+          "logit_lo_num": 49
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 5,
+          "logit_hi_num": 79,
+          "logit_lo_den": 5,
+          "logit_lo_num": 78
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 7,
+          "logit_hi_num": 104,
+          "logit_lo_den": 7,
+          "logit_lo_num": 103
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 8,
+          "logit_hi_num": 111,
+          "logit_lo_den": 8,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 11,
+          "logit_hi_num": 142,
+          "logit_lo_den": 11,
+          "logit_lo_num": 141
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 13,
+          "logit_hi_num": 155,
+          "logit_lo_den": 13,
+          "logit_lo_num": 154
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 16,
+          "logit_hi_num": 287,
+          "logit_lo_den": 16,
+          "logit_lo_num": 286
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 288,
+          "logit_lo_den": 17,
+          "logit_lo_num": 287
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 19,
+          "logit_hi_num": 303,
+          "logit_lo_den": 19,
+          "logit_lo_num": 302
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 23,
+          "logit_hi_num": 344,
+          "logit_lo_den": 23,
+          "logit_lo_num": 343
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 0,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -1,
+          "logit_hi_den": 29,
+          "logit_hi_num": 405,
+          "logit_lo_den": 29,
+          "logit_lo_num": 404
+        }
+      ],
+      "case_id": 15,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": true,
+      "expected_min_margin_den": 248,
+      "expected_min_margin_num": 1039,
+      "expected_perturbation_safe": true,
+      "expected_winner": 12
+    },
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": 7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": 6,
+          "logit_hi_den": 11,
+          "logit_hi_num": 76,
+          "logit_lo_den": 11,
+          "logit_lo_num": 75
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 18,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 17,
+          "logit_hi_den": 13,
+          "logit_hi_num": 159,
+          "logit_lo_den": 13,
+          "logit_lo_num": 157
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": 19,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": 17,
+          "logit_hi_den": 13,
+          "logit_hi_num": 160,
+          "logit_lo_den": 13,
+          "logit_lo_num": 156
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 12,
+          "logit_hi_den": 17,
+          "logit_hi_num": 67,
+          "logit_lo_den": 17,
+          "logit_lo_num": 66
+        }
+      ],
+      "case_id": 16,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": 26,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": 25,
+          "logit_hi_den": 13,
+          "logit_hi_num": -27,
+          "logit_lo_den": 13,
+          "logit_lo_num": -28
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": 32,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": 31,
+          "logit_hi_den": 16,
+          "logit_hi_num": -49,
+          "logit_lo_den": 16,
+          "logit_lo_num": -50
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 34,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 33,
+          "logit_hi_den": 17,
+          "logit_hi_num": -69,
+          "logit_lo_den": 17,
+          "logit_lo_num": -70
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": 38,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": 37,
+          "logit_hi_den": 19,
+          "logit_hi_num": -96,
+          "logit_lo_den": 19,
+          "logit_lo_num": -97
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": 46,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": 45,
+          "logit_hi_den": 23,
+          "logit_hi_num": 22,
+          "logit_lo_den": 23,
+          "logit_lo_num": 21
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": 58,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": 57,
+          "logit_hi_den": 29,
+          "logit_hi_num": -1,
+          "logit_lo_den": 29,
+          "logit_lo_num": -2
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 95,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 94,
+          "logit_hi_den": 31,
+          "logit_hi_num": 127,
+          "logit_lo_den": 31,
+          "logit_lo_num": 125
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": 96,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": 94,
+          "logit_hi_den": 31,
+          "logit_hi_num": 128,
+          "logit_lo_den": 31,
+          "logit_lo_num": 124
+        }
+      ],
+      "case_id": 17,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -114,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -115,
+          "logit_hi_den": 16,
+          "logit_hi_num": -177,
+          "logit_lo_den": 16,
+          "logit_lo_num": -178
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -138,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -139,
+          "logit_hi_den": 17,
+          "logit_hi_num": -205,
+          "logit_lo_den": 17,
+          "logit_lo_num": -206
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -174,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -175,
+          "logit_hi_den": 19,
+          "logit_hi_num": -248,
+          "logit_lo_den": 19,
+          "logit_lo_num": -249
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -186,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -187,
+          "logit_hi_den": 23,
+          "logit_hi_num": -162,
+          "logit_lo_den": 23,
+          "logit_lo_num": -163
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -18,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -19,
+          "logit_hi_den": 29,
+          "logit_hi_num": -233,
+          "logit_lo_den": 29,
+          "logit_lo_num": -234
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -30,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -31,
+          "logit_hi_den": 31,
+          "logit_hi_num": -280,
+          "logit_lo_den": 31,
+          "logit_lo_num": -281
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -42,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -43,
+          "logit_hi_den": 3,
+          "logit_hi_num": -31,
+          "logit_lo_den": 3,
+          "logit_lo_num": -32
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -48,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -49,
+          "logit_hi_den": 5,
+          "logit_hi_num": -56,
+          "logit_lo_den": 5,
+          "logit_lo_num": -57
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -66,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -67,
+          "logit_hi_den": 7,
+          "logit_hi_num": -85,
+          "logit_lo_den": 7,
+          "logit_lo_num": -86
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -78,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -79,
+          "logit_hi_den": 8,
+          "logit_hi_num": -105,
+          "logit_lo_den": 8,
+          "logit_lo_num": -106
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -96,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -97,
+          "logit_hi_den": 11,
+          "logit_hi_num": -78,
+          "logit_lo_den": 11,
+          "logit_lo_num": -79
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -83,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -84,
+          "logit_hi_den": 13,
+          "logit_hi_num": -49,
+          "logit_lo_den": 13,
+          "logit_lo_num": -51
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -82,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -84,
+          "logit_hi_den": 13,
+          "logit_hi_num": -48,
+          "logit_lo_den": 13,
+          "logit_lo_num": -52
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -138,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -139,
+          "logit_hi_den": 17,
+          "logit_hi_num": -171,
+          "logit_lo_den": 17,
+          "logit_lo_num": -172
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -174,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -175,
+          "logit_hi_den": 19,
+          "logit_hi_num": -210,
+          "logit_lo_den": 19,
+          "logit_lo_num": -211
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -186,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -187,
+          "logit_hi_den": 23,
+          "logit_hi_num": -277,
+          "logit_lo_den": 23,
+          "logit_lo_num": -278
+        }
+      ],
+      "case_id": 18,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -122,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -123,
+          "logit_hi_den": 17,
+          "logit_hi_num": 377,
+          "logit_lo_den": 17,
+          "logit_lo_num": 375
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -121,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -123,
+          "logit_hi_den": 17,
+          "logit_hi_num": 378,
+          "logit_lo_den": 17,
+          "logit_lo_num": 374
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -25,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -26,
+          "logit_hi_den": 23,
+          "logit_hi_num": 436,
+          "logit_lo_den": 23,
+          "logit_lo_num": 435
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -35,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -36,
+          "logit_hi_den": 29,
+          "logit_hi_num": 521,
+          "logit_lo_den": 29,
+          "logit_lo_num": 520
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -40,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -41,
+          "logit_hi_den": 31,
+          "logit_hi_num": 526,
+          "logit_lo_den": 31,
+          "logit_lo_num": 525
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -55,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -56,
+          "logit_hi_den": 3,
+          "logit_hi_num": 47,
+          "logit_lo_den": 3,
+          "logit_lo_num": 46
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -65,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -66,
+          "logit_hi_den": 5,
+          "logit_hi_num": 74,
+          "logit_lo_den": 5,
+          "logit_lo_num": 73
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -80,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -81,
+          "logit_hi_den": 7,
+          "logit_hi_num": 97,
+          "logit_lo_den": 7,
+          "logit_lo_num": 96
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -85,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -86,
+          "logit_hi_den": 8,
+          "logit_hi_num": 103,
+          "logit_lo_den": 8,
+          "logit_lo_num": 102
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -95,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -96,
+          "logit_hi_den": 11,
+          "logit_hi_num": 208,
+          "logit_lo_den": 11,
+          "logit_lo_num": 207
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -115,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -116,
+          "logit_hi_den": 13,
+          "logit_hi_num": 233,
+          "logit_lo_den": 13,
+          "logit_lo_num": 232
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -145,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -146,
+          "logit_hi_den": 16,
+          "logit_hi_num": 271,
+          "logit_lo_den": 16,
+          "logit_lo_num": 270
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -155,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -156,
+          "logit_hi_den": 17,
+          "logit_hi_num": 271,
+          "logit_lo_den": 17,
+          "logit_lo_num": 270
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 19,
+          "logit_hi_num": 284,
+          "logit_lo_den": 19,
+          "logit_lo_num": 283
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -25,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -26,
+          "logit_hi_den": 23,
+          "logit_hi_num": 321,
+          "logit_lo_den": 23,
+          "logit_lo_num": 320
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -35,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -36,
+          "logit_hi_den": 29,
+          "logit_hi_num": 376,
+          "logit_lo_den": 29,
+          "logit_lo_num": 375
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -40,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -41,
+          "logit_hi_den": 31,
+          "logit_hi_num": 588,
+          "logit_lo_den": 31,
+          "logit_lo_num": 587
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -55,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -56,
+          "logit_hi_den": 3,
+          "logit_hi_num": 53,
+          "logit_lo_den": 3,
+          "logit_lo_num": 52
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -65,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -66,
+          "logit_hi_den": 5,
+          "logit_hi_num": 84,
+          "logit_lo_den": 5,
+          "logit_lo_num": 83
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -80,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -81,
+          "logit_hi_den": 7,
+          "logit_hi_num": 111,
+          "logit_lo_den": 7,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -85,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -86,
+          "logit_hi_den": 8,
+          "logit_hi_num": 119,
+          "logit_lo_den": 8,
+          "logit_lo_num": 118
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -95,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -96,
+          "logit_hi_den": 11,
+          "logit_hi_num": 153,
+          "logit_lo_den": 11,
+          "logit_lo_num": 152
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -115,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -116,
+          "logit_hi_den": 13,
+          "logit_hi_num": 168,
+          "logit_lo_den": 13,
+          "logit_lo_num": 167
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -145,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -146,
+          "logit_hi_den": 16,
+          "logit_hi_num": 303,
+          "logit_lo_den": 16,
+          "logit_lo_num": 302
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -155,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -156,
+          "logit_hi_den": 17,
+          "logit_hi_num": 305,
+          "logit_lo_den": 17,
+          "logit_lo_num": 304
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -15,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -16,
+          "logit_hi_den": 19,
+          "logit_hi_num": 322,
+          "logit_lo_den": 19,
+          "logit_lo_num": 321
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -25,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -26,
+          "logit_hi_den": 23,
+          "logit_hi_num": 367,
+          "logit_lo_den": 23,
+          "logit_lo_num": 366
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -35,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -36,
+          "logit_hi_den": 29,
+          "logit_hi_num": 434,
+          "logit_lo_den": 29,
+          "logit_lo_num": 433
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -40,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -41,
+          "logit_hi_den": 31,
+          "logit_hi_num": 433,
+          "logit_lo_den": 31,
+          "logit_lo_num": 432
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -55,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -56,
+          "logit_hi_den": 3,
+          "logit_hi_num": 38,
+          "logit_lo_den": 3,
+          "logit_lo_num": 37
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -65,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -66,
+          "logit_hi_den": 5,
+          "logit_hi_num": 94,
+          "logit_lo_den": 5,
+          "logit_lo_num": 93
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -80,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -81,
+          "logit_hi_den": 7,
+          "logit_hi_num": 125,
+          "logit_lo_den": 7,
+          "logit_lo_num": 124
+        }
+      ],
+      "case_id": 19,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 4,
+      "candidates": [
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -29,
+          "logit_hi_den": 19,
+          "logit_hi_num": -77,
+          "logit_lo_den": 19,
+          "logit_lo_num": -78
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -22,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -23,
+          "logit_hi_den": 23,
+          "logit_hi_num": 118,
+          "logit_lo_den": 23,
+          "logit_lo_num": 116
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -21,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -23,
+          "logit_hi_den": 23,
+          "logit_hi_num": 119,
+          "logit_lo_den": 23,
+          "logit_lo_num": 115
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -52,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -53,
+          "logit_hi_den": 31,
+          "logit_hi_num": -1,
+          "logit_lo_den": 31,
+          "logit_lo_num": -2
+        }
+      ],
+      "case_id": 20,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 8,
+      "candidates": [
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -39,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -40,
+          "logit_hi_den": 23,
+          "logit_hi_num": 459,
+          "logit_lo_den": 23,
+          "logit_lo_num": 458
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -48,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -49,
+          "logit_hi_den": 29,
+          "logit_hi_num": 550,
+          "logit_lo_den": 29,
+          "logit_lo_num": 549
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 31,
+          "logit_hi_num": 716,
+          "logit_lo_den": 31,
+          "logit_lo_num": 714
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 31,
+          "logit_hi_num": 717,
+          "logit_lo_den": 31,
+          "logit_lo_num": 713
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -69,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -70,
+          "logit_hi_den": 5,
+          "logit_hi_num": 79,
+          "logit_lo_den": 5,
+          "logit_lo_num": 78
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -87,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -88,
+          "logit_hi_den": 7,
+          "logit_hi_num": 104,
+          "logit_lo_den": 7,
+          "logit_lo_num": 103
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -93,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -94,
+          "logit_hi_den": 8,
+          "logit_hi_num": 111,
+          "logit_lo_den": 8,
+          "logit_lo_num": 110
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -9,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -10,
+          "logit_hi_den": 11,
+          "logit_hi_num": 219,
+          "logit_lo_den": 11,
+          "logit_lo_num": 218
+        }
+      ],
+      "case_id": 21,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 16,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -28,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 5,
+          "logit_hi_num": -6,
+          "logit_lo_den": 5,
+          "logit_lo_num": -10
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -46,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -47,
+          "logit_hi_den": 31,
+          "logit_hi_num": -218,
+          "logit_lo_den": 31,
+          "logit_lo_num": -219
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -58,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -59,
+          "logit_hi_den": 3,
+          "logit_hi_num": -25,
+          "logit_lo_den": 3,
+          "logit_lo_num": -26
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -62,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -63,
+          "logit_hi_den": 5,
+          "logit_hi_num": -46,
+          "logit_lo_den": 5,
+          "logit_lo_num": -47
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -6,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -7,
+          "logit_hi_den": 7,
+          "logit_hi_num": -71,
+          "logit_lo_den": 7,
+          "logit_lo_num": -72
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -10,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -11,
+          "logit_hi_den": 8,
+          "logit_hi_num": -89,
+          "logit_lo_den": 8,
+          "logit_lo_num": -90
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -14,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -15,
+          "logit_hi_den": 11,
+          "logit_hi_num": -56,
+          "logit_lo_den": 11,
+          "logit_lo_num": -57
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 13,
+          "logit_hi_num": -79,
+          "logit_lo_den": 13,
+          "logit_lo_num": -80
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -22,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -23,
+          "logit_hi_den": 16,
+          "logit_hi_num": -113,
+          "logit_lo_den": 16,
+          "logit_lo_num": -114
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -26,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -27,
+          "logit_hi_den": 17,
+          "logit_hi_num": -137,
+          "logit_lo_den": 17,
+          "logit_lo_num": -138
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -32,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -33,
+          "logit_hi_den": 19,
+          "logit_hi_num": -172,
+          "logit_lo_den": 19,
+          "logit_lo_num": -173
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -34,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -35,
+          "logit_hi_den": 23,
+          "logit_hi_num": -231,
+          "logit_lo_den": 23,
+          "logit_lo_num": -232
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -38,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -39,
+          "logit_hi_den": 29,
+          "logit_hi_num": -320,
+          "logit_lo_den": 29,
+          "logit_lo_num": -321
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -46,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -47,
+          "logit_hi_den": 31,
+          "logit_hi_num": -156,
+          "logit_lo_den": 31,
+          "logit_lo_num": -157
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -58,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -59,
+          "logit_hi_den": 3,
+          "logit_hi_num": -19,
+          "logit_lo_den": 3,
+          "logit_lo_num": -20
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 5,
+          "logit_hi_num": -7,
+          "logit_lo_den": 5,
+          "logit_lo_num": -9
+        }
+      ],
+      "case_id": 22,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    },
+    {
+      "K": 32,
+      "candidates": [
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 31,
+          "logit_hi_num": 619,
+          "logit_lo_den": 31,
+          "logit_lo_num": 618
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -4,
+          "logit_hi_den": 3,
+          "logit_hi_num": 56,
+          "logit_lo_den": 3,
+          "logit_lo_num": 55
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -6,
+          "logit_hi_den": 5,
+          "logit_hi_num": 89,
+          "logit_lo_den": 5,
+          "logit_lo_num": 88
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -8,
+          "logit_hi_den": 7,
+          "logit_hi_num": 118,
+          "logit_lo_den": 7,
+          "logit_lo_num": 117
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -8,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -9,
+          "logit_hi_den": 8,
+          "logit_hi_num": 127,
+          "logit_lo_den": 8,
+          "logit_lo_num": 126
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -12,
+          "logit_hi_den": 11,
+          "logit_hi_num": 241,
+          "logit_lo_den": 11,
+          "logit_lo_num": 240
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -14,
+          "logit_hi_den": 13,
+          "logit_hi_num": 272,
+          "logit_lo_den": 13,
+          "logit_lo_num": 271
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 16,
+          "logit_hi_num": 319,
+          "logit_lo_den": 16,
+          "logit_lo_num": 318
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": -17,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": -18,
+          "logit_hi_den": 17,
+          "logit_hi_num": 322,
+          "logit_lo_den": 17,
+          "logit_lo_num": 321
+        },
+        {
+          "gumbel_hi_den": 19,
+          "gumbel_hi_num": -19,
+          "gumbel_lo_den": 19,
+          "gumbel_lo_num": -20,
+          "logit_hi_den": 19,
+          "logit_hi_num": 341,
+          "logit_lo_den": 19,
+          "logit_lo_num": 340
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -24,
+          "logit_hi_den": 23,
+          "logit_hi_num": 390,
+          "logit_lo_den": 23,
+          "logit_lo_num": 389
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 29,
+          "logit_hi_num": 463,
+          "logit_lo_den": 29,
+          "logit_lo_num": 462
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 31,
+          "logit_hi_num": 681,
+          "logit_lo_den": 31,
+          "logit_lo_num": 680
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -4,
+          "logit_hi_den": 3,
+          "logit_hi_num": 62,
+          "logit_lo_den": 3,
+          "logit_lo_num": 61
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -6,
+          "logit_hi_den": 5,
+          "logit_hi_num": 99,
+          "logit_lo_den": 5,
+          "logit_lo_num": 98
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -8,
+          "logit_hi_den": 7,
+          "logit_hi_num": 132,
+          "logit_lo_den": 7,
+          "logit_lo_num": 131
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -8,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -9,
+          "logit_hi_den": 8,
+          "logit_hi_num": 143,
+          "logit_lo_den": 8,
+          "logit_lo_num": 142
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -12,
+          "logit_hi_den": 11,
+          "logit_hi_num": 186,
+          "logit_lo_den": 11,
+          "logit_lo_num": 185
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -14,
+          "logit_hi_den": 13,
+          "logit_hi_num": 207,
+          "logit_lo_den": 13,
+          "logit_lo_num": 206
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 16,
+          "logit_hi_num": 351,
+          "logit_lo_den": 16,
+          "logit_lo_num": 350
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 2,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 428,
+          "logit_lo_den": 17,
+          "logit_lo_num": 426
+        },
+        {
+          "gumbel_hi_den": 17,
+          "gumbel_hi_num": 3,
+          "gumbel_lo_den": 17,
+          "gumbel_lo_num": 1,
+          "logit_hi_den": 17,
+          "logit_hi_num": 429,
+          "logit_lo_den": 17,
+          "logit_lo_num": 425
+        },
+        {
+          "gumbel_hi_den": 23,
+          "gumbel_hi_num": -23,
+          "gumbel_lo_den": 23,
+          "gumbel_lo_num": -24,
+          "logit_hi_den": 23,
+          "logit_hi_num": 436,
+          "logit_lo_den": 23,
+          "logit_lo_num": 435
+        },
+        {
+          "gumbel_hi_den": 29,
+          "gumbel_hi_num": -29,
+          "gumbel_lo_den": 29,
+          "gumbel_lo_num": -30,
+          "logit_hi_den": 29,
+          "logit_hi_num": 521,
+          "logit_lo_den": 29,
+          "logit_lo_num": 520
+        },
+        {
+          "gumbel_hi_den": 31,
+          "gumbel_hi_num": -31,
+          "gumbel_lo_den": 31,
+          "gumbel_lo_num": -32,
+          "logit_hi_den": 31,
+          "logit_hi_num": 526,
+          "logit_lo_den": 31,
+          "logit_lo_num": 525
+        },
+        {
+          "gumbel_hi_den": 3,
+          "gumbel_hi_num": -3,
+          "gumbel_lo_den": 3,
+          "gumbel_lo_num": -4,
+          "logit_hi_den": 3,
+          "logit_hi_num": 47,
+          "logit_lo_den": 3,
+          "logit_lo_num": 46
+        },
+        {
+          "gumbel_hi_den": 5,
+          "gumbel_hi_num": -5,
+          "gumbel_lo_den": 5,
+          "gumbel_lo_num": -6,
+          "logit_hi_den": 5,
+          "logit_hi_num": 109,
+          "logit_lo_den": 5,
+          "logit_lo_num": 108
+        },
+        {
+          "gumbel_hi_den": 7,
+          "gumbel_hi_num": -7,
+          "gumbel_lo_den": 7,
+          "gumbel_lo_num": -8,
+          "logit_hi_den": 7,
+          "logit_hi_num": 146,
+          "logit_lo_den": 7,
+          "logit_lo_num": 145
+        },
+        {
+          "gumbel_hi_den": 8,
+          "gumbel_hi_num": -8,
+          "gumbel_lo_den": 8,
+          "gumbel_lo_num": -9,
+          "logit_hi_den": 8,
+          "logit_hi_num": 159,
+          "logit_lo_den": 8,
+          "logit_lo_num": 158
+        },
+        {
+          "gumbel_hi_den": 11,
+          "gumbel_hi_num": -11,
+          "gumbel_lo_den": 11,
+          "gumbel_lo_num": -12,
+          "logit_hi_den": 11,
+          "logit_hi_num": 208,
+          "logit_lo_den": 11,
+          "logit_lo_num": 207
+        },
+        {
+          "gumbel_hi_den": 13,
+          "gumbel_hi_num": -13,
+          "gumbel_lo_den": 13,
+          "gumbel_lo_num": -14,
+          "logit_hi_den": 13,
+          "logit_hi_num": 233,
+          "logit_lo_den": 13,
+          "logit_lo_num": 232
+        },
+        {
+          "gumbel_hi_den": 16,
+          "gumbel_hi_num": -16,
+          "gumbel_lo_den": 16,
+          "gumbel_lo_num": -17,
+          "logit_hi_den": 16,
+          "logit_hi_num": 271,
+          "logit_lo_den": 16,
+          "logit_lo_num": 270
+        }
+      ],
+      "case_id": 23,
+      "eps_den": 1000,
+      "eps_num": 1,
+      "expected_certified": false,
+      "expected_min_margin_den": 1,
+      "expected_min_margin_num": 0,
+      "expected_perturbation_safe": false,
+      "expected_winner": -1
+    }
+  ],
+  "mutant_suite_spec": {
+    "mutants_per_class": 9,
+    "num_classes": 8,
+    "total_mutants": 72
+  },
+  "payload_sha256": "6675cadd7802176e521e28d71dd40a12dc47f30ecf8af628c7c2ed6565ae46a0",
+  "ring_exhaustive_bounds": {
+    "expected_iff_matches": 108,
+    "expected_pairs_checked": 108,
+    "max_R": 12,
+    "max_base_c": 16,
+    "max_lag": 8
+  },
+  "ring_sharpness_configs": [
+    {
+      "R": 1,
+      "base_epoch": 0,
+      "expected_collisions": 1024,
+      "expected_first_c": 0,
+      "expected_first_collided_slot": 0,
+      "expected_first_collision_step": 0,
+      "expected_first_head": 0,
+      "expected_first_next_slot": 0,
+      "lag_max": 0,
+      "schedule_seed": 7001,
+      "steps": 1024
+    },
+    {
+      "R": 2,
+      "base_epoch": 5,
+      "expected_collisions": 768,
+      "expected_first_c": 5,
+      "expected_first_collided_slot": 1,
+      "expected_first_collision_step": 1,
+      "expected_first_head": 6,
+      "expected_first_next_slot": 1,
+      "lag_max": 1,
+      "schedule_seed": 7013,
+      "steps": 1024
+    },
+    {
+      "R": 3,
+      "base_epoch": 99,
+      "expected_collisions": 470,
+      "expected_first_c": 99,
+      "expected_first_collided_slot": 0,
+      "expected_first_collision_step": 2,
+      "expected_first_head": 101,
+      "expected_first_next_slot": 0,
+      "lag_max": 2,
+      "schedule_seed": 7027,
+      "steps": 1024
+    },
+    {
+      "R": 5,
+      "base_epoch": 1024,
+      "expected_collisions": 319,
+      "expected_first_c": 1024,
+      "expected_first_collided_slot": 4,
+      "expected_first_collision_step": 4,
+      "expected_first_head": 1028,
+      "expected_first_next_slot": 4,
+      "lag_max": 4,
+      "schedule_seed": 7043,
+      "steps": 1024
+    },
+    {
+      "R": 9,
+      "base_epoch": 50000,
+      "expected_collisions": 176,
+      "expected_first_c": 50000,
+      "expected_first_collided_slot": 5,
+      "expected_first_collision_step": 8,
+      "expected_first_head": 50008,
+      "expected_first_next_slot": 5,
+      "lag_max": 8,
+      "schedule_seed": 7057,
+      "steps": 1024
+    },
+    {
+      "R": 17,
+      "base_epoch": 18446744073709501615,
+      "expected_collisions": 84,
+      "expected_first_c": 18446744073709501615,
+      "expected_first_collided_slot": 14,
+      "expected_first_collision_step": 16,
+      "expected_first_head": 18446744073709501631,
+      "expected_first_next_slot": 14,
+      "lag_max": 16,
+      "schedule_seed": 7079,
+      "steps": 1024
+    }
+  ],
+  "ring_valid_configs": [
+    {
+      "R": 2,
+      "base_epoch": 0,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 1024,
+      "expected_final_head": 1024,
+      "expected_slot_checks": 1024,
+      "lag_max": 0,
+      "schedule_seed": 1001,
+      "steps": 1024
+    },
+    {
+      "R": 3,
+      "base_epoch": 17,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 1040,
+      "expected_final_head": 1041,
+      "expected_slot_checks": 1785,
+      "lag_max": 1,
+      "schedule_seed": 2003,
+      "steps": 1024
+    },
+    {
+      "R": 4,
+      "base_epoch": 4096,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 5120,
+      "expected_final_head": 5120,
+      "expected_slot_checks": 2340,
+      "lag_max": 2,
+      "schedule_seed": 3007,
+      "steps": 1024
+    },
+    {
+      "R": 6,
+      "base_epoch": 1000003,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 1001023,
+      "expected_final_head": 1001027,
+      "expected_slot_checks": 3350,
+      "lag_max": 4,
+      "schedule_seed": 4013,
+      "steps": 1024
+    },
+    {
+      "R": 10,
+      "base_epoch": 9223372036854770808,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 9223372036854771828,
+      "expected_final_head": 9223372036854771832,
+      "expected_slot_checks": 4718,
+      "lag_max": 8,
+      "schedule_seed": 5021,
+      "steps": 1024
+    },
+    {
+      "R": 18,
+      "base_epoch": 18446744073709451615,
+      "expected_bijection_checks": 16,
+      "expected_collisions": 0,
+      "expected_final_c": 18446744073709452623,
+      "expected_final_head": 18446744073709452639,
+      "expected_slot_checks": 6853,
+      "lag_max": 16,
+      "schedule_seed": 6037,
+      "steps": 1024
+    }
+  ],
+  "rounding_cliff_controls": {
+    "binary32": {
+      "certified_shift_ulps": 4,
+      "expected_certified_guard_certified": true,
+      "expected_certified_ltr_winner": 0,
+      "expected_certified_rtl_winner": 0,
+      "expected_exact_winner": 0,
+      "expected_near_tie_flipped": true,
+      "expected_near_tie_guard_certified": false,
+      "expected_near_tie_ltr_winner": 1,
+      "expected_near_tie_rtl_winner": 0,
+      "mantissa_bits": 23
+    },
+    "binary64": {
+      "certified_shift_ulps": 4,
+      "expected_certified_guard_certified": true,
+      "expected_certified_ltr_winner": 0,
+      "expected_certified_rtl_winner": 0,
+      "expected_exact_winner": 0,
+      "expected_near_tie_flipped": true,
+      "expected_near_tie_guard_certified": false,
+      "expected_near_tie_ltr_winner": 1,
+      "expected_near_tie_rtl_winner": 0,
+      "mantissa_bits": 52
+    }
+  },
+  "schema_version": "ring_doorbell_gumbel_guard.v1"
+}
