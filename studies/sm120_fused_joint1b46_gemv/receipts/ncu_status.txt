@@ -1,0 +1,2 @@
+NCU_BIN=/usr/local/cuda/bin/ncu
+NCU_RC_FUSED=0
