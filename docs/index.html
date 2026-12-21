@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SiliKernels — Bare-Metal sm_86 PTX, AVX-512 A16 &amp; Silicon Proximity Kernels</title>
+  <title>Kernels — Bare-Metal sm_86 PTX, AVX-512 A16 &amp; Silicon Proximity Kernels</title>
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -144,7 +144,7 @@
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <span class="font-display font-bold text-lg tracking-tight text-white">SiliKernels</span>
+            <span class="font-display font-bold text-lg tracking-tight text-white">Kernels</span>
             <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider bg-orange-500/15 text-orange-300 border border-orange-500/30">
               sm_86 · AVX-512 · Lean 4
             </span>
@@ -206,7 +206,7 @@
 
         <p class="text-base sm:text-lg text-slate-300/90 leading-relaxed max-w-3xl">
           Autoregressive LLM inference is starved by memory bandwidth—not FLOPs—while naive low-bit lookup tables stall on L1 shared-memory bank conflicts and outlier kurtosis.
-          <strong class="text-white font-semibold">SiliKernels</strong> fuses
+          <strong class="text-white font-semibold">Kernels</strong> fuses
           <span id="hero-math-h4" class="font-mono text-orange-300">Block-H₄</span> <strong>4D Hadamard–Hurwitz lattice geometry</strong> directly into single-cycle
           <code class="px-1.5 py-0.5 rounded bg-slate-800/90 text-orange-300 font-mono text-sm">sm_86</code> inline PTX (<code class="font-mono text-xs text-amber-200">LOP3.LUT</code>, <code class="font-mono text-xs text-amber-200">PRMT</code>) and
           <code class="px-1.5 py-0.5 rounded bg-slate-800/90 text-emerald-300 font-mono text-sm">AVX-512</code> <code class="font-mono text-xs text-emerald-200">ZMM</code> decoders—powering live <strong>Qwen-2.5</strong> transcode engines backed by <strong>9 SASS/ISA receipts</strong> and <strong>Lean 4</strong> proximity theorems.
@@ -270,7 +270,7 @@
             KernelScript Live 4D Polytope &amp; Warp Foundry Studio
           </h2>
           <p class="text-sm text-slate-400 mt-1 max-w-2xl">
-            Explore SiliKernels' five bare-metal mathematical engines—or edit the live parametric script—to visualize 4D <span class="font-mono text-orange-300">Block-H4</span> Hurwitz/24-cell shells, <span class="font-mono text-emerald-300">S69</span> sorted warp execution, <span class="font-mono text-sky-300">S71</span> proximity-barrier funnels, and live Qwen-2.5 register transcoding at 60 FPS.
+            Explore Kernels' five bare-metal mathematical engines—or edit the live parametric script—to visualize 4D <span class="font-mono text-orange-300">Block-H4</span> Hurwitz/24-cell shells, <span class="font-mono text-emerald-300">S69</span> sorted warp execution, <span class="font-mono text-sky-300">S71</span> proximity-barrier funnels, and live Qwen-2.5 register transcoding at 60 FPS.
           </p>
         </div>
 
@@ -297,7 +297,7 @@
       <!-- Studio Grid: 7 Cols 3D Viewport + 5 Cols Live Mathematical Script & Controls -->
       <div class="grid grid-cols-1 xl:grid-cols-12 gap-5 items-stretch">
 
-        <!-- LEFT: 3D WebGL SiliKernels Foundry Viewport -->
+        <!-- LEFT: 3D WebGL Kernels Foundry Viewport -->
         <div class="xl:col-span-7 glass-panel rounded-3xl overflow-hidden relative flex flex-col min-h-[520px] sm:min-h-[620px]">
           <!-- Top Telemetry HUD -->
           <div class="absolute top-3 left-3 right-3 z-10 flex flex-wrap items-start justify-between gap-2 pointer-events-none">
@@ -452,7 +452,7 @@
             Interactive Dual-Silicon <code class="text-orange-300 font-mono">A16 Block-H4</code> Register &amp; Warp Foundry
           </h2>
           <p class="text-sm text-slate-400 mt-1 max-w-3xl">
-            Compare how SiliKernels decodes compressed <strong class="text-white">A16 Block-H4</strong> LLM weights inside registers on <strong class="text-orange-300">Ampere sm_86 (RTX 3080)</strong> vs <strong class="text-emerald-300">x86-64 AVX-512 (512-bit ZMM)</strong>—and toggle <strong class="text-sky-300">S69 Shell Sorting</strong> to watch branch-divergent warp replays collapse into 1-pass lockstep execution!
+            Compare how Kernels decodes compressed <strong class="text-white">A16 Block-H4</strong> LLM weights inside registers on <strong class="text-orange-300">Ampere sm_86 (RTX 3080)</strong> vs <strong class="text-emerald-300">x86-64 AVX-512 (512-bit ZMM)</strong>—and toggle <strong class="text-sky-300">S69 Shell Sorting</strong> to watch branch-divergent warp replays collapse into 1-pass lockstep execution!
           </p>
         </div>
 
@@ -564,16 +564,16 @@
     </section>
 
     <!-- ===================================================================== -->
-    <!-- SECTION 3: FIVE MATHEMATICAL & SILICON SPINES OF SILIKERNELS          -->
+    <!-- SECTION 3: FIVE MATHEMATICAL & SILICON SPINES OF KERNELS          -->
     <!-- ===================================================================== -->
     <section id="pillars" class="scroll-mt-20 space-y-6">
       <div>
         <div class="text-xs font-mono uppercase tracking-widest text-orange-400 mb-1">Coxeter Polytopes × Boolean Algebra × Coding Theory × Bare-Metal SIMD</div>
         <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
-          Five Silicon-Mathematical Spines of SiliKernels
+          Five Silicon-Mathematical Spines of Kernels
         </h2>
         <p class="text-sm text-slate-400 mt-1 max-w-3xl">
-          Every C and CUDA source file in <code class="font-mono text-orange-300">silikernels-main</code> co-designs algebraic lattice geometry with exact hardware instruction set primitives so zero cycles are wasted on memory stalls or branch divergence.
+          Every C and CUDA source file in <code class="font-mono text-orange-300">kernels-main</code> co-designs algebraic lattice geometry with exact hardware instruction set primitives so zero cycles are wasted on memory stalls or branch divergence.
         </p>
       </div>
 
@@ -670,7 +670,7 @@
             Lean 4 Silicon Proximity Proofs &amp; Verified Hardware Receipts
           </h2>
           <p class="text-sm text-slate-400 mt-1 max-w-3xl">
-            Every kernel in <code class="font-mono text-orange-300">silikernels-main</code> ships with immutable compiler &amp; benchmark receipts in <code class="font-mono text-emerald-300">receipts/</code> alongside Lean 4 formal proofs. Inspect the proofs, run 5,000 live browser-side algebraic checks, and test the S71 Proximity &amp; RTX 3080 Roofline analyzer.
+            Every kernel in <code class="font-mono text-orange-300">kernels-main</code> ships with immutable compiler &amp; benchmark receipts in <code class="font-mono text-emerald-300">receipts/</code> alongside Lean 4 formal proofs. Inspect the proofs, run 5,000 live browser-side algebraic checks, and test the S71 Proximity &amp; RTX 3080 Roofline analyzer.
           </p>
         </div>
       </div>
@@ -789,9 +789,9 @@
     <section id="atlas" class="scroll-mt-20 space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <div class="text-xs font-mono uppercase tracking-widest text-orange-400 mb-1">silikernels-main.zip · 38 Entries · 624,625 Bytes</div>
+          <div class="text-xs font-mono uppercase tracking-widest text-orange-400 mb-1">kernels-main.zip · 38 Entries · 624,625 Bytes</div>
           <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
-            Interactive SiliKernels Repository Atlas
+            Interactive Kernels Repository Atlas
           </h2>
           <p class="text-sm text-slate-400 mt-1">
             Filter every bare-metal <code class="text-orange-300 font-mono">cuda/sm86/</code> kernel, <code class="text-emerald-300 font-mono">cpu/avx512/</code> engine, <code class="text-sky-300 font-mono">lean/</code> theorem file, and hardware inspection receipt.
@@ -809,7 +809,7 @@
       </div>
 
       <div id="atlas-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
-        <!-- Populated dynamically from exact silikernels-main.zip metadata -->
+        <!-- Populated dynamically from exact kernels-main.zip metadata -->
       </div>
     </section>
 
@@ -820,7 +820,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
       <div class="flex items-center gap-2.5">
         <span class="w-2 h-2 rounded-full bg-orange-400"></span>
-        <span class="text-slate-200 font-semibold">silikernels-main</span>
+        <span class="text-slate-200 font-semibold">kernels-main</span>
         <span>· Bare-Metal sm_86 PTX, AVX-512 A16 Block-H4 &amp; Silicon Proximity Kernels</span>
       </div>
       <div>
@@ -830,7 +830,7 @@
   </footer>
 
   <!-- ======================================================================= -->
-  <!-- SILIKERNELS MATHEMATICAL ENGINE, WEBGL RENDERER & HARDWARE SIMULATORS   -->
+  <!-- KERNELS MATHEMATICAL ENGINE, WEBGL RENDERER & HARDWARE SIMULATORS   -->
   <!-- ======================================================================= -->
   <script>
     (function () {
@@ -875,7 +875,7 @@
       }
 
       /* ---------------------------------------------------------------------
-       * 2. SILIKERNELS ALGEBRAIC & LATTICE PRIMITIVES (H4, HURWITZ 24-CELL, LOP3)
+       * 2. KERNELS ALGEBRAIC & LATTICE PRIMITIVES (H4, HURWITZ 24-CELL, LOP3)
        * -------------------------------------------------------------------*/
       const PI = Math.PI;
       const TAU = Math.PI * 2.0;
@@ -1018,7 +1018,7 @@
       let isDraggingOutlier = false;
 
       /* ---------------------------------------------------------------------
-       * 4. FIVE CURATED KERNELSCRIPT PRESETS (MAPPED TO silikernels-main)
+       * 4. FIVE CURATED KERNELSCRIPT PRESETS (MAPPED TO kernels-main)
        * -------------------------------------------------------------------*/
       const PRESETS = {
         blockh4: {
@@ -1173,7 +1173,7 @@ return {
           hudTitle: 'AVX-512 ZMM × sm_86 SU(2) Holonomy Braid',
           badge: 'su2_holonomy_scan_sm86.cu · qwen25_avx512_a16_engine.c',
           latex: 'Q_{0:k} = \\bigotimes_{j=0}^{k} \\exp\\!\\left(\\tfrac{1}{2}\\Delta_j \\mathbf{\\Omega}_j\\right) \\in \\mathrm{SU}(2), \\quad \\texttt{0B Spill (sm\\_86 Receipt)}',
-          caption: 'Bridges SiliKernels directly to HoloSphere: 16 ZMM 512-bit SIMD vector channels braided with 32-lane zero-spill SU(2) spinor holonomy fibers verified by su2_holonomy_sm86_ptxas_receipt.json!',
+          caption: 'Bridges Kernels directly to HoloSphere: 16 ZMM 512-bit SIMD vector channels braided with 32-lane zero-spill SU(2) spinor holonomy fibers verified by su2_holonomy_sm86_ptxas_receipt.json!',
           sliders: {
             p0: { label: 'Stereo Pole α', min: 0.30, max: 0.86, step: 0.01, val: 0.72 },
             p1: { label: 'Spinor Curvature Ω', min: 0.20, max: 1.80, step: 0.02, val: 0.92 },
@@ -2419,7 +2419,7 @@ theorem silicon_proximity_unique_decode {ρ δ : ℝ}
       }
 
       /* ---------------------------------------------------------------------
-       * 11. REPOSITORY ATLAS (EXACT FILES & SIZES FROM silikernels-main.zip)
+       * 11. REPOSITORY ATLAS (EXACT FILES & SIZES FROM kernels-main.zip)
        * -------------------------------------------------------------------*/
       const REPO_FILES = [
         { cat: 'sm86', path: 'cuda/sm86/su2_holonomy_scan_sm86.cu', size: '90,888 B', desc: 'Zero-spill Ampere sm_86 5-pass warp-shuffle SU(2) parallel holonomy scan kernel.' },
