@@ -1,0 +1,75 @@
+[
+  {
+    "mode": "volatile",
+    "opcodes": {
+      "LDG.E.STRONG.SYS": 2880
+    },
+    "registers": 168,
+    "spill_load_bytes": 0,
+    "spill_store_bytes": 0,
+    "width": 60
+  },
+  {
+    "mode": "ldg",
+    "opcodes": {
+      "LDG.E.CONSTANT": 1978,
+      "LDL": 139,
+      "LDL.LU": 688,
+      "STL": 688
+    },
+    "registers": 255,
+    "spill_load_bytes": 3308,
+    "spill_store_bytes": 2752,
+    "width": 60
+  },
+  {
+    "mode": "ptx",
+    "opcodes": {
+      "LDG.E.CONSTANT": 1978,
+      "LDL": 139,
+      "LDL.LU": 688,
+      "STL": 688
+    },
+    "registers": 255,
+    "spill_load_bytes": 3308,
+    "spill_store_bytes": 2752,
+    "width": 60
+  },
+  {
+    "mode": "warp",
+    "opcodes": {
+      "LDG.E.CONSTANT": 1969,
+      "LDL": 139,
+      "LDL.LU": 694,
+      "STL": 694
+    },
+    "registers": 255,
+    "spill_load_bytes": 3332,
+    "spill_store_bytes": 2776,
+    "width": 60
+  },
+  {
+    "mode": "dependent",
+    "opcodes": {
+      "LDG.E.CONSTANT": 2770,
+      "SHFL.IDX": 15
+    },
+    "registers": 255,
+    "spill_load_bytes": 0,
+    "spill_store_bytes": 0,
+    "width": 60
+  },
+  {
+    "mode": "ldg",
+    "opcodes": {
+      "LDG.E.CONSTANT": 1338,
+      "LDL": 29,
+      "LDL.LU": 252,
+      "STL": 252
+    },
+    "registers": 255,
+    "spill_load_bytes": 1124,
+    "spill_store_bytes": 1008,
+    "width": 40
+  }
+]
