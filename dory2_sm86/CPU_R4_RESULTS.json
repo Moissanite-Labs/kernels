@@ -1,0 +1,116 @@
+{
+  "dory2_shapes": {
+    "block_counts": {
+      "I": {
+        "ATTN": 2,
+        "GDP": 6,
+        "MLP": 6
+      },
+      "O": {
+        "ATTN": 1,
+        "GDP": 6,
+        "MLP": 7
+      },
+      "R": {
+        "ATTN": 3,
+        "GDP": 11,
+        "MLP": 10
+      }
+    },
+    "k1_effective_layers": 52,
+    "k1_unfused_gemvs": 309,
+    "k4_effective_layers": 124,
+    "k4_fused_gemvs": 473,
+    "k4_unfused_gemvs": 783,
+    "k4_w4_asym_bytes_total": 4278190080,
+    "k4_w4_sym_bytes_body": 3944742912,
+    "k4_w4_sym_bytes_total": 4152360960,
+    "num_layers": 52,
+    "total_tensors": 774
+  },
+  "hygiene": {
+    "bare_asserts": 0,
+    "checked_files": [
+      "bench_gpu_sm86.py",
+      "dory2_fast_draft.py",
+      "dory2_shapes.py",
+      "dory2_w4a16.py",
+      "dory2_w4a16_gemv_sm86.cu",
+      "dory2_w4a16_triton.py",
+      "suffix_draft.c",
+      "test_suffix_draft_asan.c",
+      "verify_cpu_r4.py"
+    ],
+    "forbidden_hits": 0,
+    "host_path_hits": 0
+  },
+  "one_bit_exit_and_loop_draft": {
+    "greedy_adversarial_rejection_stress": {
+      "accept_rate": 0.0756,
+      "mismatches": 0,
+      "sam_hits": 0,
+      "tokens_verified": 6400,
+      "verify_call_reduction_x": 1.18
+    },
+    "greedy_forced_reject_all_offsets_0_to_4_mismatches": 0,
+    "greedy_realistic_structured": {
+      "accept_rate": 0.5195,
+      "mismatches": 0,
+      "sam_hits": 164,
+      "tokens_verified": 6400,
+      "verify_call_reduction_x": 2.463
+    },
+    "1bit_lift_pp": 29.8,
+    "1bit_sign_acc": 1.0,
+    "margin_only_acc": 0.702,
+    "mean_k_1bit": 2.596,
+    "mean_k_margin": 2.0,
+    "law5_serial_dp_k_low_alpha": 3,
+    "stochastic_analytic_max_tv": 1.3986208025063007e-16,
+    "stochastic_coupled_q_eq_p_rejects": 0,
+    "stochastic_mc_chi2_df7": 5.8485,
+    "stochastic_mc_draws": 100000,
+    "stochastic_mc_tv": 0.00208,
+    "wb_identity_pairs_verified": 1681
+  },
+  "schema": "dory2.sm86_kernels.cpu_r4.v1",
+  "suffix_and_daughter_a4": {
+    "daughter_a4_ambig_recency_top1": 40,
+    "daughter_a4_skip_bigram_sam_len": 0,
+    "daughter_a4_skip_bigram_top1": 999,
+    "bijection_exact_match": true,
+    "positive_ctrl_mean_match_len": 4.0296,
+    "sam_c_vs_brute_mismatches": 0,
+    "sam_py_vs_brute_mismatches": 0,
+    "shuffled_decoy_mean_match_len": 1.2312,
+    "stream_tokens": 372
+  },
+  "twcr_v1_piano_roll": {
+    "boundary_z_scores_64_128_192": [
+      3.984,
+      3.978,
+      4.007
+    ],
+    "compression_vs_fp32": 83.15,
+    "cross_loop_xor_cross_domain": 0.1947,
+    "cross_loop_xor_same": 0.0,
+    "decode_bit_errors": 0,
+    "n_frames": 256,
+    "n_layers": 23,
+    "n_tiles": 96,
+    "raw_bytes_per_tok": 106.21,
+    "raw_wire_bytes": 27191,
+    "xor_expansion_ratio": 1.0384,
+    "xor_wire_bytes": 28236
+  },
+  "w4a16_cpu_math_and_equivariance": {
+    "h128_involution_max_err": 3.58e-07,
+    "h128_isometric_max_err": 1.192e-06,
+    "walsh_96_32_crosstalk_max": 0.0,
+    "gain_1p3x_rel_err": 0.000548,
+    "gain_3p0x_rel_err": 0.001218,
+    "mirror_det_neg1_err": 1.192e-06,
+    "w4_asym_bf16_rel_l2": 0.099314,
+    "w4_sym_fp16_rel_l2": 0.116669
+  }
+}
