@@ -1,0 +1,26 @@
+{
+  "append_only": {
+    "max_us": 6.443,
+    "mean_us": 0.741,
+    "p50_us": 0.725,
+    "p95_us": 0.813,
+    "p99_us": 0.941
+  },
+  "kill_gate_p95_lt_50us": true,
+  "n_tokens": 10000,
+  "sam_hit_rate_ge2": 0.725,
+  "step_full_python": {
+    "max_us": 30.26,
+    "mean_us": 12.163,
+    "p50_us": 12.233,
+    "p95_us": 13.253,
+    "p99_us": 13.991
+  },
+  "step_raw_fast": {
+    "max_us": 22.821,
+    "mean_us": 9.053,
+    "p50_us": 9.165,
+    "p95_us": 10.077,
+    "p99_us": 10.428
+  }
+}
