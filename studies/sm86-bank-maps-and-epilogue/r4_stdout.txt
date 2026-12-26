@@ -1,0 +1,165 @@
+AXIS 1  dot wire against wire codes
+  B=1 n=10: 1024 arrival words -> 1024 = 2^10 dot words, largest fibre 1
+  B=2 n=9: 19683 arrival words -> 512 = 2^9 dot words, largest fibre 6046
+  B=3 n=8: 65536 arrival words -> 256 = 2^8 dot words, largest fibre 39595
+  B=4 n=7: 78125 arrival words -> 128 = 2^7 dot words, largest fibre 56820
+  B=2: R_B=2.5431 bit/burst = entropy 1.4897 bit/slot over 0.5858 burst/slot at load 1; sent on 2 level wires 1.5349 bit/transition, NRZ on the same wires 2.0000 bit/slot at 2.0000
+  B=3: R_B=3.7615 bit/burst = entropy 1.5996 bit/slot over 0.4253 burst/slot at load 1; sent on 3 level wires 1.2385 bit/transition, NRZ on the same wires 3.0000 bit/slot at 2.0000
+  B=4: R_B=4.6073 bit/burst = entropy 1.5425 bit/slot over 0.3348 burst/slot at load 1; sent on 4 level wires 1.0589 bit/transition, NRZ on the same wires 4.0000 bit/slot at 2.0000
+  B=5: R_B=5.2583 bit/burst = entropy 1.4529 bit/slot over 0.2763 burst/slot at load 1; sent on 5 level wires 0.9323 bit/transition, NRZ on the same wires 5.0000 bit/slot at 2.0000
+  B=6: R_B=5.7882 bit/burst = entropy 1.3620 bit/slot over 0.2353 burst/slot at load 1; sent on 6 level wires 0.8368 bit/transition, NRZ on the same wires 6.0000 bit/slot at 2.0000
+  code                                   bit/slot  bit/trans  max gap  1-flip caught  share of frontier
+  NRZ                                      1.0000     2.0000     none         0.0000       1.0000
+  Manchester                               0.5000     0.6667        2         1.0000       0.7763
+  MFM (1,3) RLL                            0.5000     1.3333        4         0.7500       0.8152
+  8b/10b                                   0.8000     1.3082        5         0.6461       0.5643
+  64b/66b                                  0.9697     1.9104       66         0.0303       0.7839
+  NRZ + 1 parity per 64                    0.9846     1.9692     none         1.0000       0.8542
+  4-PPM                                    0.5000     1.0667        6         1.0000       0.4664
+  64-PPM                                   0.0938     3.0007      126         1.0000       0.4337
+  Bus-invert 8+1                           0.8889     2.4468     none         0.0000       0.8432
+  T0 32+1, random data                     0.9697     2.0000     none         0.0000       0.8206
+  EIM dot wire (B=1)                       1.0000     2.0000     none         0.0000       1.0000
+  EIM vow tags, 11 words                   0.9460     1.8921       12         0.8818       0.7341
+  EIM Lear cube [64,27,8]                  0.4219     0.8438     none         1.0000       0.1714
+  EIM clock no 1^2, as levels              0.6942     1.2559     none              -       0.3375
+  EIM clock complemented, as marks k=2     0.6942     0.9594        2              -       1.0000
+  EIM clock no 1^3, as levels              0.8791     1.5577     none              -       0.5285
+  EIM clock complemented, as marks k=3     0.8791     1.4216        3              -       1.0000
+  EIM clock no 1^5, as levels              0.9752     1.8449     none              -       0.7711
+  EIM clock complemented, as marks k=5     0.9752     1.8129        5              -       1.0000
+  (0,1) RLL at Shannon capacity            0.6942     0.9594        2              -       1.0000
+  (0,2) RLL at Shannon capacity            0.8791     1.4216        3              -       1.0000
+  (0,4) RLL at Shannon capacity            0.9752     1.8129        5              -       1.0000
+  (1,7) RLL at Shannon capacity            0.6793     2.3053        8              -       0.7687
+  (2,7) RLL at Shannon capacity            0.5174     2.3431        8              -       0.8208
+  counted block 64/66 + parity             0.9697     1.9368        7         1.0000       0.8552
+  counted block 64/66                      0.9697     1.9731        6              -       0.9178
+  counted block 75/77 + parity             0.9740     2.0929       12         1.0000       0.8756
+  counted block 64/80 + parity             0.8000     1.4654        3         1.0000       0.9248
+  8b/10b exact: 25049/4096 transitions per byte, longest gap 5, caught inside the word 827/1280; vow 12641/14336
+  EIM dot wire (B=1): identical to NRZ
+  EIM vow tags, 11 words: not dominated by a named baseline; dominated by counted block 64/66 + parity, counted block 75/77 + parity
+  EIM Lear cube [64,27,8]: dominated by NRZ + 1 parity per 64, 4-PPM; dominated by counted block 64/66 + parity, counted block 75/77 + parity, counted block 64/80 + parity
+  EIM clock no 1^2, as levels: dominated by NRZ, 8b/10b, 64b/66b; dominated by counted block 64/66 + parity, counted block 64/66, counted block 75/77 + parity, counted block 64/80 + parity
+  EIM clock complemented, as marks k=2: identical to (0,1) RLL at Shannon capacity
+  EIM clock no 1^3, as levels: dominated by NRZ, 64b/66b, NRZ + 1 parity per 64; dominated by counted block 64/66 + parity, counted block 64/66, counted block 75/77 + parity
+  EIM clock complemented, as marks k=3: identical to (0,2) RLL at Shannon capacity
+  EIM clock no 1^5, as levels: dominated by NRZ, NRZ + 1 parity per 64
+  EIM clock complemented, as marks k=5: identical to (0,4) RLL at Shannon capacity
+  counting addresses, 10 wires: binary 1.9980 transitions per address, Gray 1.0000, T0 0.0000 while the count runs; the EIM grammar has no address predictor
+  any 256 words in 10 slots need 195/64 transitions on average; 8b/10b spends 25049/4096
+  any 256 words on 9 wires need 837/256; bus-invert spends exactly that
+  return grid at 24 slots: 1/144 for the golden clock, 1/16777215 for a 24-bit counter (116508 times finer); 5*144^2 = L_24 - 2
+  Lear cube [64,27,8] against extended BCH [64,45,8]: same distance, 18 more bits (A_8 = 27288)
+  vow tags: 72.844 of 77 bits, 0.8818 of flips caught; one parity bit: 76 bits, all flips caught
+
+AXIS 2a  32 banks, 32 lanes, every stride 1..1024
+  aligned base 0                  worst (stride)  mean   free strides  powers of two 1..1024
+  low bits                          32 (  32)   3.5000      512      1 2 4 8 16 32 32 32 32 32 32
+  affine 21a+13 mod 32              32 (  32)   3.5000      512      1 2 4 8 16 32 32 32 32 32 32
+  XOR swizzle (v2.1)                32 (  33)   3.2021       47      1 1 1 1 1 1 2 4 8 16 32
+  XOR fold, three digits            32 (  33)   4.0684       12      1 1 1 1 1 1 1 1 1 1 1
+  golden hash 0x9E3779B9            32 ( 610)   2.6777       17      2 2 2 2 4 4 3 2 2 2 3
+  golden row turn                   15 (1009)   2.8486        4      1 1 3 2 2 2 2 2 2 4 4
+  Fibonacci digit skew 21,13        15 ( 527)   2.8154       11      1 1 1 1 1 1 1 1 1 1 1
+  polynomial x^5+x^2+1 (Rau)        14 ( 899)   3.4551       26      1 1 1 1 1 1 1 1 1 1 1
+  digit skew 23,31                   8 (  33)   2.8057       11      1 1 1 1 1 1 1 1 1 1 1
+  golden wheel floor(32{a/phi})     32 ( 610)   2.6777       17      2 2 2 2 4 4 3 2 2 2 3
+  prime logarithm mod 31             1 (   1)   1.0000     1024      1 1 1 1 1 1 1 1 1 1 1
+  all 16384 odd multipliers: worst degree is 31 or 32 for each; mean 2.5039 best, 2.6523 median, golden 2.6602; 11463 multipliers beat golden
+  all 256 odd digit skews are free at powers of two; best (23, 31): worst 8, mean 2.8057; (21,13): worst 15, 76 pairs have a lower mean, 57 a lower worst case
+  the digit skews, XOR and polynomial maps permute each 32-word row in place; the golden wheel does not, so it needs a second row map
+  37 banks, address mod 37, any base: 997 of 1024 strides free, mean 1.8174
+  prime logarithm: 89040 solutions with c_2 = 1; used c = 2:1 3:5 5:12 7:20 11:26 13:28 17:9 19:16 23:19 29:23 31:30; fullest bank holds 1075 of 32768 words (ideal 1024)
+
+AXIS 2a, any base 0..1023         worst   mean    strides free from every base   powers of two
+  low bits                          32   3.5000          512                     1 2 4 8 16 32 32 32 32 32 32
+  golden hash 0x9E3779B9            32   2.6375            0                     2 2 2 2 4 4 3 2 2 2 3
+  Fibonacci digit skew 21,13        16   2.8384            1                     2 2 2 2 2 2 2 2 2 2 1
+  digit skew 23,31                   8   2.8086            1                     2 2 2 2 2 2 2 2 2 2 1
+
+  XOR swizzle (v2.1)                32   3.0883           16                     2 2 2 2 2 1 2 4 8 16 32
+  golden row turn                   16   2.8476            0                     2 3 5 3 2 2 2 2 2 4 4
+  polynomial x^5+x^2+1 (Rau)        24   3.4778            1                     2 2 2 2 2 2 2 2 2 2 1
+
+AXIS 2b  pulse trains at equal average rate
+  train                     peak line/ac power  peak-to-mean dB  line at f   window spread  edges/pulse
+  LFSR, 512 of 1023               0.0020               0.00       0.0010           39        1.000
+  balanced, 512 of 1023           0.8106              26.17       0.4995            1        1.996
+  one block, 512 of 1023          0.8106              26.17       0.0010          511        0.004
+  golden, 987 of 1597             0.7457              27.75       0.3820            1        1.236
+  clock 10, 512 of 1024           1.0000              30.10       0.5000            1        2.000
+  N=11 p=7: 330 words, largest line power 10.4246, attained by 55, balanced word among them
+  N=13 p=8: 1287 words, largest line power 15.2650, attained by 78, balanced word among them
+  supply ripple, Q=5, resonance at f = 1/64 1/32 1/16 1/8 1/4 0.382 1/2 | worst over 64 frequencies | worst for f <= 1/8
+  LFSR, 512 of 1023          13.24  10.31   7.78   5.47   3.52   2.89   3.52 |  21.37 at 0.008 |  21.37
+  balanced, 512 of 1023       1.37   1.37   1.37   1.38   1.42   2.30   3.71 |   3.71 at 0.500 |   1.38
+  one block, 512 of 1023     18.62   9.60   5.01   2.67   1.42   1.43   1.42 |  34.41 at 0.008 |  34.41
+  golden, 987 of 1597         1.07   1.20   1.29   1.58   2.33   3.06   2.49 |   3.12 at 0.375 |   1.60
+  clock 10, 512 of 1024       0.50   0.50   0.51   0.52   0.58   0.92   3.71 |   3.71 at 0.500 |   0.52
+  at the golden tone f = 0.382, golden | LFSR: Q=2: 1.66 | 1.69, Q=5: 3.06 | 2.89, Q=10: 5.49 | 4.20, Q=20: 10.42 | 6.10, Q=40: 20.29 | 8.70
+  all 70 balanced words with 117..186 pulses in 233 slots: golden (144) worst ripple 3.120, 11 densities lower; for f <= 1/8 1.598, 18 lower
+
+AXIS 3  issue/retire pulses, credit cap 8, Law S2
+  beats: with one issue and one retire wire and unit latency, 1^N 0 and 0 1^N is the only (N+1)-beat schedule
+  tiles  cap  words   best cycles  best word(s)
+      4    1      1      1317.75  RWRWRWRW
+      4    2      8       756.00  RRWRWRWW
+      4    4     14       576.00  RRRRWWWW
+      8    1      1      2598.75  RWRWRWRWRWRWRWRW
+      8    2    128      1400.00  RRWRWRWRWRWRWRWW
+      8    4   1094       905.25  RRRRWRWRWRWRWWWW
+      8    5   1341       859.25  RRRRRWRWRWRWWWWW
+      8    6   1416       850.00  RRRRRRWRWRWWWWWW
+      8    8   1430       850.00  RRRRRRWRWRWWWWWW
+     10    1      1      3239.25  RWRWRWRWRWRWRWRWRWRW
+     10    2    512      1720.25  RRWRWRWRWRWRWRWRWRWW
+     10    4   9842      1078.50  RRRRWRWRWRWRWRWRWWWW
+     10    5  14041      1005.25  RRRRRWRWRWRWRWRWWWWW
+     10    6  16016       978.00  RRRRRRWRWRWRWRWWWWWW
+     10    8  16778       978.00  RRRRRRWRWRWRWRWWWWWW
+  [1,2,2,2,1] on 4 tiles = RRWRWRWW: 756.00 cycles; best word RRRRWWWW: 576.00; ratio 1.312
+  64 tiles, depth: model | v2.1 recorded
+    1:  20532.75 |  20722  (-0.91 %)
+    2:  10367.00 |  10527  (-1.52 %)
+    3:   7082.25 |   7223  (-1.95 %)
+    4:   5431.00 |   5552  (-2.18 %)
+    5:   4851.00 |   4710  (+2.99 %)
+    6:   4434.00 |   4506  (-1.60 %)
+    7:   4443.00 |   4505  (-1.38 %)
+    8:   4452.00 |   4490  (-0.85 %)
+  exhaustive over 1430 words of 8 tiles: depth 2 stays optimal up to a copy latency of 52 cycles (machine: 252.25)
+  full drains of 4, 64 tiles: one wait for all 9801.25 | 9851 recorded, 192 quiet loads; one wait per tile 8664.75 | 8665 recorded, 0 quiet; recorded saving 12.0 %
+  full drains of 8, 64 tiles: one wait for all 8059.25 | 8186 recorded, 224 quiet loads; one wait per tile 6686.75 | 6752 recorded, 0 quiet; recorded saving 17.5 %
+  with one wait per tile the time of all 1430 words is the same for w = 0 and w = 4.5, so such runs carry no information on w
+  credit loop, cycles per tile from 48 to 64 tiles against max(64, 320.25/C): C=1: 320.25 | 320.25, C=2: 160.12 | 160.12, C=3: 109.81 | 106.75, C=4: 80.62 | 80.06, C=5: 71.36 | 64.05, C=6: 64.00 | 64.00, C=8: 64.00 | 64.00
+  8 tiles, all 1430 words, nondominated in (cycles, credits, swing, peak window):
+      850.00   6    64    80  RRRRRRWRWRWWWWWW
+      859.25   5    64    80  RRRRRWRWRWRWWWWW
+      896.25   5    64    78  RRRRRWWRRWRWWWWW
+      896.25   6    64    75  RRRRRWWRRRWWWWWW
+      902.00   5    64    75  RRRRRWWRWRRWWWWW
+      905.25   4    64    75  RRRRWRWRWRWRWWWW
+     1078.50   3    64    75  RRRWRWRWRWRWRWWW
+     1400.00   2    64    75  RRWRWRWRWRWRWRWW
+     2598.75   1    64    64  RWRWRWRWRWRWRWRW
+    (9 in all; ping-pong RRWRWR.. is on the front)
+  order freedom at cap 1: 0.0000 bit per tile
+  order freedom at cap 2: 1.0000 bit per tile
+  order freedom at cap 4: 1.5850 bit per tile
+  order freedom at cap 8: 1.8552 bit per tile
+
+AXIS 4  Hume clock against timing analysis, retiming and clockless logic
+  8x8 array multiplier, 192 nodes, 448 edges: (h - d)+ equals re-run timing analysis in 33792 cases; d = arrival - own path delay, i.e. one more ordinary pass
+  4x4 multiplier: det L = 67108864 = product of tie counts; the latest output needs 1 edges sped up
+  two circuits with det L = 2 need 1 and 2 edges sped up, so det L does not price a timing repair
+  Leiserson-Saxe correlator: 80 legal retimings, clock period 13 to 30, slack vector identical in all, so d, (h-d)+ and det L cannot rank them
+  five-stage Muller pipeline: 91 event times equal t_i(k) = max(t_(i-1)(k), t_(i+1)(k-1)) + delay
+  largest self-timed code on n wires is C(n, n/2) (exhaustive n <= 4): n=2:0.500 n=4:0.646 n=6:0.720 n=8:0.766 n=16:0.853 n=64:0.948 bit/wire
+  per bit: dual rail with return to zero uses 2 wires and 2 transitions, NRZ 1 wire and 0.5 transitions plus a clock
+  chain of 4 meetings sharing sources: 1 free order bit; logging 5 raw source times beats logging 8 maxima and beats
+  chain of 16 meetings sharing sources: 1 free order bit; logging 17 raw source times beats logging 32 maxima and beats
+  chain of 64 meetings sharing sources: 1 free order bit; logging 65 raw source times beats logging 128 maxima and beats
+
+38582 checks passed
