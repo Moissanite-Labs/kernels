@@ -628,9 +628,10 @@ def worker(args):
         prop = torch.cuda.get_device_properties(0)
         require((prop.major, prop.minor) == (8, 6) and "3080" in prop.name and
                 7500 <= prop.total_memory / MIB <= 8300, f"unexpected target {prop}")
+        args_public = {**vars(args), "results_json": Path(args.results_json).name}
         emit(device=prop.name, torch=torch.__version__, triton=triton.__version__,
              shape=[1, HQ, HKV, D], inputs="synthetic_correlated_plus_dory_l5" if args.dory_l5 else "synthetic_correlated",
-             **vars(args))
+             **args_public)
 
         with torch.inference_mode():
             for n in args.lengths:
