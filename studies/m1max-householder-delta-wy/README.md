@@ -4,7 +4,7 @@ This study tests the chunked `C = 32` FP32 `HouseholderDelta` WY recurrence acro
 
 ## Hardware and Method
 
-All live measurements ran on an Apple M1 Max (`MacBookPro18,2`, 64 GB unified memory, 8P + 2E cores, 32-core Metal GPU, 2 P-cluster AMX units, macOS 27.2.1, AC power) under an exclusive host lock. Source compiles with `clang++ -std=c++17 -O2 -mcpu=apple-m1 -fobjc-arc -Wall -Wextra -Werror` and links the `m1max_sense_helper` telemetry source (`IOReport` `AMC Stats`, `GPU Energy`, and `GPUPH` clock lock).
+All live measurements ran on an Apple M1 Max (`MacBookPro18,2`, 64 GB unified memory, 8P + 2E cores, 32-core Metal GPU, 2 P-cluster AMX units, macOS 27.2.1, AC power) under an exclusive host lock. Source compiles cleanly with `make -C src` (`clang++ -std=c++17 -O2 -mcpu=apple-m1 -fobjc-arc -Wall -Wextra -Werror`) on any standalone checkout using `-DHAVE_M1MAX_SENSE=0`. Pass `make -C src SENSE_DIR=/path/to/sense/tests/m1max_portals/m1max_sense_helper` to enable live `V020` `IOReport` counters (`AMC Stats`, `GPU Energy`, and `GPUPH` clock lock).
 
 Stage 1 forms cumulative log-decay `G_i = sum_{r=0..i} g_r`, computes the `32 x 32` Gram matrix `K @ K^T` on `+128 B`-padded `cblas_sgemm` (`V008`) with distinct `A != B` buffers, solves unit-lower-triangular `(I + L) T = diag(beta)` with `L_{i,j} = beta_i * exp(G_i - G_j) * (k_i^T k_j)` (`i > j`) via `fmaf()` forward substitution, and forms `W_c = T (diag(exp(G)) K)` and `U_c = T V`. Stage 2 computes `U_new = U_c - W_c S_0`, `S_next = exp(G_31) S_0 + (diag(exp(G_31 - G)) K)^T U_new`, and `O_c = (diag(exp(G)) Q) S_0 + tril((Q K^T) * Gamma) U_new` on pipelined Metal `simdgroup_float8x8` tiles with sequential `k = 0, 8, 16, ...` accumulation (`V017`).
 
@@ -31,8 +31,8 @@ Apple7 Metal GPU forces FP32 subnormal inputs and outputs to zero (`DAZ = ON`, `
 
 | Cumulative `G_31` | `exp(G_31)` hex | Unit state `V=0` (`S` diffs / max ULP / max rel) | Large state `1e6` (`S` diffs / zero-flushes / max rel) | Small state `1e-4` (`S` diffs / max ULP / zero-flushes) |
 |---|---|---|---|---|
-| `-60.0` | `0x14331d52` | `0` / `0` / `0.00e+00` | `0` / `0` / `0.00e+00` | `0` / `0` / `0` |
-| `-65.0` | `0x109128d1` | `0` / `0` / `0.00e+00` | `0` / `0` / `0.00e+00` | `54` / `160` / `0` |
+| `-60.0` | `0x142d70c9` | `0` / `0` / `0.00e+00` | `0` / `0` / `0.00e+00` | `0` / `0` / `0` |
+| `-65.0` | `0x109595c7` | `0` / `0` / `0.00e+00` | `0` / `0` / `0.00e+00` | `54` / `160` / `0` |
 | `-70.0` | `0x0d0102bf` | `7` / `4` / `3.05e-07` | `0` / `0` / `0.00e+00` | `2048` / `4,757,724` / `2` |
 | `-75.0` | `0x095e884f` | `673` / `4,736` / `3.81e-04` | `555` / `0` / `4.24e-05` | `2048` / `40,556,664` / `164` |
 | `-80.0` | `0x05bfecba` | `2048` / `5,460,120` / `1.00e+00` | `2046` / `0` / `4.28e-01` | `2048` / `1,938,394` / `2048` |
@@ -41,7 +41,7 @@ Apple7 Metal GPU forces FP32 subnormal inputs and outputs to zero (`DAZ = ON`, `
 | `-88.0` | `0x0041edc4` | `2048` / `6,502,605` / `1.00e+00` | `2048` / `2048` / `1.00e+00` | `2044` / `653` / `2042` |
 | `-103.28` | `0x00000001` | `1371` / `2` / `1.00e+00` | `2048` / `2048` / `1.00e+00` | `1076` / `0` / `0` |
 
-- **DAZ normal-output erasure:** At `G_31 = -85.0` (`exp(-85) = 1.22e-37`, still normal FP32), `W_c` coordinates fall below `2^-126` and `DAZ = ON` erases the reflection update `K_dec^T U_new`, causing up to `1,510x` relative error on normal `~1e-31` outputs. At `G_31 = -88.0`, `exp(-88)` becomes subnormal and `DAZ = ON` flushes all `2,048 / 2,048` normal `~1e-32` outputs (`||S_0|| = 1e6`) straight to `0.0f`.
+- **DAZ normal-output erasure:** At `G_31 = -85.0` (`exp(-85) = 1.22e-37`, still normal FP32), `W_c` coordinates fall below `2^-126` and `DAZ = ON` erases the reflection update `K_dec^T U_new`, causing up to `1,509x` relative error on normal `~1e-31` outputs. At `G_31 = -88.0`, `exp(-88)` becomes subnormal and `DAZ = ON` flushes all `2,048 / 2,048` normal `~1e-32` outputs (`||S_0|| = 1e6`) straight to `0.0f`.
 - **Safe log-decay clamp floor:** Clamping cumulative chunk log-decay to `G_31 >= -60.0` (per-token `g_t >= -1.875` at `C = 32`) guarantees `0` bit diffs across all tested state scales `[1e-4, 1e6]`. For unit-or-larger states (`||S_0|| >= 1.0`), `G_31 >= -65.0` achieves `0` bit diffs. Naive clamping at `-87.3365` fails by `995x`.
 
 ## Overlapped Heterogeneous Performance and V020 Telemetry (Part I)

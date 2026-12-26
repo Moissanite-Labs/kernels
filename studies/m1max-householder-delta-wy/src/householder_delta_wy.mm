@@ -26,7 +26,53 @@
 #include <atomic>
 #include <CommonCrypto/CommonDigest.h>
 
+#ifndef HAVE_M1MAX_SENSE
+#define HAVE_M1MAX_SENSE 1
+#endif
+
+#if HAVE_M1MAX_SENSE
 #include "m1max_sense.h"
+#else
+typedef struct m1max_sense_ctx m1max_sense_ctx_t;
+typedef struct { int unused; } m1max_ior_snapshot_t;
+typedef struct {
+    int64_t gfx_dcs_rd_bytes;
+    int64_t gfx_dcs_wr_bytes;
+    int64_t cpu_dcs_rd_bytes;
+    int64_t cpu_dcs_wr_bytes;
+    int64_t total_dcs_rd_bytes;
+    int64_t total_dcs_wr_bytes;
+    double group13_slc_hit_rate;
+    double gpu_avg_watts;
+    int64_t gpu_energy_nj;
+    double gpu_tok_per_joule;
+    double gpuph_weighted_mhz;
+    double gpuph_active_duty;
+    double gpuph_p6_active_fraction;
+    int gpuph_p6_locked;
+} m1max_ior_delta_t;
+
+static inline m1max_sense_ctx_t *m1max_sense_create(void) { return nullptr; }
+static inline void m1max_sense_destroy(m1max_sense_ctx_t *ctx) { (void)ctx; }
+static inline int m1max_ior_snapshot(m1max_sense_ctx_t *ctx, m1max_ior_snapshot_t *out) {
+    (void)ctx;
+    if (out) memset(out, 0, sizeof(*out));
+    return -1;
+}
+static inline int m1max_ior_compute_delta(const m1max_ior_snapshot_t *before,
+                                          const m1max_ior_snapshot_t *after,
+                                          int64_t tokens,
+                                          m1max_ior_delta_t *out) {
+    (void)before; (void)after; (void)tokens;
+    if (out) memset(out, 0, sizeof(*out));
+    return -1;
+}
+static inline uint64_t m1max_read_cntfrq(void) {
+    uint64_t f = 0;
+    __asm__ __volatile__("mrs %0, cntfrq_el0" : "=r"(f));
+    return f ? f : 24000000ULL;
+}
+#endif
 
 static constexpr int CHUNK_C = 32;
 

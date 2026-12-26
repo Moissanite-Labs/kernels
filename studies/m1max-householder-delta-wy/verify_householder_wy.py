@@ -7,6 +7,7 @@ import csv
 import hashlib
 import json
 import math
+import re
 import struct
 import sys
 from pathlib import Path
@@ -206,6 +207,25 @@ def main() -> int:
     daz88 = [r for r in daz_rows if r["sweep_mode"] == "chunk_G_large_1e6_daz_trap" and abs(float(r["g_param"]) + 88.0) < 1e-6]
     check(len(daz88) == 1 and int(daz88[0]["metal_sharedexp_S_zero_flushes"]) == 2048,
           "Expected 2048/2048 DAZ zero-flushes at g=-88 on 1e6 large state")
+
+    # 3b. P_CTW prose-to-CSV consistency check: README DAZ/FTZ table exp(G_31) hex must match CSV verbatim
+    csv_exp_hex = {
+        float(r["G31"]): r["exp_G31_hex"].lower()
+        for r in daz_rows
+        if r["sweep_mode"] == "chunk_G_unit_state_v0"
+    }
+    readme_txt = (ROOT / "README.md").read_text(encoding="utf-8")
+    daz_table_hits = re.findall(r"^\|\s*`(-?[0-9]+(?:\.[0-9]+)?)`\s*\|\s*`(0x[0-9a-fA-F]{8})`\s*\|", readme_txt, flags=re.M)
+    check(len(daz_table_hits) == 9, f"Expected 9 DAZ/FTZ table rows in README.md, got {len(daz_table_hits)}")
+    checked_g_vals = set()
+    for g_str, hex_str in daz_table_hits:
+        g_val = float(g_str)
+        check(g_val in csv_exp_hex, f"README DAZ row G_31={g_str} not found in CSV")
+        check(hex_str.lower() == csv_exp_hex[g_val],
+              f"README exp(G_31) hex mismatch at G_31={g_str}: README={hex_str} vs CSV={csv_exp_hex[g_val]}")
+        checked_g_vals.add(g_val)
+    check(-60.0 in checked_g_vals and -65.0 in checked_g_vals,
+          "README DAZ/FTZ table missing -60.0 or -65.0 rows")
 
     # 4. Verify V020 Performance, 1:1 Braiding, DRAM Reconciliation & GPUPH P6 lock CSV
     with (DATA / "householder_wy_perf_v020.csv").open("r", newline="", encoding="utf-8") as fp:
