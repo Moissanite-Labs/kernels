@@ -57,6 +57,12 @@ An initial multi-repeat streaming read kernel (`reps` looped inside a 1024-TG di
 - `metal_tgmem.csv`: exact `128-byte` threadgroup SRAM bank conflict period (`64x16b`, `32x32b`, `16x64b`; cross-links `#50`).
 - `metal_reg_occupancy.csv`: `maxThreadsPerTG` steps (`1024 -> 384`, ~48K 32-bit regs/core), spill cliff >128 regs.
 - `amx_size_sweep.csv`, `amx_topology.csv`, `amx_wakeup.csv`: full matrix sweeps + wake cliff (`~417 ns` steady vs `8-10 us` after `>= 20 ms` idle).
+- `metal_reg_occupancy_pipelined.csv`: pipelined `P6`-locked register occupancy plateau (`32..120` regs) and spill cliff (`>= 128` regs).
+- `metal_tgem_swizzle_grid_clean.csv`, `metal_tgem_ushort_23_31.csv`: 448-cell TGEM swizzle grid and `ushort` shift-subtract `(23, 31)` sweep (`V021`, `verify_016_ushort_23_31_and_k47.mm`).
+- `m1max_k47_copy_calibration.csv`: canonical warm 100-row copy calibration table (`16..256 MiB`, `NA` for absent `GFX1 DCS RD`, `0` checksum mismatches).
+- `wdcsd_metal_amx_parity.csv`, `wdcsd_v5_metal_amx.csv`, `wdcsd_v5_certificates.json`: Milestone 1A `WD-CSD v5` parity runs (`probe_r3_wdcsd_v5.mm`) and 5/5 FP64 audit certificates validated by `verify_wdcsd_v5.py`.
+  - **Energy boundary:** `synth 128K Mode B` `2.387 mJ` (`gpu_mj_per_decode`) covers GPU-only gather energy during the `100.56 us` Metal gather window. It excludes the `474.04 us` `2P-AMX` CPU screen stage (`82.5%` of serial runtime).
+  - **Scalar unpack note:** `dense_i8k_i4v_gqa` at `128K` (`2,056.25 us`, `98.04 GB/s`) uses scalar int8/int4 unpack before Milestone 1B `uint4` vectorization.
 
 ---
 
