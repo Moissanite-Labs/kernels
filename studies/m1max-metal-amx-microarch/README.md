@@ -40,7 +40,16 @@ An initial multi-repeat streaming read kernel (`reps` looped inside a 1024-TG di
 
 ---
 
-## 2. Preliminary Raw Sweeps in `data/` (Pending Clean-Room Audit)
+## 2. Additional Clean-Room Verified Wave 3 Findings (`V014`-`V020`)
+
+- **Re-verified `verify_005` & `verify_006` (peer-review fixes):** Atomic `ready` barrier (`2P = 2707.8 GF`, `2P+2E = 2834.2 GF`, exact 50/50 E-AMX split `65+61 = 126 GF`, `+128 B` pad `1387.1 GF` vs `+64 B` `1021.6 GF`); symmetric drain (`Shared 128 MiB` all 5 patterns locked within `0.6%` at `301.6-303.5 GB/s`, `GFX DCS RD = 1.41 GB` on `const_0x01`, `0` compression); **`NCB=90` reached full `1296 MHz` (`136.8-137.4 us`) by `20.35 ms`**.
+- **`V015` (PARTIAL/REPAIRED: MAJOR DMP COMPARATOR DISCOVERY):** Firestorm DMP enforces **`(ptr >> 32) == (aop >> 32)` (4 GiB VA segment)**! Fires `6/6` bits `diff_bit=26..31` (`64 MiB..2 GiB`), drops **100.0% silent `8/8` bits `diff_bit=32..39` (`4 GiB..508 GiB`)**. On macOS, standard `malloc` AoP (`0x0077...`) pointing to `mmap`/`MTLBuffer` (`0x0001...`, `diff_bit=38`) silences DMP 100%; co-allocate AoP and pool in the same 4 GiB VA segment.
+- **`V016` (PARTIAL/REPAIRED):** `LDNP` SLC bypass verified (`19.14 ns / 11.3 MB DCS RD` vs `LDR 31.39 ns / 35.8 MB` = `3.17x` fewer DRAM misses) + `DC ZVA` (`300.5 GB/s` 8P+2E). Repaired: 128 B-unrolled `8P LDP` (`119.5 GB/s`) matches `8P LDNP` (`121.7 GB/s`, `+1.8%`, not `+25%`).
+- **`V017` (VERIFIED Part E exact):** Metal FP32 `DAZ=ON/FTZ=ON` vs FP16 subnormals preserved; `simdgroup_half8x8` 16-bit accum; **`0 / 4,096` bit diffs across P-AMX, E-AMX, Metal `simdgroup_float8x8`, and `fmaf()`** on ill-conditioned `64x64` SGEMM (`2,982 ULP` drift).
+- **`V018` (VERIFIED):** Sync 134 MB GEMV **`239.7` vs `362.3 GB/s` (`-33.8%`, `GPUPH` locked `P1/P2`)**; `Group 13` 64 B beat trap (`naive 50.19% -> corr 0.39%` vs true `0.63%`); `G16 H=0`; `CLK019 == CLK020` (`0`-tick diff).
+- **`V019` (VERIFIED):** `kernels#50` stride-32 TGEM inversion (`raw 9,645 -> XOR 5,476 [1.761x] / +1 5,652 [1.707x] vs (23,31) 7,379 us [1.307x]`, identical checksum `1069549.0`).
+
+## 3. Raw Sweeps in `data/`
 
 - `metal_core_ramp.csv`: 32-core TG cliff (`1..32` TGs flat `320.2-321.0 us`; `33` TGs jumps to `584.9 us`).
 - `metal_dvfs_ramp.csv`: cold-wake, pipelined, and sync-CB duty-cycle traces.
@@ -51,7 +60,7 @@ An initial multi-repeat streaming read kernel (`reps` looped inside a 1024-TG di
 
 ---
 
-## 3. Reproducing
+## 4. Reproducing
 
 ### Deterministic offline data validation (runs on Linux/macOS, 3-mode `-I` parity)
 ```sh

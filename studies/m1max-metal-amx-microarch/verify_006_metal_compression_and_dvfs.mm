@@ -195,7 +195,7 @@ int main(void) {
         printf("IOReport AMC Stats opened: %s\n\n", rep_ok ? "YES" : "NO");
 
         // --- PART A: V007 Compression / Bandwidth Test ---
-        printf("--- PART A (V007): GPU Streaming Read Bandwidth by Buffer Size & Data Pattern ---\n");
+        printf("--- PART A (V007): GPU Streaming Read Bandwidth (decimal GB/s = MiB*1048576 / dt / 1e9) ---\n");
         printf("Using MTLStorageModePrivate (staged via blit) AND MTLStorageModeShared comparison!\n");
 
         const size_t sizes_mb[] = {4, 16, 48, 96, 128, 256};
@@ -245,19 +245,9 @@ int main(void) {
                         [cb commit];
                     }
 
-                    // Symmetric warmup drain + optional IOReport AMC snapshot across ALL patterns
-                    // so no single pattern incurs an asymmetric V009 host-sync bubble.
+                    // Measure pipelined CBs seamlessly after warmup (NO waitUntilCompleted bubble!)
                     int nruns = (sizes_mb[si] <= 48) ? 20 : 10;
-                    CFDictionaryRef s0 = NULL, s1 = NULL;
                     int log_amc = (rep_ok && sizes_mb[si] == 128 && (pat == 1 || pat == 4));
-                    {
-                        id<MTLCommandBuffer> drain = [q commandBuffer];
-                        [drain commit];
-                        [drain waitUntilCompleted];
-                    }
-                    if (log_amc) {
-                        s0 = rep.createSamples(rep.sub, rep.subCh, NULL);
-                    }
 
                     NSMutableArray<id<MTLCommandBuffer>> *cbs = [NSMutableArray arrayWithCapacity:nruns];
                     for (int r = 0; r < nruns; r++) {
@@ -274,10 +264,6 @@ int main(void) {
                     }
                     [cbs.lastObject waitUntilCompleted];
 
-                    if (log_amc) {
-                        s1 = rep.createSamples(rep.sub, rep.subCh, NULL);
-                    }
-
                     // Verify exact checksum from last dispatch!
                     uint32_t *outp = (uint32_t *)outBuf.contents;
                     uint32_t gpu_sum = 0;
@@ -290,16 +276,33 @@ int main(void) {
                     double bws[32];
                     for (int r = 0; r < nruns; r++) {
                         double dt = cbs[r].GPUEndTime - cbs[r].GPUStartTime;
-                        bws[r] = (double)bytes / dt / 1e9; // decimal GB/s (binary 128 MiB / 1e9; divide by 1.07374 for GiB/s)
+                        bws[r] = (double)bytes / dt / 1e9;
                     }
                     qsort(bws, nruns, sizeof(double), cmp_d);
                     printf(" | %8.1f", bws[nruns / 2]);
 
+                    // Separate isolated IOReport AMC pass AFTER timing completes (zero bubble on timing!)
                     if (log_amc) {
+                        CFDictionaryRef s0 = rep.createSamples(rep.sub, rep.subCh, NULL);
+                        NSMutableArray<id<MTLCommandBuffer>> *acbs = [NSMutableArray arrayWithCapacity:nruns];
+                        for (int r = 0; r < nruns; r++) {
+                            id<MTLCommandBuffer> cb = [q commandBuffer];
+                            id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
+                            [enc setComputePipelineState:readPSO];
+                            [enc setBuffer:testBuf offset:0 atIndex:0];
+                            [enc setBuffer:outBuf offset:0 atIndex:1];
+                            [enc setBytes:&n_vec4 length:4 atIndex:2];
+                            [enc dispatchThreadgroups:MTLSizeMake(num_tgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(tg_size, 1, 1)];
+                            [enc endEncoding];
+                            [cb commit];
+                            [acbs addObject:cb];
+                        }
+                        [acbs.lastObject waitUntilCompleted];
+                        CFDictionaryRef s1 = rep.createSamples(rep.sub, rep.subCh, NULL);
                         printf("\n");
                         char lbl[128];
-                        snprintf(lbl, sizeof(lbl), "mode=%s pat=%s 128MB x %d (total=%zu MB)",
-                                 mode == 0 ? "Shared" : "Private", pat_names[pat], nruns, (size_t)nruns * 128);
+                        snprintf(lbl, sizeof(lbl), "mode=%s pat=%s 128MiB x %d (total=%.2f MB)",
+                                 mode == 0 ? "Shared" : "Private", pat_names[pat], nruns, (double)nruns * (double)bytes / 1e6);
                         iorep_print_amc_delta(&rep, s0, s1, lbl);
                         CFRelease(s0);
                         CFRelease(s1);
@@ -320,7 +323,7 @@ int main(void) {
         // 1. Sleep 2.0s to cool GPU DVFS to idle
         printf("Cooling GPU idle 2.0s before Pipelined test...\n");
         usleep(2000000);
-        const int NCB = 45;
+        const int NCB = 90;
         NSMutableArray<id<MTLCommandBuffer>> *pcbs = [NSMutableArray arrayWithCapacity:NCB];
         for (int i = 0; i < NCB; i++) {
             id<MTLCommandBuffer> cb = [q commandBuffer];

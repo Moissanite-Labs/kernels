@@ -155,9 +155,9 @@ typedef struct {
     qos_class_t qos;
     int N;
     int ld;
+    volatile int *ready;
     volatile int *go;
     volatile int *stop;
-    int *ready;
     double measured_ghz;
     double gflops;
     uint64_t calls;
@@ -180,8 +180,8 @@ static void *amx_worker(void *p) {
 
     // Warm up AMX
     cblas_sgemm(CblasRowMajor, CblasNoTrans, CblasNoTrans, N, N, N, 1.0f, A, ld, B, ld, 0.0f, C, ld);
+    __atomic_fetch_add(w->ready, 1, __ATOMIC_ACQ_REL);
 
-    __atomic_fetch_add(w->ready, 1, __ATOMIC_RELEASE);
     while (!__atomic_load_n(w->go, __ATOMIC_ACQUIRE)) {}
     uint64_t t0 = now_ticks();
     uint64_t cnt = 0;
@@ -201,8 +201,7 @@ static void run_topology_config(const char *label, int nP, int nE) {
     int total = nP + nE;
     pthread_t th[16];
     worker_arg_t args[16];
-    volatile int go = 0, stop = 0;
-    int ready = 0;
+    volatile int ready = 0, go = 0, stop = 0;
 
     // Use N=768, ld=768 (avoiding 4096B stride!)
     for (int i = 0; i < total; i++) {
@@ -210,18 +209,16 @@ static void run_topology_config(const char *label, int nP, int nE) {
         args[i].qos = (i < nP) ? QOS_CLASS_USER_INTERACTIVE : QOS_CLASS_BACKGROUND;
         args[i].N = 768;
         args[i].ld = 768;
+        args[i].ready = &ready;
         args[i].go = &go;
         args[i].stop = &stop;
-        args[i].ready = &ready;
         args[i].measured_ghz = 0;
         args[i].gflops = 0;
         args[i].calls = 0;
         pthread_create(&th[i], NULL, amx_worker, &args[i]);
     }
-    // Synchronize via atomic ready barrier so late E-threads never start inside the timed window
-    while (__atomic_load_n(&ready, __ATOMIC_ACQUIRE) < total) {
-        usleep(1000);
-    }
+    // Atomic ready barrier (zero fixed-sleep race!)
+    while (__atomic_load_n(&ready, __ATOMIC_ACQUIRE) < total) usleep(1000);
     __atomic_store_n(&go, 1, __ATOMIC_RELEASE);
     usleep(800000); // 0.8s measurement window
     __atomic_store_n(&stop, 1, __ATOMIC_RELEASE);
