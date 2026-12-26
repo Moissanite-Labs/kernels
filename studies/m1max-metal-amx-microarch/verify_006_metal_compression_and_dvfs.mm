@@ -245,16 +245,17 @@ int main(void) {
                         [cb commit];
                     }
 
-                    // Measure 12 pipelined dispatches in ONE command buffer (or back-to-back CBs)
-                    // AND capture IOReport AMC delta on 128 MB for const_0x01 and PRNG_null!
+                    // Symmetric warmup drain + optional IOReport AMC snapshot across ALL patterns
+                    // so no single pattern incurs an asymmetric V009 host-sync bubble.
                     int nruns = (sizes_mb[si] <= 48) ? 20 : 10;
                     CFDictionaryRef s0 = NULL, s1 = NULL;
                     int log_amc = (rep_ok && sizes_mb[si] == 128 && (pat == 1 || pat == 4));
-                    if (log_amc) {
-                        // Drain previous warmup before AMC snapshot
+                    {
                         id<MTLCommandBuffer> drain = [q commandBuffer];
                         [drain commit];
                         [drain waitUntilCompleted];
+                    }
+                    if (log_amc) {
                         s0 = rep.createSamples(rep.sub, rep.subCh, NULL);
                     }
 
@@ -289,7 +290,7 @@ int main(void) {
                     double bws[32];
                     for (int r = 0; r < nruns; r++) {
                         double dt = cbs[r].GPUEndTime - cbs[r].GPUStartTime;
-                        bws[r] = (double)bytes / dt / 1e9;
+                        bws[r] = (double)bytes / dt / 1e9; // decimal GB/s (binary 128 MiB / 1e9; divide by 1.07374 for GiB/s)
                     }
                     qsort(bws, nruns, sizeof(double), cmp_d);
                     printf(" | %8.1f", bws[nruns / 2]);

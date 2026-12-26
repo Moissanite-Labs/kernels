@@ -30,23 +30,40 @@ def main() -> int:
     require(isinstance(caps, dict) and len(caps) > 0, "metal_device_caps.json empty")
 
     core_ramp = load_csv("metal_core_ramp.csv")
-    by_tg = {int(r["num_tgs"]): float(r["gpu_ns"]) for r in core_ramp}
-    require(1 in by_tg and 32 in by_tg and 33 in by_tg, "missing TG cliff points")
-    tg_cliff_ratio = round(by_tg[33] / by_tg[32], 4)
-    require(tg_cliff_ratio > 1.5, f"expected 32->33 TG cliff >1.5x, got {tg_cliff_ratio}")
+    by_tg_256 = {
+        int(r["num_tgs"]): float(r["gpu_ns"])
+        for r in core_ramp
+        if int(r["threads_per_tg"]) == 256
+    }
+    by_tg_1024 = {
+        int(r["num_tgs"]): float(r["gpu_ns"])
+        for r in core_ramp
+        if int(r["threads_per_tg"]) == 1024
+    }
+    require(1 in by_tg_256 and 32 in by_tg_256 and 33 in by_tg_256, "missing 256-thr TG cliff points")
+    require(1 in by_tg_1024 and 32 in by_tg_1024 and 33 in by_tg_1024, "missing 1024-thr TG cliff points")
+    tg_cliff_256 = round(by_tg_256[33] / by_tg_256[32], 4)
+    tg_cliff_1024 = round(by_tg_1024[33] / by_tg_1024[32], 4)
+    require(tg_cliff_256 > 1.5 and tg_cliff_1024 > 1.5, f"expected 32->33 TG cliff >1.5x, got {tg_cliff_256}, {tg_cliff_1024}")
 
     pchase = load_csv("metal_pchase.csv")
     require(len(pchase) >= 20, "metal_pchase.csv too short")
 
     tgmem = load_csv("metal_tgmem.csv")
     bc_128 = {}
+    bc_base = {}
     for r in tgmem:
         if r["test"] == "bank_conflict":
             wb = int(r["width_bits"])
             stride = int(r["stride_or_bytes"])
+            ns = round(float(r["ns_per_op_or_gflops"]), 4)
             if wb * stride // 8 == 128:
-                bc_128[wb] = round(float(r["ns_per_op_or_gflops"]), 4)
+                bc_128[wb] = ns
+            if stride == 1:
+                bc_base[wb] = ns
     require(16 in bc_128 and 32 in bc_128 and 64 in bc_128, "missing 128B bank-period rows")
+    for wb in (16, 32, 64):
+        require(wb in bc_base and bc_128[wb] > bc_base[wb] * 1.35, f"expected 128B conflict step >1.35x for {wb}-bit")
 
     reg = load_csv("metal_reg_occupancy.csv")
     max_tgs = sorted({int(r["max_threads_per_tg"]) for r in reg})
@@ -73,8 +90,10 @@ def main() -> int:
             "amx_topology": len(load_csv("amx_topology.csv")),
             "amx_wakeup": len(load_csv("amx_wakeup.csv")),
         },
-        "tg_cliff_33_over_32": tg_cliff_ratio,
+        "tg_cliff_33_over_32_t256": tg_cliff_256,
+        "tg_cliff_33_over_32_t1024": tg_cliff_1024,
         "tgmem_128b_conflict_ns": bc_128,
+        "tgmem_stride1_ns": bc_base,
         "max_threads_per_tg_range": [max_tgs[0], max_tgs[-1]],
         "amx_sgemm_mt_gflops": {
             "768": sgemm_mt[768],
