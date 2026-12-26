@@ -63,8 +63,13 @@ def rebuild(root):
         key = (56, name, n, r["anchor_mode"][-1], r["kv_kind"], 24 if name.startswith("dory") else 32)
         add(key, {"v5_1": "ball", "v6": "hybrid"}[engine], r["active_clusters_total"], r["end_to_end_graph_us"])
 
+    holdout = []
     for r in csv.DictReader(read(57).splitlines()):
-        if r["pipeline"] != "gpu_resident_v51" or r["regime"] == "gpu_vs_amx":
+        if r["pipeline"] != "gpu_resident_v51":
+            continue
+        if r["regime"] == "gpu_vs_amx":
+            if r["workload"] == "synth_passkey" and int(r["N"]) == 524288:
+                holdout.append((r["box_mode"], int(r["active_clusters_total"])))
             continue
         require(r["cert_violations"] == "0" and r["gpuph_p6_locked"] == "1"
                 and r["anchor_mode"] == "mode_b", "invalid Metal receipt")
@@ -72,6 +77,7 @@ def rebuild(root):
         arm = {"ball_only": "ball", "hybrid_min": "hybrid", "dc_box_only": "box"}[r["box_mode"]]
         add(key, arm, r["active_clusters_total"], r["e2e_us"])
 
+    require(sorted(holdout) == [("ball_only", 3530), ("hybrid_min", 3530)], "512K receipt drift")
     rows = []
     for key in sorted(EXPECTED):
         arms = pairs.get(key, {})

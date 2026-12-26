@@ -1,5 +1,5 @@
 // CPU reconstruction of kernels #57 (330d834), src/wdcsd_v5_1_metal.mm
-// lines 906-948, 1148-1413, 2284-2287 and 2482-2485. Synthetic K8V4 only.
+// lines 906-948, 1148-1413, 2284-2287 and 2482-2504. Synthetic K8V4 only.
 // Consume one cluster at a time. V advances the RNG but never enters screening.
 #pragma once
 
@@ -53,10 +53,9 @@ inline float box_scale(double maximum) {
 }
 } // namespace replay_input
 
-template<class F>
-inline void replay(bool aniso, F consume) {
-    constexpr int C = 4096, D = 128;
-    const std::uint64_t seed = aniso ? 0xA1500004ULL : 0x54000004ULL;
+template<int C, class F>
+inline void replay(bool aniso, std::uint64_t seed, F consume) {
+    constexpr int D = 128;
     double gain[D];
     for (int d = 0; d < D; ++d) gain[d] = 1.2 - 0.5 * (d / 127.0);
     for (int h = 0; h < 8; ++h) {

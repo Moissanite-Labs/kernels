@@ -1,4 +1,4 @@
-// CPU reconstruction of the two synthetic, 128K, K8V4 controls in #57.
+// CPU reconstruction of the synthetic K8V4 controls in #57.
 #include "gate.h"
 #include "replay_input.h"
 
@@ -7,7 +7,7 @@
 #include <iterator>
 
 namespace {
-constexpr int D = 128, C = 4096, G = 4, tile = 16;
+constexpr int D = 128, G = 4, tile = 16;
 constexpr float scale = 1.0606601238250732f; // binary32(12/sqrt(128))
 enum Arm { ball, box, hybrid, adaptive, arms };
 
@@ -15,25 +15,7 @@ void check(bool ok, const char *message) {
     if (!ok) throw std::logic_error(message);
 }
 
-struct Query {
-    float norm, l1;
-    gate::Code capacity;
-};
-
-Query reduce(const float *q) {
-    float l1 = 0, sq = 0;
-    bool eligible = true;
-    for (int i = 0; i < D; ++i) {
-        const float x = std::abs(q[i]);
-        std::uint32_t bits;
-        std::memcpy(&bits, q + i, sizeof bits);
-        eligible &= !(bits & 0x7fffffffU) || gate::regular(x);
-        l1 += x;
-        sq += x * x;
-    }
-    const float norm = std::sqrt(sq + 1e-34f);
-    return {norm, l1, gate::capacity(l1, norm, eligible)};
-}
+using gate::Query;
 
 struct Screen {
     float mid, adot, radial, projected;
@@ -65,6 +47,7 @@ struct Summary {
     int skipped = 0, split_skips = 0, group_skips = 0, eligible = 0, wins = 0;
 };
 
+template<int C>
 struct Row {
     std::array<Screen, C> data;
     Query stats;
@@ -75,9 +58,12 @@ struct Row {
         float upper[arms][C];
         for (int c = 0; c < C; ++c) {
             const auto &x = data[c];
-            const bool skip = gate::skip(codes[c / tile], stats.capacity);
             const float both = std::min(x.radial, x.projected);
-            const float half[arms] = {x.radial, x.projected, both, skip ? x.radial : both};
+            // Full arms have already evaluated the box for an independent comparison.
+            const float selected = gate::choose_half(codes[c / tile], stats.capacity,
+                                                      x.radial, [&] { return x.projected; });
+            check(selected == both, "width");
+            const float half[arms] = {x.radial, x.projected, both, selected};
             for (int a = 0; a < arms; ++a) {
                 const float w = half[a] * scale;
                 const float pad = 0x1p-12f * (1 + (x.adot + w));
@@ -107,18 +93,22 @@ struct Row {
     }
 };
 
-void run(bool aniso) {
+template<int C>
+void run(bool aniso, std::uint64_t seed) {
     Summary result;
+    constexpr int stride = C / ((C == 4096 ? 32 : 64) * tile); // choose_s_scr
     std::array<int, arms> mode_a{};
-    std::vector<Row> rows(G);
+    std::vector<Row<C>> rows(G);
     gate::Code codes[C / tile]{};
     gate::Code capacity = 0, mean_code = 0;
-    replay(aniso, [&](int h, int c, const float q[][D], const float keys[][D],
+    int clusters = 0;
+    replay<C>(aniso, seed, [&](int h, int c, const float q[][D], const float keys[][D],
                        const float *mu, float radius, const gate::Code *b, float s) {
+        check(h * C + c == clusters++, "input order");
         if (c == 0) {
             capacity = gate::fallback;
             for (int g = 0; g < G; ++g) {
-                rows[g].stats = reduce(q[g]);
+                rows[g].stats = gate::reduce(q[g], D);
                 capacity = std::min(capacity, rows[g].stats.capacity);
             }
         }
@@ -143,7 +133,6 @@ void run(bool aniso) {
             }
         }
         if (c + 1 != C) return;
-        constexpr int stride = C / (32 * tile); // choose_s_scr(4096) = 32
         for (int i = 0; i < C / tile; i += stride)
             result.split_skips += gate::skip(*std::max_element(codes + i, codes + i + stride), capacity);
         result.group_skips += gate::skip(*std::max_element(std::begin(codes), std::end(codes)), capacity);
@@ -155,18 +144,23 @@ void run(bool aniso) {
             row.audit(codes, result.count.data(), true);
             row.audit(codes, mode_a.data(), false);
         }
-        check(h < 8, "unexpected head");
     });
+    check(clusters == 8 * C, "incomplete replay");
     std::cout << (aniso ? "anisotropic65" : "isotropic")
-              << " mean_certified=" << result.mean_eligible << " mean_tiles=" << result.mean_skips
+              << " N=" << C * 32 << " mean_certified=" << result.mean_eligible << " mean_tiles=" << result.mean_skips
               << "\n  ball_wins=" << result.wins << " certified=" << result.eligible
-              << "/131072 tiles=" << result.skipped << "/2048 splits=" << result.split_skips
-              << "/256 groups=" << result.group_skips << "/8\n";
+              << "/" << C * 32 << " tiles=" << result.skipped << "/" << C * 8 / tile
+              << " splits=" << result.split_skips << "/" << C * 8 / tile / stride << " groups=" << result.group_skips << "/8\n";
     char mode = 'A';
     for (const auto &counts : {mode_a, result.count}) {
         std::cout << "  Mode " << mode++ << " active (ball box hybrid adaptive)";
         for (auto count : counts) std::cout << " " << count;
         std::cout << "\n";
+    }
+    if (C == 16384) {
+        check(result.count[ball] == 3530 && result.count[hybrid] == 3530, "512K receipt drift");
+        check(result.skipped == 8192 && result.group_skips == 8, "512K gate coverage changed");
+        return;
     }
     const std::array<int, arms> isotropic{5142, 18225, 5142, 5142};
     const std::array<int, arms> anisotropic{131072, 26026, 26026, 26026};
@@ -176,7 +170,12 @@ void run(bool aniso) {
 }
 } // namespace
 
-int main() {
-    run(false);
-    run(true);
+int main(int argc, char **argv) {
+    if (argc == 2 && std::strcmp(argv[1], "--holdout") == 0) {
+        run<16384>(false, 0x54000006ULL);
+        return 0;
+    }
+    check(argc == 1, "expected no arguments or --holdout");
+    run<4096>(false, 0x54000004ULL);
+    run<4096>(true, 0xA1500004ULL);
 }

@@ -5,6 +5,7 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
+#include <cstring>
 #include <limits>
 
 namespace gate {
@@ -48,8 +49,41 @@ inline Code capacity(float l1, float norm, bool eligible) {
     return z > 0 && z < fallback ? Code(z) : 0;
 }
 
+// Sequential FP32 reference. Device screens can reuse their existing norms.
+struct Query {
+    float norm, l1;
+    Code capacity;
+};
+
+inline Query reduce(const float *q, int n) {
+    if (n <= 0 || n > 128) return {0, 0, 0};
+    float l1 = 0, sq = 0;
+    bool eligible = true;
+    for (int i = 0; i < n; ++i) {
+        const float x = std::abs(q[i]);
+        std::uint32_t bits;
+        std::memcpy(&bits, q + i, sizeof bits);
+        eligible &= !(bits & 0x7fffffffU) || regular(x);
+        l1 += x;
+        sq += x * x;
+    }
+    const float norm = std::sqrt(sq + 1e-34f);
+    return {norm, l1, capacity(l1, norm, eligible)};
+}
+
 // Called only with validated, version-matched metadata.
 inline bool skip(Code j, Code available) {
     return j != 0 && available != fallback && available >= j;
+}
+
+// Scalar reference for a lazy reduction. At a shared prefetch use the maximum
+// threshold over clusters and the minimum capacity over participating heads.
+template<class Box>
+inline float choose_half(Code j, Code available, float ball, Box box) {
+    if (!std::isfinite(ball) || ball < 0) return std::numeric_limits<float>::quiet_NaN();
+    if (skip(j, available)) return ball;
+    const float width = box();
+    if (!std::isfinite(width) || width < 0) return std::numeric_limits<float>::quiet_NaN();
+    return std::min(ball, width);
 }
 } // namespace gate
