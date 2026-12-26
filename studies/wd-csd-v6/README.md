@@ -1,10 +1,12 @@
 # WD-CSD v6: Hybrid Ball and Asymmetric INT8 Box KV Decode
 
-Exact-bound sparse attention decode in Triton using 264 bytes of metadata per 32-token cluster (combining a spherical ball bound with an asymmetric INT8 axis-aligned box and one real-key pivot anchor). It skips clusters proven to carry negligible softmax mass, keeping zero certificate violations against FP64 references across all 63 records in `GPU_BENCH_RESULTS_V6.json`.
+Exact-bound sparse attention decode in Triton using 264 bytes of metadata per 32-token cluster (combining a spherical ball bound with an asymmetric INT8 axis-aligned box and one real-key pivot anchor). It skips clusters proven to carry negligible softmax mass, with zero certificate violations against FP64 references in the 48 records that carry checks (24 per version) in `GPU_BENCH_RESULTS_V6.json`.
 
 ## Live RTX 3080 benchmark
 
-Measured on one `NVIDIA GeForce RTX 3080 Laptop GPU` (`torch 2.15.0+cu132`, `triton 3.9.0`, `BC=32`, `D=128`, `EXIT_VRAM_MIB = 1.0625`, `0` violations across all 63 records). End-to-end times use CUDA Graph replay (`end_to_end_graph_us`); per-stage timings report both standalone 1-kernel CUDA Graphs (`stage_graph_us`) and eager-inclusive events (`eager_inclusive_us`).
+These measurements predate the overflow checks below. The original run used one `NVIDIA GeForce RTX 3080 Laptop GPU` (`torch 2.15.0+cu132`, `triton 3.9.0`, `BC=32`, `D=128`, `EXIT_VRAM_MIB = 1.0625`, `0` violations in 48 checks among 63 records).
+
+End-to-end times use CUDA Graph replay (`end_to_end_graph_us`). Per-stage timings report both standalone 1-kernel CUDA Graphs (`stage_graph_us`) and eager-inclusive events (`eager_inclusive_us`).
 
 | Regime (`N`, Flash `us`) | Arm | Graph (`us`) | vs Flash | vs `v5.1` | Pruned | Energy (`mJ`) | `stage_graph_sum` / `eager_stage_sum` (`us`) |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -19,9 +21,9 @@ Measured on one `NVIDIA GeForce RTX 3080 Laptop GPU` (`torch 2.15.0+cu132`, `tri
 
 ## Trade-offs
 
-- **Isotropic `128K` `I8K/I4V`:** `v6 Mode B` (`186.68 us`) is `+8.11 us` slower than `v5.1 Mode B` (`178.57 us`), trading a small spherical screen overhead for `8.46x` to `14.80x` speedups on outlier and skewed keys.
+- **Isotropic `128K` `I8K/I4V`:** `v6 Mode B` (`186.68 us`) is `+8.11 us` slower than `v5.1 Mode B` (`178.57 us`), trading a small spherical screen overhead for `6.23x` to `14.80x` speedups on outlier and skewed keys.
 
-- **Small-`N` real layer (`Dory L5 8K`):** `v6 Mode B I8K/I4V` (`79.97 us`) is `+2.99 us` (`3.7%`) slower than `v5.1` (`76.98 us`) due to screen overhead. Notice also how `eager_inclusive_us` (`175.10 us`) absorbs Python/CUDA launch gaps that `stage_graph_us` (`82.74 us`) excludes.
+- **Small-`N` real layer (`Dory L5 8K`):** `v6 Mode B I8K/I4V` (`79.97 us`) is `+2.99 us` (`3.9%`) slower than `v5.1` (`76.98 us`) due to screen overhead. Notice also how `eager_inclusive_us` (`175.10 us`) absorbs Python/CUDA launch gaps that `stage_graph_us` (`82.74 us`) excludes.
 
 - **Stage timing note:** `stage_graph_us` wraps each stage (`screen`, `compact`, `gather`, `reduce`) in its own 1-kernel CUDA Graph so `stage_graph_sum_us` matches `end_to_end_graph_us` closely. `eager_inclusive_us` includes host launch overhead and is recorded separately to avoid mixing timing modes.
 
@@ -32,6 +34,8 @@ cd studies/wd-csd-v6
 ./check.sh
 ```
 
-`./check.sh` sets `CUDA_VISIBLE_DEVICES=""` and `HF_HOME=/nonexistent`, runs `verify_v6_exact_and_overhead.py` and `bench_wd_csd_v6_gpu.py --dry-run` under `-I -B`, `-I -O -B`, and `-I -B -W error`, checks byte-identical stdout, and verifies `SHA256SUMS`.
+The CPU replay needs PyTorch, NumPy, packaging and Triton 3.7.1 or newer. The script hides CUDA and runs the exact verifier, the benchmark dry run and `test_v6_cpu.py` under `-I -B`, `-I -O -B` and `-I -B -W error`. It compares stdout byte for byte and checks the file hashes. The CPU tests require Triton's interpreter and run all four production kernels. Missing dependencies fail the check.
+
+An index needs at least one token. Optional lengths are a snapshot of an int32 or int64 tensor of shape `[B, H_q]` on the query device, with values from zero through N. Bind again to change them. A zero length gives a zero row. A nonfinite live screen bound poisons the row (count `-1`, NaN output), even if another cluster has a finite anchor.
 
 Re-running the `dory2_4b_l5_nope` live GPU suite requires a local `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16` cache and its companion calibrator module.

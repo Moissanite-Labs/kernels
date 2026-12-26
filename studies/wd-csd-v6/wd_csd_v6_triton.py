@@ -161,13 +161,17 @@ def _wd_csd_screen_split_v6_kernel(
 
             hi = tl.where(live, (mid + width) + pad, -float("inf"))
             lo_min = tl.where(live, (mid - width) - pad, -float("inf"))
-            best_lo, at_lo = tl.max(lo_min, 0, return_indices=True)
+            # Mark invalid lower bounds too. Compaction checks every live
+            # upper bound, so a different cluster cannot hide overflow.
+            lo_ok = tl.abs(lo_min) < float("inf")
+            hi = tl.where(live & ~lo_ok, float("nan"), hi)
+            best_lo, at_lo = tl.max(tl.where(lo_ok, lo_min, -float("inf")), 0, return_indices=True)
             better_lo = (g_idx == g) & (best_lo > anchors)
             pivots = tl.where(better_lo, start + at_lo, pivots)
             anchors = tl.where(better_lo, best_lo, anchors)
 
             if EXACT_PIVOT:
-                mid_live = tl.where(live, mid, -float("inf"))
+                mid_live = tl.where(live & lo_ok, mid, -float("inf"))
                 best_m, at_m = tl.max(mid_live, 0, return_indices=True)
                 better_m = (g_idx == g) & (best_m > mid_maxs)
                 mid_pivs = tl.where(better_m, start + at_m, mid_pivs)
@@ -258,26 +262,29 @@ def _wd_csd_compact_v6_kernel(
         adots = tl.sum(tl.abs(prod), 1) * pivot_scale
         piv_pad = (16.0 * D * eps) * (1.0 + adots)
         safe_dots = tl.where(tok_ok, dots - piv_pad, -float("inf"))
-        piv_best = tl.max(safe_dots, 0)
+        piv_ok = tl.abs(safe_dots) < float("inf")
+        is_pois_i32 = is_pois_i32 | (tl.sum((tok_ok & ~piv_ok).to(tl.int32), 0) > 0).to(tl.int32)
+        piv_best = tl.max(tl.where(piv_ok, safe_dots, -float("inf")), 0)
         use_piv = (is_pois_i32 == 0) & (piv_best > anchor)
         anchor = tl.where(use_piv, piv_best, anchor)
         piv = tl.where(use_piv, mpiv, piv)
 
-    is_pois = is_pois_i32 != 0
-    not_pois = is_pois_i32 == 0
     tau = anchor - margin
     total = tl.full((), 0, tl.int32)
     for start in range(0, C, PACK):
         c = start + tl.arange(0, PACK)
         c_ok = c < C
         hi = tl.load(UB + row * C + c, c_ok, -float("inf"))
-        keep = tl.where(not_pois, c_ok & (c * BC < lg) & (hi >= tau), False)
+        live = c_ok & (c * BC < lg)
+        finite = tl.abs(hi) < float("inf")
+        is_pois_i32 = is_pois_i32 | (tl.sum((live & ~finite).to(tl.int32), 0) > 0).to(tl.int32)
+        keep = tl.where(is_pois_i32 == 0, live & (hi >= tau), False)
         flag = keep.to(tl.int32)
         rank = tl.cumsum(flag, 0)
         tl.store(Ids + row * C + total + rank - 1, c, keep)
         total += tl.sum(flag, 0)
 
-    tl.store(Counts + row, tl.where(is_pois, -1, total))
+    tl.store(Counts + row, tl.where(is_pois_i32 != 0, -1, total))
     tl.store(Pivot + row, piv)
     tl.store(Poison + row, is_pois_i32)
 
@@ -352,7 +359,9 @@ def _wd_csd_gather_v6_kernel(
             bad = tl.where(ks_ok, bad, bad | (c_tok0 < length))
             k_mat = k_mat * tl.where(ks_ok, ks_c, 0.0)
             dot = tl.sum((k_mat - origin[None, :]) * q[None, :], 1) * scale
-            sc = tl.where(ok, dot, -float("inf"))
+            dot_ok = tl.abs(dot) < float("inf")
+            bad = bad | (tl.sum((ok & ~dot_ok).to(tl.int32), 0) > 0)
+            sc = tl.where(ok & dot_ok, dot, -float("inf"))
             nm = tl.maximum(m, tl.max(sc, 0))
             sm = tl.where(nm == -float("inf"), 0.0, nm)
             a = tl.exp(m - sm)
@@ -398,7 +407,9 @@ def _wd_csd_gather_v6_kernel(
                 bad = bad | (tl.sum((ok & (~ks_ok)).to(tl.int32), 0) > 0)
                 k_mat = k_mat * tl.where(ks_ok, ks_t, 0.0)[:, None]
             dot = tl.sum((k_mat - origin[None, :]) * q[None, :], 1) * scale
-            sc = tl.where(ok, dot, -float("inf"))
+            dot_ok = tl.abs(dot) < float("inf")
+            bad = bad | (tl.sum((ok & ~dot_ok).to(tl.int32), 0) > 0)
+            sc = tl.where(ok & dot_ok, dot, -float("inf"))
             nm = tl.maximum(m, tl.max(sc, 0))
             sm = tl.where(nm == -float("inf"), 0.0, nm)
             a = tl.exp(m - sm)
@@ -513,18 +524,12 @@ def _index_mac(
     ks: torch.Tensor, vs: torch.Tensor, vz: torch.Tensor,
     bminmax: torch.Tensor, bscale: torch.Tensor, r_mid: torch.Tensor,
 ) -> bytes:
-    return _mac_tuple(
-        b"wd_csd_v6_idx",
-        (m_code, block, n, c, d, b, h_kv,
-         k_store.data_ptr(), k_store._version,
-         v_store.data_ptr(), v_store._version,
-         ks.data_ptr(), ks._version,
-         vs.data_ptr(), vs._version,
-         vz.data_ptr(), vz._version,
-         bminmax.data_ptr(), bminmax._version,
-         bscale.data_ptr(), bscale._version,
-         r_mid.data_ptr(), r_mid._version),
+    tensors = (k_store, v_store, ks, vs, vz, bminmax, bscale, r_mid)
+    bindings = tuple(
+        (t.data_ptr(), t._version, tuple(t.shape), t.stride(), t.dtype, t.device)
+        for t in tensors
     )
+    return _mac_tuple(b"wd_csd_v6_idx", (m_code, block, n, c, d, b, h_kv, bindings))
 
 
 def _verify_index(idx: V6Index) -> None:
@@ -558,6 +563,8 @@ def build_v6_index(
     """Build exact-certified WD-CSD v6 hybrid Ball + Asymmetric INT8 DC-Box index (264 B/cluster)."""
     _require(k.ndim == 4 and v.shape == k.shape, "k and v must be 4D [B, H_kv, N, D] with equal shape")
     b, h_kv, n, d = map(int, k.shape)
+    _require(b > 0 and h_kv > 0 and 0 < n <= 2**31 - 1, "B, H_kv and N must be positive with N in int32")
+    _require(k.device == v.device, "K and V must share a device")
     _require(block in (16, 32, 64) and d in (64, 128), "supported block in {16,32,64}, D in {64,128}")
     _require(bool(torch.isfinite(k).all().item()) and bool(torch.isfinite(v).all().item()), "non-finite K/V")
     mode_map = {"bf16": 0, "int8_cluster": 1, "int8_token": 2, "int8k_int4v": 3}
@@ -716,10 +723,11 @@ def make_v6_workspace(
 
 
 class CUDAGraphV6:
-    def __init__(self, graph: torch.cuda.CUDAGraph, out_view: torch.Tensor | None, idx: V6Index):
+    def __init__(self, graph: torch.cuda.CUDAGraph, out_view: torch.Tensor | None, idx: V6Index, lengths: torch.Tensor):
         self._graph = graph
         self._out = out_view
         self._idx = idx
+        self._lengths = lengths
 
     def replay(self) -> torch.Tensor | None:
         _verify_index(self._idx)
@@ -770,7 +778,15 @@ class BoundV6Decode:
         _require(math.isfinite(self.s_val) and self.s_val > 0.0, "scale must be positive and finite in FP32")
         _require(math.isfinite(self.m_val), "margin must be finite in FP32")
         self.masked = lengths is not None
-        self.len_t = lengths.to(torch.int32).contiguous() if self.masked else ws.dummy_len
+        self.len_t = ws.dummy_len
+        if lengths is not None:
+            _require(isinstance(lengths, torch.Tensor) and lengths.shape == (idx.b, self.h_q)
+                     and lengths.dtype in (torch.int32, torch.int64) and lengths.device == q_c.device
+                     and lengths.layout == torch.strided, "lengths must be int32 or int64 [B, H_q] on Q device")
+            # Snapshot before validation so caller writes cannot invalidate a captured decode.
+            snapshot = lengths.clone(memory_format=torch.contiguous_format)
+            _require(bool(((snapshot >= 0) & (snapshot <= idx.n)).all().item()), "lengths outside [0,N]")
+            self.len_t = snapshot.to(torch.int32)
         self.exact_pivot = exact_pivot
         self.audit = audit
         self.max_splits = max_splits
@@ -867,7 +883,7 @@ class BoundV6Decode:
         with torch.cuda.graph(g, stream=stream):
             self.run()
         torch.cuda.current_stream().wait_stream(stream)
-        return CUDAGraphV6(g, self.out_view, self.idx)
+        return CUDAGraphV6(g, self.out_view, self.idx, self.len_t)
 
     def capture_stage_graphs(self, *, warmup: int = 2) -> StageGraphsV6:
         """Capture each of the 4 stages in its own 1-kernel CUDA graph after populating workspace."""
@@ -885,7 +901,7 @@ class BoundV6Decode:
             with torch.cuda.graph(cg, stream=s):
                 fn()
             torch.cuda.current_stream().wait_stream(s)
-            return CUDAGraphV6(cg, None, self.idx)
+            return CUDAGraphV6(cg, None, self.idx, self.len_t)
 
         return StageGraphsV6(
             _cap(self._launch_screen),
@@ -911,7 +927,8 @@ def bind_v6_decode(
     _verify_index(idx)
     _require(q.ndim == 3 and q.shape[0] == idx.b and q.shape[2] == idx.d, "Q must be [B, H_q, D]")
     h_q = int(q.shape[1])
-    _require(h_q % idx.h_kv == 0, "H_q must be divisible by H_kv")
+    _require(q.device == idx.k.device, "Q and index must share a device")
+    _require(h_q > 0 and h_q % idx.h_kv == 0, "H_q must be divisible by H_kv")
     q_c = q.contiguous()
     ws = workspace if workspace is not None else make_v6_workspace(q_c, idx, max_splits=max_splits, audit=audit)
     _require(ws.rows == idx.b * h_q and ws.c == idx.c and ws.d == idx.d and ws.max_splits == max_splits,
