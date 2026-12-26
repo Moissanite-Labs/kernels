@@ -68,10 +68,16 @@ The two misses are RTX BF16 isotropic 128K Mode B (214.938 vs 206.746 µs, ball 
 
 For #57 Dory L5 at 8K, 32K, 128K and 512K, hybrid removed 0, 4, 14 and 32 additional head-clusters and took 4.77, 4.07, 35.20 and 132.29 µs longer, respectively. Those aggregates cannot predict gate coverage. The Dory weights and per-block traces are absent. Treat the 50% rule as an in-sample control pending held-out layer traces. Never feed hybrid activity back as ball activity.
 
+## Shared inputs for the two screens
+
+Run `python3 -I -B shared_fixture.py --emit > shared.json` to generate a small cross-device control (SHA-256 `ff5ecfa0a403ca1c55207782d325777aaedc3056c261660dc5644cc3bb46754c`). Feed the same `stored_k[1037][128]` and `q[4][128]` to each screen with one KV head, block size 32, scale 1 and margin 20. Use the same valid length for all four heads in each of the nine cases. Compare retained IDs with `hybrid_ids_by_head` in **both** modes. This is a screen-only fixture. If a builder requires V, zeros suffice.
+
+The keys are exact BF16 and INT8 with scale one. The first 16 clusters have radius at most √8. The next 16 add a ±64 deviation orthogonal to every query, then 13 keys exercise the tail. The two centers agree by construction. A matching center scores 128, any other scores zero. The first tile supplies a lower bound above 104 when a match exists. The projected box gives nonmatching upper bounds below 65 even with the upward-rounded Metal scale and pad. Thus the margin-20 mask is unambiguous. The script checks the geometry and exact token logits. The expected IDs have yet to be tested on the devices.
+
 ## Integration checklist
 
 1. Build and version the threshold with the stored keys, widths, scale, center and radius. Recompute on append, repack or cache reuse. Reject stale metadata and preserve poison handling. Keep validating the scale even on a skipped tile unless an immutable validated index guarantees it.
-2. Start on Metal with one threshold per KV group or split. Compute a uniform GQA decision **before** the separate box prefetch. Keep all threadgroup barriers uniform. On Triton retain endpoint loads, order checks and the live-key ExactPivot upgrade.
+2. Start on Metal with one threshold per KV group or split. Compute a uniform GQA decision **before** the separate box prefetch. Keep all threadgroup barriers uniform. On Triton retain endpoint loads, order checks and the live-key ExactPivot upgrade. Include the byte array in [#56’s updated index checks](https://github.com/Moissanite-Labs/kernels/blob/89642c68e68b0293e2f22426106d836fc14d6571/studies/wd-csd-v6/wd_csd_v6_triton.py#L510-L536) on eager and graph replay paths. Keep its positive scale and nonnegative margin checks.
 3. Preserve the original FP32 pad, partial-mask `mean_valid`, `2⁻¹²⁶ × (q_l1 × scale)` order, empty rows and inclusive `UB >= anchor − margin`. Compare upper bounds, pivots, kept IDs and FP64 violations to full hybrid, including mixed heads, ties and tail lengths.
 4. Measure screen and full decode with the extra checks, synchronization and index cost included. Compare matched GPU-resident arms, hold out Dory queries and keep energy rails separate.
 

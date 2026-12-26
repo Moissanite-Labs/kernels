@@ -23,6 +23,7 @@ verify_python() {
 }
 
 verify_python verify_gate.py "$scratch/test_gate"
+verify_python shared_fixture.py
 verify_python receipts.py "$@"
 "$scratch/replay"
 if [[ "${HOLDOUT:-0}" == 1 ]]; then
