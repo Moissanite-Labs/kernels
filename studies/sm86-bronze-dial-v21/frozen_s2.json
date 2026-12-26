@@ -1,0 +1,35 @@
+{
+ "primary": {
+  "kernels": 35,
+  "loss": 0.008985445,
+  "starts_reaching_optimum": "18/18",
+  "theta_eighths": [
+   32,
+   230,
+   2018,
+   128,
+   18,
+   0
+  ]
+ },
+ "secondary": {
+  "kernels": 31,
+  "loss": 0.024374776,
+  "loss_without_w": 0.05389702,
+  "theta_eighths": [
+   32,
+   230,
+   2018,
+   128,
+   18,
+   36
+  ]
+ },
+ "sha256": {
+  "common.py": "7618d5528f76c5d7788558c7558ab3c8ac5f8a4c3d957686cd228a5ec24944fd",
+  "fit_s2.cpp": "faed35e6ed3e9b09e381c2e3639a88bdad08c461401bca33293a1829baadbb0d",
+  "fit_train.py": "e26f9532f87e0be0ff73345f9908441349c931954f721cbdf3bd7f9cc2c1df21",
+  "law_s2.hpp": "fe8f1d11fe85e7dd2ffd81c853797d9bdf080894c26cb0099eea95cce42ace73",
+  "law_s2.py": "cdae2a9b7ac3f995dc3fc347b173e821a7ff549710a571fce367cad90b42e8ce"
+ }
+}
