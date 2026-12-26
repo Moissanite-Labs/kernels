@@ -1,15 +1,25 @@
 // Clean-room independent verifier (V021):
-// 1. Part E exact verification & locked-P6 Metal benchmark of ahrazzle's zero-multiply
+// 1. Part E exact verification & locked-P6 Metal benchmark of zero-multiply
 //    `ushort` shift-sub (23,31) swizzle vs raw, +1 pad, XOR, and int32 (23,31)
-//    across strides s in {31, 32, 33, 1024} x bases {0, 1, 7, 16} (32KB = 8192-word TGEM!).
-//    Uses ILP-4 saturated throughput + branch-free specialized kernels + exact checksum check!
-// 2. Generates clean-room kernels#47 companion CSV (`m1max_k47_copy_calibration.csv`)
-//    with exact IOReport AMC Stats GFX/GFX1/DCS byte counts & zero-bubble pipelining!
+//    across strides s in {31, 32, 33, 1024} x bases {0, 1, 7, 16} (4096-word logical tile).
+//    Uses ILP-4 saturated throughput + branch-free specialized kernels + full 8-warp TG checksum.
+// 2. Generates canonical warm 100-row kernels#47 companion CSV (default:
+//    `data/m1max_k47_copy_calibration.csv`, or argv[1]) covering 2 storage modes x 5 patterns x
+//    5 sizes {16,32,48,128,256} MiB x 2 bandwidth units {1e9_B_per_s, GiB_per_s}, with explicit
+//    pre-sweep warmup, isolated post-timing IOReport AMC Stats GFX DCS RD counters (`NA` for
+//    absent `GFX1 DCS RD`), and 0 checksum mismatches.
 // Zero shared code with sibling agents.
+//
+// Build:
+//   clang++ -O2 -fobjc-arc -Wall -Wextra -Wno-deprecated-declarations \
+//     verify_016_ushort_23_31_and_k47.mm -o verify_016_ushort_23_31_and_k47 \
+//     -framework Foundation -framework Metal
 
 #import <Foundation/Foundation.h>
 #import <Metal/Metal.h>
 #include <dlfcn.h>
+#include <errno.h>
+#include <math.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -44,78 +54,49 @@ static int rep_init(struct Rep *r) {
     r->fmt = (IORepGetFmt_t)dlsym(r->lib, "IOReportChannelGetFormat");
     r->sval = (IORepSimpleVal_t)dlsym(r->lib, "IOReportSimpleGetIntegerValue");
     r->iter = (IORepIterate_t)dlsym(r->lib, "IOReportIterate");
+    if (!r->copyGroup || !r->createSub || !r->samples || !r->delta ||
+        !r->name || !r->fmt || !r->sval || !r->iter) {
+        return -2;
+    }
     CFDictionaryRef c = r->copyGroup(CFSTR("AMC Stats"), NULL, 0, 0, 0);
+    if (!c) return -3;
     CFMutableDictionaryRef m = CFDictionaryCreateMutableCopy(kCFAllocatorDefault, 0, c);
     CFRelease(c);
     r->sub = r->createSub(NULL, m, &r->ch, 0, NULL);
     CFRelease(m);
-    return (r->sub && r->ch) ? 0 : -2;
+    return (r->sub && r->ch) ? 0 : -4;
 }
 
 static void rep_gfx_amc(struct Rep *r, CFDictionaryRef s0, CFDictionaryRef s1,
                         int64_t *gfx_rd, int64_t *gfx1_rd, int64_t *gfx_dcs_rd, int64_t *gfx1_dcs_rd) {
-    __block int64_t a=0, b=0, c=0, d=-1;
+    __block int64_t a = 0, b = 0, c = 0, d = -1;
     CFDictionaryRef dl = r->delta(s0, s1, NULL);
-    r->iter(dl, ^int(CFDictionaryRef ch) {
-        if (r->fmt(ch) != 1) return 0;
-        char nb[64] = {0};
-        CFStringRef nm = r->name(ch);
-        if (nm) CFStringGetCString(nm, nb, sizeof(nb), kCFStringEncodingUTF8);
-        int64_t v = r->sval(ch, 0);
-        if (strcmp(nb, "GFX RD") == 0) a = v;
-        else if (strcmp(nb, "GFX1 RD") == 0) b = v;
-        else if (strcmp(nb, "GFX DCS RD") == 0) c = v;
-        else if (strcmp(nb, "GFX1 DCS RD") == 0) d = v;
-        return 0;
-    });
-    CFRelease(dl);
+    if (dl) {
+        r->iter(dl, ^int(CFDictionaryRef ch) {
+            if (r->fmt(ch) != 1) return 0;
+            char nb[64] = {0};
+            CFStringRef nm = r->name(ch);
+            if (nm) CFStringGetCString(nm, nb, sizeof(nb), kCFStringEncodingUTF8);
+            int64_t v = r->sval(ch, 0);
+            if (strcmp(nb, "GFX RD") == 0) a = v;
+            else if (strcmp(nb, "GFX1 RD") == 0) b = v;
+            else if (strcmp(nb, "GFX DCS RD") == 0) c = v;
+            else if (strcmp(nb, "GFX1 DCS RD") == 0) d = v;
+            return 0;
+        });
+        CFRelease(dl);
+    }
     *gfx_rd = a; *gfx1_rd = b; *gfx_dcs_rd = c; *gfx1_dcs_rd = d;
 }
 
-// Branch-free specialized Metal kernels using function_constant so ZERO runtime branch overhead!
+// Branch-free specialized Metal kernels using function_constant so ZERO runtime branch overhead.
 static const char *kMetal = R"(
 #include <metal_stdlib>
 using namespace metal;
 
 constant uint kMode [[function_constant(0)]]; // 0=raw, 1=pad+1, 2=xor, 3=int32_(23,31), 4=ushort_(23,31)
 
-// Map logical linear index x in [0..8191] -> physical TGEM address in [0..8191] (or [0..8447] for pad+1)
-inline uint map_addr(uint x) {
-    if (kMode == 0) {
-        return x;
-    } else if (kMode == 1) {
-        // +1 pad per 32-word row: row*33 + col (fits in 7936 <= 8192 words for x < 7936; wrap rows mod 248)
-        uint row = (x >> 5) & 247u; // keep within 8184 words (< 32 KB)
-        return row * 33u + (x & 31u);
-    } else if (kMode == 2) {
-        uint row = x >> 5;
-        uint col = (x ^ row) & 31u;
-        return (row << 5) | col;
-    } else if (kMode == 3) {
-        uint q = x >> 5;
-        uint r = x >> 10;
-        uint bank = (x + 23u * q + 31u * r) & 31u;
-        return (q << 5) | bank;
-    } else {
-        // ahrazzle zero-multiply ushort shift-sub (23,31)!
-        ushort xs = ushort(x);
-        ushort q = xs >> 5;
-        ushort r = xs >> 10;
-        ushort bank = (xs - (q << 3) - q - r) & 31;
-        return uint((q << 5) | bank);
-    }
-}
-
-// Note: to make pad+1 fit strictly inside 32KB (8192 floats) for s=1024 (which reaches x=31*1024+16 = 31760),
-// we wrap logical x mod 8192 (or mod 7936 for pad+1? Wait: for s=1024, 32*1024 = 32768 = 4*8192!
-// Wrapping x &= 8191 makes s=1024 wrap every 8 lanes -> bank conflicts STILL exact 32-way on raw/pad+1/xor,
-// because (t*1024) & 8191 = (t & 7)*1024, which has r = t&7! Wait: 32KB TGEM has ONLY 8192 4B words!
-// For s=1024, 32 lanes with x = (base + lane*s) & 8191 hit 8 distinct 1024-word (r=0..7) blocks,
-// each with q=32*r -> bank_raw=base&31 (32-way!), bank_pad1=(32*r*33+base)&31=(base)&31 (32-way!),
-// bank_xor=(base^(32*r))&31=(base)&31 (32-way!), bank_(23,31)=(base+23*32*r+31*r)&31=(base-r)&31 (ONLY 4-way = 8 distinct banks!!).
-// For pad+1 to not exceed 8192 floats (32 KB), we use a 4096-word logical tile (128 rows x 33 = 4224 floats = 16.9 KB)!
-// Wait: at 4096 words (128 rows), r = x>>10 is in {0,1,2,3} (4 distinct banks -> 8-way for (23,31) vs 32-way for raw/pad+1/xor)!
-// Let's use 4096-word logical space (16 KB; pad+1 uses 128*33 = 4224 floats = 16.9 KB <= 32 KB!).
+// 4096-word logical tile (16 KB; pad+1 uses 128*33 = 4224 floats = 16.9 KB <= 32 KB TGEM).
 inline uint map_addr_4k(uint x) {
     x &= 4095u;
     if (kMode == 0) {
@@ -129,6 +110,7 @@ inline uint map_addr_4k(uint x) {
         uint r = x >> 10;
         return (q << 5) | ((x + 23u * q + 31u * r) & 31u);
     } else {
+        // Zero-multiply ushort shift-sub (23,31) bank skew
         ushort xs = ushort(x);
         ushort q = xs >> 5;
         ushort r = xs >> 10;
@@ -145,8 +127,8 @@ kernel void tgem_swizzle_ilp4(
     uint tid [[thread_index_in_threadgroup]],
     uint tgid [[threadgroup_position_in_grid]]
 ) {
-    threadgroup float smem[4224]; // fits 128x33 = 4224 floats (16.9 KB)
-    // Init physical smem so logical value at logical x is deterministic across all 5 swizzles!
+    threadgroup float smem[4224];
+    threadgroup float warp_sums[8];
     for (uint lx = tid; lx < 4096u; lx += 256u) {
         smem[map_addr_4k(lx)] = float((lx * 13u + tgid) & 255u) * 0.001f;
     }
@@ -163,26 +145,34 @@ kernel void tgem_swizzle_ilp4(
         a2 += smem[map_addr_4k(b + 2u)];
         a3 += smem[map_addr_4k(b + 3u)];
     }
-    float s = simd_sum(a0 + a1 + a2 + a3);
-    if (lane == 0 && warp == 0) out[tgid] = s;
+    // Full 8-warp threadgroup reduction so every lane of every warp contributes to out[tgid].
+    float ws = simd_sum(a0 + a1 + a2 + a3);
+    if (lane == 0u) warp_sums[warp] = ws;
+    threadgroup_barrier(mem_flags::mem_threadgroup);
+    if (warp == 0u) {
+        float v = (lane < 8u) ? warp_sums[lane] : 0.0f;
+        float tg_sum = simd_sum(v);
+        if (lane == 0u) out[tgid] = tg_sum;
+    }
 }
 
-// Pure FP32 FMA reference kernel to verify locked P6 (1296 MHz) clock!
+// Pure FP32 FMA reference kernel (8 independent accumulators) to lock and verify P6 (1296 MHz).
 kernel void p6_ref_fma(
     device float *out [[buffer(0)]],
     constant uint &iters [[buffer(1)]],
     uint gid [[thread_position_in_grid]]
 ) {
-    float a = 1.0f + float(gid & 63) * 1e-4f, b = 1.00001f, c = 0.00001f;
-    float d = 0.99999f, e = 1.00002f, f = 0.99998f, g = 1.00003f, h = 0.99997f;
+    float a0 = 1.0f + float(gid & 63) * 1e-4f, a1 = 1.0001f, a2 = 0.9999f, a3 = 1.0002f;
+    float a4 = 0.9998f, a5 = 1.0003f, a6 = 0.9997f, a7 = 1.0004f;
+    float b = 0.999999f, c = 1.0e-5f;
     for (uint i = 0; i < iters; i++) {
-        a = fma(a, b, c); d = fma(d, b, c); e = fma(e, b, c); f = fma(f, b, c);
-        g = fma(g, b, c); h = fma(h, b, c); a = fma(a, d, c); e = fma(e, f, c);
+        a0 = fma(a0, b, c); a1 = fma(a1, b, c); a2 = fma(a2, b, c); a3 = fma(a3, b, c);
+        a4 = fma(a4, b, c); a5 = fma(a5, b, c); a6 = fma(a6, b, c); a7 = fma(a7, b, c);
     }
-    out[gid] = a + d + e + f + g + h;
+    out[gid] = a0 + a1 + a2 + a3 + a4 + a5 + a6 + a7;
 }
 
-// kernels#47 streaming uint4 read with exact reduction checksum
+// Streaming uint4 read with exact full-threadgroup uint32 reduction checksum.
 kernel void k47_stream_read(
     device const uint4 *buf [[buffer(0)]],
     device uint *out_sum [[buffer(1)]],
@@ -212,63 +202,95 @@ static int cmp_d(const void *a, const void *b) {
 }
 
 static void fill_pat(uint32_t *p, size_t n, int pat, uint32_t *exp_sum) {
-    uint32_t s = 0; uint64_t rng = 0x9e3779b97f4a7c15ULL;
+    uint32_t s = 0;
+    uint64_t rng = 0x9e3779b97f4a7c15ULL;
     for (size_t i = 0; i < n; i++) {
         uint32_t v = 0;
         if (pat == 0) v = 0;
         else if (pat == 1) v = 0x01010101u;
-        else if (pat == 2) { rng^=rng>>12; rng^=rng<<25; rng^=rng>>27; v = (uint32_t)((rng*0x2545F4914F6CDD1DULL) & 0x03030303u) + 0x01010101u; }
-        else if (pat == 3) v = (uint32_t)i;
-        else { rng^=rng>>12; rng^=rng<<25; rng^=rng>>27; v = (uint32_t)((rng*0x2545F4914F6CDD1DULL) >> 32); }
-        p[i] = v; s += v;
+        else if (pat == 2) {
+            rng ^= rng >> 12; rng ^= rng << 25; rng ^= rng >> 27;
+            v = (uint32_t)((rng * 0x2545F4914F6CDD1DULL) & 0x03030303u) + 0x01010101u;
+        } else if (pat == 3) v = (uint32_t)i;
+        else {
+            rng ^= rng >> 12; rng ^= rng << 25; rng ^= rng >> 27;
+            v = (uint32_t)((rng * 0x2545F4914F6CDD1DULL) >> 32);
+        }
+        p[i] = v;
+        s += v;
     }
     *exp_sum = s;
 }
 
-int main(void) {
+static void run_p6_warmup(id<MTLCommandQueue> q, id<MTLComputePipelineState> refPSO,
+                          id<MTLBuffer> outB, uint32_t ntgs, uint32_t tg_sz,
+                          double *out_tf) {
+    uint32_t ref_it = 2000;
+    NSMutableArray<id<MTLCommandBuffer>> *w = [NSMutableArray arrayWithCapacity:30];
+    for (int i = 0; i < 30; i++) {
+        id<MTLCommandBuffer> cb = [q commandBuffer];
+        id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
+        [enc setComputePipelineState:refPSO];
+        [enc setBuffer:outB offset:0 atIndex:0];
+        [enc setBytes:&ref_it length:4 atIndex:1];
+        [enc dispatchThreadgroups:MTLSizeMake(ntgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(tg_sz, 1, 1)];
+        [enc endEncoding];
+        [cb commit];
+        [w addObject:cb];
+    }
+    [w.lastObject waitUntilCompleted];
+    if (out_tf) {
+        double dt = w.lastObject.GPUEndTime - w.lastObject.GPUStartTime;
+        *out_tf = (double)ntgs * tg_sz * ref_it * 16.0 / dt / 1e12;
+    }
+}
+
+int main(int argc, char **argv) {
     @autoreleasepool {
+        const char *csv_path = (argc > 1) ? argv[1] : "data/m1max_k47_copy_calibration.csv";
+
+        // Part E exact exhaustive verification of ushort shift-sub (23,31) across x in [0..8191]
+        int part_e_mismatches = 0;
+        for (uint32_t x = 0; x < 8192u; x++) {
+            uint32_t q = x >> 5, r = x >> 10;
+            uint32_t b_i32 = (x + 23u * q + 31u * r) & 31u;
+            uint16_t xs = (uint16_t)x, qs = (uint16_t)(xs >> 5), rs = (uint16_t)(xs >> 10);
+            uint16_t b_u16 = (uint16_t)((xs - (uint16_t)(qs << 3) - qs - rs) & 31u);
+            if (b_i32 != (uint32_t)b_u16) part_e_mismatches++;
+        }
+        printf("Part E exact check (x=0..8191): %d / 8192 mismatches\n", part_e_mismatches);
+        if (part_e_mismatches != 0) return 2;
+
         id<MTLDevice> dev = MTLCreateSystemDefaultDevice();
+        if (!dev) { fprintf(stderr, "ERROR: no Metal device\n"); return 1; }
         NSError *err = nil;
         id<MTLLibrary> lib = [dev newLibraryWithSource:[NSString stringWithUTF8String:kMetal] options:nil error:&err];
-        if (!lib) { printf("Metal err: %s\n", err.localizedDescription.UTF8String); return 1; }
+        if (!lib) { fprintf(stderr, "ERROR: Metal compile failed: %s\n", err.localizedDescription.UTF8String); return 1; }
         id<MTLCommandQueue> q = [dev newCommandQueue];
 
-        // Pre-compile all 5 specialized branch-free PSOs BEFORE timing!
+        // Pre-compile all 5 specialized branch-free PSOs before timing.
         id<MTLComputePipelineState> psos[5];
         for (uint32_t m = 0; m < 5; m++) {
             MTLFunctionConstantValues *fc = [MTLFunctionConstantValues new];
             [fc setConstantValue:&m type:MTLDataTypeUInt atIndex:0];
             id<MTLFunction> fn = [lib newFunctionWithName:@"tgem_swizzle_ilp4" constantValues:fc error:&err];
             psos[m] = [dev newComputePipelineStateWithFunction:fn error:&err];
+            if (!psos[m]) { fprintf(stderr, "ERROR: PSO[%u] failed: %s\n", m, err.localizedDescription.UTF8String); return 1; }
         }
         id<MTLComputePipelineState> refPSO = [dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"p6_ref_fma"] error:&err];
         id<MTLComputePipelineState> readPSO = [dev newComputePipelineStateWithFunction:[lib newFunctionWithName:@"k47_stream_read"] error:&err];
+        if (!refPSO || !readPSO) { fprintf(stderr, "ERROR: ref/read PSO failed\n"); return 1; }
 
-        // Warm up GPU cleanly to locked P6 (1296 MHz)
         const uint32_t ntgs = 128, tg_sz = 256;
         id<MTLBuffer> outB = [dev newBufferWithLength:ntgs * tg_sz * 4 options:MTLResourceStorageModeShared];
-        uint32_t ref_it = 2000;
-        {
-            NSMutableArray<id<MTLCommandBuffer>> *w = [NSMutableArray arrayWithCapacity:30];
-            for (int i = 0; i < 30; i++) {
-                id<MTLCommandBuffer> cb = [q commandBuffer];
-                id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
-                [enc setComputePipelineState:refPSO];
-                [enc setBuffer:outB offset:0 atIndex:0];
-                [enc setBytes:&ref_it length:4 atIndex:1];
-                [enc dispatchThreadgroups:MTLSizeMake(ntgs,1,1) threadsPerThreadgroup:MTLSizeMake(tg_sz,1,1)];
-                [enc endEncoding]; [cb commit]; [w addObject:cb];
-            }
-            [w.lastObject waitUntilCompleted];
-            double dt = w.lastObject.GPUEndTime - w.lastObject.GPUStartTime;
-            double tf = (double)ntgs * tg_sz * ref_it * 16.0 / dt / 1e12;
-            printf("=== V021: ahrazzle Zero-Multiply ushort (23,31) Swizzle Audit (P6 ref=%.2f TF) ===\n", tf);
-        }
+        double p6_tf = 0.0;
+        run_p6_warmup(q, refPSO, outB, ntgs, tg_sz, &p6_tf);
+        printf("=== V021: Zero-Multiply ushort (23,31) Swizzle Audit (P6 ref=%.2f TF, full 8-warp TG checksum) ===\n", p6_tf);
 
         const uint32_t strides[] = {31, 32, 33, 1024};
         const uint32_t bases[] = {0, 1, 7, 16};
         const char *mnames[] = {"raw", "pad+1", "XOR", "int32(23,31)", "u16(23,31)"};
-        const uint32_t iters = 4096; // 4 loads/iter * 4096 * 256 thr * 128 TGs * 4 B = 2.147 GB TGEM traffic!
+        const uint32_t iters = 4096;
         const double tgem_bytes = (double)ntgs * tg_sz * iters * 4.0 * 4.0;
 
         printf("Logical tile = 4096 words (16 KB); TGEM traffic = %.3f GB/dispatch; 128 TGs x 256 thr (ILP-4)\n", tgem_bytes / 1e9);
@@ -278,13 +300,12 @@ int main(void) {
 
         for (int si = 0; si < 4; si++) {
             uint32_t st = strides[si];
-            float ref_chk[4] = {0};
+            double ref_chk[4] = {0};
             for (int m = 0; m < 5; m++) {
                 double tb_b[4];
                 int chk_ok = 1;
                 for (int bi = 0; bi < 4; bi++) {
                     uint32_t b = bases[bi];
-                    // Pipelined 16 CBs (take steady median of last 10!)
                     NSMutableArray<id<MTLCommandBuffer>> *cbs = [NSMutableArray arrayWithCapacity:16];
                     for (int r = 0; r < 16; r++) {
                         id<MTLCommandBuffer> cb = [q commandBuffer];
@@ -294,18 +315,20 @@ int main(void) {
                         [enc setBytes:&st length:4 atIndex:1];
                         [enc setBytes:&b length:4 atIndex:2];
                         [enc setBytes:&iters length:4 atIndex:3];
-                        [enc dispatchThreadgroups:MTLSizeMake(ntgs,1,1) threadsPerThreadgroup:MTLSizeMake(tg_sz,1,1)];
-                        [enc endEncoding]; [cb commit]; [cbs addObject:cb];
+                        [enc dispatchThreadgroups:MTLSizeMake(ntgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(tg_sz, 1, 1)];
+                        [enc endEncoding];
+                        [cb commit];
+                        [cbs addObject:cb];
                     }
                     [cbs.lastObject waitUntilCompleted];
                     double ds[10];
-                    for (int r = 6; r < 16; r++) ds[r-6] = cbs[r].GPUEndTime - cbs[r].GPUStartTime;
+                    for (int r = 6; r < 16; r++) ds[r - 6] = cbs[r].GPUEndTime - cbs[r].GPUStartTime;
                     qsort(ds, 10, sizeof(double), cmp_d);
                     tb_b[bi] = tgem_bytes / ds[5] / 1e12;
-                    float sum = 0;
-                    for (uint32_t t = 0; t < ntgs; t++) sum += ((float *)outB.contents)[t];
+                    double sum = 0.0;
+                    for (uint32_t t = 0; t < ntgs; t++) sum += (double)((float *)outB.contents)[t];
                     if (m == 0) ref_chk[bi] = sum;
-                    else if (fabsf(sum - ref_chk[bi]) > 1.0f) chk_ok = 0;
+                    else if (fabs(sum - ref_chk[bi]) > 1e-4 * fabs(ref_chk[bi]) + 1e-1) chk_ok = 0;
                 }
                 double mn = tb_b[0];
                 for (int bi = 1; bi < 4; bi++) if (tb_b[bi] < mn) mn = tb_b[bi];
@@ -315,101 +338,165 @@ int main(void) {
             printf("------------------------------------------------------------------------------------------------\n");
         }
 
-        // ==================== Part 2: kernels#47 Companion CSV ====================
-        printf("\n=== V021b: Generating kernels#47 Companion CSV (checks/m1max_k47_copy_calibration.csv) ===\n");
+        // ==================== Part 2: Canonical Warm 100-Row k47 Companion CSV ====================
+        printf("\n=== V021b: Generating canonical warm 100-row k47 CSV (%s) ===\n", csv_path);
         struct Rep rep;
         int rok = (rep_init(&rep) == 0);
-        FILE *fp = fopen("data/m1max_k47_copy_calibration.csv", "w");
+        FILE *fp = fopen(csv_path, "w");
+        if (!fp) {
+            fprintf(stderr, "ERROR: fopen(%s, \"w\") failed: %s\n", csv_path, strerror(errno));
+            return 1;
+        }
         fprintf(fp, "storage_mode,pattern,bytes,reps,dispatch_count,median_us,logical_read_bytes,ior_gfx_dcs_rd_bytes,ior_gfx1_dcs_rd_bytes,checksum_mismatches,bw_gbps,bw_unit\n");
 
-        const size_t k47_sizes[] = {16, 128, 256}; // MiB
+        const size_t k47_sizes[] = {16, 32, 48, 128, 256}; // MiB (5 sizes x 5 patterns x 2 modes x 2 units = 100 rows)
         const char *pnames[] = {"zero_0x00", "const_0x01", "lowent_2b", "ramp_u32", "PRNG_null"};
         const int r_tgs = 2048;
+        const int n_disp = 10;
         id<MTLBuffer> sumB = [dev newBufferWithLength:r_tgs * 4 options:MTLResourceStorageModeShared];
 
-        for (int mode = 0; mode < 2; mode++) {
-            const char *mstr = (mode == 0) ? "Shared" : "Private";
-            for (int si = 0; si < 3; si++) {
-                size_t bytes = k47_sizes[si] * 1024ULL * 1024ULL;
-                uint32_t nv4 = (uint32_t)(bytes / 16);
-                for (int pat = 0; pat < 5; pat++) {
-                    id<MTLBuffer> stg = [dev newBufferWithLength:bytes options:MTLResourceStorageModeShared];
-                    uint32_t exp_sum = 0;
-                    fill_pat((uint32_t *)stg.contents, bytes / 4, pat, &exp_sum);
-                    id<MTLBuffer> buf = stg;
-                    if (mode == 1) {
-                        buf = [dev newBufferWithLength:bytes options:MTLResourceStorageModePrivate];
-                        id<MTLCommandBuffer> bcb = [q commandBuffer];
-                        id<MTLBlitCommandEncoder> be = [bcb blitCommandEncoder];
-                        [be copyFromBuffer:stg sourceOffset:0 toBuffer:buf destinationOffset:0 size:bytes];
-                        [be endEncoding]; [bcb commit]; [bcb waitUntilCompleted];
-                    }
-                    // Warmup 10 CBs pipelined into 10 timed CBs (ZERO waitUntilCompleted bubble!)
-                    int n_warm = (k47_sizes[si] == 16) ? 20 : 8;
-                    int n_disp = (k47_sizes[si] == 16) ? 20 : 10;
-                    for (int w = 0; w < n_warm; w++) {
-                        id<MTLCommandBuffer> cb = [q commandBuffer];
-                        id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
-                        [enc setComputePipelineState:readPSO];
-                        [enc setBuffer:buf offset:0 atIndex:0]; [enc setBuffer:sumB offset:0 atIndex:1];
-                        [enc setBytes:&nv4 length:4 atIndex:2];
-                        [enc dispatchThreadgroups:MTLSizeMake(r_tgs,1,1) threadsPerThreadgroup:MTLSizeMake(256,1,1)];
-                        [enc endEncoding]; [cb commit];
-                    }
-                    NSMutableArray<id<MTLCommandBuffer>> *cbs = [NSMutableArray arrayWithCapacity:n_disp];
-                    for (int r = 0; r < n_disp; r++) {
-                        id<MTLCommandBuffer> cb = [q commandBuffer];
-                        id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
-                        [enc setComputePipelineState:readPSO];
-                        [enc setBuffer:buf offset:0 atIndex:0]; [enc setBuffer:sumB offset:0 atIndex:1];
-                        [enc setBytes:&nv4 length:4 atIndex:2];
-                        [enc dispatchThreadgroups:MTLSizeMake(r_tgs,1,1) threadsPerThreadgroup:MTLSizeMake(256,1,1)];
-                        [enc endEncoding]; [cb commit]; [cbs addObject:cb];
-                    }
-                    [cbs.lastObject waitUntilCompleted];
-                    uint32_t gsum = 0;
-                    for (int t = 0; t < r_tgs; t++) gsum += ((uint32_t *)sumB.contents)[t];
-                    int mism = (gsum != exp_sum) ? 1 : 0;
-                    double ds[32];
-                    for (int r = 0; r < n_disp; r++) ds[r] = (cbs[r].GPUEndTime - cbs[r].GPUStartTime) * 1e6;
-                    qsort(ds, n_disp, sizeof(double), cmp_d);
-                    double med_us = ds[n_disp / 2];
-                    double bw_dec = (double)bytes / (med_us * 1e-6) / 1e9;
+        // Explicit pre-sweep GPU P6 + fabric + SLC warmup BEFORE row 1 (eliminates row-1 cold dip).
+        {
+            double warm_tf = 0.0;
+            run_p6_warmup(q, refPSO, outB, ntgs, tg_sz, &warm_tf);
+            size_t wbytes = 16ULL * 1024ULL * 1024ULL;
+            uint32_t wnv4 = (uint32_t)(wbytes / 16);
+            id<MTLBuffer> wbuf = [dev newBufferWithLength:wbytes options:MTLResourceStorageModePrivate];
+            id<MTLCommandBuffer> last = nil;
+            for (int w = 0; w < 40; w++) {
+                id<MTLCommandBuffer> cb = [q commandBuffer];
+                id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
+                [enc setComputePipelineState:readPSO];
+                [enc setBuffer:wbuf offset:0 atIndex:0];
+                [enc setBuffer:sumB offset:0 atIndex:1];
+                [enc setBytes:&wnv4 length:4 atIndex:2];
+                [enc dispatchThreadgroups:MTLSizeMake(r_tgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(256, 1, 1)];
+                [enc endEncoding];
+                [cb commit];
+                last = cb;
+            }
+            [last waitUntilCompleted];
+            printf("Pre-sweep warmup complete (P6 ref=%.2f TF + 40x 16 MiB Private dispatches)\n", warm_tf);
+        }
 
-                    // Isolated post-timing IOReport AMC pass of n_disp dispatches
-                    int64_t g0=0, g1=0, gd=0, g1d=-1;
-                    if (rok) {
-                        CFDictionaryRef s0 = rep.samples(rep.sub, rep.ch, NULL);
-                        NSMutableArray<id<MTLCommandBuffer>> *acbs = [NSMutableArray arrayWithCapacity:n_disp];
+        int total_rows = 0;
+        int total_mismatches = 0;
+        for (int pat = 0; pat < 5; pat++) {
+            for (int mode = 0; mode < 2; mode++) {
+                const char *mstr = (mode == 0) ? "Private" : "Shared";
+                for (int si = 0; si < 5; si++) {
+                    @autoreleasepool {
+                        size_t bytes = k47_sizes[si] * 1024ULL * 1024ULL;
+                        uint32_t nv4 = (uint32_t)(bytes / 16);
+                        id<MTLBuffer> stg = [dev newBufferWithLength:bytes options:MTLResourceStorageModeShared];
+                        uint32_t exp_sum = 0;
+                        fill_pat((uint32_t *)stg.contents, bytes / 4, pat, &exp_sum);
+                        id<MTLBuffer> buf = stg;
+                        if (mode == 0) {
+                            buf = [dev newBufferWithLength:bytes options:MTLResourceStorageModePrivate];
+                            id<MTLCommandBuffer> bcb = [q commandBuffer];
+                            id<MTLBlitCommandEncoder> be = [bcb blitCommandEncoder];
+                            [be copyFromBuffer:stg sourceOffset:0 toBuffer:buf destinationOffset:0 size:bytes];
+                            [be endEncoding];
+                            [bcb commit];
+                            [bcb waitUntilCompleted];
+                        }
+
+                        // Single serial warmup CB (zero Metal queue exhaustion, zero overlap with timed CBs!):
+                        // 16 serial p6_ref_fma dispatches (~22 ms > 20.4 ms V009 ramp) lock P6 + DCS_F5,
+                        // followed serially by n_warm k47_stream_read dispatches writing sumB (priming SLC
+                        // and establishing a strict Metal WAW barrier on sumB before timed CB #0!).
+                        {
+                            id<MTLCommandBuffer> wcb = [q commandBuffer];
+                            id<MTLComputeCommandEncoder> wenc = [wcb computeCommandEncoder];
+                            uint32_t lock_it = 3000;
+                            [wenc setComputePipelineState:refPSO];
+                            [wenc setBuffer:outB offset:0 atIndex:0];
+                            [wenc setBytes:&lock_it length:4 atIndex:1];
+                            for (int p = 0; p < 16; p++) {
+                                [wenc dispatchThreadgroups:MTLSizeMake(ntgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(tg_sz, 1, 1)];
+                            }
+                            int n_warm = (k47_sizes[si] <= 48) ? 25 : 8;
+                            [wenc setComputePipelineState:readPSO];
+                            [wenc setBuffer:buf offset:0 atIndex:0];
+                            [wenc setBuffer:sumB offset:0 atIndex:1];
+                            [wenc setBytes:&nv4 length:4 atIndex:2];
+                            for (int w = 0; w < n_warm; w++) {
+                                [wenc dispatchThreadgroups:MTLSizeMake(r_tgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(256, 1, 1)];
+                            }
+                            [wenc endEncoding];
+                            [wcb commit];
+                        }
+                        NSMutableArray<id<MTLCommandBuffer>> *cbs = [NSMutableArray arrayWithCapacity:n_disp];
                         for (int r = 0; r < n_disp; r++) {
                             id<MTLCommandBuffer> cb = [q commandBuffer];
                             id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
                             [enc setComputePipelineState:readPSO];
-                            [enc setBuffer:buf offset:0 atIndex:0]; [enc setBuffer:sumB offset:0 atIndex:1];
+                            [enc setBuffer:buf offset:0 atIndex:0];
+                            [enc setBuffer:sumB offset:0 atIndex:1];
                             [enc setBytes:&nv4 length:4 atIndex:2];
-                            [enc dispatchThreadgroups:MTLSizeMake(r_tgs,1,1) threadsPerThreadgroup:MTLSizeMake(256,1,1)];
-                            [enc endEncoding]; [cb commit]; [acbs addObject:cb];
+                            [enc dispatchThreadgroups:MTLSizeMake(r_tgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(256, 1, 1)];
+                            [enc endEncoding];
+                            [cb commit];
+                            [cbs addObject:cb];
                         }
-                        [acbs.lastObject waitUntilCompleted];
-                        CFDictionaryRef s1 = rep.samples(rep.sub, rep.ch, NULL);
-                        rep_gfx_amc(&rep, s0, s1, &g0, &g1, &gd, &g1d);
-                        CFRelease(s0); CFRelease(s1);
-                    }
-                    uint64_t logical_tot = (uint64_t)bytes * (uint64_t)n_disp;
-                    // Note: AMC Stats exposes combined `GFX DCS RD` (no separate `GFX1 DCS RD` channel);
-                    // report `NA` for ior_gfx1_dcs_rd_bytes if channel absent (g1d < 0)!
-                    if (g1d < 0) {
-                        fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,NA,%d,%.3f,1e9_B_per_s\n",
-                                mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, mism, bw_dec);
-                    } else {
-                        fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,%lld,%d,%.3f,1e9_B_per_s\n",
-                                mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, g1d, mism, bw_dec);
+                        [cbs.lastObject waitUntilCompleted];
+
+                        uint32_t gsum = 0;
+                        for (int t = 0; t < r_tgs; t++) gsum += ((uint32_t *)sumB.contents)[t];
+                        int mism = (gsum != exp_sum) ? 1 : 0;
+                        total_mismatches += mism;
+
+                        double ds[32];
+                        for (int r = 0; r < n_disp; r++) ds[r] = (cbs[r].GPUEndTime - cbs[r].GPUStartTime) * 1e6;
+                        qsort(ds, n_disp, sizeof(double), cmp_d);
+                        double med_us = 0.5 * (ds[n_disp / 2 - 1] + ds[n_disp / 2]);
+                        double bw_dec = (double)bytes / (med_us * 1e-6) / 1e9;
+                        double bw_gib = (double)bytes / (med_us * 1e-6) / (1024.0 * 1024.0 * 1024.0);
+
+                        // Isolated post-timing IOReport AMC pass of n_disp pipelined dispatches
+                        int64_t g0 = 0, g1 = 0, gd = 0, g1d = -1;
+                        if (rok) {
+                            CFDictionaryRef s0 = rep.samples(rep.sub, rep.ch, NULL);
+                            NSMutableArray<id<MTLCommandBuffer>> *acbs = [NSMutableArray arrayWithCapacity:n_disp];
+                            for (int r = 0; r < n_disp; r++) {
+                                id<MTLCommandBuffer> cb = [q commandBuffer];
+                                id<MTLComputeCommandEncoder> enc = [cb computeCommandEncoder];
+                                [enc setComputePipelineState:readPSO];
+                                [enc setBuffer:buf offset:0 atIndex:0];
+                                [enc setBuffer:sumB offset:0 atIndex:1];
+                                [enc setBytes:&nv4 length:4 atIndex:2];
+                                [enc dispatchThreadgroups:MTLSizeMake(r_tgs, 1, 1) threadsPerThreadgroup:MTLSizeMake(256, 1, 1)];
+                                [enc endEncoding];
+                                [cb commit];
+                                [acbs addObject:cb];
+                            }
+                            [acbs.lastObject waitUntilCompleted];
+                            CFDictionaryRef s1 = rep.samples(rep.sub, rep.ch, NULL);
+                            rep_gfx_amc(&rep, s0, s1, &g0, &g1, &gd, &g1d);
+                            CFRelease(s0);
+                            CFRelease(s1);
+                        }
+                        uint64_t logical_tot = (uint64_t)bytes * (uint64_t)n_disp;
+                        if (g1d < 0) {
+                            fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,NA,%d,%.3f,1e9_B_per_s\n",
+                                    mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, mism, bw_dec);
+                            fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,NA,%d,%.3f,GiB_per_s\n",
+                                    mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, mism, bw_gib);
+                        } else {
+                            fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,%lld,%d,%.3f,1e9_B_per_s\n",
+                                    mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, g1d, mism, bw_dec);
+                            fprintf(fp, "%s,%s,%zu,1,%d,%.3f,%llu,%lld,%lld,%d,%.3f,GiB_per_s\n",
+                                    mstr, pnames[pat], bytes, n_disp, med_us, logical_tot, gd, g1d, mism, bw_gib);
+                        }
+                        total_rows += 2;
                     }
                 }
             }
         }
         fclose(fp);
-        printf("Wrote checks/m1max_k47_copy_calibration.csv (30 rows, reps=1, exact IOReport AMC + checksums)\n");
+        printf("Wrote %s (%d rows, reps=1, total_mismatches=%d, exact IOReport AMC + checksums)\n",
+               csv_path, total_rows, total_mismatches);
+        return (total_mismatches == 0) ? 0 : 3;
     }
-    return 0;
 }
