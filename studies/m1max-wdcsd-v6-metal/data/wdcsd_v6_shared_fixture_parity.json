@@ -1,0 +1,11 @@
+{
+  "fixture_source": "Moissanite-Labs/kernels#58 studies/wd-csd-box-gate/shared_fixture.py",
+  "fixture_sha256": "ff5ecfa0a403ca1c55207782d325777aaedc3056c261660dc5644cc3bb46754c",
+  "modes_tested": ["bf16_mode_a", "bf16_exactpivot", "int8k_int4v_mode_a", "int8k_int4v_exactpivot"],
+  "lengths": [0, 31, 32, 511, 512, 513, 1024, 1025, 1037],
+  "masks_matched": 144,
+  "masks_total": 144,
+  "audit_violations": 0,
+  "max_linf_vs_fp64": 8.8305e-08,
+  "status": "PASS"
+}
