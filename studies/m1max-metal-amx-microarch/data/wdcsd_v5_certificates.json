@@ -1,0 +1,70 @@
+{
+  "study": "wdcsd_v5_m1max_milestone_1a",
+  "audits": [
+    {
+      "name": "synth_8k_g4",
+      "Hq": 32, "Hkv": 8, "G": 4, "N": 8192, "C": 256, "sigma": 12,
+      "total_head_clusters": 8192,
+      "viol_ub": 0, "viol_mode_a_lb": 0, "viol_mode_b_lomean": 0, "viol_tail_clusters": 0,
+      "min_anchor_slack_mode_a": 15.7817881,
+      "min_anchor_slack_mode_b": 2.16960869,
+      "live_mode_a_p": 0.158447, "live_mode_a_pU": 0.573242,
+      "live_mode_b_p": 0.0443115, "live_mode_b_pU": 0.174805,
+      "gpu_max_abs_err_dense_bf16_vs_fp64": 3.4879e-06,
+      "gpu_max_abs_err_sparse_mode_a_vs_fp64": 2.6875e-07,
+      "gpu_max_abs_err_sparse_mode_b_vs_fp64": 2.6875e-07
+    },
+    {
+      "name": "synth_tail_8205",
+      "Hq": 32, "Hkv": 8, "G": 4, "N": 8205, "C": 257, "sigma": 1.2000e+01,
+      "total_head_clusters": 8224,
+      "viol_ub": 0, "viol_mode_a_lb": 0, "viol_mode_b_lomean": 0, "viol_tail_clusters": 0,
+      "min_anchor_slack_mode_a": 1.701756428e+01,
+      "min_anchor_slack_mode_b": 2.020255433e+00,
+      "live_mode_a_p": 1.482247e-01, "live_mode_a_pU": 4.615759e-01,
+      "live_mode_b_p": 2.626459e-02, "live_mode_b_pU": 1.001946e-01,
+      "gpu_max_abs_err_dense_bf16_vs_fp64": 2.6245e-06,
+      "gpu_max_abs_err_sparse_mode_a_vs_fp64": 4.6376e-07,
+      "gpu_max_abs_err_sparse_mode_b_vs_fp64": 4.6376e-07
+    },
+    {
+      "name": "dory_geom_8205",
+      "Hq": 24, "Hkv": 8, "G": 3, "N": 8205, "C": 257, "sigma": 3.3000e+01,
+      "total_head_clusters": 6168,
+      "viol_ub": 0, "viol_mode_a_lb": 0, "viol_mode_b_lomean": 0, "viol_tail_clusters": 0,
+      "min_anchor_slack_mode_a": 4.858597708e+01,
+      "min_anchor_slack_mode_b": 5.690057400e+00,
+      "live_mode_a_p": 3.809987e-02, "live_mode_a_pU": 1.094358e-01,
+      "live_mode_b_p": 5.998703e-03, "live_mode_b_pU": 1.799611e-02,
+      "gpu_max_abs_err_dense_bf16_vs_fp64": 9.1242e-06,
+      "gpu_max_abs_err_sparse_mode_a_vs_fp64": 6.3505e-07,
+      "gpu_max_abs_err_sparse_mode_b_vs_fp64": 6.3505e-07
+    },
+    {
+      "name": "synth_32k_g4",
+      "Hq": 32, "Hkv": 8, "G": 4, "N": 32768, "C": 1024, "sigma": 1.2000e+01,
+      "total_head_clusters": 32768,
+      "viol_ub": 0, "viol_mode_a_lb": 0, "viol_mode_b_lomean": 0, "viol_tail_clusters": 0,
+      "min_anchor_slack_mode_a": 1.727458654e+01,
+      "min_anchor_slack_mode_b": 2.364764381e+00,
+      "live_mode_a_p": 1.132202e-01, "live_mode_a_pU": 4.082031e-01,
+      "live_mode_b_p": 1.440430e-02, "live_mode_b_pU": 5.651855e-02,
+      "gpu_max_abs_err_dense_bf16_vs_fp64": 2.8742e-06,
+      "gpu_max_abs_err_sparse_mode_a_vs_fp64": 4.6887e-07,
+      "gpu_max_abs_err_sparse_mode_b_vs_fp64": 4.6887e-07
+    },
+    {
+      "name": "synth_128k_g4",
+      "Hq": 32, "Hkv": 8, "G": 4, "N": 131072, "C": 4096, "sigma": 1.2000e+01,
+      "total_head_clusters": 131072,
+      "viol_ub": 0, "viol_mode_a_lb": 0, "viol_mode_b_lomean": 0, "viol_tail_clusters": 0,
+      "min_anchor_slack_mode_a": 1.681926819e+01,
+      "min_anchor_slack_mode_b": 2.246190035e+00,
+      "live_mode_a_p": 2.101212e-01, "live_mode_a_pU": 6.403809e-01,
+      "live_mode_b_p": 3.883362e-02, "live_mode_b_pU": 1.499023e-01,
+      "gpu_max_abs_err_dense_bf16_vs_fp64": 2.5456e-06,
+      "gpu_max_abs_err_sparse_mode_a_vs_fp64": 2.4011e-07,
+      "gpu_max_abs_err_sparse_mode_b_vs_fp64": 2.4011e-07
+    }
+  ]
+}
