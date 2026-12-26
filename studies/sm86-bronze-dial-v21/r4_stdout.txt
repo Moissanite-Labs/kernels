@@ -1,0 +1,97 @@
+{
+ "primary": {
+  "kernels": 35,
+  "loss": 0.008985445,
+  "starts_reaching_optimum": "18/18",
+  "theta_eighths": [
+   32,
+   230,
+   2018,
+   128,
+   18,
+   0
+  ]
+ },
+ "secondary": {
+  "kernels": 31,
+  "loss": 0.024374776,
+  "loss_without_w": 0.05389702,
+  "theta_eighths": [
+   32,
+   230,
+   2018,
+   128,
+   18,
+   36
+  ]
+ },
+ "sha256": {
+  "common.py": "7618d5528f76c5d7788558c7558ab3c8ac5f8a4c3d957686cd228a5ec24944fd",
+  "fit_s2.cpp": "faed35e6ed3e9b09e381c2e3639a88bdad08c461401bca33293a1829baadbb0d",
+  "fit_train.py": "e26f9532f87e0be0ff73345f9908441349c931954f721cbdf3bd7f9cc2c1df21",
+  "law_s2.hpp": "fe8f1d11fe85e7dd2ffd81c853797d9bdf080894c26cb0099eea95cce42ace73",
+  "law_s2.py": "cdae2a9b7ac3f995dc3fc347b173e821a7ff549710a571fce367cad90b42e8ce"
+ }
+}
+python and C++ laws agree exactly on 1402 kernels x 2 parameter sets
+primary    T36        n=  36 median=0.292 p90=1.371 max=3.705 rev=0/65 worst N=16 B=4 lag4 -3.705%
+primary    H          n= 186 median=0.923 p90=2.385 max=5.930 rev=0/414 worst N=120 B=6 lag5 5.930%
+primary    F          n= 186 median=0.793 p90=8.932 max=10.828 rev=0/414 worst N=96 B=8 batch8 -10.828%
+primary    W          n= 843 median=1.665 p90=8.684 max=9.665 rev=0/829 worst N=56 B=7 batched0 -9.665%
+primary    W_batched  n= 288 median=7.815 p90=9.137 max=9.665 rev=0/0 worst N=56 B=7 batched0 -9.665%
+primary    W_other    n= 555 median=0.629 p90=3.085 max=5.026 rev=0/274 worst N=16 B=3 linear0 -5.026%
+secondary  T36        n=  36 median=0.292 p90=1.371 max=3.705 rev=0/65 worst N=16 B=4 lag4 -3.705%
+secondary  H          n= 186 median=0.923 p90=2.385 max=5.930 rev=0/414 worst N=120 B=6 lag5 5.930%
+secondary  F          n= 186 median=0.316 p90=2.009 max=5.038 rev=0/414 worst N=120 B=12 batch12 5.038%
+secondary  W          n= 843 median=1.014 p90=2.387 max=5.026 rev=0/829 worst N=16 B=3 linear0 -5.026%
+secondary  W_batched  n= 288 median=1.175 p90=2.136 max=2.334 rev=0/0 worst N=37 B=2 batched0 -2.334%
+secondary  W_other    n= 555 median=0.629 p90=3.085 max=5.026 rev=0/274 worst N=16 B=3 linear0 -5.026%
+v2_law_S   T36        n=  36 median=0.751 p90=3.438 max=5.796 rev=0/65 worst N=64 B=16 batch8 -5.796%
+v2_law_S   H          n= 186 median=0.938 p90=3.729 max=6.394 rev=2/404 worst N=120 B=6 lag6 6.394%
+    reversal N=96 B=6 lag5<lag6 by 3.092%
+    reversal N=120 B=6 lag5<lag6 by 3.227%
+v2_law_S   F          n= 186 median=1.542 p90=6.192 max=6.661 rev=2/408 worst N=120 B=8 batch8 6.661%
+    reversal N=40 B=8 lag4<batch8 by 3.788%
+    reversal N=56 B=8 lag4<batch8 by 3.276%
+v2_law_S   W          n= 843 median=2.354 p90=6.074 max=7.327 rev=0/829 worst N=24 B=7 batched0 7.327%
+v2_law_S   W_batched  n= 288 median=5.821 p90=6.897 max=7.327 rev=0/0 worst N=24 B=7 batched0 7.327%
+v2_law_S   W_other    n= 555 median=0.801 p90=4.691 max=5.822 rev=0/274 worst N=16 B=4 linear0 -5.822%
+GATES primary {'G1': True, 'G2': True, 'G3': True, 'G3b': False}
+GATES secondary {'G1': True, 'G2': True, 'G3': True, 'G3b': True}
+lag5 slower than lag6 at N=96 B=6, percent: {'primary': '10.284', 'secondary': '10.284', 'v2_law_S': '-0.023', 'measured': '3.092'}
+lag5 slower than lag6 at N=120 B=6, percent: {'primary': '10.646', 'secondary': '10.646', 'v2_law_S': '-0.144', 'measured': '3.227'}
+null within_N {'best_of_2000_pct': '35.460', 'p': '0.000500'}
+null within_N_B {'best_of_2000_pct': '24.502', 'p': '0.000500'}
+leave out N = 1 {'theta_eighths': (32, 296, 2017, 128, 12, 0), 'median_pct': '2.105', 'max_pct': '2.370'}
+leave out N = 16 {'theta_eighths': (32, 230, 2018, 128, 12, 0), 'median_pct': '1.309', 'max_pct': '4.202'}
+leave out N = 24 {'theta_eighths': (32, 230, 2018, 128, 12, 0), 'median_pct': '0.835', 'max_pct': '2.830'}
+leave out N = 40 {'theta_eighths': (32, 230, 2018, 128, 12, 0), 'median_pct': '0.552', 'max_pct': '2.729'}
+leave out N = 56 {'theta_eighths': (32, 229, 2019, 128, 12, 0), 'median_pct': '0.415', 'max_pct': '2.598'}
+leave out N = 64 {'theta_eighths': (32, 229, 2019, 128, 12, 0), 'median_pct': '0.543', 'max_pct': '3.034'}
+leave out N = 80 {'theta_eighths': (32, 229, 2019, 128, 12, 0), 'median_pct': '0.468', 'max_pct': '2.468'}
+leave out N = 96 {'theta_eighths': (32, 229, 2019, 128, 12, 0), 'median_pct': '0.302', 'max_pct': '2.576'}
+leave out N = 120 {'theta_eighths': (32, 228, 2020, 128, 12, 0), 'median_pct': '0.275', 'max_pct': '2.587'}
+leave one N out {'median_pct': '0.470', 'max_pct': '4.202', 'probes': 222}
+longest quiet run (loads): 36 rows {4: 35}  H {4: 186}  W full-drain {8: 48, 12: 48, 16: 48, 20: 48, 24: 48, 28: 48}
+lemma checked: 35/35 training kernels unchanged for w in {1, 36, 10^6} eighths
+right slopes: rank {'five_constants': 5, 'with_w': 5, 'columns': 6, 'drain_rows_raising_rank': '24/24', 'dT_dw_min': 24, 'dT_dw_max': 204}
+left slopes: rank {'five_constants': 4, 'with_w': 4, 'columns': 6, 'drain_rows_raising_rank': '24/24', 'dT_dw_min': 24, 'dT_dw_max': 198}
+35/35 predictions identical for every occ in [2.0, 4.0] cycles with occ + lds = 32.75
+profile occ= 2.00: loss 0.008985, lds 30.75 lat 252.25 gap 16.00 pd 2.25
+profile occ= 4.00: loss 0.008985, lds 28.75 lat 252.25 gap 16.00 pd 2.25
+profile occ= 6.00: loss 0.008597, lds 20.75 lat 254.50 gap 15.25 pd 3.00
+profile occ= 8.00: loss 0.008431, lds 17.75 lat 255.50 gap 13.25 pd 5.00
+profile occ=10.00: loss 0.008741, lds 15.88 lat 255.00 gap 11.38 pd 6.88
+two-point lower bound on worst-case error over w in {0, w1}: {'w1_cycles': 4.5, 'median_pct': '3.572', 'max_pct': '4.952', 'rows': 288}
+w from a single N=64 full-drain row, by batch size (cycles per load): {2: 7.375, 3: 6.0, 4: 5.0, 5: 5.125, 6: 5.125, 7: 5.0, 8: 5.125}
+w = {'cycles_per_load': 4.5, 'cycles_per_tile': 18.0, 'sustained_bytes_per_cycle': 60.2}
+post hoc, every 4th full-drain row: G3b holds for w in [4.125, 6.125] cycles per load
+audit tau_r, tau_w as gap and occ, others refitted on the 36 rows: {'theta': (49, 161, 1992, 137, 6, 0), 'loss': 0.027638, 'frozen_loss': 0.008985}
+ablation pd = 0: {'theta': (32, 331, 2027, 128, 0, 0), 'loss': 0.03071, 'lag5_over_lag6_pct': {24: '0.40', 40: '-0.14', 56: '-0.24', 80: '-0.19', 96: '-0.24', 120: '-0.21'}}
+recorded programs matched 1518/1518 (merged op order equal in 1518)  lag schedules synthesized byte-equal 88
+templated schedules emitted and replayed 451  32x32 bank layouts 64/64 warps conflict-free  mutants killed 576/576
+silicon regret of depth min(B,6): cells 34 of 48, best measured order in 29, worst 1.78078% at N=96 B=12
+checks 952499 PASS
+lag_2048: 256 LDGSTS, 64 commits, 64 literal DEPBAR.LE, depth 6, 0 branches
+lag_512: 64 LDGSTS, 64 commits, 64 literal DEPBAR.LE, depth 8, 0 branches
+transpose32: 65 LOP3 in 216 instructions
