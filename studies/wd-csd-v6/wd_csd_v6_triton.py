@@ -89,10 +89,12 @@ def _wd_csd_screen_split_v6_kernel(
     g_idx = tl.arange(0, G_PAD)
     limit = 1.125899906842624e15  # 2^50
     eps = 1.1920928955078125e-7   # 2^-23
+    scale_ok = (scale > 0.0) & (scale < float("inf"))
 
     c_per = tl.cdiv(C, S_SCR)
     c_lo = split_s * c_per
     c_hi = tl.minimum(C, c_lo + c_per)
+    c_hi = tl.where(scale_ok, c_hi, c_lo)
 
     # Hoist Q finiteness & L2 norm (MUFU.SQRT) ONCE outside the C-tile loop
     q_bad_mask = tl.zeros((G_PAD,), dtype=tl.int32)
@@ -175,7 +177,7 @@ def _wd_csd_screen_split_v6_kernel(
             if AUDIT:
                 tl.store(LB + row * C + c, lo_min, in_tile)
 
-    bad_any = (q_bad_mask != 0) | (kv_bad != 0)
+    bad_any = (q_bad_mask != 0) | (kv_bad != 0) | (~scale_ok)
     anchors = tl.where(bad_any, float("nan"), anchors)
     g_valid = g_idx < G
     tl.store(PartAnchor + (row0 + g_idx) * S_SCR + split_s, anchors, g_valid)
@@ -201,6 +203,8 @@ def _wd_csd_compact_v6_kernel(
     s_ok = s_idx < S_SCR
     pa = tl.load(PartAnchor + row * S_SCR + s_idx, s_ok, -float("inf"))
     is_pois_i32 = (tl.sum((s_ok & ((pa != pa) | (pa == float("inf")))).to(tl.int32), 0) > 0).to(tl.int32)
+    margin_ok = (margin >= 0.0) & (margin < float("inf"))
+    is_pois_i32 = is_pois_i32 | (~margin_ok).to(tl.int32)
     pa_safe = tl.where(pa == pa, pa, -float("inf"))
     anchor, best_s = tl.max(pa_safe, 0, return_indices=True)
     piv = tl.load(PartPivot + row * S_SCR + best_s)
@@ -249,8 +253,9 @@ def _wd_csd_compact_v6_kernel(
             is_pois_i32 = is_pois_i32 | (tl.sum((tok_ok & (~ks_ok)).to(tl.int32), 0) > 0).to(tl.int32)
             k_mat = k_mat * tl.where(ks_ok, ks_t, 0.0)[:, None]
         prod = k_mat * q[None, :]
-        dots = tl.sum(prod, 1) * scale
-        adots = tl.sum(tl.abs(prod), 1) * scale
+        pivot_scale = tl.where((scale > 0.0) & (scale < float("inf")), scale, 1.0)
+        dots = tl.sum(prod, 1) * pivot_scale
+        adots = tl.sum(tl.abs(prod), 1) * pivot_scale
         piv_pad = (16.0 * D * eps) * (1.0 + adots)
         safe_dots = tl.where(tok_ok, dots - piv_pad, -float("inf"))
         piv_best = tl.max(safe_dots, 0)
@@ -505,6 +510,7 @@ class V6Index:
 def _index_mac(
     m_code: int, block: int, n: int, c: int, d: int, b: int, h_kv: int,
     k_store: torch.Tensor, v_store: torch.Tensor,
+    ks: torch.Tensor, vs: torch.Tensor, vz: torch.Tensor,
     bminmax: torch.Tensor, bscale: torch.Tensor, r_mid: torch.Tensor,
 ) -> bytes:
     return _mac_tuple(
@@ -512,6 +518,9 @@ def _index_mac(
         (m_code, block, n, c, d, b, h_kv,
          k_store.data_ptr(), k_store._version,
          v_store.data_ptr(), v_store._version,
+         ks.data_ptr(), ks._version,
+         vs.data_ptr(), vs._version,
+         vz.data_ptr(), vz._version,
          bminmax.data_ptr(), bminmax._version,
          bscale.data_ptr(), bscale._version,
          r_mid.data_ptr(), r_mid._version),
@@ -522,7 +531,7 @@ def _verify_index(idx: V6Index) -> None:
     _require(idx._seal is _V6_INDEX_SEAL, "unsealed V6Index")
     expected = _index_mac(
         idx.mode, idx.block, idx.n, idx.c, idx.d, idx.b, idx.h_kv,
-        idx.k, idx.v, idx.bminmax, idx.bscale, idx.r_mid,
+        idx.k, idx.v, idx.ks, idx.vs, idx.vz, idx.bminmax, idx.bscale, idx.r_mid,
     )
     _require(idx._mac == expected, "V6Index MAC/version verification failed (mutated or forged)")
 
@@ -642,7 +651,7 @@ def build_v6_index(
 
     mac = _index_mac(
         m_code, block, n, c, d, b, h_kv,
-        k_store, v_store, bminmax, bscale, r_mid,
+        k_store, v_store, ks, vs, vz, bminmax, bscale, r_mid,
     )
     return V6Index(
         k=k_store, v=v_store, ks=ks, vs=vs, vz=vz,
@@ -707,11 +716,13 @@ def make_v6_workspace(
 
 
 class CUDAGraphV6:
-    def __init__(self, graph: torch.cuda.CUDAGraph, out_view: torch.Tensor):
+    def __init__(self, graph: torch.cuda.CUDAGraph, out_view: torch.Tensor | None, idx: V6Index):
         self._graph = graph
         self._out = out_view
+        self._idx = idx
 
-    def replay(self) -> torch.Tensor:
+    def replay(self) -> torch.Tensor | None:
+        _verify_index(self._idx)
         self._graph.replay()
         return self._out
 
@@ -749,8 +760,15 @@ class BoundV6Decode:
         self.h_q = int(q_c.shape[1])
         self.g = self.h_q // idx.h_kv
         self.g_pad = 1 << (self.g - 1).bit_length()
-        self.s_val = _round_f32(scale)
-        self.m_val = _round_f32(margin)
+        _require(math.isfinite(scale) and scale > 0.0, "scale must be finite and positive")
+        _require(math.isfinite(margin) and margin >= 0.0, "margin must be finite and nonnegative")
+        try:
+            self.s_val = _round_f32(scale)
+            self.m_val = _round_f32(margin)
+        except OverflowError as exc:
+            raise ValueError("WD_CSD_V6_ERR: scale or margin exceeds FP32 range") from exc
+        _require(math.isfinite(self.s_val) and self.s_val > 0.0, "scale must be positive and finite in FP32")
+        _require(math.isfinite(self.m_val), "margin must be finite in FP32")
         self.masked = lengths is not None
         self.len_t = lengths.to(torch.int32).contiguous() if self.masked else ws.dummy_len
         self.exact_pivot = exact_pivot
@@ -818,6 +836,7 @@ class BoundV6Decode:
         )
 
     def run(self, *, stage_events: dict | None = None) -> torch.Tensor:
+        _verify_index(self.idx)
         if stage_events is None:
             self._launch_screen()
             self._launch_compact()
@@ -848,7 +867,7 @@ class BoundV6Decode:
         with torch.cuda.graph(g, stream=stream):
             self.run()
         torch.cuda.current_stream().wait_stream(stream)
-        return CUDAGraphV6(g, self.out_view)
+        return CUDAGraphV6(g, self.out_view, self.idx)
 
     def capture_stage_graphs(self, *, warmup: int = 2) -> StageGraphsV6:
         """Capture each of the 4 stages in its own 1-kernel CUDA graph after populating workspace."""
@@ -866,7 +885,7 @@ class BoundV6Decode:
             with torch.cuda.graph(cg, stream=s):
                 fn()
             torch.cuda.current_stream().wait_stream(s)
-            return cg
+            return CUDAGraphV6(cg, None, self.idx)
 
         return StageGraphsV6(
             _cap(self._launch_screen),
