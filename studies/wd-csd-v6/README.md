@@ -38,4 +38,6 @@ The CPU replay needs PyTorch, NumPy, packaging and Triton 3.7.1 or newer. The sc
 
 An index needs at least one token. Optional lengths are a snapshot of an int32 or int64 tensor of shape `[B, H_q]` on the query device, with values from zero through N. Bind again to change them. A zero length gives a zero row. A nonfinite live screen bound poisons the row (count `-1`, NaN output), even if another cluster has a finite anchor.
 
+Index integrity is verified by a keyed MAC over each tensor's `data_ptr`, `_version`, shape, stride, dtype and device. In-place writes through the normal tensor API (for example `fill_`, `copy_`) bump `_version` and are caught on the next bind or run. Writes through `.data` (for example `.data.zero_()`) bypass `_version` tracking and are not detected. Do not mutate index tensors through `.data` after building the index.
+
 Re-running the `dory2_4b_l5_nope` live GPU suite requires a local `nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16` cache and its companion calibrator module.

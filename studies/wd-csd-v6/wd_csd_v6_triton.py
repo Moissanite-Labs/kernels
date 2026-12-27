@@ -931,10 +931,28 @@ def bind_v6_decode(
     _require(h_q > 0 and h_q % idx.h_kv == 0, "H_q must be divisible by H_kv")
     q_c = q.contiguous()
     ws = workspace if workspace is not None else make_v6_workspace(q_c, idx, max_splits=max_splits, audit=audit)
-    _require(ws.rows == idx.b * h_q and ws.c == idx.c and ws.d == idx.d and ws.max_splits == max_splits,
+    rows = idx.b * h_q
+    _require(ws.rows == rows and ws.c == idx.c and ws.d == idx.d and ws.max_splits == max_splits,
              "workspace shape mismatch")
+    # Validate every workspace tensor shape to prevent out-of-bounds access from
+    # truncated or malformed caller-supplied workspaces (D5).
+    s_scr = ws.s_scr
+    _require(ws.ub.shape == (rows, idx.c), "workspace ub shape mismatch")
+    _require(ws.ids.shape == (rows, idx.c), "workspace ids shape mismatch")
+    _require(ws.counts.shape == (rows,), "workspace counts shape mismatch")
+    _require(ws.pivot.shape == (rows,), "workspace pivot shape mismatch")
+    _require(ws.poison.shape == (rows,), "workspace poison shape mismatch")
+    _require(ws.part_anc.shape == (rows, s_scr), "workspace part_anc shape mismatch")
+    _require(ws.part_piv.shape == (rows, s_scr), "workspace part_piv shape mismatch")
+    _require(ws.part_mid.shape == (rows, s_scr), "workspace part_mid shape mismatch")
+    _require(ws.part_mpiv.shape == (rows, s_scr), "workspace part_mpiv shape mismatch")
+    _require(ws.part.shape == (rows, max_splits, idx.d), "workspace part shape mismatch")
+    _require(ws.m_buf.shape == (rows, max_splits), "workspace m_buf shape mismatch")
+    _require(ws.z_buf.shape == (rows, max_splits), "workspace z_buf shape mismatch")
+    _require(ws.out.shape == (rows, idx.d), "workspace out shape mismatch")
+    _require(ws.dummy_len.numel() >= 1, "workspace dummy_len too small")
     if audit:
-        _require(ws.lb.numel() >= ws.rows * idx.c, "workspace must be created with audit=True for audit mode")
+        _require(ws.lb.numel() >= rows * idx.c, "workspace must be created with audit=True for audit mode")
     s_val = (1.0 / math.sqrt(idx.d)) if scale is None else scale
     cc = _default_chunk_c(idx.c) if chunk_c == 0 else chunk_c
     return BoundV6Decode(

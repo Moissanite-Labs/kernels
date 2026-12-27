@@ -108,7 +108,83 @@ def check_finite():
             check(info["counts"].item() == 2 and info["poison"].item() == 0, mode)
             check((out.double() - 41 / 35).abs().max() < 1e-6, "partial cluster mean")
             digest.update(out.numpy().tobytes())
-    print("V6_CPU binding=pass overflow=pass finite=8/8 output_sha256=" + digest.hexdigest())
+    print("V6_CPU binding=pass overflow=pass finite=8/8 guards=pass mutation=pass workspace=pass output_sha256=" + digest.hexdigest())
+
+
+def check_scale_margin_guards():
+    """D6: Verify scale and margin guards in BoundV6Decode.__init__ actually fire."""
+    k = torch.ones(1, 1, 64, 64)
+    q = torch.ones(1, 1, 64)
+    idx = wd.build_v6_index(k, k)
+    for bad_scale in (0.0, -1.0, float("inf"), float("nan"), float("-inf"), 1e40):
+        rejects(lambda: wd.bind_v6_decode(q, idx, scale=bad_scale), "scale")
+    for bad_margin in (-1.0, float("inf"), float("nan"), float("-inf"), 1e40):
+        rejects(lambda: wd.bind_v6_decode(q, idx, margin=bad_margin), "margin")
+    # Valid extremes must pass.
+    wd.bind_v6_decode(q, idx, scale=1e-30, margin=0.0)
+    wd.bind_v6_decode(q, idx, scale=1e30, margin=1e30)
+
+
+def check_index_mutation_detection():
+    """D6: Verify _version/data_ptr mutation and MAC forgery are caught by run()."""
+    k = torch.ones(1, 1, 64, 64)
+    q = torch.ones(1, 1, 64)
+    idx = wd.build_v6_index(k, k)
+
+    # Mutate an index tensor in-place after building: _version bump must be caught.
+    bound = wd.bind_v6_decode(q, idx, max_splits=2)
+    idx.k.fill_(2.0)  # in-place mutation bumps _version
+    rejects(lambda: bound.run(), "MAC")
+
+    # Forge an index with a replaced tensor (different data_ptr): must be caught.
+    idx2 = wd.build_v6_index(k, k)
+    forged = replace(idx2, k=torch.ones_like(idx2.k))
+    rejects(lambda: wd.bind_v6_decode(q, forged), "MAC")
+
+    # Forge the MAC field directly: must be caught.
+    idx3 = wd.build_v6_index(k, k)
+    bad_mac = replace(idx3, _mac=b"\x00" * 32)
+    rejects(lambda: wd.bind_v6_decode(q, bad_mac), "MAC")
+
+    # Break the seal: must be caught.
+    idx4 = wd.build_v6_index(k, k)
+    bad_seal = replace(idx4, _seal=object())
+    rejects(lambda: wd.bind_v6_decode(q, bad_seal), "unsealed")
+
+
+def check_workspace_truncation():
+    """D5: Verify truncated workspace tensors are rejected at bind time."""
+    k = torch.ones(1, 1, 64, 64)
+    q = torch.ones(1, 1, 64)
+    idx = wd.build_v6_index(k, k)
+    ws = wd.make_v6_workspace(q, idx, max_splits=2)
+
+    # Truncate ids: must be rejected.
+    bad_ws = replace(ws, ids=torch.empty((ws.rows, ws.c - 1), dtype=torch.int32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "ids")
+
+    # Truncate ub: must be rejected.
+    bad_ws = replace(ws, ub=torch.empty((ws.rows, ws.c - 1), dtype=torch.float32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "ub")
+
+    # Truncate part: must be rejected.
+    bad_ws = replace(ws, part=torch.empty((ws.rows, ws.max_splits, ws.d - 1), dtype=torch.float32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "part")
+
+    # Truncate counts: must be rejected.
+    bad_ws = replace(ws, counts=torch.empty((ws.rows - 1,), dtype=torch.int32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "counts")
+
+    # Truncate part_anc: must be rejected.
+    bad_ws = replace(ws, part_anc=torch.empty((ws.rows, ws.s_scr - 1), dtype=torch.float32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "part_anc")
+
+    # Wrong max_splits in workspace vs bind call: must be rejected.
+    ws_bad_splits = wd.make_v6_workspace(q, idx, max_splits=4)
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=ws_bad_splits), "workspace")
+
+    # Valid workspace must pass.
+    wd.bind_v6_decode(q, idx, max_splits=2, workspace=ws)
 
 
 if __name__ == "__main__":
@@ -116,3 +192,6 @@ if __name__ == "__main__":
     check_overflow()
     check_late_overflow()
     check_finite()
+    check_scale_margin_guards()
+    check_index_mutation_detection()
+    check_workspace_truncation()
