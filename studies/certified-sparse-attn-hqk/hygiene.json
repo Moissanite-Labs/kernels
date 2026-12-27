@@ -1,0 +1,42 @@
+{
+  "tomo": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "verify": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "decode-0.5B": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "decode-1.5B": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "decode-3B": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "speed": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "intervention": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "corpus-0.5B": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "corpus-1.5B": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "corpus-3B": {
+    "memory_allocated": 0,
+    "LATER_SEAL_CHECK_VRAM_MIB": 2
+  }
+}
