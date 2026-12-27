@@ -1,0 +1,54 @@
+{
+  "XOR layout": {
+    "name": "BronzeDialQueueTheoremV21.lean",
+    "sha256": "f3650b3a783f716bacad9dda7775a26611d77061f8ca50f1bf32b8d565273c62"
+  },
+  "adaptive choice": {
+    "name": "Paper7Seam.lean",
+    "sha256": "17da05dc2698a5485b84338f379addfe4d2e42ba0d82b9eb26b0cf2066abe303"
+  },
+  "board sampler": {
+    "name": "nvml_power_logger.py",
+    "sha256": "ed4dcf777a8d21129d12268279c8fcfe4c526f6adda6989daa72d0798397d572"
+  },
+  "digit map": {
+    "name": "PR_KERNELS_BANK_MAPS_BODY.md",
+    "sha256": "c87b7d50dee3754c22dc7edfbbf99d52220a98c922267b8b1e2db3d727a2a637"
+  },
+  "rank argument": {
+    "name": "PAPER7_ADAPTIVE_ERASURE_REPORT.md",
+    "sha256": "82cf4c17984b00cb0f0f6d9e09fec728bf8fe6f892660285ecca54d23e4fbde6"
+  },
+  "v5 union": {
+    "name": "wd_csd_v5_triton.py",
+    "sha256": "9fbf8c92717ed9225e69100d0cf464f3bf51fa900ce5ad3d2266eb4d48c17199"
+  },
+  "v5.1 compact and gather": {
+    "name": "wd_csd_v5_1_triton.py",
+    "sha256": "9532d2219cef080b60307679e3518ee6ce0fd2eb1fa0d3e25f9ee759beaccb62"
+  },
+  "v5.1 trials": {
+    "name": "GPU_BENCH_RESULTS_V5_1.json",
+    "pattern_reference": {
+      "active_clusters_max": 806,
+      "active_clusters_median": 4.0,
+      "active_clusters_min": 1,
+      "active_clusters_total": 2196,
+      "arm": "v5_1_modeB_lo_mean_bf16",
+      "n": 131072,
+      "union_clusters_max": 917,
+      "union_clusters_median": 68.0,
+      "union_clusters_min": 10,
+      "union_clusters_total": 2172
+    },
+    "sha256": "c664c66c47d26942fdf3202875253d3af22379428d0c7e1d9764886da52ac1c6"
+  },
+  "v6 comparison": {
+    "name": "wd_csd_v5_1_triton.py",
+    "sha256": "d2deb464e37fd4f2b467bdeef49f6706161c831037e2e4b62670b626c72904ec"
+  },
+  "width enumeration": {
+    "name": "cross_audit_verify.py",
+    "sha256": "69321c87ea713fd77abb56f1c7155a4136daea653e206eb4a9cec19e4fafca62"
+  }
+}

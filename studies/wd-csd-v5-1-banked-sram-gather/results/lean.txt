@@ -1,0 +1,31 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+lake build --wfail passed, 0 warnings
+leanchecker --fresh Gather passed
+'Gather.coprime' does not depend on any axioms
+'Gather.unit_permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.physical_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.same_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.in_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.decode_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.address_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.aligned_injective' does not depend on any axioms
+'Gather.aligned_degrees' does not depend on any axioms
+'Gather.column_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.column_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.feature_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.all_features' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.row_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.unaligned_failure' does not depend on any axioms
+'Gather.width_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.aligned_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.field_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.page_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.page_iff' depends on axioms: [propext]
+'Gather.allocated_fits' depends on axioms: [propext]
+'Gather.survivor_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.adaptive_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.measured_limits' does not depend on any axioms
+'Gather.gather_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gather.gather_kv' depends on axioms: [propext, Classical.choice, Quot.sound]
+27 theorems, 5 axiom-free, 22 using only standard axioms

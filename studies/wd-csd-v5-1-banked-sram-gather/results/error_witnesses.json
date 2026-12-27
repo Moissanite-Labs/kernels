@@ -1,0 +1,44 @@
+{
+  "abs": {
+    "arms": 5,
+    "batch_kv_head_feature": [
+      6,
+      1,
+      0,
+      15
+    ],
+    "case": [
+      131072,
+      32,
+      128,
+      4,
+      "cluster"
+    ],
+    "difference": 2.097492073582785e-06,
+    "observed": -1.2170768976211548,
+    "reference": -1.2170748001290812,
+    "scan": "column",
+    "seed": 112904
+  },
+  "rel": {
+    "arms": 5,
+    "batch_kv_head_feature": [
+      5,
+      0,
+      0,
+      34
+    ],
+    "case": [
+      8192,
+      1024,
+      128,
+      4,
+      "stride"
+    ],
+    "difference": 15.52555934559582,
+    "observed": -4.208996884358385e-08,
+    "reference": -2.5469618282422087e-09,
+    "scan": "column",
+    "seed": 116106
+  }
+}
