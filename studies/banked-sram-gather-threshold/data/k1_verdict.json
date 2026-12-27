@@ -1,0 +1,62 @@
+{
+  "schema": "counterfactual_harness.verdict.v1",
+  "eps": "1/20",
+  "slices": [
+    {
+      "id": "k1e_tile66_gather_minimax_opt",
+      "raw": "9",
+      "nop_floor": "0",
+      "physical_ceiling": "9"
+    },
+    {
+      "id": "k1e_tile41_gather_minimax_opt",
+      "raw": "6",
+      "nop_floor": "0",
+      "physical_ceiling": "6"
+    },
+    {
+      "id": "k1b_nonaffine_16_separation",
+      "raw": "2",
+      "nop_floor": "0",
+      "physical_ceiling": "5"
+    },
+    {
+      "id": "k1b_nonaffine_32_separation",
+      "raw": "1",
+      "nop_floor": "0",
+      "physical_ceiling": "7"
+    }
+  ],
+  "gates": {
+    "decoy_collapse": {
+      "real_score": "1/1",
+      "decoy_score": "0/1",
+      "max_decoy_ratio": "1/10",
+      "chance": "0"
+    },
+    "equivariance": {
+      "base_score": "1",
+      "perturbed_scores": {
+        "bank_permute": "1/1",
+        "field_permute": "1/1",
+        "record_permute": "1/1",
+        "row_phase_shift": "1/1"
+      },
+      "max_drop": "0",
+      "required": [
+        "bank_permute",
+        "field_permute",
+        "record_permute",
+        "row_phase_shift"
+      ]
+    },
+    "positive_control": {
+      "control_score": "1/1",
+      "min_control": "9/10"
+    },
+    "frame_parity": {
+      "expected_count": 84341,
+      "actual_count": 84341
+    }
+  }
+}
