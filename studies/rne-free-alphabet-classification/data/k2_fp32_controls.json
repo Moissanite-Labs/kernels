@@ -1,0 +1,13 @@
+{"controls":[{"left":[3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5],"left_bits":"4b800002","name":"up_3_5_order","right":[5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3,5,3],"right_bits":"4b800004","seed":16777094,"sum_first_bits":"4b800003"},
+{"left":[-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7],"left_bits":"4b7fff49","name":"down_5_7_order","right":[-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5,-7,-5],"right_bits":"4b7fff47","seed":16777224,"sum_first_bits":"4b7fff48"},
+{"left":[-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5],"left_bits":"4b7fff83","name":"down_3_5_order","right":[-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3,-5,-3],"right_bits":"4b7fff84","seed":16777220,"sum_first_bits":"4b7fff84"},
+{"left":[-1,-5],"left_bits":"4b7fffff","name":"down_1_5_order","right":[-5,-1],"right_bits":"4b7ffffe","seed":16777220,"sum_first_bits":"4b7ffffe"},
+{"left":[-2,-2,-1,-2,-1],"left_bits":"4b7ffffa","name":"phase_trap","right":[-1,-2,-1,-2,-2],"right_bits":"4b7ffff9","seed":16777218,"sum_first_bits":"4b7ffffa"},
+{"left":[6,1,1,10,1],"left_bits":"4c000002","name":"second_boundary_6_1_1_10_1","right":[10,1,1,6,1],"right_bits":"4c000004","seed":33554428,"sum_first_bits":"4c000004"},
+{"left":[6,5,7,5],"left_bits":"4c000002","name":"second_boundary_6_5_7_5","right":[18,5],"right_bits":"4c000001","seed":33554416,"sum_first_bits":"4c000002"}],"length_ten_rows":[{"letters":[-5,-7],"step_2":1024,"step_4":1024},
+{"letters":[-3,-5],"step_2":1024,"step_4":1024},
+{"letters":[-3,-7],"step_2":1024,"step_4":1024},
+{"letters":[-1,-2],"step_2":858,"step_4":757},
+{"letters":[-2,-4],"step_2":11,"step_4":11},
+{"letters":[1,2],"step_1":858},
+{"letters":[3,5],"step_1":1024}],"schema":"k2.fp32_controls.v1"}

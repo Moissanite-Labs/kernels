@@ -1,0 +1,16 @@
+name = "rne_free_alphabet"
+version = "0.1.0"
+defaultTargets = ["RneFreeAlphabet"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "RneFreeAlphabet"
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "Audit"
+roots = ["VerifyAxioms", "CheckSignatures"]
+moreLeanArgs = ["-DwarningAsError=true"]
