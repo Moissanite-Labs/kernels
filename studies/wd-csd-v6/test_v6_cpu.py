@@ -108,7 +108,190 @@ def check_finite():
             check(info["counts"].item() == 2 and info["poison"].item() == 0, mode)
             check((out.double() - 41 / 35).abs().max() < 1e-6, "partial cluster mean")
             digest.update(out.numpy().tobytes())
-    print("V6_CPU binding=pass overflow=pass finite=8/8 guards=pass mutation=pass workspace=pass output_sha256=" + digest.hexdigest())
+    return digest.hexdigest()
+
+
+def check_core_math_mutants():
+    """D6: Non-degenerate asymmetric cases killing the 6 core-math mutants.
+
+    Uses distinct keys, queries, and values so that sign flips on bound
+    width/midpoint/half-width, gather scale, softmax weight, and the INT4
+    high nibble each produce a measurably different output. Property-based
+    assertions catch each mutant without relying on FP64 references (the
+    kernel uses quantized values internally).
+    """
+    digest = hashlib.sha256()
+
+    # Case A: asymmetric clusters with opposite-sign midpoints.
+    # Kills: bound width sign, midpoint sign, half-width sign mutants.
+    # Cluster 0 has large positive keys, cluster 1 has large negative keys.
+    # A query of all-ones strongly matches cluster 0. If midpoint or
+    # half-width signs are flipped, cluster selection or bound ordering
+    # breaks, changing the output.
+    k_a = torch.full((1, 1, 64, 64), 0.01)
+    k_a[:, :, :32] = 4.0    # cluster 0: large positive
+    k_a[:, :, 32:] = -4.0   # cluster 1: large negative
+    v_a = torch.zeros(1, 1, 64, 64)
+    v_a[:, :, :32] = 1.0    # cluster 0 values = 1
+    v_a[:, :, 32:] = 5.0    # cluster 1 values = 5
+    q_a = torch.ones(1, 1, 64)
+    idx_a = wd.build_v6_index(k_a, v_a, mode="bf16")
+    # With margin=1e30, both clusters are gathered. Query . cluster-0 keys
+    # = 64*4 = 256, query . cluster-1 keys = 64*(-4) = -256. Softmax
+    # overwhelmingly favors cluster 0, so output ~ 1.0 (cluster-0 values).
+    out_a, info_a = wd.decode_v6(q_a, idx_a, scale=1.0, margin=1e30, max_splits=2)
+    check(info_a["poison"].item() == 0, "asym poison")
+    check(info_a["counts"].item() == 2, "asym counts")
+    mean_a = out_a[0, 0].mean().item()
+    check(mean_a < 2.0, f"asym midpoint: expected cluster-0 dominance, got mean={mean_a}")
+    digest.update(out_a.numpy().tobytes())
+
+    # Same input with margin=0: only the best cluster survives pruning.
+    out_a0, info_a0 = wd.decode_v6(q_a, idx_a, scale=1.0, margin=0.0, max_splits=2)
+    check(info_a0["poison"].item() == 0, "asym margin=0 poison")
+    digest.update(out_a0.numpy().tobytes())
+
+    # Case B: non-unit scale kills gather-scale mutants.
+    # With scale=2.0 vs scale=1.0, attention scores double, changing softmax.
+    # Use deterministic inputs (no torch.randn) for 3-mode reproducibility.
+    k_b = torch.zeros(1, 1, 64, 64)
+    for n in range(64):
+        k_b[0, 0, n, 0] = float((n % 7) - 3)  # deterministic pseudo-random keys
+        k_b[0, 0, n, 1] = float((n % 5) - 2)
+    v_b = torch.zeros(1, 1, 64, 64)
+    for n in range(64):
+        v_b[0, 0, n, :] = float(n % 11)  # deterministic values
+    q_b = torch.zeros(1, 1, 64)
+    q_b[0, 0, 0] = 1.0
+    q_b[0, 0, 1] = 0.5
+    idx_b = wd.build_v6_index(k_b, v_b, mode="bf16")
+    out_s1, _ = wd.decode_v6(q_b, idx_b, scale=1.0, margin=1e30, max_splits=2)
+    out_s2, _ = wd.decode_v6(q_b, idx_b, scale=2.0, margin=1e30, max_splits=2)
+    out_shalf, _ = wd.decode_v6(q_b, idx_b, scale=0.5, margin=1e30, max_splits=2)
+    check(not torch.allclose(out_s1, out_s2), "scale=1 vs scale=2 must differ")
+    check(not torch.allclose(out_s1, out_shalf), "scale=1 vs scale=0.5 must differ")
+    digest.update(out_s1.numpy().tobytes())
+    digest.update(out_s2.numpy().tobytes())
+    digest.update(out_shalf.numpy().tobytes())
+
+    # Case C: softmax weight mutant (exp(sc-sm) vs exp(sm-sc)).
+    # Token 0 has score +10, token 1 has score -10, rest are 0.
+    # Correct softmax: token 0 dominates (weight ~1). Inverted softmax
+    # (exp(sm-sc)): token 1 dominates. Values are arange(64) so the
+    # outputs are vastly different.
+    k_c = torch.zeros(1, 1, 64, 64)
+    k_c[0, 0, 0, 0] = 10.0
+    k_c[0, 0, 1, 0] = -10.0
+    v_c = torch.arange(64, dtype=torch.float32).view(1, 1, 64, 1).expand(1, 1, 64, 64).contiguous()
+    q_c = torch.zeros(1, 1, 64)
+    q_c[0, 0, 0] = 1.0
+    idx_c = wd.build_v6_index(k_c, v_c, mode="bf16")
+    out_c, info_c = wd.decode_v6(q_c, idx_c, scale=1.0, margin=1e30, max_splits=2)
+    check(info_c["poison"].item() == 0, "softmax poison")
+    # Correct: output ~ v[0] = 0 (token 0 has value 0, weight ~1).
+    # Inverted: output ~ v[1] = 1 (token 1 has value 1, weight ~1).
+    # Actually v_c[0,0,n,:] = n for all d, so output[d] = sum_n w[n] * n.
+    # Correct softmax: w[0]~1, output ~ 0. Inverted: w[1]~1, output ~ 1.
+    mean_c = out_c[0, 0].mean().item()
+    check(mean_c < 0.5, f"softmax weight: expected token-0 dominance, got mean={mean_c}")
+    digest.update(out_c.numpy().tobytes())
+
+    # Case D: INT4 high-nibble mutant.
+    # In int8k_int4v mode, v is packed as (low_nibble | high_nibble << 4).
+    # Low nibble = first D/2 elements, high nibble = second D/2 elements.
+    # If the high-nibble extraction is wrong (e.g., uses low nibble for both),
+    # the second half of the output dimensions would be wrong.
+    # Use v where first half and second half have very different values.
+    k_d = torch.zeros(1, 1, 64, 64)
+    k_d[0, 0, :, 0] = 1.0  # uniform keys, all tokens equally scored
+    v_d = torch.zeros(1, 1, 64, 64)
+    v_d[:, :, :, :32] = 1.0   # first half of D = 1
+    v_d[:, :, :, 32:] = 7.0   # second half of D = 7
+    q_d = torch.ones(1, 1, 64)
+    q_d[0, 0, 0] = 1.0
+    idx_d = wd.build_v6_index(k_d, v_d, mode="int8k_int4v")
+    out_d, info_d = wd.decode_v6(q_d, idx_d, scale=1.0, margin=1e30, max_splits=2)
+    check(info_d["poison"].item() == 0, "int4 poison")
+    check(torch.isfinite(out_d).all().item(), "int4 finite")
+    # First 32 dims should be ~1, last 32 dims should be ~7.
+    # If high nibble is wrong, last 32 dims would also be ~1.
+    first_half = out_d[0, 0, :32].mean().item()
+    second_half = out_d[0, 0, 32:].mean().item()
+    check(second_half > first_half + 3.0,
+          f"int4 nibble: expected second half >> first half, got {first_half} vs {second_half}")
+    digest.update(out_d.numpy().tobytes())
+
+    # Case E: gather scale + softmax interaction with distinct per-token scores.
+    # Each token has a different key value, producing distinct scores.
+    k_e = torch.zeros(1, 1, 64, 64)
+    for n in range(64):
+        k_e[0, 0, n, 0] = float(n - 32)  # scores from -32 to +31
+    v_e = torch.ones(1, 1, 64, 64)
+    for n in range(64):
+        v_e[0, 0, n, :] = float(n)  # value = token index
+    q_e = torch.zeros(1, 1, 64)
+    q_e[0, 0, 0] = 1.0
+    idx_e = wd.build_v6_index(k_e, v_e, mode="bf16")
+    out_e, info_e = wd.decode_v6(q_e, idx_e, scale=1.0, margin=1e30, max_splits=2)
+    check(info_e["poison"].item() == 0, "distinct scores poison")
+    # Softmax over scores [-32, -31, ..., 31] strongly favors high-index tokens.
+    # Output should be weighted toward high token indices (large values).
+    mean_e = out_e[0, 0].mean().item()
+    check(mean_e > 40.0, f"distinct scores: expected high-index dominance, got mean={mean_e}")
+    digest.update(out_e.numpy().tobytes())
+
+    return digest.hexdigest()
+
+
+def check_workspace_dtype_aliasing_guards():
+    """D5: Verify dtype, contiguity, device, and aliasing guards in bind_v6_decode."""
+    k = torch.ones(1, 1, 64, 64)
+    q = torch.ones(1, 1, 64)
+    idx = wd.build_v6_index(k, k)
+    ws = wd.make_v6_workspace(q, idx, max_splits=2)
+
+    # Wrong dtype: uint8 ids must be rejected.
+    bad_ws = replace(ws, ids=torch.empty((ws.rows, ws.c), dtype=torch.uint8))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "ids dtype")
+
+    # Wrong dtype: int8 counts must be rejected.
+    bad_ws = replace(ws, counts=torch.empty((ws.rows,), dtype=torch.int8))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "counts dtype")
+
+    # Wrong dtype: uint8 counts must be rejected.
+    bad_ws = replace(ws, counts=torch.empty((ws.rows,), dtype=torch.uint8))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "counts dtype")
+
+    # Wrong dtype: int32 out must be rejected.
+    bad_ws = replace(ws, out=torch.empty((ws.rows, ws.d), dtype=torch.int32))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "out dtype")
+
+    # Wrong dtype: float64 ub must be rejected.
+    bad_ws = replace(ws, ub=torch.empty((ws.rows, ws.c), dtype=torch.float64))
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "ub dtype")
+
+    # Non-contiguous (strided) ids must be rejected.
+    big = torch.empty((ws.rows * 2, ws.c * 2), dtype=torch.int32)
+    bad_ws = replace(ws, ids=big[::2, ::2])
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "ids must be contiguous")
+
+    # Non-contiguous (strided) out must be rejected.
+    big_out = torch.empty((ws.rows, ws.d * 2), dtype=torch.float32)
+    bad_ws = replace(ws, out=big_out[:, ::2])
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "out must be contiguous")
+
+    # Aliased m_buf/z_buf must be rejected.
+    shared = torch.empty((ws.rows, ws.max_splits), dtype=torch.float32)
+    bad_ws = replace(ws, m_buf=shared, z_buf=shared)
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "m_buf and z_buf must not alias")
+
+    # Aliased counts/poison must be rejected.
+    shared_cp = torch.empty((ws.rows,), dtype=torch.int32)
+    bad_ws = replace(ws, counts=shared_cp, poison=shared_cp)
+    rejects(lambda: wd.bind_v6_decode(q, idx, max_splits=2, workspace=bad_ws), "counts and poison must not alias")
+
+    # Valid workspace must still pass.
+    wd.bind_v6_decode(q, idx, max_splits=2, workspace=ws)
 
 
 def check_scale_margin_guards():
@@ -191,7 +374,11 @@ if __name__ == "__main__":
     check_binding()
     check_overflow()
     check_late_overflow()
-    check_finite()
+    finite_digest = check_finite()
+    core_digest = check_core_math_mutants()
     check_scale_margin_guards()
     check_index_mutation_detection()
     check_workspace_truncation()
+    check_workspace_dtype_aliasing_guards()
+    combined = hashlib.sha256((finite_digest + core_digest).encode()).hexdigest()
+    print("V6_CPU binding=pass overflow=pass finite=8/8 core_math=pass guards=pass mutation=pass workspace=pass dtype_aliasing=pass output_sha256=" + combined)

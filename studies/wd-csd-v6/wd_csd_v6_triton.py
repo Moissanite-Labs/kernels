@@ -953,6 +953,33 @@ def bind_v6_decode(
     _require(ws.dummy_len.numel() >= 1, "workspace dummy_len too small")
     if audit:
         _require(ws.lb.numel() >= rows * idx.c, "workspace must be created with audit=True for audit mode")
+    # D5: strict dtype, contiguity, device, and buffer-aliasing checks on every
+    # workspace tensor. Wrong dtype, strided/transposed layout, wrong device, or
+    # aliased buffers must be rejected explicitly, never silently produce wrong
+    # outputs with poison=0.
+    _ws_tensors = (
+        ("ub", ws.ub, torch.float32), ("lb", ws.lb, torch.float32),
+        ("part_anc", ws.part_anc, torch.float32), ("part_piv", ws.part_piv, torch.int32),
+        ("part_mid", ws.part_mid, torch.float32), ("part_mpiv", ws.part_mpiv, torch.int32),
+        ("ids", ws.ids, torch.int32), ("counts", ws.counts, torch.int32),
+        ("pivot", ws.pivot, torch.int32), ("poison", ws.poison, torch.int32),
+        ("part", ws.part, torch.float32), ("m_buf", ws.m_buf, torch.float32),
+        ("z_buf", ws.z_buf, torch.float32), ("out", ws.out, torch.float32),
+        ("dummy_len", ws.dummy_len, torch.int32),
+    )
+    for _name, _t, _dt in _ws_tensors:
+        _require(_t.dtype == _dt, f"workspace {_name} dtype must be {_dt}, got {_t.dtype}")
+        _require(_t.is_contiguous(), f"workspace {_name} must be contiguous")
+        _require(_t.device == q_c.device, f"workspace {_name} device mismatch")
+    # Buffer aliasing: m_buf/z_buf and counts/poison must not share storage.
+    _require(ws.m_buf.data_ptr() != ws.z_buf.data_ptr() or ws.m_buf.numel() == 0,
+             "workspace m_buf and z_buf must not alias")
+    _require(ws.counts.data_ptr() != ws.poison.data_ptr() or ws.counts.numel() == 0,
+             "workspace counts and poison must not alias")
+    _require(ws.ids.data_ptr() != ws.ub.data_ptr() or ws.ids.numel() == 0,
+             "workspace ids and ub must not alias")
+    _require(ws.out.data_ptr() != ws.part.data_ptr() or ws.out.numel() == 0,
+             "workspace out and part must not alias")
     s_val = (1.0 / math.sqrt(idx.d)) if scale is None else scale
     cc = _default_chunk_c(idx.c) if chunk_c == 0 else chunk_c
     return BoundV6Decode(
