@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.o
+*.so
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.gguf
+*.raw
+*.tar.gz
+.ruff_cache/

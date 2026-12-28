@@ -1,0 +1,1031 @@
+{
+  "revision": "d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+  "arms": {
+    "bf16": {
+      "params": 4116202816,
+      "bytes": 8232405632,
+      "bits": 16.0,
+      "coverage": 0,
+      "n": 2048,
+      "windows": [
+        [
+          678.0698222588308,
+          666.0778269446455,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          669.3945429504438,
+          661.0800873163025,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          598.0303494129912,
+          590.5988611558278,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          652.0672973322253,
+          651.725016544282,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          775.1675410673961,
+          765.9700322009958,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          637.8205176942283,
+          631.6877218318114,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          678.2730981224449,
+          673.2172237173218,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ],
+        [
+          695.9950948280084,
+          689.3830501343218,
+          0.0,
+          256.0,
+          256.0,
+          1280.0
+        ]
+      ],
+      "ppl": 13.864141973530447,
+      "temperature": 1.0910384315729464,
+      "cal": 13.496252055880229,
+      "kl": 0.0,
+      "top1": 100.0,
+      "top5": 100.0,
+      "set5": 100.0
+    },
+    "v4": {
+      "params": 4116202816,
+      "bytes": 2951097280,
+      "bits": 5.735572151165838,
+      "coverage": 40,
+      "n": 2048,
+      "windows": [
+        [
+          689.6304836662239,
+          678.1927867558552,
+          31.670051730067804,
+          213.0,
+          102.0,
+          1079.0
+        ],
+        [
+          699.4921543711462,
+          688.9705185447092,
+          26.21885073711872,
+          223.0,
+          126.0,
+          1096.0
+        ],
+        [
+          586.5173878140959,
+          581.3657982331497,
+          11.63847447276354,
+          227.0,
+          109.0,
+          1107.0
+        ],
+        [
+          660.7403790470344,
+          659.8954062823323,
+          21.469535978081815,
+          216.0,
+          100.0,
+          1067.0
+        ],
+        [
+          782.5216842736445,
+          772.9855867855367,
+          17.647406405965686,
+          214.0,
+          115.0,
+          1110.0
+        ],
+        [
+          627.2448245094565,
+          621.8314945444581,
+          18.210397723952738,
+          225.0,
+          95.0,
+          1076.0
+        ],
+        [
+          684.2254196742288,
+          678.5191241224748,
+          15.091381044310861,
+          229.0,
+          111.0,
+          1101.0
+        ],
+        [
+          699.3526703857578,
+          693.9416726468698,
+          25.24149533428772,
+          222.0,
+          96.0,
+          1079.0
+        ]
+      ],
+      "ppl": 14.171500091233357,
+      "temperature": 1.0920045784584318,
+      "cal": 13.802568273175718,
+      "kl": 0.08163456710280707,
+      "top1": 86.376953125,
+      "top5": 85.107421875,
+      "set5": 41.69921875
+    },
+    "nf": {
+      "params": 4116202816,
+      "bytes": 2949469120,
+      "bits": 5.732407758986383,
+      "coverage": 40,
+      "n": 2048,
+      "windows": [
+        [
+          719.587609107557,
+          704.7301923551859,
+          44.78967721664925,
+          210.0,
+          73.0,
+          1018.0
+        ],
+        [
+          685.0839905174344,
+          674.5930465868732,
+          22.35906530050437,
+          210.0,
+          107.0,
+          1093.0
+        ],
+        [
+          607.2928653975396,
+          597.9226824874349,
+          14.350434097449858,
+          226.0,
+          100.0,
+          1093.0
+        ],
+        [
+          653.6010181388119,
+          653.0143319560739,
+          24.844908280954485,
+          209.0,
+          109.0,
+          1082.0
+        ],
+        [
+          777.8311093794582,
+          767.5497568339051,
+          22.206289513093004,
+          222.0,
+          112.0,
+          1091.0
+        ],
+        [
+          644.6309576278218,
+          636.5769793578656,
+          24.971508069342715,
+          222.0,
+          97.0,
+          1078.0
+        ],
+        [
+          680.1396975253356,
+          673.9576891366232,
+          19.658676608395787,
+          220.0,
+          94.0,
+          1066.0
+        ],
+        [
+          715.5094838809437,
+          705.2791583160033,
+          25.90368489729454,
+          227.0,
+          83.0,
+          1062.0
+        ]
+      ],
+      "ppl": 14.549789542636866,
+      "temperature": 1.0956533840621874,
+      "cal": 14.060522026450085,
+      "kl": 0.09720910350765821,
+      "top1": 85.25390625,
+      "top5": 83.818359375,
+      "set5": 37.841796875
+    },
+    "allnf": {
+      "params": 4116202816,
+      "bytes": 2596006560,
+      "bits": 5.045439549108942,
+      "coverage": 65,
+      "n": 2048,
+      "windows": [
+        [
+          744.453382985972,
+          726.8740441318587,
+          67.71076025441226,
+          208.0,
+          55.0,
+          970.0
+        ],
+        [
+          705.5006468517659,
+          692.8723546421716,
+          38.34707032768837,
+          202.0,
+          77.0,
+          1042.0
+        ],
+        [
+          620.7102472334736,
+          609.6978928746539,
+          26.18524501953287,
+          217.0,
+          82.0,
+          1043.0
+        ],
+        [
+          676.0122174122225,
+          674.3486176105216,
+          39.26011671887795,
+          202.0,
+          71.0,
+          1005.0
+        ],
+        [
+          774.4677435786598,
+          765.2523270519814,
+          36.86180984352611,
+          204.0,
+          78.0,
+          1028.0
+        ],
+        [
+          656.6532451802486,
+          648.7275743933278,
+          38.106294175082596,
+          203.0,
+          70.0,
+          1033.0
+        ],
+        [
+          682.2994676478611,
+          677.5001101069429,
+          32.81618246514891,
+          207.0,
+          67.0,
+          1011.0
+        ],
+        [
+          725.1356608951965,
+          713.75881983,
+          39.36180180796746,
+          216.0,
+          69.0,
+          1011.0
+        ]
+      ],
+      "ppl": 15.289470077390693,
+      "temperature": 1.106918454769121,
+      "cal": 14.731041066804437,
+      "kl": 0.15559046904894364,
+      "top1": 81.005859375,
+      "top5": 79.521484375,
+      "set5": 27.783203125
+    },
+    "eq1": {
+      "params": 4116202816,
+      "bytes": 2951097280,
+      "bits": 5.735572151165838,
+      "coverage": 40,
+      "n": 2048,
+      "windows": [
+        [
+          695.9180461019077,
+          680.7739957039812,
+          25.860812095673445,
+          220.0,
+          101.0,
+          1082.0
+        ],
+        [
+          686.2190134165066,
+          675.8468510036182,
+          17.941521390641363,
+          232.0,
+          132.0,
+          1127.0
+        ],
+        [
+          607.6637645359515,
+          598.6765044100175,
+          10.600594041142509,
+          238.0,
+          134.0,
+          1135.0
+        ],
+        [
+          646.0449165631871,
+          646.3903078400763,
+          16.97870945791089,
+          215.0,
+          112.0,
+          1087.0
+        ],
+        [
+          777.0525783419762,
+          767.1828970089555,
+          13.679690524295012,
+          223.0,
+          129.0,
+          1127.0
+        ],
+        [
+          643.3807997139302,
+          636.5265477793582,
+          15.2645862478219,
+          227.0,
+          119.0,
+          1108.0
+        ],
+        [
+          678.8171208451131,
+          673.7645063814998,
+          12.463167569683055,
+          223.0,
+          131.0,
+          1136.0
+        ],
+        [
+          695.3923472779688,
+          688.4127977094031,
+          15.78311534986879,
+          227.0,
+          102.0,
+          1091.0
+        ]
+      ],
+      "ppl": 14.176784825058627,
+      "temperature": 1.098166343713131,
+      "cal": 13.747898022375184,
+      "kl": 0.06277939290870946,
+      "top1": 88.134765625,
+      "top5": 86.845703125,
+      "set5": 46.875
+    },
+    "v5": {
+      "params": 4116202816,
+      "bytes": 2951097280,
+      "bits": 5.735572151165838,
+      "coverage": 40,
+      "n": 2048,
+      "windows": [
+        [
+          695.9180461019077,
+          680.7739957039812,
+          25.860812095673445,
+          220.0,
+          101.0,
+          1082.0
+        ],
+        [
+          686.2190134165066,
+          675.8468510036182,
+          17.941521390641363,
+          232.0,
+          132.0,
+          1127.0
+        ],
+        [
+          607.6637645359515,
+          598.6765044100175,
+          10.600594041142509,
+          238.0,
+          134.0,
+          1135.0
+        ],
+        [
+          646.0449165631871,
+          646.3903078400763,
+          16.97870945791089,
+          215.0,
+          112.0,
+          1087.0
+        ],
+        [
+          777.0525783419762,
+          767.1828970089555,
+          13.679690524295012,
+          223.0,
+          129.0,
+          1127.0
+        ],
+        [
+          643.3807997139302,
+          636.5265477793582,
+          15.2645862478219,
+          227.0,
+          119.0,
+          1108.0
+        ],
+        [
+          678.8171208451131,
+          673.7645063814998,
+          12.463167569683055,
+          223.0,
+          131.0,
+          1136.0
+        ],
+        [
+          695.3923472779688,
+          688.4127977094031,
+          15.78311534986879,
+          227.0,
+          102.0,
+          1091.0
+        ]
+      ],
+      "ppl": 14.176784825058627,
+      "temperature": 1.098166343713131,
+      "cal": 13.747898022375184,
+      "kl": 0.06277939290870946,
+      "top1": 88.134765625,
+      "top5": 86.845703125,
+      "set5": 46.875
+    },
+    "alleq0": {
+      "params": 4116202816,
+      "bytes": 2597891232,
+      "bits": 5.049102482320444,
+      "coverage": 65,
+      "n": 2048,
+      "windows": [
+        [
+          710.9261978315408,
+          700.0614723180843,
+          49.38233223314241,
+          197.0,
+          80.0,
+          1018.0
+        ],
+        [
+          721.8742933306494,
+          712.3012885096541,
+          33.58503110161778,
+          214.0,
+          94.0,
+          1049.0
+        ],
+        [
+          599.6411936336808,
+          594.6186188241118,
+          19.725707281146395,
+          223.0,
+          84.0,
+          1067.0
+        ],
+        [
+          680.0060256972574,
+          677.9926013476215,
+          35.696149129864196,
+          203.0,
+          76.0,
+          1015.0
+        ],
+        [
+          789.5041645363162,
+          781.2484557919961,
+          30.953516068722134,
+          201.0,
+          98.0,
+          1070.0
+        ],
+        [
+          640.3673961549357,
+          635.429767807982,
+          34.4125838182561,
+          213.0,
+          73.0,
+          1031.0
+        ],
+        [
+          698.7097794785586,
+          693.1261880874954,
+          27.939618025696554,
+          217.0,
+          85.0,
+          1037.0
+        ],
+        [
+          713.3309291923724,
+          708.8579923126053,
+          41.944914163350965,
+          208.0,
+          69.0,
+          1025.0
+        ]
+      ],
+      "ppl": 15.060717046891918,
+      "temperature": 1.0856691415251516,
+      "cal": 14.692283935276285,
+      "kl": 0.13361320889736159,
+      "top1": 81.8359375,
+      "top5": 81.171875,
+      "set5": 32.177734375
+    },
+    "alleq1": {
+      "params": 4116202816,
+      "bytes": 2597891232,
+      "bits": 5.049102482320444,
+      "coverage": 65,
+      "n": 2048,
+      "windows": [
+        [
+          690.8042076369311,
+          678.7149206253962,
+          29.597996458779004,
+          212.0,
+          103.0,
+          1068.0
+        ],
+        [
+          694.1596912511159,
+          684.4808977875073,
+          20.139377050314998,
+          228.0,
+          121.0,
+          1104.0
+        ],
+        [
+          612.8507223056658,
+          604.7567108003132,
+          13.459403726997577,
+          232.0,
+          119.0,
+          1114.0
+        ],
+        [
+          652.6922424860677,
+          653.2289327109465,
+          20.976423147673618,
+          215.0,
+          95.0,
+          1070.0
+        ],
+        [
+          776.2626722840105,
+          767.7689417979709,
+          18.3516928445459,
+          219.0,
+          111.0,
+          1097.0
+        ],
+        [
+          642.3184384596461,
+          636.5227096783346,
+          18.967935546242476,
+          222.0,
+          95.0,
+          1079.0
+        ],
+        [
+          687.7294345143891,
+          682.9384676282643,
+          18.01629564714532,
+          216.0,
+          120.0,
+          1112.0
+        ],
+        [
+          699.9553065208015,
+          693.9590657609206,
+          20.357214099838437,
+          219.0,
+          88.0,
+          1058.0
+        ]
+      ],
+      "ppl": 14.359902910213576,
+      "temperature": 1.0919011712322988,
+      "cal": 13.983475238774997,
+      "kl": 0.0780597356062194,
+      "top1": 86.083984375,
+      "top5": 84.98046875,
+      "set5": 41.6015625
+    },
+    "allv5": {
+      "params": 4116202816,
+      "bytes": 2597891232,
+      "bits": 5.049102482320444,
+      "coverage": 65,
+      "n": 2048,
+      "windows": [
+        [
+          690.8042076369311,
+          678.7149206253962,
+          29.597996458779004,
+          212.0,
+          103.0,
+          1068.0
+        ],
+        [
+          694.1596912511159,
+          684.4808977875073,
+          20.139377050314998,
+          228.0,
+          121.0,
+          1104.0
+        ],
+        [
+          612.8507223056658,
+          604.7567108003132,
+          13.459403726997577,
+          232.0,
+          119.0,
+          1114.0
+        ],
+        [
+          652.6922424860677,
+          653.2289327109465,
+          20.976423147673618,
+          215.0,
+          95.0,
+          1070.0
+        ],
+        [
+          776.2626722840105,
+          767.7689417979709,
+          18.3516928445459,
+          219.0,
+          111.0,
+          1097.0
+        ],
+        [
+          642.3184384596461,
+          636.5227096783346,
+          18.967935546242476,
+          222.0,
+          95.0,
+          1079.0
+        ],
+        [
+          687.7294345143891,
+          682.9384676282643,
+          18.01629564714532,
+          216.0,
+          120.0,
+          1112.0
+        ],
+        [
+          699.9553065208015,
+          693.9590657609206,
+          20.357214099838437,
+          219.0,
+          88.0,
+          1058.0
+        ]
+      ],
+      "ppl": 14.359902910213576,
+      "temperature": 1.0919011712322988,
+      "cal": 13.983475238774997,
+      "kl": 0.0780597356062194,
+      "top1": 86.083984375,
+      "top5": 84.98046875,
+      "set5": 41.6015625
+    }
+  },
+  "sweep": {
+    "v5": {
+      "kl": [
+        0.04917032583749147,
+        0.0320970293929737,
+        0.036916765267319726,
+        0.03754573630525357
+      ],
+      "alpha": 0.25,
+      "selected": "eq1"
+    },
+    "allv5": {
+      "kl": [
+        0.09047477094425774,
+        0.04753652043519686,
+        0.0502249817626772,
+        0.0558601356892538
+      ],
+      "alpha": 0.25,
+      "selected": "alleq1"
+    }
+  },
+  "splits": [
+    {
+      "split": "validation",
+      "start": 4096,
+      "count": 4096,
+      "sha": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+      "ids": "f303e91bb78096faa4156646494db18c7ec56b2023188a745884f7e56d40609a"
+    },
+    {
+      "split": "validation",
+      "start": 8192,
+      "count": 1024,
+      "sha": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+      "ids": "48c032288841d18d65fe361fd600cc2f2cc97953e5c98f2fdf4d1247769c02a8"
+    },
+    {
+      "split": "test",
+      "start": 65536,
+      "count": 2048,
+      "sha": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+      "ids": "a398c7481b5d9c34e2ddbf13e37684cf67c55e3757fc6696bd8b734bd73adbc7"
+    }
+  ],
+  "low_fraction": {
+    "model.loop_conditioner.mlp.0": 0.013671875,
+    "model.loop_conditioner.mlp.2": 0.32421875,
+    "model.layers.0.mixer.z_proj": 0.0,
+    "model.layers.0.mixer.v_proj": 0.0,
+    "model.layers.0.mixer.k_proj": 0.0,
+    "model.layers.0.mixer.q_proj": 0.0,
+    "model.layers.0.mixer.b_proj": 0.0,
+    "model.layers.0.mixer.a_proj": 0.0,
+    "model.layers.0.mixer.out_proj": 0.0055338540114462376,
+    "model.layers.1.mixer.up_proj": 0.0234375,
+    "model.layers.1.mixer.down_proj": 0.07861328125,
+    "model.layers.2.mixer.z_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.v_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.k_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.q_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.b_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.a_proj": 0.0006510416860692203,
+    "model.layers.2.mixer.out_proj": 0.0013020833721384406,
+    "model.layers.3.mixer.up_proj": 0.0087890625,
+    "model.layers.3.mixer.down_proj": 0.0616861991584301,
+    "model.layers.4.mixer.z_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.v_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.k_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.q_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.b_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.a_proj": 0.00032552084303461015,
+    "model.layers.4.mixer.out_proj": 0.0006510416860692203,
+    "model.layers.5.mixer.q_proj": 0.4475911557674408,
+    "model.layers.5.mixer.k_proj": 0.4475911557674408,
+    "model.layers.5.mixer.v_proj": 0.4475911557674408,
+    "model.layers.5.mixer.o_proj": 0.0,
+    "model.layers.6.mixer.up_proj": 0.005859375,
+    "model.layers.6.mixer.down_proj": 0.047607421875,
+    "model.layers.7.mixer.z_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.v_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.k_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.q_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.b_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.a_proj": 0.00032552084303461015,
+    "model.layers.7.mixer.out_proj": 0.0022786457557231188,
+    "model.layers.8.mixer.up_proj": 0.0045572915114462376,
+    "model.layers.8.mixer.down_proj": 0.060302734375,
+    "model.layers.9.mixer.z_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.v_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.k_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.q_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.b_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.a_proj": 0.0006510416860692203,
+    "model.layers.9.mixer.out_proj": 0.0032552082557231188,
+    "model.layers.10.mixer.up_proj": 0.0042317709885537624,
+    "model.layers.10.mixer.down_proj": 0.0458984375,
+    "model.layers.11.mixer.z_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.v_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.k_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.q_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.b_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.a_proj": 0.0013020833721384406,
+    "model.layers.11.mixer.out_proj": 0.0074869790114462376,
+    "model.layers.12.mixer.q_proj": 0.0009765625,
+    "model.layers.12.mixer.k_proj": 0.0009765625,
+    "model.layers.12.mixer.v_proj": 0.0009765625,
+    "model.layers.12.mixer.o_proj": 0.0006510416860692203,
+    "model.layers.13.mixer.up_proj": 0.0022786457557231188,
+    "model.layers.13.mixer.down_proj": 0.025390625,
+    "model.layers.14.loop_conditioning.gamma_head": 0.12890625,
+    "model.layers.14.loop_conditioning.beta_head": 0.12890625,
+    "model.layers.14.loop_conditioning.adapter_gate": 0.12890625,
+    "model.layers.14.loop_conditioning.down_proj": 0.0,
+    "model.layers.14.loop_conditioning.up_proj": 0.0,
+    "model.layers.14.loop_conditioning.gate_head": 0.12890625,
+    "model.layers.14.mixer.z_proj": 0.0,
+    "model.layers.14.mixer.v_proj": 0.0,
+    "model.layers.14.mixer.k_proj": 0.0,
+    "model.layers.14.mixer.q_proj": 0.0,
+    "model.layers.14.mixer.b_proj": 0.0,
+    "model.layers.14.mixer.a_proj": 0.0,
+    "model.layers.14.mixer.out_proj": 0.0006510416860692203,
+    "model.layers.15.mixer.up_proj": 0.0,
+    "model.layers.15.mixer.down_proj": 0.0450846366584301,
+    "model.layers.16.mixer.z_proj": 0.0,
+    "model.layers.16.mixer.v_proj": 0.0,
+    "model.layers.16.mixer.k_proj": 0.0,
+    "model.layers.16.mixer.q_proj": 0.0,
+    "model.layers.16.mixer.b_proj": 0.0,
+    "model.layers.16.mixer.a_proj": 0.0,
+    "model.layers.16.mixer.out_proj": 0.00390625,
+    "model.layers.17.mixer.up_proj": 0.0,
+    "model.layers.17.mixer.down_proj": 0.0391438789665699,
+    "model.layers.18.mixer.z_proj": 0.0,
+    "model.layers.18.mixer.v_proj": 0.0,
+    "model.layers.18.mixer.k_proj": 0.0,
+    "model.layers.18.mixer.q_proj": 0.0,
+    "model.layers.18.mixer.b_proj": 0.0,
+    "model.layers.18.mixer.a_proj": 0.0,
+    "model.layers.18.mixer.out_proj": 0.0032552082557231188,
+    "model.layers.19.mixer.q_proj": 0.0,
+    "model.layers.19.mixer.k_proj": 0.0,
+    "model.layers.19.mixer.v_proj": 0.0,
+    "model.layers.19.mixer.o_proj": 0.0,
+    "model.layers.20.mixer.up_proj": 0.0,
+    "model.layers.20.mixer.down_proj": 0.0450032539665699,
+    "model.layers.21.mixer.z_proj": 0.0,
+    "model.layers.21.mixer.v_proj": 0.0,
+    "model.layers.21.mixer.k_proj": 0.0,
+    "model.layers.21.mixer.q_proj": 0.0,
+    "model.layers.21.mixer.b_proj": 0.0,
+    "model.layers.21.mixer.a_proj": 0.0,
+    "model.layers.21.mixer.out_proj": 0.0026041667442768812,
+    "model.layers.22.mixer.up_proj": 0.0,
+    "model.layers.22.mixer.down_proj": 0.042724609375,
+    "model.layers.23.mixer.z_proj": 0.0,
+    "model.layers.23.mixer.v_proj": 0.0,
+    "model.layers.23.mixer.k_proj": 0.0,
+    "model.layers.23.mixer.q_proj": 0.0,
+    "model.layers.23.mixer.b_proj": 0.0,
+    "model.layers.23.mixer.a_proj": 0.0,
+    "model.layers.23.mixer.out_proj": 0.00390625,
+    "model.layers.24.mixer.up_proj": 0.0,
+    "model.layers.24.mixer.down_proj": 0.02669270895421505,
+    "model.layers.25.mixer.z_proj": 0.0,
+    "model.layers.25.mixer.v_proj": 0.0,
+    "model.layers.25.mixer.k_proj": 0.0,
+    "model.layers.25.mixer.q_proj": 0.0,
+    "model.layers.25.mixer.b_proj": 0.0,
+    "model.layers.25.mixer.a_proj": 0.0,
+    "model.layers.25.mixer.out_proj": 0.0016276041278615594,
+    "model.layers.26.mixer.q_proj": 0.0,
+    "model.layers.26.mixer.k_proj": 0.0,
+    "model.layers.26.mixer.v_proj": 0.0,
+    "model.layers.26.mixer.o_proj": 0.0,
+    "model.layers.27.mixer.up_proj": 0.0,
+    "model.layers.27.mixer.down_proj": 0.0454915352165699,
+    "model.layers.28.mixer.z_proj": 0.0,
+    "model.layers.28.mixer.v_proj": 0.0,
+    "model.layers.28.mixer.k_proj": 0.0,
+    "model.layers.28.mixer.q_proj": 0.0,
+    "model.layers.28.mixer.b_proj": 0.0,
+    "model.layers.28.mixer.a_proj": 0.0,
+    "model.layers.28.mixer.out_proj": 0.0032552082557231188,
+    "model.layers.29.mixer.up_proj": 0.0,
+    "model.layers.29.mixer.down_proj": 0.0457356758415699,
+    "model.layers.30.mixer.z_proj": 0.0,
+    "model.layers.30.mixer.v_proj": 0.0,
+    "model.layers.30.mixer.k_proj": 0.0,
+    "model.layers.30.mixer.q_proj": 0.0,
+    "model.layers.30.mixer.b_proj": 0.0,
+    "model.layers.30.mixer.a_proj": 0.0,
+    "model.layers.30.mixer.out_proj": 0.0016276041278615594,
+    "model.layers.31.mixer.up_proj": 0.0,
+    "model.layers.31.mixer.down_proj": 0.0354817695915699,
+    "model.layers.32.mixer.z_proj": 0.0,
+    "model.layers.32.mixer.v_proj": 0.0,
+    "model.layers.32.mixer.k_proj": 0.0,
+    "model.layers.32.mixer.q_proj": 0.0,
+    "model.layers.32.mixer.b_proj": 0.0,
+    "model.layers.32.mixer.a_proj": 0.0,
+    "model.layers.32.mixer.out_proj": 0.0016276041278615594,
+    "model.layers.33.loop_conditioning.gamma_head": 0.12890625,
+    "model.layers.33.loop_conditioning.beta_head": 0.12890625,
+    "model.layers.33.loop_conditioning.adapter_gate": 0.12890625,
+    "model.layers.33.loop_conditioning.down_proj": 0.0,
+    "model.layers.33.loop_conditioning.up_proj": 0.0,
+    "model.layers.33.loop_conditioning.gate_head": 0.12890625,
+    "model.layers.33.mixer.q_proj": 0.0,
+    "model.layers.33.mixer.k_proj": 0.0,
+    "model.layers.33.mixer.v_proj": 0.0,
+    "model.layers.33.mixer.o_proj": 0.0,
+    "model.layers.34.mixer.up_proj": 0.0,
+    "model.layers.34.mixer.down_proj": 0.04296875,
+    "model.layers.35.mixer.z_proj": 0.0,
+    "model.layers.35.mixer.v_proj": 0.0,
+    "model.layers.35.mixer.k_proj": 0.0,
+    "model.layers.35.mixer.q_proj": 0.0,
+    "model.layers.35.mixer.b_proj": 0.0,
+    "model.layers.35.mixer.a_proj": 0.0,
+    "model.layers.35.mixer.out_proj": 0.0055338540114462376,
+    "model.layers.36.mixer.up_proj": 0.0,
+    "model.layers.36.mixer.down_proj": 0.0611979179084301,
+    "model.layers.37.mixer.z_proj": 0.0,
+    "model.layers.37.mixer.v_proj": 0.0,
+    "model.layers.37.mixer.k_proj": 0.0,
+    "model.layers.37.mixer.q_proj": 0.0,
+    "model.layers.37.mixer.b_proj": 0.0,
+    "model.layers.37.mixer.a_proj": 0.0,
+    "model.layers.37.mixer.out_proj": 0.001953125,
+    "model.state_update.proj": 0.0,
+    "model.loop_seam.exit_gate": 0.12890625,
+    "model.loop_seam.entry_gamma": 0.1015625,
+    "model.loop_seam.entry_beta": 0.1015625,
+    "model.loop_seam.input_mix": 0.1015625,
+    "model.layers.38.mixer.up_proj": 0.00032552084303461015,
+    "model.layers.38.mixer.down_proj": 0.053955078125,
+    "model.layers.39.mixer.z_proj": 0.0,
+    "model.layers.39.mixer.v_proj": 0.0,
+    "model.layers.39.mixer.k_proj": 0.0,
+    "model.layers.39.mixer.q_proj": 0.0,
+    "model.layers.39.mixer.b_proj": 0.0,
+    "model.layers.39.mixer.a_proj": 0.0,
+    "model.layers.39.mixer.out_proj": 0.0048828125,
+    "model.layers.40.mixer.up_proj": 0.0006510416860692203,
+    "model.layers.40.mixer.down_proj": 0.07470703125,
+    "model.layers.41.mixer.z_proj": 0.0,
+    "model.layers.41.mixer.v_proj": 0.0,
+    "model.layers.41.mixer.k_proj": 0.0,
+    "model.layers.41.mixer.q_proj": 0.0,
+    "model.layers.41.mixer.b_proj": 0.0,
+    "model.layers.41.mixer.a_proj": 0.0,
+    "model.layers.41.mixer.out_proj": 0.00032552084303461015,
+    "model.layers.42.mixer.q_proj": 0.00032552084303461015,
+    "model.layers.42.mixer.k_proj": 0.00032552084303461015,
+    "model.layers.42.mixer.v_proj": 0.00032552084303461015,
+    "model.layers.42.mixer.o_proj": 0.0,
+    "model.layers.43.mixer.up_proj": 0.0006510416860692203,
+    "model.layers.43.mixer.down_proj": 0.0690104141831398,
+    "model.layers.44.mixer.z_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.v_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.k_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.q_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.b_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.a_proj": 0.0006510416860692203,
+    "model.layers.44.mixer.out_proj": 0.0,
+    "model.layers.45.mixer.up_proj": 0.00032552084303461015,
+    "model.layers.45.mixer.down_proj": 0.0416666679084301,
+    "model.layers.46.mixer.z_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.v_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.k_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.q_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.b_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.a_proj": 0.0006510416860692203,
+    "model.layers.46.mixer.out_proj": 0.0006510416860692203,
+    "model.layers.47.mixer.up_proj": 0.0,
+    "model.layers.47.mixer.down_proj": 0.0386555977165699,
+    "model.layers.48.mixer.z_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.v_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.k_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.q_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.b_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.a_proj": 0.00032552084303461015,
+    "model.layers.48.mixer.out_proj": 0.00032552084303461015,
+    "model.layers.49.mixer.up_proj": 0.00032552084303461015,
+    "model.layers.49.mixer.down_proj": 0.051513671875,
+    "model.layers.50.mixer.z_proj": 0.0,
+    "model.layers.50.mixer.v_proj": 0.0,
+    "model.layers.50.mixer.k_proj": 0.0,
+    "model.layers.50.mixer.q_proj": 0.0,
+    "model.layers.50.mixer.b_proj": 0.0,
+    "model.layers.50.mixer.a_proj": 0.0,
+    "model.layers.50.mixer.out_proj": 0.0006510416860692203,
+    "model.layers.51.loop_conditioning.gamma_head": 0.4609375,
+    "model.layers.51.loop_conditioning.beta_head": 0.4609375,
+    "model.layers.51.loop_conditioning.adapter_gate": 0.4609375,
+    "model.layers.51.loop_conditioning.down_proj": 0.00032552084303461015,
+    "model.layers.51.loop_conditioning.up_proj": 0.9375,
+    "model.layers.51.loop_conditioning.gate_head": 0.4609375,
+    "model.layers.51.mixer.up_proj": 0.00032552084303461015,
+    "model.layers.51.mixer.down_proj": 0.06201171875,
+    "lm_head": 0.0
+  },
+  "validation_logits": "cbd62064d23a208032df5c42ba0887c2e45e95ed04a120729149c7d7a8957331",
+  "test_logits": "179d3f6ed3b3695f3247fa4ae48e3a37b1b2c511b276fd0b0cb01b21f85297e5"
+}

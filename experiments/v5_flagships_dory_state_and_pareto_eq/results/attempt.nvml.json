@@ -1,0 +1,18 @@
+{
+  "success": false,
+  "window": "First through last recorded sample before driver termination. One training and evaluation pass, no timed inference.",
+  "sample_count": 869,
+  "tokens": 165888,
+  "measured_hz": 100.02494295935902,
+  "target_hz": 100,
+  "nvml_peak_mib": 1037.1875,
+  "max_sample_gap_s": 0.26362722099293023,
+  "nvml_avg_power_w": 52.68419590574741,
+  "energy_j_per_tok": 0.0027559846706618784,
+  "energy_tok_per_j": 362.8467206821726,
+  "energy_wh_run": 0.12699577362409936,
+  "cleanup_bytes": null,
+  "start": 164629.147539482,
+  "end": 164637.825374973,
+  "disclaimer": "Uncontrolled laptop. Board only, excluding CPU and RAM. Energy readings are not guaranteed to be consistent due to uncontrollable variables (thermal state, ambient temperature, fan curve, and dynamic power limits)."
+}
