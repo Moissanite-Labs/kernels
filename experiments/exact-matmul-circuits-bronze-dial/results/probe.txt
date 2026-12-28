@@ -1,0 +1,1 @@
+random clocks=144 invalid configurations=12 rejected circuit changes=42

@@ -1,0 +1,21 @@
+atgl products 47 sums 45 45 79 total 169 coefficients 4096
+c3 products 47 sums 44 48 74 total 166 coefficients 4096
+f244 products 26 sums 18 27 36 total 81 coefficients 1024
+f333 products 23 sums 13 14 28 total 55 coefficients 729
+f344 products 38 sums 32 34 56 total 122 coefficients 2304
+f444 products 47 sums 46 46 85 total 177 coefficients 4096
+fsym products 32 sums 28 31 62 total 121 coefficients 1600
+m244 products 26 sums 18 27 36 total 81 coefficients 1024
+m333 products 23 sums 13 14 28 total 55 coefficients 729
+m344 products 38 sums 32 34 56 total 122 coefficients 2304
+m444 products 49 sums 40 41 74 total 155 coefficients 4096
+q444 products 48 sums 55 55 90 total 200 coefficients 4096
+sym30 products 30 sums 62 51 73 total 186 coefficients 1600
+sym32 products 32 sums 36 40 76 total 152 coefficients 1600
+fixed lower m333 55
+fixed lower m244 77
+fixed lower m344 116
+fixed lower m444 155
+LUT entries 4096
+mod4 rows 520 witnesses 2418 triples 16215 split_families 141
+cycle traces 450 sonogram and tight matched

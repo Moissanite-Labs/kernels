@@ -1,0 +1,2 @@
+circuits/c3.slp tested_basis_triples=592704000 floor=144 below_seed_bound=16321364 shortlist=1200
+result=166

@@ -1,0 +1,6 @@
+333 support_only reached_mod=256 exact=1
+244 support_only reached_mod=256 exact=1
+344 support_only reached_mod=256 exact=1
+444 support_only reached_mod=256 exact=1
+at47 unrestricted mod4 inconsistent
+rank48 plus=512 flips=2739 distinct_ordered=511 mod4_pass=0 best_mod=2 exact=0

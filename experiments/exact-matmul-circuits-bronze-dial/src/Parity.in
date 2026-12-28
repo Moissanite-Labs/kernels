@@ -1,0 +1,44 @@
+import Init
+namespace Parity
+set_option maxHeartbeats 10000000
+set_option maxRecDepth 10000
+
+-- A bit in position x is the coefficient of input coordinate x.
+def seed : List (Nat × Nat × Nat) := TERMS
+def rows : List Nat := INDICES
+
+-- Pack the three 16-bit derivative blocks of one term, then concatenate
+-- all terms. Sum the unperturbed integer value separately.
+def row (k : Nat) : Nat × Nat :=
+  let x := k / 256
+  let y := k / 16 % 16
+  let z := k % 16
+  seed.foldl (fun acc t =>
+    let a := (t.1 >>> x) &&& 1
+    let b := (t.2.1 >>> y) &&& 1
+    let c := (t.2.2 >>> z) &&& 1
+    let mask := ((b*c) <<< x) + ((a*c) <<< (16+y)) + ((a*b) <<< (32+z))
+    (acc.1 * 281474976710656 + mask, acc.2 + a*b*c)) (0,0)
+
+def expected (k : Nat) : Nat :=
+  let x := k / 256
+  let y := k / 16 % 16
+  let z := k % 16
+  if x/4 == z/4 && y%4 == z%4 && x%4 == y/4 then 1 else 0
+
+def total : Nat × Nat × Nat :=
+  rows.foldl (fun acc k =>
+    let v := row k
+    (acc.1 ^^^ v.1, acc.2.1 + v.2, acc.2.2 + expected k)) (0,0,0)
+
+theorem contradictionRows :
+    seed.length = 47 ∧ rows.length = 520 ∧ rows.all (· < 4096) = true ∧
+    total.1 = 0 ∧ (total.2.1 + 2)%4 = total.2.2%4 := by decide +kernel
+
+theorem noCorrection (value want changes : Nat)
+    (gap : (value+2)%4 = want%4) (even : changes%2 = 0) :
+    (value+2*changes)%4 ≠ want%4 := by omega
+
+#print axioms contradictionRows
+#print axioms noCorrection
+end Parity

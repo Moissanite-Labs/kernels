@@ -1,0 +1,2 @@
+jacobian_rank=2117
+grouped_witnesses=2418 covered_by_construction=16356 missed=0

@@ -1,0 +1,8 @@
+circuits/f444.slp tested_basis_triples=592704000 floor=146 below_seed_bound=592704000 shortlist=1200
+better=174 at 288,288,368
+better=173 at 113,112,82
+better=172 at 113,0,70
+better=171 at 112,0,254
+better=170 at 804,16,240
+better=169 at 761,112,226
+result=169

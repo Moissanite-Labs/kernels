@@ -1,0 +1,57 @@
+sm_80
+ptxas info    : Compiling entry function '_ZN6cuda444immaILi0EEEvPKjS2_PKaS2_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers, 1024 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj128ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 0 barriers, 8192 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 4096 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 2048 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj32ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 1024 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj16ELj16ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_80'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 256 bytes smem, 400 bytes cmem[0]
+sm_86
+ptxas info    : Compiling entry function '_ZN6cuda444immaILi0EEEvPKjS2_PKaS2_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers, 1024 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj128ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 8192 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 4096 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 2048 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj32ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 1024 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj16ELj16ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_86'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 256 bytes smem, 400 bytes cmem[0]
+sm_90
+ptxas info    : Compiling entry function '_ZN6cuda444immaILi0EEEvPKjS2_PKaS2_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj128ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 0 barriers, 8192 bytes smem
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj64ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 4096 bytes smem
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj64ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 2048 bytes smem
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj32ELj32ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 1024 bytes smem
+ptxas info    : Compiling entry function '_ZN6cuda444gemmILj16ELj16ELj13EEEvPKaPKjS2_S4_jPi' for 'sm_90'
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers, 256 bytes smem
