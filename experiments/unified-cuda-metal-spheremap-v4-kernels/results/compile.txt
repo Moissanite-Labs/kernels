@@ -1,0 +1,52 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Tue_Sep_01_08:45:21_PDT_2026
+Cuda compilation tools, release 13.4, V13.4.92
+Build cuda_13.4.r13.4/compiler.38855100_0
+compile only, CUDA_VISIBLE_DEVICES empty
+nvcc -arch=sm_86 -std=c++17 -O3 --ftz=false --fmad=false --cubin -Xptxas=-v src/cuda/kernels.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6packed3lutILj4EEEvNS_10ProjectionE' for 'sm_86'
+ptxas info    : Function properties for _ZN6packed3lutILj4EEEvNS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 113 registers, used 0 barriers, 8192 bytes smem, 440 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6packed3lutILj3EEEvNS_10ProjectionE' for 'sm_86'
+ptxas info    : Function properties for _ZN6packed3lutILj3EEEvNS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 111 registers, used 0 barriers, 6144 bytes smem, 440 bytes cmem[0]
+ptxas info    : Compiling entry function '_ZN6packed9attentionENS_4HeadE' for 'sm_86'
+ptxas info    : Function properties for _ZN6packed9attentionENS_4HeadE
+    48 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 0 barriers, 48 bytes cumulative stack size, 432 bytes cmem[0], 8 bytes cmem[2]
+ptxas info    : Compiling entry function '_ZN6packed3w80ENS_10ProjectionE' for 'sm_86'
+ptxas info    : Function properties for _ZN6packed3w80ENS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers, 440 bytes cmem[0]
+cubin sm_86 exit=0
+nvcc -arch=sm_86 -std=c++17 -O3 --ftz=false --fmad=false -c src/cuda/bench.cu
+benchmark object sm_86 exit=0
+LUT 3 static instruction counts {'LDGSTS': 64, 'SHFL.IDX': 64, 'FFMA': 64}
+LUT 4 static instruction counts {'LDGSTS': 64, 'SHFL.IDX': 64, 'FFMA': 64}
+nvcc -arch=sm_90 -std=c++17 -O3 --ftz=false --fmad=false --cubin -Xptxas=-v src/cuda/kernels.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN6packed3lutILj4EEEvNS_10ProjectionE' for 'sm_90'
+ptxas info    : Function properties for _ZN6packed3lutILj4EEEvNS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 112 registers, used 0 barriers, 8192 bytes smem
+ptxas info    : Compiling entry function '_ZN6packed3lutILj3EEEvNS_10ProjectionE' for 'sm_90'
+ptxas info    : Function properties for _ZN6packed3lutILj3EEEvNS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 114 registers, used 0 barriers, 6144 bytes smem
+ptxas info    : Compiling entry function '_ZN6packed9attentionENS_4HeadE' for 'sm_90'
+ptxas info    : Function properties for _ZN6packed9attentionENS_4HeadE
+    48 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 0 barriers, 48 bytes cumulative stack size
+ptxas info    : Compiling entry function '_ZN6packed3w80ENS_10ProjectionE' for 'sm_90'
+ptxas info    : Function properties for _ZN6packed3w80ENS_10ProjectionE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 25 registers, used 0 barriers
+cubin sm_90 exit=0
+nvcc -arch=sm_90 -std=c++17 -O3 --ftz=false --fmad=false -c src/cuda/bench.cu
+benchmark object sm_90 exit=0
+LUT 3 static instruction counts {'LDGSTS': 64, 'SHFL.IDX': 64, 'FFMA': 64}
+LUT 4 static instruction counts {'LDGSTS': 64, 'SHFL.IDX': 64, 'FFMA': 64}

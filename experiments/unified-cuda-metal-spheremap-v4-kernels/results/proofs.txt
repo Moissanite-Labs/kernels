@@ -1,0 +1,51 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+✔ [3/5] Built Certified (645ms)
+Build completed successfully (5 jobs).
+lake build --wfail exit=0
+replaying Certified with --fresh
+leanchecker --fresh -v Certified exit=0
+'Certified.restore' does not depend on any axioms
+'Certified.splitLoop' does not depend on any axioms
+'Certified.split' does not depend on any axioms
+'Certified.blockLess' does not depend on any axioms
+'Certified.cancelLeft' does not depend on any axioms
+'Certified.splitUnique' does not depend on any axioms
+'Certified.fieldsRoundTrip' does not depend on any axioms
+'Certified.wordRoundTrip' does not depend on any axioms
+'Certified.lut4' does not depend on any axioms
+'Certified.lut3' does not depend on any axioms
+'Certified.recode' does not depend on any axioms
+'Certified.radix' does not depend on any axioms
+'Certified.lut3x32' does not depend on any axioms
+'Certified.xor1Twice' does not depend on any axioms
+'Certified.xorTwice' does not depend on any axioms
+'Certified.xorInvolution' does not depend on any axioms
+'Certified.xorBanks' does not depend on any axioms
+'Certified.noConflict' does not depend on any axioms
+'Certified.xorNoConflict' does not depend on any axioms
+'Certified.smallRem' does not depend on any axioms
+'Certified.skipBlock' does not depend on any axioms
+'Certified.fetchWrite' does not depend on any axioms
+'Certified.distribute' does not depend on any axioms
+'Certified.assoc' does not depend on any axioms
+'Certified.addRem' does not depend on any axioms
+'Certified.mulRem' does not depend on any axioms
+'Certified.addCong' does not depend on any axioms
+'Certified.mulCong' does not depend on any axioms
+'Certified.subtractRem' does not depend on any axioms
+'Certified.reachRem' does not depend on any axioms
+'Certified.gcdFuel' does not depend on any axioms
+'Certified.euclidNext' does not depend on any axioms
+'Certified.reachGcd' does not depend on any axioms
+'Certified.inverseExists' does not depend on any axioms
+'Certified.rotationInverse' does not depend on any axioms
+'Certified.unscale' does not depend on any axioms
+'Certified.decompose' does not depend on any axioms
+'Certified.coprimeLucas' does not depend on any axioms
+'Certified.strideNoConflict' does not depend on any axioms
+'Certified.physicalBanks' does not depend on any axioms
+'Certified.slotRanges' does not depend on any axioms
+'Certified.column13' does not depend on any axioms
+'Certified.panelStore' does not depend on any axioms
+theorems=43 axiom_dependencies=0
+proof_mutations_rejected=4

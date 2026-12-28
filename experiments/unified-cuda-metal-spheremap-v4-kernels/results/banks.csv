@@ -1,0 +1,7 @@
+stride_words,layout,store_waves,read_waves,extra_bank_cycles,linear_read_extra_cycles
+32,xor,1856,1856,0,57536
+64,xor,3712,3712,0,115072
+24,lucas,1856,1392,0,9744
+48,lucas,3712,2784,0,41760
+96,lucas,5568,5568,0,172608
+144,lucas,9280,8352,0,125280

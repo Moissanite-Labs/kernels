@@ -1,0 +1,6 @@
+name = "certified"
+version = "1.0.0"
+defaultTargets = ["Certified"]
+
+[[lean_lib]]
+name = "Certified"

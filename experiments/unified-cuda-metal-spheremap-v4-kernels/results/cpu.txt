@@ -1,0 +1,35 @@
+g++ (GCC) 16.2.1 20260810
+optimized g++ -O3 -std=c++17 -Wall -Wextra -Werror -ffp-contract=off
+projection_cases=1028 gemv=260 gemm=768 unaligned_K=506 edge=64 random=720 high_kurtosis=240 golden=4
+outputs=110593 fp32_bit_mismatches=0 max_fp64_relative_l2=6.50966215337e-07
+rejected_single_bit=6368 malformed=47 invalid_inputs=15
+attention cases=300 outputs=211878 max_abs=2.97884e-08 max_relative_l2=3.18777e-08 early=3038 full=277 rejects=9
+cpu_lane_model cases=192 outputs=6936 bit_mismatches=0
+stride_words,layout,store_waves,read_waves,extra_bank_cycles,linear_read_extra_cycles
+32,xor,1856,1856,0,57536
+64,xor,3712,3712,0,115072
+24,lucas,1856,1392,0,9744
+48,lucas,3712,2784,0,41760
+96,lucas,5568,5568,0,172608
+144,lucas,9280,8352,0,125280
+fixtures projections=4 attention=1
+peer fixture layouts=5 valid
+metal_helpers_cpu staging_waves=16 conflicts=0 projection_outputs=8240 bit_mismatches=0 attention_rows=96 labels_mismatched=0 max_abs=7.45058e-08
+optimized exit=0
+sanitized g++ -O1 -g -no-pie -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all -std=c++17 -Wall -Wextra -Werror -ffp-contract=off
+projection_cases=1028 gemv=260 gemm=768 unaligned_K=506 edge=64 random=720 high_kurtosis=240 golden=4
+outputs=110593 fp32_bit_mismatches=0 max_fp64_relative_l2=6.50966215337e-07
+rejected_single_bit=6368 malformed=47 invalid_inputs=15
+attention cases=300 outputs=211878 max_abs=2.97884e-08 max_relative_l2=3.18777e-08 early=3038 full=277 rejects=9
+cpu_lane_model cases=192 outputs=6936 bit_mismatches=0
+stride_words,layout,store_waves,read_waves,extra_bank_cycles,linear_read_extra_cycles
+32,xor,1856,1856,0,57536
+64,xor,3712,3712,0,115072
+24,lucas,1856,1392,0,9744
+48,lucas,3712,2784,0,41760
+96,lucas,5568,5568,0,172608
+144,lucas,9280,8352,0,125280
+fixtures projections=4 attention=1
+peer fixture layouts=5 valid
+metal_helpers_cpu staging_waves=16 conflicts=0 projection_outputs=8240 bit_mismatches=0 attention_rows=96 labels_mismatched=0 max_abs=7.45058e-08
+sanitized exit=0
