@@ -1,0 +1,171 @@
+"""Recompute aggregate results and integrate recorded power on a CPU."""
+from bisect import bisect_left,bisect_right
+from pathlib import Path
+from statistics import mean
+import csv,json,math
+from functools import lru_cache
+
+R=Path(__file__).resolve().parents[1]/'results'
+ARMS=('fp16','adaptive','nf4','uniform')
+SHAPES=[(4096,4096),(4096,11008),(11008,4096),(4096,14336),(14336,4096)]
+def check(value,reason):
+    if not value:
+        raise RuntimeError(reason)
+def read(name):
+    return json.loads((R/name).read_text())
+def close(a,b):
+    check(math.isclose(a,b,rel_tol=1.e-8,abs_tol=1.e-10),f'{a} differs from {b}')
+@lru_cache(None)
+def trace(stage):
+    path=R/'power'/(stage+'.csv')
+    if not path.exists():
+        path=R.parent/'logs'/(stage+'_power.csv')
+    with path.open() as f:
+        rows=[(float(r['time']),float(r['power_w']),int(r['mib'])) for r in csv.DictReader(f)]
+    ts=[t for t,w,m in rows]
+    check(ts==sorted(ts) and min(w for t,w,m in rows)>0,'power trace')
+    return ts,rows
+
+def integrate(stage,row):
+    ts,samples=trace(stage)
+    a,b=row['start'],row['end']
+    data=samples[bisect_left(ts,a):bisect_right(ts,b)]
+    check(len(data)==row['samples']>=2 and row['units']>0,'window')
+    edges=[a]+[(l[0]+r[0])/2 for l,r in zip(data,data[1:])]+[b]
+    j=sum((r-l)*w for (_,w,m),l,r in zip(data,edges,edges[1:]))
+    close(row['seconds'],b-a)
+    close(row['energy_wh_run'],j/3600)
+    close(row['nvml_avg_power_w'],j/(b-a))
+    close(row['energy_j_per_tok'],j/row['units'])
+    close(row['energy_tok_per_j'],row['units']/j)
+    close(row['energy_mj_per_vec'],1000*j/row['units'])
+    check(row['board_peak_mib']==max(m for t,w,m in data),'peak')
+def stage_check(stage):
+    row=read(stage+'.stage.json')
+    check(row['completed'] and row['final_allocated_bytes']==0 and int((R/(stage+'.exit')).read_text())<50,'teardown')
+    check(row['board_peak_mib']<=(1536 if stage=='audit' else 5632),'peak')
+    integrate(stage,row)
+    return row
+
+def sweep():
+    rows=[]
+    for i,(n,k) in enumerate(SHAPES):
+        name='grid'+str(i)
+        part=read(name+'.json')
+        check(len(part)==192 and sum(x['units'] for x in part)==stage_check(name)['units'],'grid coverage')
+        idx={(r['cache'],r['b'],r['method']):r for r in part}
+        for cache in ('hot','flush'):
+            for b in range(1,17):
+                best=min(idx[cache,b,t]['us'] for t in ('gemm','linear'))
+                for method in ('A','B','v1','scalar','gemm','linear'):
+                    r=idx[cache,b,method]
+                    check((r['n'],r['k'])==(n,k),'shape')
+                    integrate(name,r)
+                    close(r['ratio'],best/r['us'])
+                    packed=method not in ('gemm','linear')
+                    size=n*k*(34/64 if packed else 2)+b*(2*k+n*(4 if packed else 2))
+                    close(r['gb_s'],size/r['us']/1000)
+                    if packed:
+                        check(r['bitdiff']==0 and max(r['linf'],r['l2'])<=1.e-5,'parity')
+        rows+=part
+    for t in ('A','B','v1','scalar','gemm','linear'):
+        for cache in ('hot','flush'):
+            s=[r for r in rows if r['method']==t and r['cache']==cache]
+            def span(b,key):
+                values=[r[key] for r in s if r['b']==b]
+                return f'{min(values):.4f} to {max(values):.4f}'
+            cross=[min([r['b'] for r in s if (r['n'],r['k'])==shape and r['ratio']<=1] or [17]) for shape in SHAPES]
+            print(t,cache,'B1 GB/s',span(1,'gb_s'),'ratios',span(1,'ratio'),span(4,'ratio'),'first loss',cross)
+    import statistics
+    selection=read('selection.json')
+    for design in ('A','B'):
+        score=statistics.geometric_mean(r['ratio'] for r in rows if r['method']==design and r['b'] in (1,2,4,8,16))
+        close(selection['ratios'][design],score)
+    check(selection['best']==max(selection['ratios'],key=selection['ratios'].get),'selection')
+    return rows
+
+def decoder():
+    teacher=read('fp16.decode.json')
+    for name in ARMS+(('adaptive_B','nf4_B') if read('selection.json')['best']=='B' else ()):
+        q=read(name+'.quality.json')
+        close(q['ppl'],math.exp(q['nll']))
+        check(q['tokens']==4096 and q['packed_layers']==(0 if name=='fp16' else 196),'coverage')
+        check(0<=q['top1']<=q['teacher_in_top5']<=100 and 0<=q['top5_overlap']<=100 and q['kl']>=0,'quality')
+        rows=read(name+'.decode.json')
+        check(len(rows)==8 and sum(r['units'] for r in rows)==stage_check(name)['units'],'decode')
+        seen={}
+        for r,t in zip(rows,teacher):
+            b,p=r['b'],r['p']
+            check((b,p,r['mode'])==(t['b'],t['p'],t['mode']) and r['units']==b*64,'pair')
+            check(r['kv_bytes']==28*2*b*2*(p+64)*128*2,'cache')
+            check(seen.setdefault((b,p),r['digest'])==r['digest'],'replay tokens')
+            integrate(name,r)
+            close(r['wall_tps'],r['units']/r['seconds'])
+            close(r['event_tps']*r['event_ms_tok'],1000)
+            print(name,b,p,r['mode'],round(r['wall_tps'],3),round(r['energy_tok_per_j'],4),
+                  round(r['wall_tps']/t['wall_tps'],4),round(r['energy_tok_per_j']/t['energy_tok_per_j'],4))
+        check(len(seen)==4,'prompt grid')
+
+def audit():
+    rows=read('blueprint.json')['matrices']
+    check(len(rows)>=24 and stage_check('audit')['units']==len(rows)*512,'matrix coverage')
+    for r in rows:
+        check(sum(r['mode_groups'])*64==r['n']*r['k'],'groups')
+        for s in r['scores'].values():
+            close(s['bytes']*8/(r['n']*r['k']),s['bpw'])
+    for t in ('adaptive','v3','nf4','uniform'):
+        print(t,*[mean(r['scores'][t][k] for r in rows if r['scores'][t][k] is not None)
+                  for k in ('weight_rel','output_rel','cosine')])
+
+def recalculate_clock():
+    d=read('clock_inputs.json')
+    clock=read('clock.json')
+    decisions={key:[27]*1024 for key in clock['metrics']}
+    for l in range(27):
+        m,a,h,r,w=(d[key][l] for key in ('margin','delta','entropy','residual','changed'))
+        factor=max(a[i]/max(r[i],1.e-30) for i in range(512))
+        close(factor,clock['factor'][l])
+        def limit(v):
+            return min([v[i] for i in range(512) if w[i]] or [math.inf])
+        entropy,residual=limit(h),limit(r)
+        for i in range(1024):
+            for key,stop in [('oracle',m[i]>2*a[i]),('calibrated',m[i]>2*factor*r[i]),
+                             ('entropy',h[i]<entropy),('residual',r[i]<residual)]:
+                if stop and decisions[key][i]==27:
+                    decisions[key][i]=l
+    for key,t in decisions.items():
+        for split,start in (('calibration',0),('heldout',512)):
+            row=clock['metrics'][key][split]
+            check(row['stops']==[t[start:start+512].count(l) for l in range(28)],'stopping histogram')
+            check(row['flips']==sum(d['changed'][t[i]][i] for i in range(start,start+512)),'flip count')
+
+def states():
+    recalculate_clock()
+    stage_check('states')
+    for name,m in read('clock.json')['metrics'].items():
+        for r in m.values():
+            check(len(r['stops'])==28 and sum(r['stops'])==512 and sum(r['wrong_by_layer'])==r['flips'],'stops')
+            close(sum((27-i)*n for i,n in enumerate(r['stops']))*100/(512*28),r['saved_pct'])
+        check(name!='oracle' or m['heldout']['flips']==0,'oracle')
+        print(name,m['heldout']['flips'],m['heldout']['saved_pct'])
+    g=read('gauge.json')
+    v=[a*a for a in g['spectrum']]
+    check(len(v)==1536 and v==sorted(v,reverse=True),'spectrum')
+    close(sum(v)**2/sum(t*t for t in v),g['pr'])
+    check(sum(v[:g['r99']-1])<.99*sum(v)<=sum(v[:g['r99']]),'energy rank')
+    centered=[a*a for a in g['centered_spectrum']]
+    close(sum(centered)**2/sum(t*t for t in centered),g['centered_pr'])
+    n=g['centered_r99']
+    check(sum(centered[:n-1])<.99*sum(centered)<=sum(centered[:n]),'centred energy rank')
+    check(max(r.get('probe_residual',0) for r in g['rows'])<1.e-8,'paired fit')
+    print('ranks',g['pr'],g['r99'])
+    for t,n in [('self',0),('raw',0),('shared',0),('shuffle',0)]+[('fit',n) for n in (16,32,64,128,256,512,1024,1536)]:
+        rows=[r for r in g['rows'] if r['method']==t and r['n']==n]
+        check(len(rows)==5 and {r['seed'] for r in rows}==set(range(5)),'seeds')
+        print(t,n,sum(r['top1'] for r in rows),sum(r['top5'] for r in rows),'of 640')
+
+if __name__=='__main__':
+    sweep()
+    decoder()
+    audit()
+    states()

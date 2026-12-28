@@ -1,0 +1,17 @@
+{
+  "final_allocated_bytes": 0,
+  "peak_allocated_bytes": 203097600,
+  "stage": "audit",
+  "completed": true,
+  "start": 156411.039760272,
+  "end": 156419.685077911,
+  "seconds": 8.645317639020504,
+  "samples": 840,
+  "units": 33280,
+  "nvml_avg_power_w": 57.357821943772784,
+  "energy_wh_run": 0.13774349716286005,
+  "energy_j_per_tok": 0.014900137914251689,
+  "energy_tok_per_j": 67.11347275809572,
+  "energy_mj_per_vec": 14.90013791425169,
+  "board_peak_mib": 419
+}
