@@ -1,0 +1,27 @@
+{
+  "revision": "d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be",
+  "source_bytes": 8232496512,
+  "release_bytes": 2949579424,
+  "source_shards": [
+    "70f5fb2adc2f8669d6911e2c8c0cc727cd71d9de1add331210d93b37776a04d5",
+    "8c114c5b2c4ea0a2b40894339b61589da09624ce678a693e006e6163cd5da478"
+  ],
+  "release_shards": [
+    "58042494b1ed744d2aa2bf0e50cb095127e6d30e18afe3cb06068e13ecdfccee"
+  ],
+  "loader_sha256": "15bf229c9407a90a5c333b41ba8e2106a7e4901acbd4dbc9cad1703398d1b718",
+  "config_sha256": "90c3845241ff3cbeeee0888bded6aae735b53e53e3814bae9eed420a1f3d5345",
+  "tokenizer_sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+  "corpus": {
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "runtime_files": {
+    "modeling_dory2.py": "4c7ebd4c2aabe2d48fea9739d20a683c63bdd0052a24197946f8eeba18f6cecf",
+    "configuration_dory2.py": "b92d14d2c14eb23d7b7eed9cb98ce5972f6d54b6eac719b7735ad622a6080a55"
+  },
+  "source_cache_ids": [
+    "b8a0562640b15b67898f5f0dd5144e6b4fb044bc1c309b1d6d1339c3bb89ea52",
+    "b6fb2b1d92b3e97917e42df600a8d57c962dc7eea85909070ea265818e5ee893"
+  ]
+}

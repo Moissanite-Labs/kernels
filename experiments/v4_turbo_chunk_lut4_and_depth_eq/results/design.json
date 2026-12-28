@@ -1,0 +1,7 @@
+{
+ "summary": "Pool tokens, seconds and joules within round. Report medians of paired round ratios. All listed conditions required.",
+ "quality": {"validation":[8192,1024],"test":[180224,2048],"windows":8,"better":["lower KL","higher top1","lower raw PPL","lower fitted PPL"]},
+ "decode": {"rounds":6,"tokens":64,"reference_flips":0,"max_logit_delta_exclusive":0.001,"min_exclusive":{"tps":25,"energy_tok_per_j":0.36,"speed_over_ref":1.28,"efficiency_over_ref":1,"speed_over_nf":1,"efficiency_over_nf":1},"controls":["nf","bnb"]},
+ "lookup": {"widths":[4,6,8],"min_isolated":2,"rounds":3,"prompts_per_suite":3,"tokens":128,"greedy_and_state_exact":true,"A":{"speed":1.5,"efficiency":1.5,"over_ref":1.9},"B":{"speed":0.98}},
+ "depth": {"task":"128 positions, causal pointer chains, 65 percent easy one or two hops, 35 percent hard three or four hops. Shared local message passing. Independent random starts and targets. Only the final query is scored.","seeds":[11,22,33],"validation":2048,"test":2048,"rounds":5,"B_minus_A_pp":10,"B_minus_A_hard_pp":25,"C_must_improve_accuracy_and_loss_over_A":true,"C_allowed_deficit_pp":1,"C_max_relative_loss":1.02,"C_speed":1.25,"C_efficiency":1.25,"repeat_flips":0}
+}
