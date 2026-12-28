@@ -1,0 +1,20 @@
+{
+  "cascade_B1": 2,
+  "cascade_B2": 2,
+  "readout_B1": 2,
+  "readout_B2": 2,
+  "evaluate_teacher": 2,
+  "evaluate_A": 2,
+  "evaluate_N": 2,
+  "evaluate_B1": 2,
+  "evaluate_B2": 2,
+  "evaluate_B3": 2,
+  "evaluate_B2+B3": 2,
+  "evaluate_reload": 2,
+  "decode_A_1": 2,
+  "decode_winner_1": 2,
+  "decode_winner_2": 2,
+  "decode_A_2": 2,
+  "decode_A_3": 2,
+  "decode_winner_3": 2
+}
