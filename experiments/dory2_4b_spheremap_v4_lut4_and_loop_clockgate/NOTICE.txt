@@ -1,0 +1,1 @@
+The bundled architecture and configuration retain the upstream copyright and Apache 2.0 notices in their source headers. The architecture now supports fixed storage for graph replay. The accompanying research code adapts the preceding release's loader, evaluation protocol and instrumentation. Model weights and tokenizer files are excluded.

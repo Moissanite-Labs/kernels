@@ -1,0 +1,16 @@
+{
+  "arm": "protected_6down",
+  "model_bytes": 2947072704,
+  "model_sha256": "6a9fd0916a3baa78ac77e2ee3935d6da06f1eb06fcaaeda44c2311534780f84b",
+  "config_bytes": 103744,
+  "config_sha256": "dc5174c4fb8f66c321e7e8c879f1d71c4f9071bae9fd4eeb78ae04f737600f0d",
+  "w8": [
+    "model.layers.10.mixer.down_proj",
+    "model.layers.43.mixer.down_proj",
+    "model.layers.51.mixer.down_proj",
+    "model.layers.1.mixer.down_proj",
+    "model.layers.38.mixer.down_proj",
+    "model.layers.45.mixer.down_proj"
+  ],
+  "tables": 225
+}

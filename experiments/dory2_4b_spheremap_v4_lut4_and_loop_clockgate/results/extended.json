@@ -1,0 +1,170 @@
+{
+  "3072x3072": {
+    "path": "model.layers.0.mixer.z_proj",
+    "rows": 3072,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1682581828544942e-07
+  },
+  "9216x3072": {
+    "path": "model.layers.0.mixer.v_proj",
+    "rows": 9216,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1568834297780813e-07
+  },
+  "1536x3072": {
+    "path": "model.layers.0.mixer.k_proj",
+    "rows": 1536,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.2124490649183572e-07
+  },
+  "512x3072": {
+    "path": "model.layers.0.mixer.q_proj",
+    "rows": 512,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1694123876523094e-07
+  },
+  "288x3072": {
+    "path": "model.layers.0.mixer.b_proj",
+    "rows": 288,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.0570695678106886e-07
+  },
+  "96x3072": {
+    "path": "model.layers.0.mixer.a_proj",
+    "rows": 96,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1613016518277957e-07
+  },
+  "12288x3072": {
+    "path": "model.layers.1.mixer.up_proj",
+    "rows": 12288,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1698607784357766e-07
+  },
+  "3072x12288": {
+    "path": "model.layers.1.mixer.down_proj",
+    "rows": 3072,
+    "cols": 12288,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.963660213129413e-07
+  },
+  "1024x3072": {
+    "path": "model.layers.5.mixer.k_proj",
+    "rows": 1024,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.4069470185721805e-07
+  },
+  "256x3072": {
+    "path": "synthetic adapter",
+    "rows": 256,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.1450336847340852e-07
+  },
+  "3072x256": {
+    "path": "synthetic adapter",
+    "rows": 3072,
+    "cols": 256,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 7.669595907512654e-08
+  },
+  "256x256": {
+    "path": "synthetic adapter",
+    "rows": 256,
+    "cols": 256,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.279981689565312e-08
+  },
+  "w8-3072x3072": {
+    "path": "model.layers.0.mixer.z_proj",
+    "rows": 3072,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.442729400827298e-08
+  },
+  "w8-288x3072": {
+    "path": "model.layers.0.mixer.b_proj",
+    "rows": 288,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.13986879815851e-08
+  },
+  "w8-1536x3072": {
+    "path": "model.layers.4.mixer.k_proj",
+    "rows": 1536,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.527181932413574e-08
+  },
+  "w8-96x3072": {
+    "path": "model.layers.9.mixer.a_proj",
+    "rows": 96,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 7.730789813900076e-08
+  },
+  "w8-3072x12288": {
+    "path": "model.layers.10.mixer.down_proj",
+    "rows": 3072,
+    "cols": 12288,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 1.433921675307411e-07
+  },
+  "w8-1024x3072": {
+    "path": "model.layers.12.mixer.k_proj",
+    "rows": 1024,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.387758359536063e-08
+  },
+  "w8-512x3072": {
+    "path": "model.layers.18.mixer.q_proj",
+    "rows": 512,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.442283736124783e-08
+  },
+  "w8-12288x3072": {
+    "path": "model.layers.45.mixer.up_proj",
+    "rows": 12288,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.594102408081806e-08
+  },
+  "w8-131072x3072": {
+    "path": "lm_head",
+    "rows": 131072,
+    "cols": 3072,
+    "fp32_bit_diffs": 0,
+    "bf16_bit_diffs": 0,
+    "fp64_relative_l2": 8.857439513319868e-08
+  }
+}
