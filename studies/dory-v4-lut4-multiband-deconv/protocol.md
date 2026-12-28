@@ -1,0 +1,9 @@
+# Selection rule fixed before scoring
+
+Use the full penalty grid throughout. Start with the previous 32 prose and 32 code windows in their original order. Add 32 spaced prose windows. P uses all 64 prose windows. M replaces every second added window with the corresponding code example from the earlier fit. Each of eight blocks has six shared prose examples and two replacements. For matched small controls use one window per block, replacing two of eight. Controls never enter selection.
+
+Fit each final norm on its parent's calibration data. For each validation block, fit on the other seven. Choose the scalar and scalar plus diagonal variants separately by the lowest mean forward KL plus 0.05 times NLL after BF16 rounding. Break ties by proposal order. Refit that proposal on all eight blocks. Scalars are diagnostics only.
+
+Reserve 16 further prose and 16 further code windows for selection alone. Use eight folds of two windows per domain. Compute mean teacher to student KL by domain over these folds, then take their unweighted average. Within each family choose the lower average of the original and the diagonal variant, retaining the original on ties. Choose the mixed finalist unless the prose finalist has strictly lower mean KL on both domains. Save the choice before any test scoring. Keep the same norm in the null and shuffle updates within each projection in sorted path order with CPU seed 16005.
+
+Use the specified relative and absolute KL cutoffs together, unrounded comparisons, all eight windows per split, strict top-1 improvements, the teacher distance and raw perplexity limits, and strict null degradation. Require absolute paired median speed change at most one percent. Do not write a checkpoint if any prerequisite fails. Only a successful staged reload can complete the disk gate.
