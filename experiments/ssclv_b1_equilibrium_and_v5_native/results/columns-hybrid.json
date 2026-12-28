@@ -1,0 +1,2174 @@
+{
+  "rows": [
+    {
+      "name": "model.layers.14.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6873,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8512,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11891,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15447,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.14.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6804,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8330,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11896,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15178,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.15.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6804,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8504,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11883,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15351,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.16.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6736,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8521,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11955,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15277,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.17.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6864,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8533,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11874,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15379,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.18.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6820,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8471,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11981,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15224,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.19.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6683,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8380,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11915,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15245,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.20.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6732,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8445,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11905,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15258,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.21.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6648,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8498,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11800,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15272,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.22.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6896,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8535,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11916,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15234,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.23.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6873,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8525,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11850,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15231,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.24.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6887,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8502,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11869,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15282,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.25.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6704,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8397,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11930,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15305,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.26.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6692,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8295,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11774,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15122,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.27.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6721,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8466,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11937,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15215,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.28.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6711,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8520,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11768,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15225,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.29.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6774,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8500,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11843,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15363,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.30.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6653,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8442,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11877,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15188,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.31.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6736,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8440,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11834,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15403,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.32.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6720,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8634,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11959,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15248,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.33.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6746,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8400,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11903,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15265,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.34.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6696,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8454,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11903,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15215,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.35.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6769,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8467,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11770,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15241,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.36.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6743,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8510,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11822,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15228,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.37.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6738,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8482,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11892,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15173,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.38.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6839,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8585,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11925,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15261,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.39.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6727,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8439,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11877,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15201,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.40.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6777,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8510,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 12003,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15309,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.41.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6843,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8471,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11991,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15168,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.42.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6759,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8553,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11883,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15175,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.43.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6690,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8588,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11927,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15270,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.44.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6738,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8525,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11857,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15218,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.45.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6752,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8290,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11987,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15201,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.46.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6797,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8534,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11894,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15215,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.47.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6873,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8413,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11842,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15194,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.48.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6789,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8486,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11839,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15310,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.49.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6807,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8435,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11941,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15256,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.50.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.down_proj.weight",
+      "width": 4,
+      "values": 16384,
+      "diff": 6718,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.down_proj.weight",
+      "width": 5,
+      "values": 20480,
+      "diff": 8371,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.down_proj.weight",
+      "width": 7,
+      "values": 28672,
+      "diff": 11977,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.down_proj.weight",
+      "width": 9,
+      "values": 36864,
+      "diff": 15152,
+      "maxabs": 0.015625
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.up_proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.up_proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.up_proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.layers.51.loop_conditioning.up_proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 0,
+      "maxabs": 0.0
+    },
+    {
+      "name": "model.state_update.proj.weight",
+      "width": 4,
+      "values": 196608,
+      "diff": 89,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.state_update.proj.weight",
+      "width": 5,
+      "values": 245760,
+      "diff": 123,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.state_update.proj.weight",
+      "width": 7,
+      "values": 344064,
+      "diff": 163,
+      "maxabs": 0.03125
+    },
+    {
+      "name": "model.state_update.proj.weight",
+      "width": 9,
+      "values": 442368,
+      "diff": 249,
+      "maxabs": 0.03125
+    }
+  ],
+  "inventory": {
+    "pass": {
+      "other": 1708160,
+      "condition": 122683392,
+      "serial": 94371840,
+      "packed": 782708736
+    },
+    "tail": {
+      "other": 931072,
+      "condition": 67895296,
+      "serial": 44040192,
+      "packed": 948658176
+    }
+  }
+}
