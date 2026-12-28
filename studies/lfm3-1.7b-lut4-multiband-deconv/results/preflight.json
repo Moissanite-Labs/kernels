@@ -1,0 +1,728 @@
+{
+  "bos": 124894,
+  "config": {
+    "cls": "Lfm3Config",
+    "ok": true
+  },
+  "encode": {
+    "cls": "list",
+    "ok": true
+  },
+  "files": {
+    ".gitattributes": {
+      "bytes": 1838,
+      "sha256": "98cd74542392d7df88b3ea5c23e39bf347e44499d3a5250744c6f07cb5b1c64f"
+    },
+    "LICENSE": {
+      "bytes": 10574,
+      "sha256": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c"
+    },
+    "README.md": {
+      "bytes": 55262,
+      "sha256": "a8b81d3167d5bcdd7370e1c865e88c480b54175e4f039bfefda43cb10293c81f"
+    },
+    "chat_template.jinja": {
+      "bytes": 12463,
+      "sha256": "9587f19b9e5a7bff8fb919556267f33fa886c7dce6818a68fe074175b616a094"
+    },
+    "config.json": {
+      "bytes": 1454,
+      "sha256": "8c6ae8b8f6d88c87cfb98cf4b5e34e943d0ee07e24215c4121b3159a46e1399d"
+    },
+    "configuration_lfm3.py": {
+      "bytes": 6113,
+      "sha256": "176cced35657aedfea7d7002221360582d1c05fcaca882c21508bc3a73b282e5"
+    },
+    "generation_config.json": {
+      "bytes": 328,
+      "sha256": "0095ba7158e938b1e2d3082d412f00d8be85e42cbbd7608b63866f7a081cf270"
+    },
+    "lfm3_conv.py": {
+      "bytes": 8532,
+      "sha256": "80d4a985382a22774212759248a6b4c737bfbf9c2a47b3dd7f797dda748e4bb4"
+    },
+    "model.safetensors": {
+      "bytes": 3457635448,
+      "sha256": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330"
+    },
+    "modeling_lfm3.py": {
+      "bytes": 42359,
+      "sha256": "e8cd5254ea99ce6bd731b57b10908c2e8b5010ce8315341f895a38484885eeab"
+    },
+    "special_tokens_map.json": {
+      "bytes": 92,
+      "sha256": "7946f864cbfb62a1b041bda937244210a1a87f4a6cab3a48b791131b2cd57f88"
+    },
+    "tokenizer.json": {
+      "bytes": 17908635,
+      "sha256": "7e226e34bface23ccf6e495d157bf77186c1c30a7659880e1a8994db528c3701"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1545,
+      "sha256": "bf028f813efc6137bc07ed045cafe71820df9a5e26a38e39954706ed1e30a457"
+    }
+  },
+  "final_norm": "model.embedding_norm.weight",
+  "layers": [
+    "conv",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv",
+    "sliding_attention",
+    "conv",
+    "full_attention",
+    "conv"
+  ],
+  "libraries": {
+    "cls": "_LazyModule",
+    "ok": true
+  },
+  "linears": {
+    "layers.0.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.0.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.0.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.0.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.0.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.1.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.1.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.1.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.1.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.1.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.10.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.10.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.10.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.10.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.10.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.10.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.10.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.10.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.11.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.11.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.11.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.11.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.11.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.12.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.12.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.12.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.12.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.12.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.12.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.12.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.12.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.13.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.13.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.13.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.13.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.13.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.14.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.14.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.14.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.14.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.14.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.14.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.14.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.14.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.15.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.15.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.15.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.15.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.15.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.16.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.16.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.16.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.16.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.16.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.16.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.16.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.16.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.17.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.17.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.17.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.17.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.17.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.18.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.18.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.18.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.18.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.18.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.18.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.18.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.18.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.19.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.19.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.19.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.19.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.19.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.2.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.2.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.2.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.2.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.2.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.2.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.2.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.2.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.20.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.20.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.20.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.20.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.20.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.20.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.20.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.20.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.21.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.21.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.21.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.21.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.21.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.22.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.22.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.22.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.22.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.22.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.22.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.22.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.22.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.23.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.23.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.23.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.23.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.23.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.3.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.3.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.3.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.3.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.3.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.4.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.4.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.4.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.4.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.4.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.4.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.4.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.4.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.5.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.5.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.5.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.5.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.5.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.6.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.6.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.6.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.6.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.6.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.6.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.6.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.6.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.7.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.7.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.7.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.7.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.7.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.8.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.8.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.8.feed_forward.w3": [
+      7680,
+      2048
+    ],
+    "layers.8.self_attn.g_proj": [
+      16,
+      2048
+    ],
+    "layers.8.self_attn.k_proj": [
+      512,
+      2048
+    ],
+    "layers.8.self_attn.o_proj": [
+      2048,
+      2048
+    ],
+    "layers.8.self_attn.q_proj": [
+      2048,
+      2048
+    ],
+    "layers.8.self_attn.v_proj": [
+      512,
+      2048
+    ],
+    "layers.9.conv.in_proj": [
+      6144,
+      2048
+    ],
+    "layers.9.conv.out_proj": [
+      2048,
+      2048
+    ],
+    "layers.9.feed_forward.w1": [
+      7680,
+      2048
+    ],
+    "layers.9.feed_forward.w2": [
+      2048,
+      7680
+    ],
+    "layers.9.feed_forward.w3": [
+      7680,
+      2048
+    ]
+  },
+  "native_meta": {
+    "cls": "Lfm3ForCausalLM",
+    "ok": true
+  },
+  "parameters": 1728801536,
+  "python": "3.12.16",
+  "repo": "LiquidAI/LFM3-1.7B",
+  "revision": "f72dfe953f534820b0cbbbff63b003fd2d43ced5",
+  "teacher": {
+    "cls": "Lfm3ForCausalLM",
+    "ok": true
+  },
+  "tokenizer": {
+    "cls": "TokenizersBackend",
+    "ok": true
+  },
+  "torch": "2.15.0+cu132",
+  "transformers": "5.24.0"
+}
