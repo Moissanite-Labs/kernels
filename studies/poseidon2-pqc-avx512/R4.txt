@@ -1,0 +1,37 @@
+bb16 Plonky3 KAT PASS Grain=141 M4=69/69 nonzero minors det(M_E)=937890625 det(M_I)=2009377921 full layers invertible, non-MDS
+bb24 custom KAT PASS Grain=212 M4=69/69 nonzero minors det(M_E)=596866793 det(M_I)=908514948 full layers invertible, non-MDS
+kb16 Plonky3 KAT PASS Grain=148 M4=69/69 nonzero minors det(M_E)=937890625 det(M_I)=1032385032 full layers invertible, non-MDS
+kb24 Plonky3 KAT PASS Grain=215 M4=69/69 nonzero minors det(M_E)=982742882 det(M_I)=1330792048 full layers invertible, non-MDS
+m31_16 Plonky3 KAT PASS Grain=142 M4=69/69 nonzero minors det(M_E)=937890625 det(M_I)=2105581823 full layers invertible, non-MDS
+m31_24 Plonky3 KAT PASS Grain=214 M4=69/69 nonzero minors det(M_E)=596871040 det(M_I)=32608 full layers invertible, non-MDS
+bb24_p3 Plonky3 KAT PASS Grain=213 M4=69/69 nonzero minors det(M_E)=596866793 det(M_I)=908514948 full layers invertible, non-MDS
+bb16 bounds scalar/eager/delayed PASS S-boxes=141 wide sum<=30198988800 final fold<=3892314098 max |REDC numerator|<=8373259545536761572
+bb24 bounds scalar/eager/delayed PASS S-boxes=212 wide sum<=46305116160 final fold<=3892314098 max |REDC numerator|<=8360221340659319808
+kb16 bounds scalar/eager/delayed PASS S-boxes=148 wide sum<=31960596480 final fold<=2382364657 max |REDC numerator|<=9042197710235276900
+kb24 bounds scalar/eager/delayed PASS S-boxes=215 wide sum<=49006247936 final fold<=2516582377 max |REDC numerator|<=9111196724165879684
+m31_16 bounds scalar/eager/delayed PASS S-boxes=142 wide sum<=32212254690 final fold<=2147483661 max |REDC numerator|<=0
+m31_24 bounds scalar/eager/delayed PASS S-boxes=214 wide sum<=49392123858 final fold<=2147483669 max |REDC numerator|<=0
+bb24_p3 bounds scalar/eager/delayed PASS S-boxes=213 wide sum<=46305116160 final fold<=3892314098 max |REDC numerator|<=8340691459611039492
+bb16 seed=520000 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+bb24 seed=520001 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+kb16 seed=520002 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+kb24 seed=520003 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+m31_16 seed=520004 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+m31_24 seed=520005 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+bb24_p3 seed=520006 scalar/eager/delayed PASS random=10016 edge+KAT=64 parents=128 single=7
+Poseidon2 transcript SHA256 6461335fef6711e6ae1f7caeab5af518375688431768643f477bccd768f902f1
+PolyVec bounds kem3 dot_max 66453504 post_REDC_and_INTT [(-1664, 2678), (-3328, 5356), (-6656, 10712), (-1664, 1664), (-3328, 3328), (-6656, 6656), (-13312, 13312), (-26624, 26624)]
+PolyVec bounds kem4 dot_max 88604672 post_REDC_and_INTT [(-1664, 3016), (-3328, 6032), (-6656, 12064), (-1664, 1664), (-3328, 3328), (-6656, 6656), (-13312, 13312), (-26624, 26624)]
+PolyVec bounds dsa65 dot_max 351156861665280 post_REDC_and_INTT [(-4190208, 4271968), (-8380416, 8543936), (-16760832, 17087872), (-33521664, 34175744), (-67043328, 68351488), (-134086656, 136702976), (-268173312, 273405952), (-536346624, 546811904), (-1072693248, 1093623808)]
+PolyVec bounds dsa87 dot_max 491619606331392 post_REDC_and_INTT [(-4190208, 4304672), (-8380416, 8609344), (-16760832, 17218688), (-33521664, 34437376), (-67043328, 68874752), (-134086656, 137749504), (-268173312, 275499008), (-536346624, 550998016), (-1072693248, 1101996032)]
+ML-KEM edge checks 165888 base pairs, 61440 Barrett inputs, 491520 Montgomery products
+PolyVec kem3 32 random + 8 edge matrices, 120 inverse transforms per variant
+PolyVec kem4 32 random + 8 edge matrices, 160 inverse transforms per variant
+PolyVec dsa65 32 random + 8 edge matrices, 240 inverse transforms per variant
+PolyVec dsa87 32 random + 8 edge matrices, 320 inverse transforms per variant
+PolyVec PASS oracle SHA-256 ad4779c6fe0313fbb37aab87e20872d232799d8b1a6109666d02b890e2504e12
+Rounding m=44 gamma2=95232 int32 PASS max reciprocal product=11665022 MakeHint all 70231389093889 pairs covered by 2025 exact intervals
+Rounding m=16 gamma2=261888 int32 PASS max reciprocal product=276832479 MakeHint all 70231389093889 pairs covered by 289 exact intervals
+Native FIPS 204 PASS each gamma2 r=8380417 MakeHint 9 offsets per r (one permutation of z) UseHint both bits norm all tiles and positions
+objdump PASS 60 symbols, 14 stackless Poseidon2 SIMD bodies, 14 fixed-trace SIMD rounding bodies, 8 SIMD PolyVec control checks
+Exact checks PASS
