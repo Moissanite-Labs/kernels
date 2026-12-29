@@ -1,0 +1,18 @@
+{
+  "WEIGHTS": 0,
+  "average_W": 32.91680094038236,
+  "device": "RTX 3080 Laptop",
+  "elapsed_ns": 32413113350,
+  "end_mJ": 1642982733,
+  "energy_J": 1066.936,
+  "exit": 0,
+  "idle_bytes": 1114112,
+  "peak_bytes": 254738432,
+  "released_bytes": 1114112,
+  "sample_mean_W": 31.370459057856465,
+  "samples": 3163,
+  "scope": "Full verification and benchmark process",
+  "source": "NVML",
+  "start_mJ": 1641915797,
+  "unit": "bytes for device memory, excluding reserved memory"
+}
