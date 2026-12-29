@@ -1,0 +1,884 @@
+[
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 128,
+    "logical_bytes": {
+      "dense": 33570816,
+      "lut4": 1147424,
+      "tied": 4210688
+    },
+    "m": 1,
+    "metal_packed_flops": {
+      "z21_q": 28471296,
+      "zorn_q": 19034112
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 24.813230331594948,
+      "zorn_q": 16.588560113785313
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 1048576,
+      "lut": 4194304,
+      "scales": 4194304,
+      "x": 4194304,
+      "y": 8192
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 83.92704,
+        "logical_transfer_us": {
+          "dense": 83.92704,
+          "lut4": 2.86856,
+          "tied": 10.52672
+        },
+        "q_required_GBs": 13.671684358223523,
+        "z21_q_required_TFps": 0.3392386530014641,
+        "zorn_q_required_TFps": 0.2267935578330893
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 95.37163636363637,
+        "logical_transfer_us": {
+          "dense": 95.37163636363637,
+          "lut4": 3.2597272727272726,
+          "tied": 11.962181818181818
+        },
+        "q_required_GBs": 12.031082235236699,
+        "z21_q_required_TFps": 0.2985300146412884,
+        "zorn_q_required_TFps": 0.19957833089311858
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 111.16164238410596,
+        "logical_transfer_us": {
+          "dense": 111.16164238410596,
+          "lut4": 3.7994172185430464,
+          "tied": 13.942675496688741
+        },
+        "q_required_GBs": 10.32212169045876,
+        "z21_q_required_TFps": 0.25612518301610543,
+        "zorn_q_required_TFps": 0.17122913616398241
+      },
+      "rtx3080": {
+        "dense_scenario_us": 94.14985476819422,
+        "logical_transfer_us": {
+          "dense": 94.14985476819422,
+          "lut4": 3.217967741908343,
+          "tied": 11.80893737209659
+        },
+        "q_required_GBs": 12.187209452686524,
+        "z21_q_optimistic_us": 3.217967741908343,
+        "z21_q_required_TFps": 0.30658052602489017,
+        "zorn_q_optimistic_us": 3.217967741908343,
+        "zorn_q_required_TFps": 0.2063447474011713
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 33554432,
+      "z21": 26734592,
+      "z21_q": 28864512,
+      "zorn": 17297408,
+      "zorn_q": 19427328
+    },
+    "source_flops_per_byte": {
+      "dense": 0.9995119570522206,
+      "z21": 6.349221789883268,
+      "z21_q": 25.15592492400368,
+      "zorn": 4.107976653696498,
+      "zorn_q": 16.93125470619405
+    },
+    "tile_rows": 1,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 33619968,
+      "lut4": 1245728,
+      "tied": 4259840
+    },
+    "m": 4,
+    "metal_packed_flops": {
+      "z21_q": 113885184,
+      "zorn_q": 76136448
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 91.42058619538133,
+      "zorn_q": 61.11803539777544
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 1048576,
+      "lut": 4194304,
+      "scales": 4194304,
+      "x": 16777216,
+      "y": 32768
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 84.04992,
+        "logical_transfer_us": {
+          "dense": 84.04992,
+          "lut4": 3.11432,
+          "tied": 10.6496
+        },
+        "q_required_GBs": 14.821287158869396,
+        "z21_q_required_TFps": 1.3549707602339183,
+        "zorn_q_required_TFps": 0.9058479532163742
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 95.51127272727273,
+        "logical_transfer_us": {
+          "dense": 95.51127272727273,
+          "lut4": 3.539,
+          "tied": 12.101818181818182
+        },
+        "q_required_GBs": 13.042732699805068,
+        "z21_q_required_TFps": 1.1923742690058479,
+        "zorn_q_required_TFps": 0.7971461988304093
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 111.32439735099338,
+        "logical_transfer_us": {
+          "dense": 111.32439735099338,
+          "lut4": 4.1249271523178805,
+          "tied": 14.105430463576159
+        },
+        "q_required_GBs": 11.190071804946394,
+        "z21_q_required_TFps": 1.0230029239766083,
+        "zorn_q_required_TFps": 0.6839152046783625
+      },
+      "rtx3080": {
+        "dense_scenario_us": 94.28770228615643,
+        "logical_transfer_us": {
+          "dense": 94.28770228615643,
+          "lut4": 3.4936627778327773,
+          "tied": 11.946784890058806
+        },
+        "q_required_GBs": 13.211988093837569,
+        "z21_q_optimistic_us": 5.358314551690348,
+        "z21_q_required_TFps": 0.9743061478070175,
+        "zorn_q_optimistic_us": 4.0739245467907885,
+        "zorn_q_required_TFps": 0.740764599269006
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 134217728,
+      "z21": 89636864,
+      "z21_q": 91865088,
+      "zorn": 67616768,
+      "zorn_q": 69844992
+    },
+    "source_flops_per_byte": {
+      "dense": 3.992202729044834,
+      "z21": 21.04230769230769,
+      "z21_q": 73.74409823011123,
+      "zorn": 15.873076923076923,
+      "zorn_q": 56.06761026484112
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 33685504,
+      "lut4": 1376800,
+      "tied": 4325376
+    },
+    "m": 8,
+    "metal_packed_flops": {
+      "z21_q": 227770368,
+      "zorn_q": 152272896
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 165.43460778617083,
+      "zorn_q": 110.59914003486345
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 2097152,
+      "lut": 8388608,
+      "scales": 8388608,
+      "x": 33554432,
+      "y": 65536
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 84.21376,
+        "logical_transfer_us": {
+          "dense": 84.21376,
+          "lut4": 3.442,
+          "tied": 10.81344
+        },
+        "q_required_GBs": 16.348872203307394,
+        "z21_q_required_TFps": 2.7046692607003893,
+        "zorn_q_required_TFps": 1.8081712062256812
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 95.69745454545455,
+        "logical_transfer_us": {
+          "dense": 95.69745454545455,
+          "lut4": 3.911363636363636,
+          "tied": 12.288
+        },
+        "q_required_GBs": 14.387007538910506,
+        "z21_q_required_TFps": 2.3801089494163423,
+        "zorn_q_required_TFps": 1.591190661478599
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 111.54140397350993,
+        "logical_transfer_us": {
+          "dense": 111.54140397350993,
+          "lut4": 4.558940397350994,
+          "tied": 14.322437086092716
+        },
+        "q_required_GBs": 12.343398513497082,
+        "z21_q_required_TFps": 2.0420252918287938,
+        "zorn_q_required_TFps": 1.3651692607003891
+      },
+      "rtx3080": {
+        "dense_scenario_us": 94.47149897677272,
+        "logical_transfer_us": {
+          "dense": 94.47149897677272,
+          "lut4": 3.861256159065356,
+          "tied": 12.130581580675097
+        },
+        "q_required_GBs": 14.573707572254227,
+        "z21_q_optimistic_us": 10.716629103380695,
+        "z21_q_required_TFps": 1.9448212211089495,
+        "zorn_q_optimistic_us": 8.147849093581577,
+        "zorn_q_required_TFps": 1.4786468460116733
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 268435456,
+      "z21": 179273728,
+      "z21_q": 183730176,
+      "zorn": 135233536,
+      "zorn_q": 139689984
+    },
+    "source_flops_per_byte": {
+      "dense": 7.968871595330739,
+      "z21": 41.446969696969695,
+      "z21_q": 133.4472515979082,
+      "zorn": 31.265151515151516,
+      "zorn_q": 101.45989540964555
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 33816576,
+      "lut4": 1638944,
+      "tied": 4456448
+    },
+    "m": 16,
+    "metal_packed_flops": {
+      "z21_q": 455540736,
+      "zorn_q": 304545792
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 277.9477126735264,
+      "zorn_q": 185.81830251674248
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 4194304,
+      "lut": 16777216,
+      "scales": 16777216,
+      "x": 67108864,
+      "y": 131072
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 84.54144,
+        "logical_transfer_us": {
+          "dense": 84.54144,
+          "lut4": 4.09736,
+          "tied": 11.14112
+        },
+        "q_required_GBs": 19.3862796753876,
+        "z21_q_required_TFps": 5.388372093023256,
+        "zorn_q_required_TFps": 3.602325581395349
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 96.06981818181818,
+        "logical_transfer_us": {
+          "dense": 96.06981818181818,
+          "lut4": 4.656090909090909,
+          "tied": 12.660363636363636
+        },
+        "q_required_GBs": 17.05992611434109,
+        "z21_q_required_TFps": 4.741767441860465,
+        "zorn_q_required_TFps": 3.170046511627907
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 111.97541721854304,
+        "logical_transfer_us": {
+          "dense": 111.97541721854304,
+          "lut4": 5.426966887417218,
+          "tied": 14.756450331125828
+        },
+        "q_required_GBs": 14.636641154917635,
+        "z21_q_required_TFps": 4.068220930232559,
+        "zorn_q_required_TFps": 2.7197558139534888
+      },
+      "rtx3080": {
+        "dense_scenario_us": 94.8390923580053,
+        "logical_transfer_us": {
+          "dense": 94.8390923580053,
+          "lut4": 4.596442921530513,
+          "tied": 12.498174961907676
+        },
+        "q_required_GBs": 17.281312581664093,
+        "z21_q_optimistic_us": 21.43325820676139,
+        "z21_q_required_TFps": 3.8745663087209303,
+        "zorn_q_optimistic_us": 16.295698187163154,
+        "zorn_q_required_TFps": 2.9458313133720933
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 536870912,
+      "z21": 358547456,
+      "z21_q": 367460352,
+      "zorn": 270467072,
+      "zorn_q": 279379968
+    },
+    "source_flops_per_byte": {
+      "dense": 15.875968992248062,
+      "z21": 80.45588235294117,
+      "z21_q": 224.20555674873577,
+      "zorn": 60.69117647058823,
+      "zorn_q": 170.46340082394516
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 34078720,
+      "lut4": 2163232,
+      "tied": 4718592
+    },
+    "m": 32,
+    "metal_packed_flops": {
+      "z21_q": 911081472,
+      "zorn_q": 609091584
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 421.1667874735581,
+      "zorn_q": 281.565538971317
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 8388608,
+      "lut": 33554432,
+      "scales": 33554432,
+      "x": 134217728,
+      "y": 262144
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 85.1968,
+        "logical_transfer_us": {
+          "dense": 85.1968,
+          "lut4": 5.40808,
+          "tied": 11.79648
+        },
+        "q_required_GBs": 25.39100060096154,
+        "z21_q_required_TFps": 10.693846153846154,
+        "zorn_q_required_TFps": 7.14923076923077
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 96.81454545454545,
+        "logical_transfer_us": {
+          "dense": 96.81454545454545,
+          "lut4": 6.145545454545455,
+          "tied": 13.405090909090909
+        },
+        "q_required_GBs": 22.344080528846156,
+        "z21_q_required_TFps": 9.410584615384616,
+        "zorn_q_required_TFps": 6.291323076923077
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 112.84344370860927,
+        "logical_transfer_us": {
+          "dense": 112.84344370860927,
+          "lut4": 7.163019867549669,
+          "tied": 15.624476821192053
+        },
+        "q_required_GBs": 19.170205453725963,
+        "z21_q_required_TFps": 8.073853846153845,
+        "zorn_q_required_TFps": 5.397669230769231
+      },
+      "rtx3080": {
+        "dense_scenario_us": 95.57427912047045,
+        "logical_transfer_us": {
+          "dense": 95.57427912047045,
+          "lut4": 6.066816446460828,
+          "tied": 13.233361724372832
+        },
+        "q_required_GBs": 22.634039407958987,
+        "z21_q_optimistic_us": 42.86651641352278,
+        "z21_q_required_TFps": 7.6895239050000015,
+        "zorn_q_optimistic_us": 32.59139637432631,
+        "zorn_q_required_TFps": 5.846342145
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 1073741824,
+      "z21": 717094912,
+      "z21_q": 734920704,
+      "zorn": 540934144,
+      "zorn_q": 558759936
+    },
+    "source_flops_per_byte": {
+      "dense": 31.50769230769231,
+      "z21": 151.97222222222223,
+      "z21_q": 339.7327258472508,
+      "zorn": 114.63888888888889,
+      "zorn_q": 258.29866422094346
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 34603008,
+      "lut4": 3211808,
+      "tied": 5242880
+    },
+    "m": 64,
+    "metal_packed_flops": {
+      "z21_q": 1822162944,
+      "zorn_q": 1218183168
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 567.3324632107523,
+      "zorn_q": 379.2826868853929
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 16777216,
+      "lut": 67108864,
+      "scales": 67108864,
+      "x": 268435456,
+      "y": 524288
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 86.50752,
+        "logical_transfer_us": {
+          "dense": 86.50752,
+          "lut4": 8.02952,
+          "tied": 13.1072
+        },
+        "q_required_GBs": 37.12750059185606,
+        "z21_q_required_TFps": 21.063636363636363,
+        "zorn_q_required_TFps": 14.081818181818182
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 98.304,
+        "logical_transfer_us": {
+          "dense": 98.304,
+          "lut4": 9.124454545454546,
+          "tied": 14.894545454545455
+        },
+        "q_required_GBs": 32.67220052083333,
+        "z21_q_required_TFps": 18.536,
+        "zorn_q_required_TFps": 12.392
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 114.57949668874173,
+        "logical_transfer_us": {
+          "dense": 114.57949668874173,
+          "lut4": 10.63512582781457,
+          "tied": 17.360529801324503
+        },
+        "q_required_GBs": 28.031262946851324,
+        "z21_q_required_TFps": 15.903045454545452,
+        "zorn_q_required_TFps": 10.631772727272727
+      },
+      "rtx3080": {
+        "dense_scenario_us": 97.04465264540077,
+        "logical_transfer_us": {
+          "dense": 97.04465264540077,
+          "lut4": 9.007563496321458,
+          "tied": 14.703735249303147
+        },
+        "q_required_GBs": 33.09618729571718,
+        "z21_q_optimistic_us": 85.73303282704556,
+        "z21_q_required_TFps": 15.14603193409091,
+        "zorn_q_optimistic_us": 65.18279274865262,
+        "zorn_q_required_TFps": 11.515522406818183
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 2147483648,
+      "z21": 1434189824,
+      "z21_q": 1469841408,
+      "zorn": 1081868288,
+      "zorn_q": 1117519872
+    },
+    "source_flops_per_byte": {
+      "dense": 62.06060606060606,
+      "z21": 273.55,
+      "z21_q": 457.6367603542927,
+      "zorn": 206.35,
+      "zorn_q": 347.941057497833
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 35651584,
+      "lut4": 5308960,
+      "tied": 6291456
+    },
+    "m": 128,
+    "metal_packed_flops": {
+      "z21_q": 3644325888,
+      "zorn_q": 2436366336
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 686.4481721467105,
+      "zorn_q": 458.9159338175462
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 33554432,
+      "lut": 134217728,
+      "scales": 134217728,
+      "x": 536870912,
+      "y": 1048576
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 89.12896,
+        "logical_transfer_us": {
+          "dense": 89.12896,
+          "lut4": 13.2724,
+          "tied": 15.72864
+        },
+        "q_required_GBs": 59.56492704503676,
+        "z21_q_required_TFps": 40.88823529411764,
+        "zorn_q_required_TFps": 27.335294117647056
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 101.28290909090909,
+        "logical_transfer_us": {
+          "dense": 101.28290909090909,
+          "lut4": 15.082272727272727,
+          "tied": 17.873454545454546
+        },
+        "q_required_GBs": 52.417135799632355,
+        "z21_q_required_TFps": 35.98164705882353,
+        "zorn_q_required_TFps": 24.05505882352941
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 118.05160264900663,
+        "logical_transfer_us": {
+          "dense": 118.05160264900663,
+          "lut4": 17.579337748344372,
+          "tied": 20.832635761589405
+        },
+        "q_required_GBs": 44.97151991900276,
+        "z21_q_required_TFps": 30.870617647058822,
+        "zorn_q_required_TFps": 20.63814705882353
+      },
+      "rtx3080": {
+        "dense_scenario_us": 127.36395516280173,
+        "logical_transfer_us": {
+          "dense": 99.9853996952614,
+          "lut4": 14.889057596042717,
+          "tied": 17.644482299163776
+        },
+        "q_required_GBs": 41.683378890156746,
+        "z21_q_optimistic_us": 171.46606565409112,
+        "z21_q_required_TFps": 23.080963623046873,
+        "zorn_q_optimistic_us": 130.36558549730523,
+        "zorn_q_required_TFps": 17.548447998046875
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 4294967296,
+      "z21": 2868379648,
+      "z21_q": 2939682816,
+      "zorn": 2163736576,
+      "zorn_q": 2235039744
+    },
+    "source_flops_per_byte": {
+      "dense": 120.47058823529412,
+      "z21": 455.9166666666667,
+      "z21_q": 553.7210331213646,
+      "zorn": 343.9166666666667,
+      "zorn_q": 420.9938940960188
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 37748736,
+      "lut4": 9503264,
+      "tied": 8388608
+    },
+    "m": 256,
+    "metal_packed_flops": {
+      "z21_q": 7288651776,
+      "zorn_q": 4872732672
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 766.9629903999299,
+      "zorn_q": 512.7430609104409
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 67108864,
+      "lut": 268435456,
+      "scales": 268435456,
+      "x": 1073741824,
+      "y": 2097152
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 94.37184,
+        "logical_transfer_us": {
+          "dense": 94.37184,
+          "lut4": 23.75816,
+          "tied": 20.97152
+        },
+        "q_required_GBs": 100.70020887586804,
+        "z21_q_required_TFps": 77.23333333333333,
+        "zorn_q_required_TFps": 51.633333333333326
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 107.24072727272727,
+        "logical_transfer_us": {
+          "dense": 107.24072727272727,
+          "lut4": 26.99790909090909,
+          "tied": 23.831272727272726
+        },
+        "q_required_GBs": 88.61618381076389,
+        "z21_q_required_TFps": 67.96533333333333,
+        "zorn_q_required_TFps": 45.437333333333335
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 124.99581456953642,
+        "logical_transfer_us": {
+          "dense": 124.99581456953642,
+          "lut4": 31.467761589403974,
+          "tied": 27.776847682119204
+        },
+        "q_required_GBs": 76.0286577012804,
+        "z21_q_required_TFps": 58.31116666666667,
+        "zorn_q_required_TFps": 38.98316666666666
+      },
+      "rtx3080": {
+        "dense_scenario_us": 254.72791032560346,
+        "logical_transfer_us": {
+          "dense": 105.86689379498266,
+          "lut4": 26.652045795485233,
+          "tied": 23.525976398885035
+        },
+        "q_required_GBs": 37.30750975757837,
+        "z21_q_optimistic_us": 342.93213130818225,
+        "z21_q_required_TFps": 23.080963623046873,
+        "zorn_q_optimistic_us": 260.73117099461047,
+        "zorn_q_required_TFps": 17.548447998046875
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 8589934592,
+      "z21": 5736759296,
+      "z21_q": 5879365632,
+      "zorn": 4327473152,
+      "zorn_q": 4470079488
+    },
+    "source_flops_per_byte": {
+      "dense": 227.55555555555554,
+      "z21": 683.875,
+      "z21_q": 618.6680315310613,
+      "zorn": 515.875,
+      "zorn_q": 470.37307266219267
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  },
+  {
+    "dense_per_packed_weight_byte": 30.10294835357276,
+    "k": 4096,
+    "lanes": 32,
+    "logical_bytes": {
+      "dense": 50331648,
+      "lut4": 34669088,
+      "tied": 20971520
+    },
+    "m": 1024,
+    "metal_packed_flops": {
+      "z21_q": 29154607104,
+      "zorn_q": 19490930688
+    },
+    "metal_packed_flops_per_byte": {
+      "z21_q": 840.9395454532868,
+      "zorn_q": 562.1991177846962
+    },
+    "n": 4096,
+    "packed_core_requested_bytes": {
+      "codes": 268435456,
+      "lut": 1073741824,
+      "scales": 1073741824,
+      "x": 4294967296,
+      "y": 8388608
+    },
+    "raw_codes": 1048576,
+    "scale_bytes": 65536,
+    "scenarios": {
+      "m1_nominal": {
+        "dense_scenario_us": 125.82912,
+        "logical_transfer_us": {
+          "dense": 125.82912,
+          "lut4": 86.67272,
+          "tied": 52.4288
+        },
+        "q_required_GBs": 275.52515665690106,
+        "z21_q_required_TFps": 231.7,
+        "zorn_q_required_TFps": 154.9
+      },
+      "m1_peer_high": {
+        "dense_scenario_us": 142.98763636363637,
+        "logical_transfer_us": {
+          "dense": 142.98763636363637,
+          "lut4": 98.49172727272727,
+          "tied": 59.57818181818182
+        },
+        "q_required_GBs": 242.4621378580729,
+        "z21_q_required_TFps": 203.896,
+        "zorn_q_required_TFps": 136.312
+      },
+      "m1_peer_low": {
+        "dense_scenario_us": 166.66108609271524,
+        "logical_transfer_us": {
+          "dense": 166.66108609271524,
+          "lut4": 114.7983046357616,
+          "tied": 69.44211920529801
+        },
+        "q_required_GBs": 208.02149327596027,
+        "z21_q_required_TFps": 174.9335,
+        "zorn_q_required_TFps": 116.9495
+      },
+      "rtx3080": {
+        "dense_scenario_us": 1018.9116413024138,
+        "logical_transfer_us": {
+          "dense": 141.1558583933102,
+          "lut4": 97.22997499214034,
+          "tied": 58.81494099721259
+        },
+        "q_required_GBs": 34.02560790814459,
+        "z21_q_optimistic_us": 1371.728525232729,
+        "z21_q_required_TFps": 23.080963623046873,
+        "zorn_q_optimistic_us": 1042.9246839784419,
+        "zorn_q_required_TFps": 17.548447998046875
+      }
+    },
+    "signs_and_lut_bytes": 544,
+    "source_flops": {
+      "dense": 34359738368,
+      "z21": 22947037184,
+      "z21_q": 23517462528,
+      "zorn": 17309892608,
+      "zorn_q": 17880317952
+    },
+    "source_flops_per_byte": {
+      "dense": 682.6666666666666,
+      "z21": 1094.2,
+      "z21_q": 678.340962646609,
+      "zorn": 825.4,
+      "zorn_q": 515.7423798399312
+    },
+    "tile_rows": 4,
+    "weights": {
+      "dense": 33554432,
+      "lut4": 1114656,
+      "tied": 4194304
+    }
+  }
+]

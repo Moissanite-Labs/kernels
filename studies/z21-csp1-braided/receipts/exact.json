@@ -1,0 +1,190 @@
+{
+  "F20": {
+    "exact": {
+      "cse": [
+        34,
+        34,
+        54
+      ],
+      "direct_nonzeros": 42,
+      "entries": 343,
+      "products": 20,
+      "residual": "0/1"
+    },
+    "fp64_max_abs": {
+      "compression": 7,
+      "dense_parameters": 294,
+      "dw": 9.769962616701378e-15,
+      "dx": 8.881784197001252e-16,
+      "expanded": 1.9081958235744878e-16,
+      "forward": 8.881784197001252e-16,
+      "parameters": 42
+    }
+  },
+  "F21T": {
+    "exact": {
+      "cse": [
+        27,
+        20,
+        37
+      ],
+      "direct_nonzeros": 42,
+      "entries": 343,
+      "products": 21,
+      "residual": "0/1"
+    },
+    "fp64_max_abs": {
+      "compression": 7,
+      "dense_parameters": 294,
+      "dw": 1.0658141036401503e-14,
+      "dx": 1.1102230246251565e-15,
+      "expanded": 1.942890293094024e-16,
+      "forward": 1.1102230246251565e-15,
+      "parameters": 42
+    }
+  },
+  "O24": {
+    "exact": {
+      "cse": [
+        48,
+        48,
+        53
+      ],
+      "direct_nonzeros": 64,
+      "entries": 512,
+      "products": 24,
+      "residual": "0/1"
+    },
+    "fp64_max_abs": {
+      "compression": 8,
+      "dense_parameters": 384,
+      "dw": 8.881784197001252e-15,
+      "dx": 1.1102230246251565e-15,
+      "expanded": 3.0531133177191805e-16,
+      "forward": 2.3314683517128287e-15,
+      "parameters": 48
+    }
+  },
+  "O28T": {
+    "exact": {
+      "cse": [
+        24,
+        29,
+        56
+      ],
+      "direct_nonzeros": 64,
+      "entries": 512,
+      "products": 28,
+      "residual": "0/1"
+    },
+    "fp64_max_abs": {
+      "compression": 8,
+      "dense_parameters": 384,
+      "dw": 1.0658141036401503e-14,
+      "dx": 1.3322676295501878e-15,
+      "expanded": 2.7755575615628914e-16,
+      "forward": 1.6653345369377348e-15,
+      "parameters": 48
+    }
+  },
+  "Z21": {
+    "exact": {
+      "cse": [
+        20,
+        19,
+        32
+      ],
+      "direct_nonzeros": 32,
+      "entries": 512,
+      "products": 21,
+      "residual": "0/1"
+    },
+    "fp64_max_abs": {
+      "compression": 8,
+      "dense_parameters": 384,
+      "dw": 5.329070518200751e-15,
+      "dx": 2.220446049250313e-15,
+      "expanded": 0.0,
+      "forward": 1.9984014443252818e-15,
+      "parameters": 48
+    }
+  },
+  "corruption_rejections": 3,
+  "lm": {
+    "backend": "csp1",
+    "packed": {
+      "cache_fp32_scalars": 1024,
+      "depth": 2,
+      "heads_per_layer": 128,
+      "hidden": 512,
+      "packed_maps": 12,
+      "prefill_step_max_abs": 0.001725316047668457,
+      "repacked_growth_max_logit_shock": 0.0,
+      "state_dict_bytes": 1321088,
+      "width": 512
+    },
+    "training": {
+      "causal": true,
+      "depth": 2,
+      "heads_per_layer": [
+        8,
+        16
+      ],
+      "loss_shock_nats": 0.0,
+      "max_logit_shock": 0.0,
+      "new_inputs_active": true,
+      "old_adam_states": 22,
+      "rates": [
+        0.00105,
+        0.00105,
+        0.003,
+        0.003
+      ],
+      "stale_cache_rejected": true
+    }
+  },
+  "lut4": {
+    "byte_values_checked": 256,
+    "bytes": 1792,
+    "joint_rotation_max": 6.439293542825908e-15,
+    "raw_model_rel_l2": 0.09843279031026984,
+    "refit_changed_scales": 48,
+    "refit_training_rel_l2": 0.09291343521998108,
+    "rounded_reference_rel_l2": 0.00021566109184819167
+  },
+  "stack": {
+    "backend": "csp1",
+    "growth": {
+      "birth_min_output_grad": 0.11705995099863278,
+      "causal": true,
+      "gram_error": 2.220446049250313e-16,
+      "heads_after": 16,
+      "heads_before": 8,
+      "logit_shock": 0.0,
+      "loss_shock": 0.0,
+      "lr": [
+        0.00105,
+        0.003
+      ],
+      "next_min_input_grad": 0.0005259586120156851,
+      "old_adam_states": 7,
+      "prefill_step_error": 8.881784197001252e-16
+    },
+    "packed": {
+      "heldout_mse": 0.006174582988023758,
+      "prefill_step_error": 2.6226043701171875e-06,
+      "refit_changed_scales": 2016,
+      "refit_heldout_mse": 0.006633830722421408,
+      "state_scalars": 512,
+      "vs_fp_max_abs": 0.3652385473251343
+    },
+    "scan": {
+      "csp1_cpu_max": 5.329070518200751e-15,
+      "da": 3.552713678800501e-15,
+      "db": 1.3322676295501878e-15,
+      "forward": 8.881784197001252e-16,
+      "steps": 129
+    }
+  },
+  "witness": "30a83c0805c450c73cd021c774f50593a3a8f6e6c422bf38318d027f566acf3b"
+}
