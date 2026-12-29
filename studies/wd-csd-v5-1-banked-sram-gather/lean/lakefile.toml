@@ -1,0 +1,6 @@
+name = "banked"
+version = "1.0.0"
+defaultTargets = ["Gather"]
+
+[[lean_lib]]
+name = "Gather"

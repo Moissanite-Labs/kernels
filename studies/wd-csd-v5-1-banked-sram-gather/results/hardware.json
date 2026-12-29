@@ -1,0 +1,30 @@
+{
+  "batches": 12,
+  "binary_sha256": "e95fd0ab56b9b63ede799fe4869ab7b7ee1509ba4b8eea6cb4683c15be270c36",
+  "cache_seed": 6324,
+  "capacity_bytes": 65536,
+  "compiler": "Cuda compilation tools, release 13.4, V13.4.92",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU, 615.78.08, 8192, 8.6",
+  "host": "16.2.1",
+  "kv_heads": 8,
+  "meter": "nvidia-ml-py 13.620.70",
+  "numpy": "2.5.5",
+  "optin_bytes": 101376,
+  "python": "3.12.16",
+  "repeats": 12,
+  "runtime": 13040,
+  "scalar_lds": 296,
+  "scalar_sts": 48,
+  "smem_per_sm": 102400,
+  "sms": 48,
+  "source_sha256": {
+    "bench/build.sh": "ed665f4126b28cdd49a815fe108c05af5ae9a15368790ab6b91fdbd7b4b4c1b4",
+    "bench/run_rtx3080_bench.py": "dc709a2ccd4ff95a482a2ac784a6e2060f2c87fb117a647669e34e478a69abee",
+    "cuda/wd_csd_v51_banked_gather.cu": "b2b6df031c254c9537c26b2a0df95f90b77a01ddc75ac853b1aca06b0588857f"
+  },
+  "spill_free_entries": 24,
+  "start_utc": "2026-12-27T17:39:11Z",
+  "threads_per_sm": 1536,
+  "trials": 20,
+  "warmup": 3
+}

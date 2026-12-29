@@ -1,0 +1,134 @@
+{
+  "arm_bit_mismatches": 0,
+  "comparisons": 2352,
+  "counts": {
+    "bronze_dial_only/naive/all": {
+      "loss": 168,
+      "tie": 0,
+      "win": 168
+    },
+    "bronze_dial_only/naive/column": {
+      "loss": 0,
+      "tie": 0,
+      "win": 168
+    },
+    "bronze_dial_only/naive/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    },
+    "bronze_dial_only/pad1/all": {
+      "loss": 335,
+      "tie": 1,
+      "win": 0
+    },
+    "bronze_dial_only/pad1/column": {
+      "loss": 167,
+      "tie": 1,
+      "win": 0
+    },
+    "bronze_dial_only/pad1/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    },
+    "bronze_dial_only/xor_swizzle/all": {
+      "loss": 334,
+      "tie": 2,
+      "win": 0
+    },
+    "bronze_dial_only/xor_swizzle/column": {
+      "loss": 166,
+      "tie": 2,
+      "win": 0
+    },
+    "bronze_dial_only/xor_swizzle/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/bronze_dial_only/all": {
+      "loss": 252,
+      "tie": 62,
+      "win": 22
+    },
+    "bronze_dial_plus_paper7/bronze_dial_only/column": {
+      "loss": 126,
+      "tie": 29,
+      "win": 13
+    },
+    "bronze_dial_plus_paper7/bronze_dial_only/row": {
+      "loss": 126,
+      "tie": 33,
+      "win": 9
+    },
+    "bronze_dial_plus_paper7/naive/all": {
+      "loss": 231,
+      "tie": 0,
+      "win": 105
+    },
+    "bronze_dial_plus_paper7/naive/column": {
+      "loss": 63,
+      "tie": 0,
+      "win": 105
+    },
+    "bronze_dial_plus_paper7/naive/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/pad1/all": {
+      "loss": 335,
+      "tie": 1,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/pad1/column": {
+      "loss": 167,
+      "tie": 1,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/pad1/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/xor_swizzle/all": {
+      "loss": 334,
+      "tie": 2,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/xor_swizzle/column": {
+      "loss": 166,
+      "tie": 2,
+      "win": 0
+    },
+    "bronze_dial_plus_paper7/xor_swizzle/row": {
+      "loss": 168,
+      "tie": 0,
+      "win": 0
+    }
+  },
+  "holm_family": 4704,
+  "max_error": {
+    "abs": 2.097492073582785e-06,
+    "rel": 15.52555934559582
+  },
+  "paired_trials": 20,
+  "regimes": 336,
+  "samples": 2051,
+  "sha256": {
+    "banks.csv": "799dec4788e8c0c7081bb2bb8ec1ecac1ea04946d427781a4420cc65836d3cf2",
+    "crossover.csv": "a1cf41d92e5d5f2834195762889358c5a8b0139dfc01823a0a921630d5027f03",
+    "energy.csv": "ae672ad5ba657ab80a92831fe853304da9940168734e1eb7be40d56469364b80",
+    "error_witnesses.json": "c19ea36931d4a2650eacf429e962a8a42fb6dc910163de51a253dd62d7ae6b7c",
+    "gathers.csv": "68c3ee6005f2d510b2600b47c34573282be3571b10993c40003ce912f6c40bd3",
+    "hardware.json": "9c41a5a7794a21d78279242d87fa2a7f3542b4ba4a408d6ff6c3562ffeac2c7d",
+    "latency.csv": "18e6dc18e5aca39731f8b00caede96e8f3172b669897bfa391e6ef7d29de1d8b",
+    "nvml.json": "7a32af093ca0d980fd98d43f39dbec9a4377732b384c925cf86e9234c275876c",
+    "occupancy.csv": "8b5ca042b0c4c1625e787b44260f1cd03acff15f1d4c0e9da87295fc1fc6d15c",
+    "paired.csv": "09bc8600b0ff2f8d63373d567d32540d93f16a0b51d9d07190f678dc03562e71",
+    "timings.csv": "2cd193cf1a83176ff562556a01091fdceaa6f062672036f224b4a19ac56b416b"
+  },
+  "timings": 33600,
+  "windows": 10
+}
