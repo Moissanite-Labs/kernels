@@ -1,0 +1,58 @@
+{
+  "start": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "scalar": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "adaptive": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "second": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "selection": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "evaluation": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "reload": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_1_A": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_1_BEST": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_2_BEST": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_2_A": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_3_A": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "decode_3_BEST": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  },
+  "release_gpu": {
+    "cleanup_bytes": 0,
+    "post_exit_mib": 2
+  }
+}
