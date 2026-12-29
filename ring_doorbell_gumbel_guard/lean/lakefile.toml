@@ -1,0 +1,5 @@
+name = "ring_doorbell_gumbel_guard"
+defaultTargets = ["RingDoorbellGumbelGuard"]
+
+[[lean_lib]]
+name = "RingDoorbellGumbelGuard"
