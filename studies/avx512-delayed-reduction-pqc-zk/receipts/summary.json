@@ -1,0 +1,52 @@
+{
+  "study": "avx512-delayed-reduction-pqc-zk",
+  "measured": "2026-12-29",
+  "host": {
+    "cpu": "11th Gen Intel Core i9-11900H @ 2.50GHz (Tiger Lake, 8 cores / 16 threads)",
+    "isa": ["avx512f", "avx512dq", "avx512bw", "avx512vl", "avx512ifma", "avx2"],
+    "compiler": "g++ 16.2.1 20260810",
+    "flags": "-O3 -std=c++20 -mavx512f -mavx512dq -mavx512bw -mavx512vl -mavx512ifma -mavx2 -mprefer-vector-width=512",
+    "method": "one logical CPU pinned with taskset, 13 rounds in randomized order, median of per-op wall time; PMU core cycles and instructions per op recorded alongside"
+  },
+  "speedups": {
+    "babybear_quartic_vs_standard_simd": 2.7661,
+    "babybear_quartic_vs_karatsuba": 2.9998,
+    "koalabear_quartic_vs_standard_simd": 2.2845,
+    "koalabear_quartic_vs_karatsuba": 2.5848,
+    "goldilocks_quartic_vs_standard_simd": 1.7860,
+    "goldilocks_quartic_vs_karatsuba": 1.4151,
+    "mersenne31_quartic_vs_standard_simd": 1.5893,
+    "mersenne31_quartic_vs_karatsuba": 1.6852,
+    "kyber_ntt_vs_standard_simd": 1.3175,
+    "dilithium_ntt_vs_standard_simd": 1.1619
+  },
+  "median_ns_per_op": {
+    "babybear_quartic": {"standard": 4.5131, "delayed": 1.6316},
+    "koalabear_quartic": {"standard": 4.7961, "delayed": 2.0994},
+    "goldilocks_quartic": {"standard": 9.0230, "delayed": 5.0522},
+    "mersenne31_quartic": {"standard": 3.6455, "delayed": 2.2937},
+    "kyber_ntt_256": {"standard": 89.8292, "delayed": 68.1800},
+    "dilithium_ntt_256": {"standard": 341.1487, "delayed": 293.6134}
+  },
+  "overflow_certificates": {
+    "note": "Worst-case integer interval proofs checked by verify_exact.py. spare_bits is the exact whole-bit margin below the stated word width; slack is 2^bits minus the peak magnitude.",
+    "babybear_ext4_numerator": {"interval": [-9119789254619168768, 9119789254619168768], "bits": 63, "spare_bits": 0, "slack": 103582782235607040},
+    "koalabear_ext4_numerator": {"interval": [-9142377611257708544, 9142377611257708544], "bits": 63, "spare_bits": 0, "slack": 80994425597067264},
+    "mersenne31_tower_partial_sums": {"bound": 6917529014756179974, "bits": 63, "spare_bits": 0, "note": "tight maximum 6*B^2 with B=(p-1)/2, attainable at corners"},
+    "mersenne31_unsigned_bias": {"interval": [2305843017803628538, 16140901047315988486], "bits": 64, "spare_bits": 0},
+    "goldilocks_corrected_value": {"bound": 99360671073763306, "spare_bits": 7, "note": "rad-2^52 IFMA schedule, biased 2^104 == -256 finish"},
+    "kyber_final": {"output_interval": [-12670, 16006], "note": "exact per-level extrema over all 7 levels; final scaling constant m == 16540"},
+    "dilithium_final": {"output_interval": [0, 108846386], "note": "exact per-level extrema over all 4 levels; lazy bound 13q-1"}
+  },
+  "verification": {
+    "runs": 3,
+    "commands": [
+      "python3 -I -B verify_exact.py",
+      "python3 -I -O -B verify_exact.py",
+      "python3 -I -B -W error verify_exact.py"
+    ],
+    "result": "all three exit 0 with byte-identical output ending in PASS",
+    "wire_transcript_sha256": "c3aa4b0d2058ed84d75702d1381c6c37cf9f82119cd5b9cba574885120890bce",
+    "pass_lines": 34
+  }
+}

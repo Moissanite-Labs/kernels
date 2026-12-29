@@ -1,0 +1,6 @@
+run1 exit: 0
+run2 exit: 0
+run3 exit: 0
+run1==run2 IDENTICAL
+run1==run3 IDENTICAL
+ALL DONE
