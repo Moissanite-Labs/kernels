@@ -1,0 +1,16 @@
+Raw verification
+85c7dbe10e63825473bc716187f9c784d058b1aae24c31d6cfbdb95aaf616e2b  verify_exact_math.py
+PASS  polar embedding, pulse compensation, one-way trajectory and wake-up
+PASS  cosine integral bounds, local stability and conditional percolation
+PASS  ridge trace identities, whitening and certified root bracket
+PASS  independent rational checks and adversarial cases
+stdout SHA-256 dfe18bb862383fb0916621ad5f25a838673fe32d5c43438f57501f635baac264
+-I -B | -I -O -B | -I -B -W error   identical stdout and empty stderr
+8f255493c7ab366c71662b8d66fadd0a31844d6442dfa4a5a8eebf11e330cb14  verify_study_exact.py
+PASS  sealed inputs, 57 trials, group product oracle, trace targets and NVML integrals
+PASS  15 adversarial rejections and 7 failure-boundary checks
+PASS  8 additional threshold fixtures for gates 2 through 4
+PASS  raw audit complete
+stdout SHA-256 625916ddf044d22548601e51c2fe5d8a02b7c7a4c227290b7fd65ddc503368d1
+-I -B | -I -O -B | -I -B -W error   identical stdout and empty stderr
+R4 PASS

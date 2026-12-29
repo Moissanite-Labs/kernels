@@ -1,0 +1,39 @@
+{
+  "title": "C: structured English external-memory salience audit",
+  "seeds": [101, 202, 303],
+  "widths": [256, 512, 1024],
+  "methods": ["fixed", "linear", "df"],
+  "seconds": 3.0,
+  "runs": 27,
+  "control": "Cross all seeds, widths and methods. RNGs are local. Reuse the same corpus and evaluation orders within seed. Draw frozen lexical features at D=1024 and truncate prefixes.",
+  "data": {
+    "source": "Local procedural English grammar and frozen alias lexicon in memory_c.py. Eight whitespace tokens per question or record. Split by distinct owner-item combinations, no duplicate site identifiers.",
+    "rng": "CPython random.Random(seed+6107) for shuffled keys, unique sites, status stratification, verbs and memory permutations. CPU torch.Generator(seed+6203) for frozen float32 iid standard normal token embeddings in sorted-vocabulary order.",
+    "train": "32 support pairs. Each owner-item key has a current and a conflicting stale record (64 total). Train questions use canonical item names. Within each split each class uses four balanced status words.",
+    "paraphrase": "128 held-out owner-item keys. A new question template uses item aliases and possessives. Top-1 correct site among all 256 shuffled current and stale records.",
+    "needle": "32 other held-out literal owner-item queries using the new template. Each has one target in each shared shuffled bank of 1024,2048,4096 eight-word records. Non-needle records are conflict pairs from 2032 distinct filler keys. Score exact top-1 site over the whole bank.",
+    "context_tokens": [8192, 16384, 32768],
+    "sample_counts_per_run": {"recall": 128, "needle8192": 32, "needle16384": 32, "needle32768": 32}
+  },
+  "encoder": {
+    "key": "k=(owner+item)/sqrt(2) using parsed slots. An alias has vector .8 canonical + .6 lexical. This is externally supplied semantic knowledge.",
+    "body": "h=status masked to first 64 channels + .5*(verb+site). Each status word has its own random code. No label signs are encoded. Nuisance dimension grows while the status representation stays fixed.",
+    "salience": "x=.1 concat(k,h,k*h,cos(k,h),norm(h)/sqrt(D)) of dimension 3D+2, * elementwise. Only df method L2-normalizes each row.",
+    "retrieval": "Record m=k+odd_channel_mask*h, query u=k+odd_channel_mask*first_word. Broadcast sigmoid(g) multiplies both before cosine scoring. Scores = cosine/.08 + 2*x q_sal."
+  },
+  "salience_fit": {
+    "objective": "For n=64 records, y=+1 current or -1 stale. Minimize mean square score alignment + wd_q times squared l2 norm of q_sal. Freeze q_sal after this exact linear fit.",
+    "solution": "K=XX^T/n, q_sal=X^T(K+lambda I)^(-1)y/n, lambda=wd_q. CUDA float64 eigvalsh and solve, host scalar bisection. Report actual df_eff=sum_i eig_i/(eig_i+lambda), dual residual infinity norm <=1e-9. This df applies to the salience ridge stage.",
+    "fixed": [0.04, 0.04, 0.04],
+    "linear": [0.04, 0.08, 0.16],
+    "df": "On unit rows, solve df_eff=16 by 64 bisections between 0 and trace(K), tolerance 1e-9. Training labels do not enter lambda calibration."
+  },
+  "channel_training": {
+    "parameters": "One length-D float32 gate g initialized to zero. No trainable encoder. Fit separately after the salience solve.",
+    "objective": "Full 32 by 64 InfoNCE cross entropy over the shuffled records + 0.2 mean(1-positive gated cosine).",
+    "optimizer": "torch.optim.Adam lr=.01 betas=(.9,.999) eps=1e-8 weight_decay=0 foreach=False. Constant lr.",
+    "clock": "Time one salience solve including calibration and full-pass channel updates, synchronize every four steps. Exclude corpus/feature preparation, identity linear algebra warmup, zero-salience backward warmup without updates, and evaluation.",
+    "tokens": "512 training-record source tokens once for ridge + 768 per full gate pass (32 queries and 64 records). Reused pre-encoded source-token equivalents, not generated LM tokens."
+  },
+  "limitations": "Structured frozen random slot embeddings and a supplied synonym lexicon. Width increases nuisance dimensions by construction. Retrieval tests are shared external-memory searches, not causal language modeling. No real-world semantic generalization claim."
+}
