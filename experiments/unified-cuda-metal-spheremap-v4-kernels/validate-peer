@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# This launcher is separate from CPU verification. Device visibility is
+# selected explicitly by the operator on the machine running the benchmark.
+set -euo pipefail
+cd "$(dirname "$0")"
+[[ ${ALLOW_DEVICE:-} == 1 ]] || { echo "Device execution disabled." >&2; exit 2; }
+case ${1:-} in
+    shared) exec ./m1_max_bench.sh ;;
+    discrete)
+        [[ ${DEVICE_INDEX:-} =~ ^[0-9]+$ ]] || { echo "Set DEVICE_INDEX." >&2; exit 2; }
+        export CUDA_VISIBLE_DEVICES=$DEVICE_INDEX
+        exec ./rtx3080_bench.sh ;;
+    *) echo "Select shared or discrete." >&2; exit 2 ;;
+esac
