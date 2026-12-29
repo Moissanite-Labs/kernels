@@ -1,0 +1,175 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Verify Blackwell sm_120a Batched Tensor-Core Dual-Projection and Hone-X 24B Study
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-sm120-tc-batched-honex:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Cache Lean 4.36.0 toolchain
+        id: cache-lean4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ${{ runner.tool_cache }}/lean-4.36.0
+          key: lean4-v4.36.0-${{ runner.os }}-${{ runner.arch }}-2b7ab1ed
+
+      - name: Install Lean 4.36.0 from SHA-256-verified official release
+        if: steps.cache-lean4.outputs.cache-hit != 'true'
+        env:
+          LEAN_TARBALL_URL: "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst"
+          LEAN_TARBALL_SHA256: "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb"
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+          TMP_ARCHIVE: ${{ runner.temp }}/lean-4.36.0-linux.tar.zst
+        run: |
+          set -euo pipefail
+          [ "$(uname -m)" = "x86_64" ]
+          curl --proto '=https' --tlsv1.2 -fsSL --retry 3 --retry-delay 5 \
+            -o "$TMP_ARCHIVE" "$LEAN_TARBALL_URL"
+          printf '%s  %s\n' "$LEAN_TARBALL_SHA256" "$TMP_ARCHIVE" | sha256sum -c -
+          mkdir -p "$LEAN_DIR"
+          tar --zstd -xf "$TMP_ARCHIVE" --strip-components=1 -C "$LEAN_DIR"
+          rm -f "$TMP_ARCHIVE"
+
+      - name: Add Lean 4.36.0 to PATH and verify version
+        env:
+          LEAN_DIR: ${{ runner.tool_cache }}/lean-4.36.0
+        run: |
+          set -euo pipefail
+          echo "$LEAN_DIR/bin" >> "$GITHUB_PATH"
+          "$LEAN_DIR/bin/lean" --version | grep -Fq "version 4.36.0"
+
+      - name: Pure-Init Lean 4.36.0 build, leanchecker --fresh, and axiom audit
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          tmpdir="$(mktemp -d)"
+          trap 'rm -rf "${tmpdir:?}"' EXIT
+          cp -a studies/sm120_tc_batched_honex/lean/. "$tmpdir/"
+          (
+            cd "$tmpdir"
+            lake build BatchedDualProjectionHoneX
+            lake build VerifyBatchedDualProjectionHoneXAxioms
+            lake env leanchecker --fresh BatchedDualProjectionHoneX
+            lake env leanchecker --fresh VerifyBatchedDualProjectionHoneXAxioms
+            lake env lean VerifyBatchedDualProjectionHoneXAxioms.lean > "$tmpdir/live_axioms.log"
+          )
+          python3 -I -B - "$tmpdir/live_axioms.log" studies/sm120_tc_batched_honex/receipts/batched_dual_projection_honex_axiom_audit.log <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+
+          def parse_axioms(path: Path) -> dict[str, str]:
+              out = {}
+              for line in path.read_text(encoding="utf-8").splitlines():
+                  m = re.search(r"('BatchedDualProjectionHoneX\.[^']+' .*)", line)
+                  if m:
+                      s = m.group(1).strip()
+                      name = s.split("'")[1]
+                      out[name] = s
+              return out
+
+          live = parse_axioms(Path(sys.argv[1]))
+          committed = parse_axioms(Path(sys.argv[2]))
+          if len(live) != 25 or live != committed:
+              sys.exit(f"ERROR: live Lean axioms ({len(live)}) != committed ({len(committed)})")
+          print(f"SM120_TC_HONEX_LEAN436_PASS=1 theorems={len(live)}")
+          PY
+
+      - name: Compile ISO C11 Hone-X 24B reference oracle
+        run: |
+          set -euo pipefail
+          tmpobj="$(mktemp --suffix=.o)"
+          trap 'rm -f "${tmpobj:?}"' EXIT
+          gcc -std=c11 -O3 -Wall -Wextra -Werror -c \
+            studies/sm120_tc_batched_honex/cuda/honex_24b_oracle.c -o "$tmpobj"
+          echo "HONEX_C11_ORACLE_COMPILE_PASS=1"
+
+      - name: 3-mode isolated -I verifier and 20-mutation fail-closed suite parity
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          out1="$(mktemp)"; out2="$(mktemp)"; out3="$(mktemp)"
+          t1="$(mktemp)"; t2="$(mktemp)"; t3="$(mktemp)"
+          trap 'rm -f "${out1:?}" "${out2:?}" "${out3:?}" "${t1:?}" "${t2:?}" "${t3:?}"' EXIT
+          (cd studies/sm120_tc_batched_honex/receipts && sha256sum -c SHA256SUMS)
+          python3 -I -B studies/sm120_tc_batched_honex/verify/verify_sm120_tc_batched_honex.py > "$out1"
+          python3 -I -O -B studies/sm120_tc_batched_honex/verify/verify_sm120_tc_batched_honex.py > "$out2"
+          python3 -I -B -W error studies/sm120_tc_batched_honex/verify/verify_sm120_tc_batched_honex.py > "$out3"
+          cmp -s "$out1" "$out2"
+          cmp -s "$out1" "$out3"
+          cat "$out1"
+          python3 -I -B studies/sm120_tc_batched_honex/tests/test_sm120_tc_batched_honex_mutations.py > "$t1"
+          python3 -I -O -B studies/sm120_tc_batched_honex/tests/test_sm120_tc_batched_honex_mutations.py > "$t2"
+          python3 -I -B -W error studies/sm120_tc_batched_honex/tests/test_sm120_tc_batched_honex_mutations.py > "$t3"
+          cmp -s "$t1" "$t2"
+          cmp -s "$t1" "$t3"
+          cat "$t1"
+
+      - name: Fail-closed hygiene, AST zero-bare-assert, zero-.lake, zero-pycache, and clean-tree audit
+        env:
+          CUDA_VISIBLE_DEVICES: ""
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -euo pipefail
+          python3 -I -B - <<'PY'
+          import ast
+          from pathlib import Path
+          import re
+          import sys
+
+          study = Path("studies/sm120_tc_batched_honex")
+          if (study / "lean" / ".lake").exists():
+              sys.exit("ERROR: lean/.lake must not exist in repository")
+
+          slash = chr(47)
+          rx_home = re.compile("(?:" + slash + "ho" + "me" + slash + "|" + slash + "Us" + "ers" + slash + r")[A-Za-z0-9._-]+")
+          rx_secret = re.compile(r"(?:hf_[A-Za-z0-9]{20}|ghp_[A-Za-z0-9]{20}|gho_[A-Za-z0-9]{20}|github_pat_[A-Za-z0-9_]{20}|sk-[A-Za-z0-9]{20}|AKIA[0-9A-Z]{16})")
+          rx_host = re.compile(r"\bip-(?:10|172|192)-\d+-\d+-\d+\b")
+
+          targets = sorted(p for p in study.rglob("*") if p.is_file() or p.is_symlink())
+          targets.append(Path(".github/workflows/verify-sm120-tc-batched-honex.yml"))
+          for p in targets:
+              if p.is_symlink():
+                  sys.exit(f"ERROR: symlinked file forbidden: {p}")
+              if "__pycache__" in p.parts or p.suffix == ".pyc":
+                  sys.exit(f"ERROR: pycache forbidden: {p}")
+              raw = p.read_bytes()
+              if b"\x7fELF" in raw or raw.startswith(b"!<arch>\n"):
+                  sys.exit(f"ERROR: binary forbidden: {p}")
+              if b"\r" in raw:
+                  sys.exit(f"ERROR: CRLF forbidden: {p}")
+              txt = raw.decode("utf-8")
+              if rx_home.search(txt) or rx_secret.search(txt) or rx_host.search(txt):
+                  sys.exit(f"ERROR: hygiene pattern matched in {p}")
+              if p.suffix == ".py":
+                  tree = ast.parse(txt, filename=str(p))
+                  for n in ast.walk(tree):
+                      if isinstance(n, ast.Assert):
+                          sys.exit(f"ERROR: bare assert in {p}:{getattr(n, 'lineno', 0)}")
+          print(f"SM120_TC_HONEX_HYGIENE_PASS=1 files={len(targets)}")
+          PY
+          test -z "$(git status --porcelain --untracked-files=all)"

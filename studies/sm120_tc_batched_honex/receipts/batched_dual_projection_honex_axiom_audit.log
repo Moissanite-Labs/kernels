@@ -1,0 +1,26 @@
+# Lean 4.36.0 pure-Init axiom audit (leanchecker --fresh RC=0 on BatchedDualProjectionHoneX and VerifyBatchedDualProjectionHoneXAxioms)
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:11:0: 'BatchedDualProjectionHoneX.h16_symm' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:12:0: 'BatchedDualProjectionHoneX.h16_orthog_self' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:13:0: 'BatchedDualProjectionHoneX.h16_orthog_ne' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:14:0: 'BatchedDualProjectionHoneX.batched_block_dual_proj' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:15:0: 'BatchedDualProjectionHoneX.batched_dual_proj_gated_partition' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:16:0: 'BatchedDualProjectionHoneX.batched_dual_proj_multi_block' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:17:0: 'BatchedDualProjectionHoneX.scale_factor_commutes' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:18:0: 'BatchedDualProjectionHoneX.pretransform_amortization_strict' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:19:0: 'BatchedDualProjectionHoneX.exact_block_bit_widths' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:20:0: 'BatchedDualProjectionHoneX.joint1b46_vs_bf16_bw_bounds' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:21:0: 'BatchedDualProjectionHoneX.joint1b46_vs_plain_overhead_lt_24pct' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:22:0: 'BatchedDualProjectionHoneX.exceedsRidge_mono_B' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:23:0: 'BatchedDualProjectionHoneX.tc_dominates_simt_above_ridge' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:24:0: 'BatchedDualProjectionHoneX.sm120_concrete_ridge_witness' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:25:0: 'BatchedDualProjectionHoneX.clampInt_bounds' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:26:0: 'BatchedDualProjectionHoneX.fshrInt_eq_ediv' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:27:0: 'BatchedDualProjectionHoneX.honex_step_preserves_box' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:28:0: 'BatchedDualProjectionHoneX.honex_hard_debt_cap_blocks_finite' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:29:0: 'BatchedDualProjectionHoneX.gpu_epilogue_nonfinite_fail_closed' does not depend on any axioms
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:30:0: 'BatchedDualProjectionHoneX.gpu_epilogue_preserves_box' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:31:0: 'BatchedDualProjectionHoneX.batched_disjoint_seq_commute' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:32:0: 'BatchedDualProjectionHoneX.batched_fold_preserves_all_boxes' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:33:0: 'BatchedDualProjectionHoneX.mergeTop2_ordered_and_nonneg_margin' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:34:0: 'BatchedDualProjectionHoneX.mergeTop2_comm' depends on axioms: [propext]
+info: VerifyBatchedDualProjectionHoneXAxioms.lean:35:0: 'BatchedDualProjectionHoneX.mergeTop2_assoc' depends on axioms: [propext]
