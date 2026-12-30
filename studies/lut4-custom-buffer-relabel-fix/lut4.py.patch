@@ -1,0 +1,63 @@
+--- a/lut4.py
++++ b/lut4.py
+@@ -31,32 +31,6 @@
+     triton = None
+ 
+ if triton is not None:
+-    # Adapted from the SphereMap warp-local lookup kernel. Constants here
+-    # encode the eight positive Gaussian centroids as binary16 bytes.
+-    @triton.jit
+-    def _level(i):
+-        bits = tl.inline_asm_elementwise(
+-            """
+-        {
+-            .reg .b32 j,lo,hi,sign;
+-            sub.s32 j,$1,8;
+-            shr.s32 sign,j,31;
+-            xor.b32 j,j,sign;
+-            prmt.b32 lo,0x8a41351c,0x77237906,j;
+-            prmt.b32 hi,0x3b393630,0x41403e3d,j;
+-            prmt.b32 j,lo,hi,0x0040;
+-            and.b32 sign,sign,0x8000;
+-            or.b32 $0,sign,j;
+-        }
+-        """,
+-            constraints="=r,r",
+-            args=[i],
+-            dtype=tl.int32,
+-            is_pure=True,
+-            pack=1,
+-        )
+-        return bits.to(tl.uint16).to(tl.float16, bitcast=True).to(tl.float32)
+-
+     @triton.jit
+     def _pair(x, j, mask: tl.constexpr):
+         y = tl.inline_asm_elementwise(
+@@ -70,7 +44,7 @@
+         return tl.where((j & mask) == 0, x, -x) + y
+ 
+     @triton.jit
+-    def lut4_h64_d64(X, D, Q, S, Y, K: tl.constexpr, B: tl.constexpr, R: tl.constexpr):
++    def lut4_h64_d64(X, D, Q, S, LUT, Y, K: tl.constexpr, B: tl.constexpr, R: tl.constexpr):
+         # Each lane owns two adjacent coordinates. Reuse the transformed
+         # activation across R rows, accumulating into FP32 registers.
+         row = tl.program_id(0) * R + tl.arange(0, R)
+@@ -91,8 +65,8 @@
+             idx = row[:, None] * (K // 2) + i[None, :]
+             byte = tl.load(Q + idx).to(tl.int32)
+             scale = tl.load(S + idx // 32).to(tl.float32)
+-            lo = (_level(byte & 15) * scale).to(tl.float16).to(tl.float32)
+-            hi = (_level(byte >> 4) * scale).to(tl.float16).to(tl.float32)
++            lo = (tl.load(LUT + (byte & 15)).to(tl.float32) * scale).to(tl.float16).to(tl.float32)
++            hi = (tl.load(LUT + (byte >> 4)).to(tl.float32) * scale).to(tl.float16).to(tl.float32)
+             acc += lo * u[None, :]
+             acc += hi * v[None, :]
+         tl.store(
+@@ -234,6 +208,7 @@
+                 self.signs,
+                 self.packed,
+                 self.scales,
++                self.lut.contiguous(),
+                 y,
+                 k,
+                 128,

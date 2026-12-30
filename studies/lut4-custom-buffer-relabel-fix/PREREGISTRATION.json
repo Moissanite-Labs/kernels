@@ -1,0 +1,17 @@
+{
+  "kernel": {
+    "benchmark": "3 alternating pairs AB BA AB of 96 cached single-token steps after 16 warmup and fresh 64-token prefill from first wiki train window. Same frozen v2, A original default, B fixed swap 2/13 across all projections. Supplement isolated fused projection bank graph replays.",
+    "fixture": "16x256 BF16 x0=1/8 all signs +, constant codes and unit scales. Original +207/128 vs -207/128. All 16 codes, default, swap 2/13, 24 random permutations, zeros, half subnormals, literal altered table. Compare raw bits to CPU and rational oracle within fixture. Test lower ties vs complementary zero orientation offline only.",
+    "kill": "any nonzero custom relabel error or generated token discrepancy kills fast path. Material regression if median paired fixed/hardcoded rate <0.95 for cached decode. Require >=0.95 also for isolated bank for full kernel speed claim."
+  },
+  "protocol": "lut4-relabel-fix 1.0",
+  "seeds": {
+    "kernel": 6017
+  },
+  "telemetry": {
+    "aggregation": "sum joules, time and tokens then divide. Full-vocabulary head chunks <=64 positions.",
+    "device": "cuda:0 RTX 3080, initialize before peak reset, <7.2 GiB and post-exit <50 MiB, idle-board guard before every script",
+    "source": "direct nvmlDeviceGetPowerUsage, nominal 100 Hz plus synchronized endpoints, trapezoidal board J, no baseline subtraction, wall monotonic including host launches, J/N, N/J, J/3600, J/s, no thermal efficiency claim"
+  },
+  "utc": "2026-12-30T03:40:01.349086+00:00"
+}
