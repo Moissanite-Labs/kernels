@@ -1,0 +1,2172 @@
+seed,T,suite,arm,outcome,count
+24017,4096,one,nl5,exact,4076
+24017,4096,one,nl5,none,4
+24017,4096,one,nl5,subject=0 object=1 relation=1,4
+24017,4096,one,nl5,subject=1 object=1 relation=2,2
+24017,4096,one,nl5,subject=1 object=2 relation=1,2
+24017,4096,one,nl5,subject=2 object=1 relation=1,8
+24017,4096,one,nl4,exact,3967
+24017,4096,one,nl4,subject=0 object=1 relation=1,19
+24017,4096,one,nl4,subject=1 object=0 relation=1,28
+24017,4096,one,nl4,subject=2 object=1 relation=1,76
+24017,4096,one,nl4,wrong_commit,6
+24017,4096,one,window,exact,3740
+24017,4096,one,window,none,76
+24017,4096,one,window,subject=0 object=1 relation=1,50
+24017,4096,one,window,subject=1 object=0 relation=1,12
+24017,4096,one,window,subject=2 object=1 relation=1,196
+24017,4096,one,window,wrong_commit,22
+24017,4096,one,matched,exact,3610
+24017,4096,one,matched,none,54
+24017,4096,one,matched,subject=0 object=1 relation=1,86
+24017,4096,one,matched,subject=1 object=0 relation=1,206
+24017,4096,one,matched,subject=2 object=1 relation=1,108
+24017,4096,one,matched,wrong_commit,32
+24017,4096,one,isolated,exact,2839
+24017,4096,one,isolated,none,88
+24017,4096,one,isolated,subject=0 object=1 relation=1,105
+24017,4096,one,isolated,subject=0 object=1 relation=2,2
+24017,4096,one,isolated,subject=1 object=0 relation=1,474
+24017,4096,one,isolated,subject=1 object=2 relation=1,273
+24017,4096,one,isolated,subject=2 object=1 relation=1,117
+24017,4096,one,isolated,subject=3 object=0 relation=1,4
+24017,4096,one,isolated,wrong_commit,194
+24017,4096,one,combined,exact,4025
+24017,4096,one,combined,none,8
+24017,4096,one,combined,subject=0 object=1 relation=1,12
+24017,4096,one,combined,subject=1 object=0 relation=1,45
+24017,4096,one,combined,subject=1 object=2 relation=1,6
+24017,4096,one,bare,exact,3492
+24017,4096,one,bare,none,131
+24017,4096,one,bare,subject=0 object=1 relation=1,153
+24017,4096,one,bare,subject=1 object=0 relation=0,2
+24017,4096,one,bare,subject=1 object=0 relation=1,314
+24017,4096,one,bare,subject=1 object=1 relation=0,2
+24017,4096,one,bare,subject=1 object=2 relation=1,2
+24017,4096,one,local,exact,3956
+24017,4096,one,local,none,2
+24017,4096,one,local,subject=0 object=1 relation=1,6
+24017,4096,one,local,subject=1 object=0 relation=1,22
+24017,4096,one,local,subject=1 object=0 relation=2,2
+24017,4096,one,local,subject=1 object=1 relation=2,2
+24017,4096,one,local,subject=1 object=2 relation=1,10
+24017,4096,one,local,subject=2 object=1 relation=1,96
+24017,4096,two,nl5,exact,4086
+24017,4096,two,nl5,subject=0 object=1 relation=1,2
+24017,4096,two,nl5,subject=1 object=1 relation=2,2
+24017,4096,two,nl5,subject=1 object=2 relation=1,6
+24017,4096,two,nl4,exact,3988
+24017,4096,two,nl4,subject=0 object=1 relation=1,18
+24017,4096,two,nl4,subject=1 object=0 relation=1,39
+24017,4096,two,nl4,subject=2 object=1 relation=1,51
+24017,4096,two,window,exact,3778
+24017,4096,two,window,none,64
+24017,4096,two,window,subject=0 object=1 relation=1,20
+24017,4096,two,window,subject=1 object=0 relation=1,24
+24017,4096,two,window,subject=1 object=2 relation=1,4
+24017,4096,two,window,subject=2 object=1 relation=1,194
+24017,4096,two,window,wrong_commit,12
+24017,4096,two,matched,exact,3646
+24017,4096,two,matched,none,40
+24017,4096,two,matched,subject=0 object=1 relation=1,62
+24017,4096,two,matched,subject=1 object=0 relation=1,230
+24017,4096,two,matched,subject=2 object=1 relation=1,98
+24017,4096,two,matched,wrong_commit,20
+24017,4096,two,isolated,exact,2815
+24017,4096,two,isolated,none,58
+24017,4096,two,isolated,subject=0 object=1 relation=1,141
+24017,4096,two,isolated,subject=0 object=1 relation=2,4
+24017,4096,two,isolated,subject=0 object=3 relation=1,2
+24017,4096,two,isolated,subject=1 object=0 relation=1,553
+24017,4096,two,isolated,subject=1 object=1 relation=2,2
+24017,4096,two,isolated,subject=1 object=2 relation=1,267
+24017,4096,two,isolated,subject=2 object=1 relation=1,124
+24017,4096,two,isolated,subject=3 object=0 relation=1,1
+24017,4096,two,isolated,wrong_commit,129
+24017,4096,two,combined,exact,4021
+24017,4096,two,combined,none,4
+24017,4096,two,combined,subject=0 object=1 relation=1,15
+24017,4096,two,combined,subject=1 object=0 relation=1,52
+24017,4096,two,combined,subject=1 object=2 relation=1,2
+24017,4096,two,combined,subject=2 object=1 relation=1,2
+24017,4096,two,bare,exact,3484
+24017,4096,two,bare,none,93
+24017,4096,two,bare,subject=0 object=1 relation=1,175
+24017,4096,two,bare,subject=1 object=0 relation=1,334
+24017,4096,two,bare,subject=1 object=1 relation=0,8
+24017,4096,two,bare,subject=1 object=2 relation=1,2
+24017,4096,two,local,exact,3979
+24017,4096,two,local,none,2
+24017,4096,two,local,subject=0 object=1 relation=1,6
+24017,4096,two,local,subject=1 object=0 relation=1,24
+24017,4096,two,local,subject=1 object=0 relation=2,1
+24017,4096,two,local,subject=1 object=2 relation=1,6
+24017,4096,two,local,subject=2 object=1 relation=1,78
+24017,4096,three,nl5,exact,4090
+24017,4096,three,nl5,none,2
+24017,4096,three,nl5,subject=1 object=1 relation=2,2
+24017,4096,three,nl5,subject=2 object=1 relation=1,2
+24017,4096,three,nl4,exact,4004
+24017,4096,three,nl4,subject=0 object=1 relation=1,10
+24017,4096,three,nl4,subject=1 object=0 relation=1,20
+24017,4096,three,nl4,subject=2 object=1 relation=1,60
+24017,4096,three,nl4,wrong_commit,2
+24017,4096,three,window,exact,3759
+24017,4096,three,window,none,78
+24017,4096,three,window,subject=0 object=1 relation=1,28
+24017,4096,three,window,subject=1 object=0 relation=1,18
+24017,4096,three,window,subject=1 object=2 relation=1,4
+24017,4096,three,window,subject=2 object=1 relation=1,180
+24017,4096,three,window,wrong_commit,29
+24017,4096,three,matched,exact,3642
+24017,4096,three,matched,none,50
+24017,4096,three,matched,subject=0 object=1 relation=1,76
+24017,4096,three,matched,subject=0 object=1 relation=2,4
+24017,4096,three,matched,subject=1 object=0 relation=1,198
+24017,4096,three,matched,subject=1 object=0 relation=2,2
+24017,4096,three,matched,subject=2 object=1 relation=1,94
+24017,4096,three,matched,wrong_commit,30
+24017,4096,three,isolated,exact,2878
+24017,4096,three,isolated,none,59
+24017,4096,three,isolated,subject=0 object=1 relation=1,112
+24017,4096,three,isolated,subject=0 object=1 relation=2,8
+24017,4096,three,isolated,subject=0 object=3 relation=1,2
+24017,4096,three,isolated,subject=1 object=0 relation=1,473
+24017,4096,three,isolated,subject=1 object=1 relation=2,2
+24017,4096,three,isolated,subject=1 object=2 relation=1,292
+24017,4096,three,isolated,subject=2 object=1 relation=1,118
+24017,4096,three,isolated,wrong_commit,152
+24017,4096,three,combined,exact,4049
+24017,4096,three,combined,none,4
+24017,4096,three,combined,subject=0 object=1 relation=1,6
+24017,4096,three,combined,subject=1 object=0 relation=1,37
+24017,4096,three,bare,exact,3465
+24017,4096,three,bare,none,114
+24017,4096,three,bare,subject=0 object=1 relation=1,170
+24017,4096,three,bare,subject=1 object=0 relation=0,2
+24017,4096,three,bare,subject=1 object=0 relation=1,345
+24017,4096,three,local,exact,3983
+24017,4096,three,local,none,2
+24017,4096,three,local,subject=0 object=1 relation=1,4
+24017,4096,three,local,subject=0 object=1 relation=2,6
+24017,4096,three,local,subject=1 object=0 relation=1,15
+24017,4096,three,local,subject=1 object=0 relation=2,1
+24017,4096,three,local,subject=2 object=1 relation=1,85
+24017,4096,overwrite,nl5,exact,4085
+24017,4096,overwrite,nl5,none,2
+24017,4096,overwrite,nl5,subject=0 object=1 relation=1,2
+24017,4096,overwrite,nl5,subject=1 object=0 relation=1,2
+24017,4096,overwrite,nl5,subject=1 object=1 relation=2,1
+24017,4096,overwrite,nl5,subject=1 object=2 relation=1,4
+24017,4096,overwrite,nl4,exact,3976
+24017,4096,overwrite,nl4,subject=0 object=1 relation=1,25
+24017,4096,overwrite,nl4,subject=1 object=0 relation=1,39
+24017,4096,overwrite,nl4,subject=2 object=1 relation=1,54
+24017,4096,overwrite,nl4,wrong_commit,2
+24017,4096,overwrite,window,exact,3735
+24017,4096,overwrite,window,none,76
+24017,4096,overwrite,window,subject=0 object=1 relation=1,38
+24017,4096,overwrite,window,subject=1 object=0 relation=1,25
+24017,4096,overwrite,window,subject=2 object=1 relation=1,202
+24017,4096,overwrite,window,wrong_commit,20
+24017,4096,overwrite,matched,exact,3604
+24017,4096,overwrite,matched,none,54
+24017,4096,overwrite,matched,subject=0 object=1 relation=1,80
+24017,4096,overwrite,matched,subject=1 object=0 relation=1,228
+24017,4096,overwrite,matched,subject=2 object=1 relation=1,108
+24017,4096,overwrite,matched,wrong_commit,22
+24017,4096,overwrite,isolated,exact,2873
+24017,4096,overwrite,isolated,none,78
+24017,4096,overwrite,isolated,subject=0 object=1 relation=1,113
+24017,4096,overwrite,isolated,subject=0 object=1 relation=2,2
+24017,4096,overwrite,isolated,subject=0 object=3 relation=1,4
+24017,4096,overwrite,isolated,subject=1 object=0 relation=1,477
+24017,4096,overwrite,isolated,subject=1 object=1 relation=2,2
+24017,4096,overwrite,isolated,subject=1 object=2 relation=1,286
+24017,4096,overwrite,isolated,subject=2 object=1 relation=1,116
+24017,4096,overwrite,isolated,subject=3 object=0 relation=1,2
+24017,4096,overwrite,isolated,wrong_commit,143
+24017,4096,overwrite,combined,exact,4028
+24017,4096,overwrite,combined,none,10
+24017,4096,overwrite,combined,subject=0 object=1 relation=1,17
+24017,4096,overwrite,combined,subject=1 object=0 relation=1,39
+24017,4096,overwrite,combined,subject=1 object=2 relation=1,2
+24017,4096,overwrite,bare,exact,3489
+24017,4096,overwrite,bare,none,105
+24017,4096,overwrite,bare,subject=0 object=1 relation=1,165
+24017,4096,overwrite,bare,subject=1 object=0 relation=1,333
+24017,4096,overwrite,bare,subject=1 object=1 relation=0,2
+24017,4096,overwrite,bare,subject=1 object=2 relation=1,2
+24017,4096,overwrite,local,exact,3986
+24017,4096,overwrite,local,none,4
+24017,4096,overwrite,local,subject=0 object=1 relation=1,6
+24017,4096,overwrite,local,subject=0 object=1 relation=2,2
+24017,4096,overwrite,local,subject=1 object=0 relation=1,17
+24017,4096,overwrite,local,subject=1 object=2 relation=1,6
+24017,4096,overwrite,local,subject=2 object=1 relation=1,75
+24017,4096,passive,nl5,exact,4051
+24017,4096,passive,nl5,none,2
+24017,4096,passive,nl5,subject=0 object=1 relation=1,4
+24017,4096,passive,nl5,subject=1 object=0 relation=1,18
+24017,4096,passive,nl5,subject=1 object=1 relation=2,2
+24017,4096,passive,nl5,subject=2 object=1 relation=1,19
+24017,4096,passive,nl4,exact,4014
+24017,4096,passive,nl4,subject=0 object=1 relation=1,14
+24017,4096,passive,nl4,subject=1 object=0 relation=1,24
+24017,4096,passive,nl4,subject=2 object=1 relation=1,44
+24017,4096,passive,window,exact,3933
+24017,4096,passive,window,none,34
+24017,4096,passive,window,subject=0 object=1 relation=1,24
+24017,4096,passive,window,subject=1 object=0 relation=1,11
+24017,4096,passive,window,subject=1 object=1 relation=2,2
+24017,4096,passive,window,subject=2 object=1 relation=1,82
+24017,4096,passive,window,wrong_commit,10
+24017,4096,passive,matched,exact,3808
+24017,4096,passive,matched,none,22
+24017,4096,passive,matched,subject=0 object=1 relation=1,58
+24017,4096,passive,matched,subject=1 object=0 relation=1,146
+24017,4096,passive,matched,subject=1 object=0 relation=2,2
+24017,4096,passive,matched,subject=2 object=1 relation=1,44
+24017,4096,passive,matched,wrong_commit,16
+24017,4096,passive,isolated,exact,3031
+24017,4096,passive,isolated,none,36
+24017,4096,passive,isolated,subject=0 object=1 relation=1,89
+24017,4096,passive,isolated,subject=0 object=1 relation=2,6
+24017,4096,passive,isolated,subject=1 object=0 relation=1,402
+24017,4096,passive,isolated,subject=1 object=2 relation=1,186
+24017,4096,passive,isolated,subject=2 object=1 relation=1,89
+24017,4096,passive,isolated,wrong_commit,257
+24017,4096,passive,combined,exact,3957
+24017,4096,passive,combined,none,4
+24017,4096,passive,combined,subject=0 object=1 relation=1,24
+24017,4096,passive,combined,subject=1 object=0 relation=1,111
+24017,4096,passive,bare,exact,3421
+24017,4096,passive,bare,none,86
+24017,4096,passive,bare,subject=0 object=1 relation=1,156
+24017,4096,passive,bare,subject=1 object=0 relation=0,4
+24017,4096,passive,bare,subject=1 object=0 relation=1,426
+24017,4096,passive,bare,subject=1 object=1 relation=0,3
+24017,4096,passive,local,exact,3660
+24017,4096,passive,local,none,4
+24017,4096,passive,local,subject=0 object=1 relation=1,10
+24017,4096,passive,local,subject=0 object=1 relation=2,2
+24017,4096,passive,local,subject=1 object=0 relation=0,2
+24017,4096,passive,local,subject=1 object=0 relation=1,16
+24017,4096,passive,local,subject=1 object=0 relation=2,7
+24017,4096,passive,local,subject=1 object=1 relation=0,200
+24017,4096,passive,local,subject=2 object=1 relation=0,147
+24017,4096,passive,local,subject=2 object=1 relation=1,48
+24017,8192,one,nl5,exact,4078
+24017,8192,one,nl5,subject=0 object=1 relation=1,2
+24017,8192,one,nl5,subject=1 object=0 relation=1,2
+24017,8192,one,nl5,subject=1 object=1 relation=2,4
+24017,8192,one,nl5,subject=1 object=2 relation=1,4
+24017,8192,one,nl5,subject=2 object=1 relation=1,6
+24017,8192,one,nl4,exact,3984
+24017,8192,one,nl4,subject=0 object=1 relation=1,10
+24017,8192,one,nl4,subject=1 object=0 relation=1,34
+24017,8192,one,nl4,subject=2 object=1 relation=1,68
+24017,8192,one,window,exact,3725
+24017,8192,one,window,none,60
+24017,8192,one,window,subject=0 object=1 relation=1,40
+24017,8192,one,window,subject=1 object=0 relation=1,11
+24017,8192,one,window,subject=2 object=1 relation=1,236
+24017,8192,one,window,wrong_commit,24
+24017,8192,one,matched,exact,3594
+24017,8192,one,matched,none,46
+24017,8192,one,matched,subject=0 object=1 relation=1,78
+24017,8192,one,matched,subject=1 object=0 relation=1,224
+24017,8192,one,matched,subject=2 object=1 relation=1,130
+24017,8192,one,matched,wrong_commit,24
+24017,8192,one,isolated,exact,2796
+24017,8192,one,isolated,none,51
+24017,8192,one,isolated,subject=0 object=1 relation=1,104
+24017,8192,one,isolated,subject=0 object=1 relation=2,2
+24017,8192,one,isolated,subject=0 object=3 relation=1,2
+24017,8192,one,isolated,subject=1 object=0 relation=1,562
+24017,8192,one,isolated,subject=1 object=1 relation=2,4
+24017,8192,one,isolated,subject=1 object=2 relation=1,273
+24017,8192,one,isolated,subject=2 object=1 relation=1,139
+24017,8192,one,isolated,subject=3 object=0 relation=1,4
+24017,8192,one,isolated,wrong_commit,159
+24017,8192,one,combined,exact,4034
+24017,8192,one,combined,none,4
+24017,8192,one,combined,subject=0 object=1 relation=1,13
+24017,8192,one,combined,subject=1 object=0 relation=1,45
+24017,8192,one,bare,exact,3461
+24017,8192,one,bare,none,112
+24017,8192,one,bare,subject=0 object=1 relation=1,184
+24017,8192,one,bare,subject=1 object=0 relation=0,2
+24017,8192,one,bare,subject=1 object=0 relation=1,324
+24017,8192,one,bare,subject=1 object=1 relation=0,11
+24017,8192,one,bare,wrong_commit,2
+24017,8192,one,local,exact,3962
+24017,8192,one,local,subject=0 object=1 relation=1,2
+24017,8192,one,local,subject=1 object=0 relation=1,24
+24017,8192,one,local,subject=1 object=0 relation=2,2
+24017,8192,one,local,subject=1 object=2 relation=1,2
+24017,8192,one,local,subject=2 object=1 relation=1,104
+24017,8192,two,nl5,exact,4086
+24017,8192,two,nl5,subject=0 object=1 relation=1,4
+24017,8192,two,nl5,subject=0 object=1 relation=2,2
+24017,8192,two,nl5,subject=1 object=2 relation=1,2
+24017,8192,two,nl5,subject=2 object=1 relation=1,2
+24017,8192,two,nl4,exact,4005
+24017,8192,two,nl4,subject=0 object=1 relation=1,13
+24017,8192,two,nl4,subject=1 object=0 relation=1,30
+24017,8192,two,nl4,subject=2 object=1 relation=1,43
+24017,8192,two,nl4,wrong_commit,5
+24017,8192,two,window,exact,3756
+24017,8192,two,window,none,88
+24017,8192,two,window,subject=0 object=1 relation=1,28
+24017,8192,two,window,subject=1 object=0 relation=1,25
+24017,8192,two,window,subject=1 object=2 relation=1,2
+24017,8192,two,window,subject=2 object=1 relation=1,180
+24017,8192,two,window,wrong_commit,17
+24017,8192,two,matched,exact,3634
+24017,8192,two,matched,none,52
+24017,8192,two,matched,subject=0 object=1 relation=1,81
+24017,8192,two,matched,subject=1 object=0 relation=1,225
+24017,8192,two,matched,subject=2 object=1 relation=1,78
+24017,8192,two,matched,wrong_commit,26
+24017,8192,two,isolated,exact,2885
+24017,8192,two,isolated,none,54
+24017,8192,two,isolated,subject=0 object=1 relation=1,97
+24017,8192,two,isolated,subject=0 object=1 relation=2,10
+24017,8192,two,isolated,subject=0 object=3 relation=1,2
+24017,8192,two,isolated,subject=1 object=0 relation=1,524
+24017,8192,two,isolated,subject=1 object=1 relation=2,2
+24017,8192,two,isolated,subject=1 object=2 relation=1,257
+24017,8192,two,isolated,subject=2 object=1 relation=1,97
+24017,8192,two,isolated,subject=3 object=0 relation=1,2
+24017,8192,two,isolated,wrong_commit,166
+24017,8192,two,combined,exact,4027
+24017,8192,two,combined,none,8
+24017,8192,two,combined,subject=0 object=1 relation=1,18
+24017,8192,two,combined,subject=1 object=0 relation=1,43
+24017,8192,two,bare,exact,3427
+24017,8192,two,bare,none,131
+24017,8192,two,bare,subject=0 object=1 relation=1,194
+24017,8192,two,bare,subject=1 object=0 relation=0,2
+24017,8192,two,bare,subject=1 object=0 relation=1,338
+24017,8192,two,bare,subject=1 object=1 relation=0,1
+24017,8192,two,bare,subject=1 object=2 relation=1,1
+24017,8192,two,bare,wrong_commit,2
+24017,8192,two,local,exact,3997
+24017,8192,two,local,none,2
+24017,8192,two,local,subject=0 object=1 relation=1,5
+24017,8192,two,local,subject=0 object=1 relation=2,2
+24017,8192,two,local,subject=1 object=0 relation=1,17
+24017,8192,two,local,subject=1 object=0 relation=2,6
+24017,8192,two,local,subject=2 object=1 relation=1,65
+24017,8192,two,local,wrong_commit,2
+24017,8192,three,nl5,exact,4084
+24017,8192,three,nl5,none,1
+24017,8192,three,nl5,subject=0 object=1 relation=1,2
+24017,8192,three,nl5,subject=1 object=0 relation=1,3
+24017,8192,three,nl5,subject=1 object=2 relation=1,2
+24017,8192,three,nl5,subject=2 object=1 relation=1,4
+24017,8192,three,nl4,exact,3985
+24017,8192,three,nl4,subject=0 object=1 relation=1,1
+24017,8192,three,nl4,subject=1 object=0 relation=1,20
+24017,8192,three,nl4,subject=1 object=2 relation=1,2
+24017,8192,three,nl4,subject=2 object=1 relation=1,86
+24017,8192,three,nl4,wrong_commit,2
+24017,8192,three,window,exact,3768
+24017,8192,three,window,none,85
+24017,8192,three,window,subject=0 object=1 relation=1,20
+24017,8192,three,window,subject=1 object=0 relation=1,25
+24017,8192,three,window,subject=1 object=2 relation=1,4
+24017,8192,three,window,subject=2 object=1 relation=1,180
+24017,8192,three,window,wrong_commit,14
+24017,8192,three,matched,exact,3648
+24017,8192,three,matched,none,42
+24017,8192,three,matched,subject=0 object=1 relation=1,71
+24017,8192,three,matched,subject=1 object=0 relation=1,205
+24017,8192,three,matched,subject=1 object=2 relation=1,2
+24017,8192,three,matched,subject=2 object=1 relation=1,105
+24017,8192,three,matched,wrong_commit,23
+24017,8192,three,isolated,exact,2784
+24017,8192,three,isolated,none,77
+24017,8192,three,isolated,subject=0 object=1 relation=1,115
+24017,8192,three,isolated,subject=0 object=1 relation=2,8
+24017,8192,three,isolated,subject=1 object=0 relation=1,481
+24017,8192,three,isolated,subject=1 object=0 relation=2,2
+24017,8192,three,isolated,subject=1 object=2 relation=1,344
+24017,8192,three,isolated,subject=2 object=1 relation=1,129
+24017,8192,three,isolated,subject=3 object=0 relation=1,3
+24017,8192,three,isolated,wrong_commit,153
+24017,8192,three,combined,exact,4037
+24017,8192,three,combined,none,6
+24017,8192,three,combined,subject=0 object=1 relation=1,14
+24017,8192,three,combined,subject=1 object=0 relation=1,39
+24017,8192,three,bare,exact,3457
+24017,8192,three,bare,none,130
+24017,8192,three,bare,subject=0 object=1 relation=1,193
+24017,8192,three,bare,subject=1 object=0 relation=0,2
+24017,8192,three,bare,subject=1 object=0 relation=1,310
+24017,8192,three,bare,subject=1 object=1 relation=0,2
+24017,8192,three,bare,subject=1 object=2 relation=1,2
+24017,8192,three,local,exact,3966
+24017,8192,three,local,subject=0 object=1 relation=1,7
+24017,8192,three,local,subject=0 object=1 relation=2,4
+24017,8192,three,local,subject=1 object=0 relation=1,16
+24017,8192,three,local,subject=1 object=2 relation=1,2
+24017,8192,three,local,subject=2 object=1 relation=1,99
+24017,8192,three,local,wrong_commit,2
+24017,8192,overwrite,nl5,exact,4092
+24017,8192,overwrite,nl5,subject=1 object=0 relation=1,2
+24017,8192,overwrite,nl5,subject=2 object=1 relation=1,2
+24017,8192,overwrite,nl4,exact,3976
+24017,8192,overwrite,nl4,subject=0 object=1 relation=1,10
+24017,8192,overwrite,nl4,subject=1 object=0 relation=1,46
+24017,8192,overwrite,nl4,subject=2 object=1 relation=1,62
+24017,8192,overwrite,nl4,wrong_commit,2
+24017,8192,overwrite,window,exact,3757
+24017,8192,overwrite,window,none,70
+24017,8192,overwrite,window,subject=0 object=1 relation=1,38
+24017,8192,overwrite,window,subject=1 object=0 relation=1,11
+24017,8192,overwrite,window,subject=1 object=2 relation=1,2
+24017,8192,overwrite,window,subject=2 object=1 relation=1,204
+24017,8192,overwrite,window,wrong_commit,14
+24017,8192,overwrite,matched,exact,3646
+24017,8192,overwrite,matched,none,32
+24017,8192,overwrite,matched,subject=0 object=1 relation=1,70
+24017,8192,overwrite,matched,subject=1 object=0 relation=1,208
+24017,8192,overwrite,matched,subject=2 object=1 relation=1,124
+24017,8192,overwrite,matched,wrong_commit,16
+24017,8192,overwrite,isolated,exact,2771
+24017,8192,overwrite,isolated,none,57
+24017,8192,overwrite,isolated,subject=0 object=1 relation=1,116
+24017,8192,overwrite,isolated,subject=0 object=1 relation=2,6
+24017,8192,overwrite,isolated,subject=1 object=0 relation=1,568
+24017,8192,overwrite,isolated,subject=1 object=2 relation=1,291
+24017,8192,overwrite,isolated,subject=2 object=1 relation=1,115
+24017,8192,overwrite,isolated,subject=3 object=0 relation=1,4
+24017,8192,overwrite,isolated,wrong_commit,168
+24017,8192,overwrite,combined,exact,4044
+24017,8192,overwrite,combined,none,6
+24017,8192,overwrite,combined,subject=0 object=1 relation=1,12
+24017,8192,overwrite,combined,subject=1 object=0 relation=1,32
+24017,8192,overwrite,combined,subject=1 object=2 relation=1,2
+24017,8192,overwrite,bare,exact,3436
+24017,8192,overwrite,bare,none,126
+24017,8192,overwrite,bare,subject=0 object=1 relation=1,203
+24017,8192,overwrite,bare,subject=1 object=0 relation=1,325
+24017,8192,overwrite,bare,subject=1 object=1 relation=0,2
+24017,8192,overwrite,bare,wrong_commit,4
+24017,8192,overwrite,local,exact,3976
+24017,8192,overwrite,local,none,2
+24017,8192,overwrite,local,subject=0 object=1 relation=2,4
+24017,8192,overwrite,local,subject=1 object=0 relation=1,23
+24017,8192,overwrite,local,subject=1 object=0 relation=2,5
+24017,8192,overwrite,local,subject=2 object=1 relation=1,85
+24017,8192,overwrite,local,wrong_commit,1
+24017,8192,passive,nl5,exact,4074
+24017,8192,passive,nl5,none,2
+24017,8192,passive,nl5,subject=1 object=0 relation=1,6
+24017,8192,passive,nl5,subject=2 object=1 relation=1,14
+24017,8192,passive,nl4,exact,4017
+24017,8192,passive,nl4,subject=0 object=1 relation=1,14
+24017,8192,passive,nl4,subject=1 object=0 relation=1,34
+24017,8192,passive,nl4,subject=2 object=1 relation=1,31
+24017,8192,passive,window,exact,3927
+24017,8192,passive,window,none,38
+24017,8192,passive,window,subject=0 object=1 relation=1,25
+24017,8192,passive,window,subject=1 object=0 relation=1,13
+24017,8192,passive,window,subject=2 object=1 relation=1,87
+24017,8192,passive,window,wrong_commit,6
+24017,8192,passive,matched,exact,3815
+24017,8192,passive,matched,none,33
+24017,8192,passive,matched,subject=0 object=1 relation=1,50
+24017,8192,passive,matched,subject=1 object=0 relation=1,152
+24017,8192,passive,matched,subject=2 object=1 relation=1,37
+24017,8192,passive,matched,wrong_commit,9
+24017,8192,passive,isolated,exact,3081
+24017,8192,passive,isolated,none,38
+24017,8192,passive,isolated,subject=0 object=1 relation=1,92
+24017,8192,passive,isolated,subject=0 object=1 relation=2,6
+24017,8192,passive,isolated,subject=0 object=3 relation=1,10
+24017,8192,passive,isolated,subject=1 object=0 relation=1,406
+24017,8192,passive,isolated,subject=1 object=2 relation=1,154
+24017,8192,passive,isolated,subject=2 object=1 relation=1,89
+24017,8192,passive,isolated,subject=3 object=0 relation=1,2
+24017,8192,passive,isolated,wrong_commit,218
+24017,8192,passive,combined,exact,3985
+24017,8192,passive,combined,none,6
+24017,8192,passive,combined,subject=0 object=1 relation=1,14
+24017,8192,passive,combined,subject=1 object=0 relation=1,91
+24017,8192,passive,bare,exact,3327
+24017,8192,passive,bare,none,112
+24017,8192,passive,bare,subject=0 object=1 relation=1,176
+24017,8192,passive,bare,subject=1 object=0 relation=1,481
+24017,8192,passive,local,exact,3684
+24017,8192,passive,local,none,2
+24017,8192,passive,local,subject=0 object=1 relation=1,8
+24017,8192,passive,local,subject=1 object=0 relation=1,23
+24017,8192,passive,local,subject=1 object=0 relation=2,9
+24017,8192,passive,local,subject=1 object=1 relation=0,169
+24017,8192,passive,local,subject=2 object=1 relation=0,156
+24017,8192,passive,local,subject=2 object=1 relation=1,45
+24017,2048,one,nl5,exact,4081
+24017,2048,one,nl5,none,2
+24017,2048,one,nl5,subject=0 object=1 relation=1,4
+24017,2048,one,nl5,subject=1 object=0 relation=1,3
+24017,2048,one,nl5,subject=1 object=1 relation=2,2
+24017,2048,one,nl5,subject=1 object=2 relation=1,2
+24017,2048,one,nl5,subject=2 object=1 relation=1,2
+24017,2048,one,nl4,exact,3965
+24017,2048,one,nl4,subject=0 object=1 relation=1,12
+24017,2048,one,nl4,subject=1 object=0 relation=1,30
+24017,2048,one,nl4,subject=2 object=1 relation=1,87
+24017,2048,one,nl4,wrong_commit,2
+24017,2048,one,window,exact,3723
+24017,2048,one,window,none,77
+24017,2048,one,window,subject=0 object=1 relation=1,44
+24017,2048,one,window,subject=1 object=0 relation=1,25
+24017,2048,one,window,subject=2 object=1 relation=1,215
+24017,2048,one,window,wrong_commit,12
+24017,2048,one,matched,exact,3588
+24017,2048,one,matched,none,48
+24017,2048,one,matched,subject=0 object=1 relation=1,84
+24017,2048,one,matched,subject=0 object=1 relation=2,2
+24017,2048,one,matched,subject=1 object=0 relation=1,220
+24017,2048,one,matched,subject=2 object=1 relation=1,113
+24017,2048,one,matched,wrong_commit,41
+24017,2048,one,isolated,exact,2835
+24017,2048,one,isolated,none,70
+24017,2048,one,isolated,subject=0 object=1 relation=1,109
+24017,2048,one,isolated,subject=0 object=1 relation=2,8
+24017,2048,one,isolated,subject=1 object=0 relation=1,457
+24017,2048,one,isolated,subject=1 object=1 relation=2,2
+24017,2048,one,isolated,subject=1 object=2 relation=1,357
+24017,2048,one,isolated,subject=2 object=1 relation=1,100
+24017,2048,one,isolated,subject=3 object=0 relation=1,2
+24017,2048,one,isolated,wrong_commit,156
+24017,2048,one,combined,exact,4047
+24017,2048,one,combined,none,4
+24017,2048,one,combined,subject=0 object=1 relation=1,10
+24017,2048,one,combined,subject=1 object=0 relation=1,35
+24017,2048,one,bare,exact,3469
+24017,2048,one,bare,none,143
+24017,2048,one,bare,subject=0 object=1 relation=1,179
+24017,2048,one,bare,subject=1 object=0 relation=1,303
+24017,2048,one,bare,subject=1 object=1 relation=0,2
+24017,2048,one,local,exact,3962
+24017,2048,one,local,subject=0 object=1 relation=1,4
+24017,2048,one,local,subject=0 object=1 relation=2,4
+24017,2048,one,local,subject=1 object=0 relation=1,17
+24017,2048,one,local,subject=2 object=1 relation=1,107
+24017,2048,one,local,wrong_commit,2
+24017,2048,two,nl5,exact,4081
+24017,2048,two,nl5,none,1
+24017,2048,two,nl5,subject=0 object=1 relation=1,4
+24017,2048,two,nl5,subject=1 object=2 relation=1,4
+24017,2048,two,nl5,subject=2 object=1 relation=1,6
+24017,2048,two,nl4,exact,3959
+24017,2048,two,nl4,subject=0 object=1 relation=1,15
+24017,2048,two,nl4,subject=1 object=0 relation=1,32
+24017,2048,two,nl4,subject=2 object=1 relation=1,84
+24017,2048,two,nl4,wrong_commit,6
+24017,2048,two,window,exact,3685
+24017,2048,two,window,none,66
+24017,2048,two,window,subject=0 object=1 relation=1,61
+24017,2048,two,window,subject=1 object=0 relation=1,26
+24017,2048,two,window,subject=1 object=2 relation=1,2
+24017,2048,two,window,subject=2 object=1 relation=1,234
+24017,2048,two,window,wrong_commit,22
+24017,2048,two,matched,exact,3532
+24017,2048,two,matched,none,42
+24017,2048,two,matched,subject=0 object=1 relation=1,96
+24017,2048,two,matched,subject=0 object=1 relation=2,4
+24017,2048,two,matched,subject=1 object=0 relation=1,224
+24017,2048,two,matched,subject=2 object=1 relation=1,153
+24017,2048,two,matched,wrong_commit,45
+24017,2048,two,isolated,exact,2764
+24017,2048,two,isolated,none,74
+24017,2048,two,isolated,subject=0 object=1 relation=1,140
+24017,2048,two,isolated,subject=0 object=1 relation=2,10
+24017,2048,two,isolated,subject=0 object=3 relation=1,2
+24017,2048,two,isolated,subject=1 object=0 relation=1,540
+24017,2048,two,isolated,subject=1 object=2 relation=1,274
+24017,2048,two,isolated,subject=2 object=1 relation=1,130
+24017,2048,two,isolated,wrong_commit,162
+24017,2048,two,combined,exact,4039
+24017,2048,two,combined,none,4
+24017,2048,two,combined,subject=0 object=1 relation=1,6
+24017,2048,two,combined,subject=1 object=0 relation=1,47
+24017,2048,two,bare,exact,3427
+24017,2048,two,bare,none,96
+24017,2048,two,bare,subject=0 object=1 relation=1,172
+24017,2048,two,bare,subject=1 object=0 relation=0,2
+24017,2048,two,bare,subject=1 object=0 relation=1,395
+24017,2048,two,bare,subject=1 object=1 relation=0,2
+24017,2048,two,bare,subject=1 object=2 relation=1,2
+24017,2048,two,local,exact,3933
+24017,2048,two,local,none,3
+24017,2048,two,local,subject=0 object=1 relation=1,4
+24017,2048,two,local,subject=0 object=1 relation=2,6
+24017,2048,two,local,subject=1 object=0 relation=1,22
+24017,2048,two,local,subject=1 object=0 relation=2,2
+24017,2048,two,local,subject=2 object=1 relation=1,124
+24017,2048,two,local,wrong_commit,2
+24017,2048,three,nl5,exact,4089
+24017,2048,three,nl5,subject=0 object=1 relation=1,3
+24017,2048,three,nl5,subject=2 object=1 relation=1,4
+24017,2048,three,nl4,exact,3937
+24017,2048,three,nl4,subject=0 object=1 relation=1,30
+24017,2048,three,nl4,subject=1 object=0 relation=1,26
+24017,2048,three,nl4,subject=2 object=1 relation=1,99
+24017,2048,three,nl4,wrong_commit,4
+24017,2048,three,window,exact,3717
+24017,2048,three,window,none,80
+24017,2048,three,window,subject=0 object=1 relation=1,46
+24017,2048,three,window,subject=1 object=0 relation=1,21
+24017,2048,three,window,subject=1 object=2 relation=1,2
+24017,2048,three,window,subject=2 object=1 relation=1,210
+24017,2048,three,window,wrong_commit,20
+24017,2048,three,matched,exact,3585
+24017,2048,three,matched,none,66
+24017,2048,three,matched,subject=0 object=1 relation=1,76
+24017,2048,three,matched,subject=0 object=1 relation=2,6
+24017,2048,three,matched,subject=1 object=0 relation=1,211
+24017,2048,three,matched,subject=1 object=0 relation=2,2
+24017,2048,three,matched,subject=2 object=1 relation=1,133
+24017,2048,three,matched,wrong_commit,17
+24017,2048,three,isolated,exact,2758
+24017,2048,three,isolated,none,62
+24017,2048,three,isolated,subject=0 object=1 relation=1,119
+24017,2048,three,isolated,subject=0 object=1 relation=2,9
+24017,2048,three,isolated,subject=0 object=3 relation=1,8
+24017,2048,three,isolated,subject=1 object=0 relation=1,564
+24017,2048,three,isolated,subject=1 object=2 relation=1,311
+24017,2048,three,isolated,subject=2 object=1 relation=1,123
+24017,2048,three,isolated,subject=3 object=0 relation=1,7
+24017,2048,three,isolated,wrong_commit,135
+24017,2048,three,combined,exact,4038
+24017,2048,three,combined,none,8
+24017,2048,three,combined,subject=0 object=1 relation=1,7
+24017,2048,three,combined,subject=1 object=0 relation=1,43
+24017,2048,three,bare,exact,3482
+24017,2048,three,bare,none,106
+24017,2048,three,bare,subject=0 object=1 relation=1,161
+24017,2048,three,bare,subject=1 object=0 relation=0,2
+24017,2048,three,bare,subject=1 object=0 relation=1,338
+24017,2048,three,bare,subject=1 object=1 relation=0,6
+24017,2048,three,bare,subject=1 object=2 relation=1,1
+24017,2048,three,local,exact,3956
+24017,2048,three,local,none,2
+24017,2048,three,local,subject=0 object=1 relation=1,8
+24017,2048,three,local,subject=0 object=1 relation=2,2
+24017,2048,three,local,subject=1 object=0 relation=1,16
+24017,2048,three,local,subject=1 object=0 relation=2,2
+24017,2048,three,local,subject=2 object=1 relation=1,108
+24017,2048,three,local,wrong_commit,2
+24017,2048,overwrite,nl5,exact,4092
+24017,2048,overwrite,nl5,subject=0 object=1 relation=1,2
+24017,2048,overwrite,nl5,subject=1 object=2 relation=1,2
+24017,2048,overwrite,nl4,exact,3967
+24017,2048,overwrite,nl4,subject=0 object=1 relation=1,4
+24017,2048,overwrite,nl4,subject=1 object=0 relation=1,25
+24017,2048,overwrite,nl4,subject=2 object=1 relation=1,100
+24017,2048,overwrite,window,exact,3713
+24017,2048,overwrite,window,none,74
+24017,2048,overwrite,window,subject=0 object=1 relation=1,51
+24017,2048,overwrite,window,subject=1 object=0 relation=1,24
+24017,2048,overwrite,window,subject=1 object=2 relation=1,2
+24017,2048,overwrite,window,subject=2 object=1 relation=1,220
+24017,2048,overwrite,window,wrong_commit,12
+24017,2048,overwrite,matched,exact,3587
+24017,2048,overwrite,matched,none,43
+24017,2048,overwrite,matched,subject=0 object=1 relation=1,84
+24017,2048,overwrite,matched,subject=1 object=0 relation=1,204
+24017,2048,overwrite,matched,subject=2 object=1 relation=1,154
+24017,2048,overwrite,matched,wrong_commit,24
+24017,2048,overwrite,isolated,exact,2793
+24017,2048,overwrite,isolated,none,40
+24017,2048,overwrite,isolated,subject=0 object=1 relation=1,123
+24017,2048,overwrite,isolated,subject=0 object=1 relation=2,8
+24017,2048,overwrite,isolated,subject=0 object=3 relation=1,2
+24017,2048,overwrite,isolated,subject=1 object=0 relation=1,552
+24017,2048,overwrite,isolated,subject=1 object=0 relation=2,2
+24017,2048,overwrite,isolated,subject=1 object=2 relation=1,273
+24017,2048,overwrite,isolated,subject=2 object=1 relation=1,144
+24017,2048,overwrite,isolated,subject=3 object=0 relation=1,5
+24017,2048,overwrite,isolated,wrong_commit,154
+24017,2048,overwrite,combined,exact,4037
+24017,2048,overwrite,combined,none,6
+24017,2048,overwrite,combined,subject=0 object=1 relation=1,12
+24017,2048,overwrite,combined,subject=1 object=0 relation=1,41
+24017,2048,overwrite,bare,exact,3453
+24017,2048,overwrite,bare,none,97
+24017,2048,overwrite,bare,subject=0 object=1 relation=1,176
+24017,2048,overwrite,bare,subject=1 object=0 relation=1,368
+24017,2048,overwrite,bare,subject=1 object=1 relation=0,2
+24017,2048,overwrite,local,exact,3939
+24017,2048,overwrite,local,none,2
+24017,2048,overwrite,local,subject=1 object=0 relation=1,17
+24017,2048,overwrite,local,subject=1 object=0 relation=2,2
+24017,2048,overwrite,local,subject=1 object=2 relation=1,2
+24017,2048,overwrite,local,subject=2 object=1 relation=1,134
+24017,2048,passive,nl5,exact,4074
+24017,2048,passive,nl5,subject=1 object=0 relation=1,6
+24017,2048,passive,nl5,subject=1 object=1 relation=2,2
+24017,2048,passive,nl5,subject=2 object=1 relation=1,14
+24017,2048,passive,nl4,exact,4013
+24017,2048,passive,nl4,subject=0 object=1 relation=1,8
+24017,2048,passive,nl4,subject=1 object=0 relation=0,2
+24017,2048,passive,nl4,subject=1 object=0 relation=1,33
+24017,2048,passive,nl4,subject=2 object=1 relation=1,34
+24017,2048,passive,nl4,wrong_commit,6
+24017,2048,passive,window,exact,3944
+24017,2048,passive,window,none,28
+24017,2048,passive,window,subject=0 object=1 relation=1,16
+24017,2048,passive,window,subject=1 object=0 relation=1,16
+24017,2048,passive,window,subject=1 object=2 relation=1,2
+24017,2048,passive,window,subject=2 object=1 relation=1,82
+24017,2048,passive,window,wrong_commit,8
+24017,2048,passive,matched,exact,3814
+24017,2048,passive,matched,none,20
+24017,2048,passive,matched,subject=0 object=1 relation=1,48
+24017,2048,passive,matched,subject=1 object=0 relation=1,157
+24017,2048,passive,matched,subject=1 object=0 relation=2,1
+24017,2048,passive,matched,subject=2 object=1 relation=1,41
+24017,2048,passive,matched,wrong_commit,15
+24017,2048,passive,isolated,exact,3066
+24017,2048,passive,isolated,none,33
+24017,2048,passive,isolated,subject=0 object=1 relation=1,77
+24017,2048,passive,isolated,subject=0 object=1 relation=2,8
+24017,2048,passive,isolated,subject=0 object=3 relation=1,8
+24017,2048,passive,isolated,subject=1 object=0 relation=1,421
+24017,2048,passive,isolated,subject=1 object=2 relation=1,137
+24017,2048,passive,isolated,subject=2 object=1 relation=1,98
+24017,2048,passive,isolated,subject=3 object=0 relation=1,4
+24017,2048,passive,isolated,wrong_commit,244
+24017,2048,passive,combined,exact,4010
+24017,2048,passive,combined,none,18
+24017,2048,passive,combined,subject=0 object=1 relation=1,12
+24017,2048,passive,combined,subject=1 object=0 relation=1,56
+24017,2048,passive,bare,exact,3374
+24017,2048,passive,bare,none,120
+24017,2048,passive,bare,subject=0 object=1 relation=1,172
+24017,2048,passive,bare,subject=1 object=0 relation=1,428
+24017,2048,passive,bare,wrong_commit,2
+24017,2048,passive,local,exact,3713
+24017,2048,passive,local,subject=0 object=1 relation=1,6
+24017,2048,passive,local,subject=1 object=0 relation=0,4
+24017,2048,passive,local,subject=1 object=0 relation=1,18
+24017,2048,passive,local,subject=1 object=0 relation=2,7
+24017,2048,passive,local,subject=1 object=1 relation=0,158
+24017,2048,passive,local,subject=2 object=1 relation=0,144
+24017,2048,passive,local,subject=2 object=1 relation=1,44
+24017,2048,passive,local,wrong_commit,2
+24043,4096,one,nl5,exact,4042
+24043,4096,one,nl5,none,4
+24043,4096,one,nl5,subject=0 object=1 relation=1,21
+24043,4096,one,nl5,subject=1 object=0 relation=1,17
+24043,4096,one,nl5,subject=2 object=1 relation=1,10
+24043,4096,one,nl5,wrong_commit,2
+24043,4096,one,nl4,exact,3891
+24043,4096,one,nl4,subject=0 object=1 relation=1,62
+24043,4096,one,nl4,subject=1 object=0 relation=1,139
+24043,4096,one,nl4,subject=2 object=1 relation=1,2
+24043,4096,one,nl4,wrong_commit,2
+24043,4096,one,window,exact,3968
+24043,4096,one,window,none,9
+24043,4096,one,window,subject=0 object=1 relation=1,47
+24043,4096,one,window,subject=1 object=0 relation=1,64
+24043,4096,one,window,subject=1 object=1 relation=2,4
+24043,4096,one,window,subject=2 object=1 relation=1,4
+24043,4096,one,matched,exact,3677
+24043,4096,one,matched,none,68
+24043,4096,one,matched,subject=0 object=1 relation=1,139
+24043,4096,one,matched,subject=0 object=1 relation=2,14
+24043,4096,one,matched,subject=1 object=0 relation=1,188
+24043,4096,one,matched,subject=1 object=0 relation=2,4
+24043,4096,one,matched,subject=2 object=1 relation=1,2
+24043,4096,one,matched,wrong_commit,4
+24043,4096,one,isolated,exact,3311
+24043,4096,one,isolated,none,87
+24043,4096,one,isolated,subject=0 object=1 relation=1,128
+24043,4096,one,isolated,subject=0 object=1 relation=2,18
+24043,4096,one,isolated,subject=1 object=0 relation=1,259
+24043,4096,one,isolated,subject=1 object=0 relation=2,33
+24043,4096,one,isolated,subject=1 object=1 relation=2,4
+24043,4096,one,isolated,subject=1 object=2 relation=1,192
+24043,4096,one,isolated,subject=2 object=1 relation=1,12
+24043,4096,one,isolated,wrong_commit,52
+24043,4096,one,combined,exact,3798
+24043,4096,one,combined,none,48
+24043,4096,one,combined,subject=0 object=1 relation=1,77
+24043,4096,one,combined,subject=1 object=0 relation=1,173
+24043,4096,one,bare,exact,3477
+24043,4096,one,bare,none,165
+24043,4096,one,bare,subject=0 object=1 relation=1,179
+24043,4096,one,bare,subject=1 object=0 relation=1,275
+24043,4096,one,local,exact,3917
+24043,4096,one,local,none,26
+24043,4096,one,local,subject=0 object=1 relation=1,55
+24043,4096,one,local,subject=1 object=0 relation=1,90
+24043,4096,one,local,subject=2 object=1 relation=1,8
+24043,4096,two,nl5,exact,4041
+24043,4096,two,nl5,none,4
+24043,4096,two,nl5,subject=0 object=1 relation=1,19
+24043,4096,two,nl5,subject=1 object=0 relation=1,30
+24043,4096,two,nl5,subject=2 object=1 relation=1,2
+24043,4096,two,nl4,exact,3881
+24043,4096,two,nl4,subject=0 object=1 relation=1,79
+24043,4096,two,nl4,subject=1 object=0 relation=1,132
+24043,4096,two,nl4,subject=2 object=1 relation=1,4
+24043,4096,two,window,exact,3978
+24043,4096,two,window,none,13
+24043,4096,two,window,subject=0 object=1 relation=1,39
+24043,4096,two,window,subject=0 object=1 relation=2,2
+24043,4096,two,window,subject=1 object=0 relation=1,48
+24043,4096,two,window,subject=1 object=1 relation=2,2
+24043,4096,two,window,subject=2 object=1 relation=1,12
+24043,4096,two,window,wrong_commit,2
+24043,4096,two,matched,exact,3663
+24043,4096,two,matched,none,85
+24043,4096,two,matched,subject=0 object=1 relation=1,145
+24043,4096,two,matched,subject=0 object=1 relation=2,21
+24043,4096,two,matched,subject=1 object=0 relation=1,171
+24043,4096,two,matched,subject=1 object=0 relation=2,1
+24043,4096,two,matched,subject=2 object=1 relation=1,4
+24043,4096,two,matched,wrong_commit,6
+24043,4096,two,isolated,exact,3242
+24043,4096,two,isolated,none,80
+24043,4096,two,isolated,subject=0 object=1 relation=1,152
+24043,4096,two,isolated,subject=0 object=1 relation=2,25
+24043,4096,two,isolated,subject=1 object=0 relation=1,288
+24043,4096,two,isolated,subject=1 object=0 relation=2,33
+24043,4096,two,isolated,subject=1 object=1 relation=2,6
+24043,4096,two,isolated,subject=1 object=2 relation=1,169
+24043,4096,two,isolated,subject=2 object=1 relation=1,30
+24043,4096,two,isolated,wrong_commit,71
+24043,4096,two,combined,exact,3789
+24043,4096,two,combined,none,53
+24043,4096,two,combined,subject=0 object=1 relation=1,92
+24043,4096,two,combined,subject=1 object=0 relation=1,162
+24043,4096,two,bare,exact,3419
+24043,4096,two,bare,none,169
+24043,4096,two,bare,subject=0 object=1 relation=1,185
+24043,4096,two,bare,subject=1 object=0 relation=1,323
+24043,4096,two,local,exact,3880
+24043,4096,two,local,none,40
+24043,4096,two,local,subject=0 object=1 relation=1,85
+24043,4096,two,local,subject=1 object=0 relation=1,85
+24043,4096,two,local,subject=2 object=1 relation=1,6
+24043,4096,three,nl5,exact,4040
+24043,4096,three,nl5,none,8
+24043,4096,three,nl5,subject=0 object=1 relation=1,18
+24043,4096,three,nl5,subject=1 object=0 relation=1,24
+24043,4096,three,nl5,subject=2 object=1 relation=1,4
+24043,4096,three,nl5,wrong_commit,2
+24043,4096,three,nl4,exact,3891
+24043,4096,three,nl4,subject=0 object=1 relation=1,67
+24043,4096,three,nl4,subject=1 object=0 relation=1,136
+24043,4096,three,nl4,subject=2 object=1 relation=1,2
+24043,4096,three,window,exact,3961
+24043,4096,three,window,none,5
+24043,4096,three,window,subject=0 object=1 relation=1,54
+24043,4096,three,window,subject=0 object=1 relation=2,2
+24043,4096,three,window,subject=1 object=0 relation=1,52
+24043,4096,three,window,subject=2 object=1 relation=0,2
+24043,4096,three,window,subject=2 object=1 relation=1,20
+24043,4096,three,matched,exact,3650
+24043,4096,three,matched,none,93
+24043,4096,three,matched,subject=0 object=1 relation=1,127
+24043,4096,three,matched,subject=0 object=1 relation=2,10
+24043,4096,three,matched,subject=1 object=0 relation=1,194
+24043,4096,three,matched,subject=1 object=0 relation=2,2
+24043,4096,three,matched,subject=2 object=1 relation=1,16
+24043,4096,three,matched,wrong_commit,4
+24043,4096,three,isolated,exact,3211
+24043,4096,three,isolated,none,90
+24043,4096,three,isolated,subject=0 object=1 relation=1,156
+24043,4096,three,isolated,subject=0 object=1 relation=2,16
+24043,4096,three,isolated,subject=1 object=0 relation=1,303
+24043,4096,three,isolated,subject=1 object=0 relation=2,21
+24043,4096,three,isolated,subject=1 object=1 relation=2,10
+24043,4096,three,isolated,subject=1 object=2 relation=1,185
+24043,4096,three,isolated,subject=2 object=1 relation=1,24
+24043,4096,three,isolated,wrong_commit,80
+24043,4096,three,combined,exact,3771
+24043,4096,three,combined,none,52
+24043,4096,three,combined,subject=0 object=1 relation=1,100
+24043,4096,three,combined,subject=1 object=0 relation=1,169
+24043,4096,three,combined,subject=1 object=2 relation=1,2
+24043,4096,three,combined,wrong_commit,2
+24043,4096,three,bare,exact,3418
+24043,4096,three,bare,none,170
+24043,4096,three,bare,subject=0 object=1 relation=1,172
+24043,4096,three,bare,subject=1 object=0 relation=1,336
+24043,4096,three,local,exact,3903
+24043,4096,three,local,none,27
+24043,4096,three,local,subject=0 object=1 relation=1,68
+24043,4096,three,local,subject=1 object=0 relation=1,92
+24043,4096,three,local,subject=2 object=1 relation=1,6
+24043,4096,overwrite,nl5,exact,4045
+24043,4096,overwrite,nl5,none,13
+24043,4096,overwrite,nl5,subject=0 object=1 relation=1,18
+24043,4096,overwrite,nl5,subject=1 object=0 relation=1,14
+24043,4096,overwrite,nl5,subject=2 object=1 relation=1,6
+24043,4096,overwrite,nl4,exact,3899
+24043,4096,overwrite,nl4,subject=0 object=1 relation=1,67
+24043,4096,overwrite,nl4,subject=1 object=0 relation=1,130
+24043,4096,overwrite,window,exact,3951
+24043,4096,overwrite,window,none,11
+24043,4096,overwrite,window,subject=0 object=1 relation=1,48
+24043,4096,overwrite,window,subject=0 object=1 relation=2,2
+24043,4096,overwrite,window,subject=1 object=0 relation=1,68
+24043,4096,overwrite,window,subject=2 object=1 relation=0,2
+24043,4096,overwrite,window,subject=2 object=1 relation=1,14
+24043,4096,overwrite,matched,exact,3679
+24043,4096,overwrite,matched,none,76
+24043,4096,overwrite,matched,subject=0 object=1 relation=1,126
+24043,4096,overwrite,matched,subject=0 object=1 relation=2,12
+24043,4096,overwrite,matched,subject=1 object=0 relation=1,185
+24043,4096,overwrite,matched,subject=1 object=0 relation=2,4
+24043,4096,overwrite,matched,subject=2 object=1 relation=1,10
+24043,4096,overwrite,matched,wrong_commit,4
+24043,4096,overwrite,isolated,exact,3269
+24043,4096,overwrite,isolated,none,93
+24043,4096,overwrite,isolated,subject=0 object=1 relation=1,132
+24043,4096,overwrite,isolated,subject=0 object=1 relation=2,20
+24043,4096,overwrite,isolated,subject=1 object=0 relation=1,264
+24043,4096,overwrite,isolated,subject=1 object=0 relation=2,40
+24043,4096,overwrite,isolated,subject=1 object=1 relation=2,7
+24043,4096,overwrite,isolated,subject=1 object=2 relation=1,187
+24043,4096,overwrite,isolated,subject=2 object=1 relation=1,28
+24043,4096,overwrite,isolated,wrong_commit,56
+24043,4096,overwrite,combined,exact,3782
+24043,4096,overwrite,combined,none,38
+24043,4096,overwrite,combined,subject=0 object=1 relation=1,107
+24043,4096,overwrite,combined,subject=1 object=0 relation=1,167
+24043,4096,overwrite,combined,wrong_commit,2
+24043,4096,overwrite,bare,exact,3460
+24043,4096,overwrite,bare,none,143
+24043,4096,overwrite,bare,subject=0 object=1 relation=1,191
+24043,4096,overwrite,bare,subject=1 object=0 relation=1,302
+24043,4096,overwrite,local,exact,3897
+24043,4096,overwrite,local,none,37
+24043,4096,overwrite,local,subject=0 object=1 relation=1,72
+24043,4096,overwrite,local,subject=1 object=0 relation=1,84
+24043,4096,overwrite,local,subject=2 object=1 relation=1,6
+24043,4096,passive,nl5,exact,4027
+24043,4096,passive,nl5,none,2
+24043,4096,passive,nl5,subject=0 object=1 relation=1,24
+24043,4096,passive,nl5,subject=1 object=0 relation=1,31
+24043,4096,passive,nl5,subject=2 object=1 relation=1,10
+24043,4096,passive,nl5,wrong_commit,2
+24043,4096,passive,nl4,exact,3915
+24043,4096,passive,nl4,subject=0 object=1 relation=1,56
+24043,4096,passive,nl4,subject=1 object=0 relation=1,121
+24043,4096,passive,nl4,subject=1 object=1 relation=0,2
+24043,4096,passive,nl4,wrong_commit,2
+24043,4096,passive,window,exact,3995
+24043,4096,passive,window,none,6
+24043,4096,passive,window,subject=0 object=1 relation=1,32
+24043,4096,passive,window,subject=1 object=0 relation=1,49
+24043,4096,passive,window,subject=2 object=1 relation=1,14
+24043,4096,passive,matched,exact,3759
+24043,4096,passive,matched,none,58
+24043,4096,passive,matched,subject=0 object=1 relation=1,127
+24043,4096,passive,matched,subject=0 object=1 relation=2,6
+24043,4096,passive,matched,subject=1 object=0 relation=1,130
+24043,4096,passive,matched,subject=1 object=0 relation=2,4
+24043,4096,passive,matched,subject=2 object=1 relation=1,8
+24043,4096,passive,matched,wrong_commit,4
+24043,4096,passive,isolated,exact,3115
+24043,4096,passive,isolated,none,73
+24043,4096,passive,isolated,subject=0 object=1 relation=1,106
+24043,4096,passive,isolated,subject=0 object=1 relation=2,40
+24043,4096,passive,isolated,subject=1 object=0 relation=0,2
+24043,4096,passive,isolated,subject=1 object=0 relation=1,230
+24043,4096,passive,isolated,subject=1 object=0 relation=2,38
+24043,4096,passive,isolated,subject=1 object=1 relation=0,4
+24043,4096,passive,isolated,subject=1 object=1 relation=2,64
+24043,4096,passive,isolated,subject=1 object=2 relation=0,3
+24043,4096,passive,isolated,subject=1 object=2 relation=1,205
+24043,4096,passive,isolated,subject=1 object=2 relation=2,2
+24043,4096,passive,isolated,subject=2 object=1 relation=0,2
+24043,4096,passive,isolated,subject=2 object=1 relation=1,86
+24043,4096,passive,isolated,subject=2 object=2 relation=1,2
+24043,4096,passive,isolated,subject=3 object=0 relation=1,31
+24043,4096,passive,isolated,wrong_commit,93
+24043,4096,passive,combined,exact,3678
+24043,4096,passive,combined,none,59
+24043,4096,passive,combined,subject=0 object=1 relation=1,99
+24043,4096,passive,combined,subject=1 object=0 relation=1,258
+24043,4096,passive,combined,wrong_commit,2
+24043,4096,passive,bare,exact,3365
+24043,4096,passive,bare,none,116
+24043,4096,passive,bare,subject=0 object=1 relation=1,153
+24043,4096,passive,bare,subject=1 object=0 relation=0,16
+24043,4096,passive,bare,subject=1 object=0 relation=1,439
+24043,4096,passive,bare,subject=1 object=1 relation=0,7
+24043,4096,passive,local,exact,3978
+24043,4096,passive,local,none,10
+24043,4096,passive,local,subject=0 object=1 relation=1,58
+24043,4096,passive,local,subject=1 object=0 relation=1,40
+24043,4096,passive,local,subject=2 object=1 relation=1,8
+24043,4096,passive,local,wrong_commit,2
+24043,8192,one,nl5,exact,4045
+24043,8192,one,nl5,none,4
+24043,8192,one,nl5,subject=0 object=1 relation=1,19
+24043,8192,one,nl5,subject=1 object=0 relation=1,24
+24043,8192,one,nl5,subject=2 object=1 relation=1,4
+24043,8192,one,nl4,exact,3906
+24043,8192,one,nl4,subject=0 object=1 relation=1,74
+24043,8192,one,nl4,subject=1 object=0 relation=1,116
+24043,8192,one,window,exact,3970
+24043,8192,one,window,none,14
+24043,8192,one,window,subject=0 object=1 relation=1,46
+24043,8192,one,window,subject=1 object=0 relation=1,58
+24043,8192,one,window,subject=2 object=1 relation=1,8
+24043,8192,one,matched,exact,3664
+24043,8192,one,matched,none,80
+24043,8192,one,matched,subject=0 object=1 relation=1,141
+24043,8192,one,matched,subject=0 object=1 relation=2,14
+24043,8192,one,matched,subject=1 object=0 relation=1,185
+24043,8192,one,matched,subject=1 object=0 relation=2,4
+24043,8192,one,matched,subject=2 object=1 relation=1,7
+24043,8192,one,matched,wrong_commit,1
+24043,8192,one,isolated,exact,3263
+24043,8192,one,isolated,none,82
+24043,8192,one,isolated,subject=0 object=1 relation=1,150
+24043,8192,one,isolated,subject=0 object=1 relation=2,22
+24043,8192,one,isolated,subject=0 object=3 relation=1,2
+24043,8192,one,isolated,subject=1 object=0 relation=1,271
+24043,8192,one,isolated,subject=1 object=0 relation=2,28
+24043,8192,one,isolated,subject=1 object=1 relation=2,6
+24043,8192,one,isolated,subject=1 object=2 relation=1,194
+24043,8192,one,isolated,subject=2 object=1 relation=1,22
+24043,8192,one,isolated,wrong_commit,56
+24043,8192,one,combined,exact,3794
+24043,8192,one,combined,none,52
+24043,8192,one,combined,subject=0 object=1 relation=1,99
+24043,8192,one,combined,subject=1 object=0 relation=1,151
+24043,8192,one,bare,exact,3426
+24043,8192,one,bare,none,158
+24043,8192,one,bare,subject=0 object=1 relation=1,229
+24043,8192,one,bare,subject=1 object=0 relation=1,283
+24043,8192,one,local,exact,3918
+24043,8192,one,local,none,28
+24043,8192,one,local,subject=0 object=1 relation=1,71
+24043,8192,one,local,subject=1 object=0 relation=1,75
+24043,8192,one,local,subject=2 object=1 relation=1,2
+24043,8192,one,local,wrong_commit,2
+24043,8192,two,nl5,exact,4044
+24043,8192,two,nl5,none,10
+24043,8192,two,nl5,subject=0 object=1 relation=1,16
+24043,8192,two,nl5,subject=1 object=0 relation=1,17
+24043,8192,two,nl5,subject=2 object=1 relation=1,7
+24043,8192,two,nl5,wrong_commit,2
+24043,8192,two,nl4,exact,3902
+24043,8192,two,nl4,subject=0 object=1 relation=1,84
+24043,8192,two,nl4,subject=1 object=0 relation=1,106
+24043,8192,two,nl4,subject=2 object=1 relation=1,4
+24043,8192,two,window,exact,3971
+24043,8192,two,window,none,16
+24043,8192,two,window,subject=0 object=1 relation=1,43
+24043,8192,two,window,subject=0 object=1 relation=2,2
+24043,8192,two,window,subject=1 object=0 relation=1,52
+24043,8192,two,window,subject=1 object=1 relation=0,2
+24043,8192,two,window,subject=2 object=1 relation=0,2
+24043,8192,two,window,subject=2 object=1 relation=1,8
+24043,8192,two,matched,exact,3704
+24043,8192,two,matched,none,75
+24043,8192,two,matched,subject=0 object=1 relation=1,131
+24043,8192,two,matched,subject=0 object=1 relation=2,18
+24043,8192,two,matched,subject=1 object=0 relation=1,151
+24043,8192,two,matched,subject=1 object=0 relation=2,9
+24043,8192,two,matched,subject=2 object=1 relation=1,6
+24043,8192,two,matched,wrong_commit,2
+24043,8192,two,isolated,exact,3257
+24043,8192,two,isolated,none,99
+24043,8192,two,isolated,subject=0 object=1 relation=1,142
+24043,8192,two,isolated,subject=0 object=1 relation=2,12
+24043,8192,two,isolated,subject=0 object=3 relation=1,2
+24043,8192,two,isolated,subject=1 object=0 relation=1,284
+24043,8192,two,isolated,subject=1 object=0 relation=2,38
+24043,8192,two,isolated,subject=1 object=1 relation=2,10
+24043,8192,two,isolated,subject=1 object=2 relation=1,190
+24043,8192,two,isolated,subject=2 object=1 relation=1,14
+24043,8192,two,isolated,wrong_commit,48
+24043,8192,two,combined,exact,3808
+24043,8192,two,combined,none,55
+24043,8192,two,combined,subject=0 object=1 relation=1,79
+24043,8192,two,combined,subject=1 object=0 relation=1,154
+24043,8192,two,bare,exact,3484
+24043,8192,two,bare,none,150
+24043,8192,two,bare,subject=0 object=1 relation=1,174
+24043,8192,two,bare,subject=1 object=0 relation=1,288
+24043,8192,two,local,exact,3911
+24043,8192,two,local,none,38
+24043,8192,two,local,subject=0 object=1 relation=1,71
+24043,8192,two,local,subject=1 object=0 relation=1,69
+24043,8192,two,local,subject=2 object=1 relation=1,7
+24043,8192,three,nl5,exact,4048
+24043,8192,three,nl5,none,2
+24043,8192,three,nl5,subject=0 object=1 relation=1,20
+24043,8192,three,nl5,subject=1 object=0 relation=1,20
+24043,8192,three,nl5,subject=2 object=1 relation=1,6
+24043,8192,three,nl4,exact,3888
+24043,8192,three,nl4,subject=0 object=1 relation=1,74
+24043,8192,three,nl4,subject=1 object=0 relation=1,134
+24043,8192,three,window,exact,3973
+24043,8192,three,window,none,13
+24043,8192,three,window,subject=0 object=1 relation=1,47
+24043,8192,three,window,subject=1 object=0 relation=1,49
+24043,8192,three,window,subject=1 object=1 relation=0,4
+24043,8192,three,window,subject=2 object=1 relation=1,10
+24043,8192,three,matched,exact,3699
+24043,8192,three,matched,none,62
+24043,8192,three,matched,subject=0 object=1 relation=1,133
+24043,8192,three,matched,subject=0 object=1 relation=2,14
+24043,8192,three,matched,subject=1 object=0 relation=1,175
+24043,8192,three,matched,subject=1 object=0 relation=2,3
+24043,8192,three,matched,subject=2 object=1 relation=1,8
+24043,8192,three,matched,wrong_commit,2
+24043,8192,three,isolated,exact,3290
+24043,8192,three,isolated,none,79
+24043,8192,three,isolated,subject=0 object=1 relation=1,149
+24043,8192,three,isolated,subject=0 object=1 relation=2,14
+24043,8192,three,isolated,subject=0 object=3 relation=1,2
+24043,8192,three,isolated,subject=1 object=0 relation=1,267
+24043,8192,three,isolated,subject=1 object=0 relation=2,29
+24043,8192,three,isolated,subject=1 object=1 relation=2,2
+24043,8192,three,isolated,subject=1 object=2 relation=1,176
+24043,8192,three,isolated,subject=2 object=1 relation=1,16
+24043,8192,three,isolated,wrong_commit,72
+24043,8192,three,combined,exact,3797
+24043,8192,three,combined,none,34
+24043,8192,three,combined,subject=0 object=1 relation=1,100
+24043,8192,three,combined,subject=1 object=0 relation=1,163
+24043,8192,three,combined,wrong_commit,2
+24043,8192,three,bare,exact,3490
+24043,8192,three,bare,none,150
+24043,8192,three,bare,subject=0 object=1 relation=1,158
+24043,8192,three,bare,subject=1 object=0 relation=1,298
+24043,8192,three,local,exact,3934
+24043,8192,three,local,none,18
+24043,8192,three,local,subject=0 object=1 relation=1,61
+24043,8192,three,local,subject=1 object=0 relation=1,79
+24043,8192,three,local,subject=2 object=1 relation=1,2
+24043,8192,three,local,wrong_commit,2
+24043,8192,overwrite,nl5,exact,4047
+24043,8192,overwrite,nl5,none,2
+24043,8192,overwrite,nl5,subject=0 object=1 relation=1,30
+24043,8192,overwrite,nl5,subject=1 object=0 relation=1,13
+24043,8192,overwrite,nl5,subject=2 object=1 relation=1,4
+24043,8192,overwrite,nl4,exact,3890
+24043,8192,overwrite,nl4,subject=0 object=1 relation=1,75
+24043,8192,overwrite,nl4,subject=1 object=0 relation=1,131
+24043,8192,overwrite,window,exact,3996
+24043,8192,overwrite,window,none,9
+24043,8192,overwrite,window,subject=0 object=1 relation=1,41
+24043,8192,overwrite,window,subject=0 object=1 relation=2,2
+24043,8192,overwrite,window,subject=1 object=0 relation=1,38
+24043,8192,overwrite,window,subject=2 object=1 relation=1,10
+24043,8192,overwrite,matched,exact,3686
+24043,8192,overwrite,matched,none,74
+24043,8192,overwrite,matched,subject=0 object=1 relation=1,144
+24043,8192,overwrite,matched,subject=0 object=1 relation=2,14
+24043,8192,overwrite,matched,subject=1 object=0 relation=1,162
+24043,8192,overwrite,matched,subject=1 object=0 relation=2,6
+24043,8192,overwrite,matched,subject=2 object=1 relation=1,10
+24043,8192,overwrite,isolated,exact,3302
+24043,8192,overwrite,isolated,none,103
+24043,8192,overwrite,isolated,subject=0 object=1 relation=1,145
+24043,8192,overwrite,isolated,subject=0 object=1 relation=2,10
+24043,8192,overwrite,isolated,subject=1 object=0 relation=1,260
+24043,8192,overwrite,isolated,subject=1 object=0 relation=2,19
+24043,8192,overwrite,isolated,subject=1 object=1 relation=2,6
+24043,8192,overwrite,isolated,subject=1 object=2 relation=1,188
+24043,8192,overwrite,isolated,subject=2 object=1 relation=1,10
+24043,8192,overwrite,isolated,wrong_commit,53
+24043,8192,overwrite,combined,exact,3793
+24043,8192,overwrite,combined,none,45
+24043,8192,overwrite,combined,subject=0 object=1 relation=1,108
+24043,8192,overwrite,combined,subject=1 object=0 relation=1,150
+24043,8192,overwrite,bare,exact,3438
+24043,8192,overwrite,bare,none,168
+24043,8192,overwrite,bare,subject=0 object=1 relation=1,156
+24043,8192,overwrite,bare,subject=1 object=0 relation=1,334
+24043,8192,overwrite,local,exact,3902
+24043,8192,overwrite,local,none,34
+24043,8192,overwrite,local,subject=0 object=1 relation=1,68
+24043,8192,overwrite,local,subject=1 object=0 relation=1,84
+24043,8192,overwrite,local,subject=2 object=1 relation=1,8
+24043,8192,passive,nl5,exact,4032
+24043,8192,passive,nl5,none,4
+24043,8192,passive,nl5,subject=0 object=1 relation=1,2
+24043,8192,passive,nl5,subject=1 object=0 relation=1,45
+24043,8192,passive,nl5,subject=2 object=1 relation=1,13
+24043,8192,passive,nl4,exact,3909
+24043,8192,passive,nl4,subject=0 object=1 relation=1,52
+24043,8192,passive,nl4,subject=1 object=0 relation=1,120
+24043,8192,passive,nl4,subject=1 object=1 relation=0,4
+24043,8192,passive,nl4,subject=1 object=2 relation=1,2
+24043,8192,passive,nl4,subject=2 object=1 relation=1,7
+24043,8192,passive,nl4,wrong_commit,2
+24043,8192,passive,window,exact,4019
+24043,8192,passive,window,none,4
+24043,8192,passive,window,subject=0 object=1 relation=1,16
+24043,8192,passive,window,subject=1 object=0 relation=1,53
+24043,8192,passive,window,subject=2 object=1 relation=1,4
+24043,8192,passive,matched,exact,3802
+24043,8192,passive,matched,none,60
+24043,8192,passive,matched,subject=0 object=1 relation=1,90
+24043,8192,passive,matched,subject=0 object=1 relation=2,10
+24043,8192,passive,matched,subject=1 object=0 relation=1,124
+24043,8192,passive,matched,subject=1 object=0 relation=2,4
+24043,8192,passive,matched,subject=2 object=1 relation=1,4
+24043,8192,passive,matched,wrong_commit,2
+24043,8192,passive,isolated,exact,3194
+24043,8192,passive,isolated,none,67
+24043,8192,passive,isolated,subject=0 object=1 relation=1,90
+24043,8192,passive,isolated,subject=0 object=1 relation=2,46
+24043,8192,passive,isolated,subject=1 object=0 relation=0,2
+24043,8192,passive,isolated,subject=1 object=0 relation=1,220
+24043,8192,passive,isolated,subject=1 object=0 relation=2,66
+24043,8192,passive,isolated,subject=1 object=1 relation=0,4
+24043,8192,passive,isolated,subject=1 object=1 relation=2,68
+24043,8192,passive,isolated,subject=1 object=2 relation=0,2
+24043,8192,passive,isolated,subject=1 object=2 relation=1,141
+24043,8192,passive,isolated,subject=2 object=1 relation=0,2
+24043,8192,passive,isolated,subject=2 object=1 relation=1,104
+24043,8192,passive,isolated,subject=2 object=2 relation=1,4
+24043,8192,passive,isolated,subject=3 object=0 relation=1,17
+24043,8192,passive,isolated,subject=3 object=1 relation=1,2
+24043,8192,passive,isolated,wrong_commit,67
+24043,8192,passive,combined,exact,3699
+24043,8192,passive,combined,none,34
+24043,8192,passive,combined,subject=0 object=1 relation=1,80
+24043,8192,passive,combined,subject=1 object=0 relation=1,283
+24043,8192,passive,bare,exact,3451
+24043,8192,passive,bare,none,86
+24043,8192,passive,bare,subject=0 object=1 relation=1,97
+24043,8192,passive,bare,subject=1 object=0 relation=0,4
+24043,8192,passive,bare,subject=1 object=0 relation=1,450
+24043,8192,passive,bare,subject=1 object=1 relation=0,8
+24043,8192,passive,local,exact,3985
+24043,8192,passive,local,none,22
+24043,8192,passive,local,subject=0 object=1 relation=1,34
+24043,8192,passive,local,subject=1 object=0 relation=1,53
+24043,8192,passive,local,subject=2 object=1 relation=1,2
+24043,2048,one,nl5,exact,4060
+24043,2048,one,nl5,none,5
+24043,2048,one,nl5,subject=0 object=1 relation=1,16
+24043,2048,one,nl5,subject=1 object=0 relation=1,9
+24043,2048,one,nl5,subject=2 object=1 relation=1,6
+24043,2048,one,nl4,exact,3892
+24043,2048,one,nl4,subject=0 object=1 relation=1,78
+24043,2048,one,nl4,subject=1 object=0 relation=1,126
+24043,2048,one,window,exact,3985
+24043,2048,one,window,none,6
+24043,2048,one,window,subject=0 object=1 relation=1,46
+24043,2048,one,window,subject=1 object=0 relation=1,45
+24043,2048,one,window,subject=1 object=1 relation=2,2
+24043,2048,one,window,subject=2 object=1 relation=1,12
+24043,2048,one,matched,exact,3666
+24043,2048,one,matched,none,90
+24043,2048,one,matched,subject=0 object=1 relation=1,130
+24043,2048,one,matched,subject=0 object=1 relation=2,8
+24043,2048,one,matched,subject=1 object=0 relation=1,192
+24043,2048,one,matched,subject=1 object=0 relation=2,6
+24043,2048,one,matched,subject=2 object=1 relation=1,2
+24043,2048,one,matched,wrong_commit,2
+24043,2048,one,isolated,exact,3256
+24043,2048,one,isolated,none,105
+24043,2048,one,isolated,subject=0 object=1 relation=1,131
+24043,2048,one,isolated,subject=0 object=1 relation=2,25
+24043,2048,one,isolated,subject=0 object=3 relation=1,2
+24043,2048,one,isolated,subject=1 object=0 relation=1,291
+24043,2048,one,isolated,subject=1 object=0 relation=2,38
+24043,2048,one,isolated,subject=1 object=1 relation=2,2
+24043,2048,one,isolated,subject=1 object=2 relation=1,154
+24043,2048,one,isolated,subject=2 object=1 relation=1,32
+24043,2048,one,isolated,subject=3 object=0 relation=1,4
+24043,2048,one,isolated,wrong_commit,56
+24043,2048,one,combined,exact,3790
+24043,2048,one,combined,none,41
+24043,2048,one,combined,subject=0 object=1 relation=1,93
+24043,2048,one,combined,subject=1 object=0 relation=1,170
+24043,2048,one,combined,wrong_commit,2
+24043,2048,one,bare,exact,3434
+24043,2048,one,bare,none,160
+24043,2048,one,bare,subject=0 object=1 relation=1,190
+24043,2048,one,bare,subject=1 object=0 relation=1,312
+24043,2048,one,local,exact,3917
+24043,2048,one,local,none,28
+24043,2048,one,local,subject=0 object=1 relation=1,69
+24043,2048,one,local,subject=1 object=0 relation=1,80
+24043,2048,one,local,subject=2 object=1 relation=1,2
+24043,2048,two,nl5,exact,4038
+24043,2048,two,nl5,none,7
+24043,2048,two,nl5,subject=0 object=1 relation=1,29
+24043,2048,two,nl5,subject=1 object=0 relation=1,16
+24043,2048,two,nl5,subject=2 object=1 relation=1,4
+24043,2048,two,nl5,wrong_commit,2
+24043,2048,two,nl4,exact,3876
+24043,2048,two,nl4,subject=0 object=1 relation=1,88
+24043,2048,two,nl4,subject=1 object=0 relation=1,130
+24043,2048,two,nl4,wrong_commit,2
+24043,2048,two,window,exact,3962
+24043,2048,two,window,none,12
+24043,2048,two,window,subject=0 object=1 relation=1,62
+24043,2048,two,window,subject=1 object=0 relation=1,50
+24043,2048,two,window,subject=1 object=1 relation=0,4
+24043,2048,two,window,subject=1 object=1 relation=2,2
+24043,2048,two,window,subject=2 object=1 relation=1,4
+24043,2048,two,matched,exact,3641
+24043,2048,two,matched,none,85
+24043,2048,two,matched,subject=0 object=1 relation=1,156
+24043,2048,two,matched,subject=0 object=1 relation=2,16
+24043,2048,two,matched,subject=1 object=0 relation=1,184
+24043,2048,two,matched,subject=1 object=0 relation=2,2
+24043,2048,two,matched,subject=2 object=1 relation=1,10
+24043,2048,two,matched,wrong_commit,2
+24043,2048,two,isolated,exact,3281
+24043,2048,two,isolated,none,90
+24043,2048,two,isolated,subject=0 object=1 relation=1,152
+24043,2048,two,isolated,subject=0 object=1 relation=2,24
+24043,2048,two,isolated,subject=0 object=3 relation=1,6
+24043,2048,two,isolated,subject=1 object=0 relation=1,268
+24043,2048,two,isolated,subject=1 object=0 relation=2,22
+24043,2048,two,isolated,subject=1 object=1 relation=2,6
+24043,2048,two,isolated,subject=1 object=2 relation=1,138
+24043,2048,two,isolated,subject=2 object=1 relation=1,38
+24043,2048,two,isolated,wrong_commit,71
+24043,2048,two,combined,exact,3768
+24043,2048,two,combined,none,52
+24043,2048,two,combined,subject=0 object=1 relation=1,108
+24043,2048,two,combined,subject=1 object=0 relation=1,168
+24043,2048,two,bare,exact,3407
+24043,2048,two,bare,none,179
+24043,2048,two,bare,subject=0 object=1 relation=1,186
+24043,2048,two,bare,subject=1 object=0 relation=1,324
+24043,2048,two,local,exact,3889
+24043,2048,two,local,none,32
+24043,2048,two,local,subject=0 object=1 relation=1,85
+24043,2048,two,local,subject=1 object=0 relation=1,86
+24043,2048,two,local,subject=2 object=1 relation=1,2
+24043,2048,two,local,wrong_commit,2
+24043,2048,three,nl5,exact,4027
+24043,2048,three,nl5,none,16
+24043,2048,three,nl5,subject=0 object=1 relation=1,13
+24043,2048,three,nl5,subject=1 object=0 relation=1,34
+24043,2048,three,nl5,subject=2 object=1 relation=1,4
+24043,2048,three,nl5,wrong_commit,2
+24043,2048,three,nl4,exact,3892
+24043,2048,three,nl4,subject=0 object=1 relation=1,85
+24043,2048,three,nl4,subject=1 object=0 relation=1,119
+24043,2048,three,window,exact,3970
+24043,2048,three,window,none,12
+24043,2048,three,window,subject=0 object=1 relation=1,48
+24043,2048,three,window,subject=0 object=1 relation=2,2
+24043,2048,three,window,subject=1 object=0 relation=1,50
+24043,2048,three,window,subject=1 object=1 relation=0,2
+24043,2048,three,window,subject=1 object=1 relation=2,2
+24043,2048,three,window,subject=2 object=1 relation=1,10
+24043,2048,three,matched,exact,3671
+24043,2048,three,matched,none,95
+24043,2048,three,matched,subject=0 object=1 relation=1,126
+24043,2048,three,matched,subject=0 object=1 relation=2,14
+24043,2048,three,matched,subject=1 object=0 relation=1,180
+24043,2048,three,matched,subject=1 object=0 relation=2,4
+24043,2048,three,matched,subject=2 object=1 relation=1,6
+24043,2048,three,isolated,exact,3285
+24043,2048,three,isolated,none,102
+24043,2048,three,isolated,subject=0 object=1 relation=1,120
+24043,2048,three,isolated,subject=0 object=1 relation=2,16
+24043,2048,three,isolated,subject=1 object=0 relation=1,281
+24043,2048,three,isolated,subject=1 object=0 relation=2,17
+24043,2048,three,isolated,subject=1 object=1 relation=2,6
+24043,2048,three,isolated,subject=1 object=2 relation=1,156
+24043,2048,three,isolated,subject=2 object=1 relation=1,38
+24043,2048,three,isolated,wrong_commit,75
+24043,2048,three,combined,exact,3795
+24043,2048,three,combined,none,56
+24043,2048,three,combined,subject=0 object=1 relation=1,85
+24043,2048,three,combined,subject=1 object=0 relation=1,158
+24043,2048,three,combined,wrong_commit,2
+24043,2048,three,bare,exact,3374
+24043,2048,three,bare,none,193
+24043,2048,three,bare,subject=0 object=1 relation=1,193
+24043,2048,three,bare,subject=1 object=0 relation=1,336
+24043,2048,three,local,exact,3913
+24043,2048,three,local,none,46
+24043,2048,three,local,subject=0 object=1 relation=1,57
+24043,2048,three,local,subject=1 object=0 relation=1,76
+24043,2048,three,local,subject=2 object=1 relation=1,2
+24043,2048,three,local,wrong_commit,2
+24043,2048,overwrite,nl5,exact,4053
+24043,2048,overwrite,nl5,none,5
+24043,2048,overwrite,nl5,subject=0 object=1 relation=1,14
+24043,2048,overwrite,nl5,subject=1 object=0 relation=1,16
+24043,2048,overwrite,nl5,subject=2 object=1 relation=1,6
+24043,2048,overwrite,nl5,wrong_commit,2
+24043,2048,overwrite,nl4,exact,3913
+24043,2048,overwrite,nl4,subject=0 object=1 relation=1,77
+24043,2048,overwrite,nl4,subject=1 object=0 relation=1,106
+24043,2048,overwrite,window,exact,3949
+24043,2048,overwrite,window,none,23
+24043,2048,overwrite,window,subject=0 object=1 relation=1,53
+24043,2048,overwrite,window,subject=1 object=0 relation=1,48
+24043,2048,overwrite,window,subject=1 object=1 relation=0,2
+24043,2048,overwrite,window,subject=1 object=1 relation=2,3
+24043,2048,overwrite,window,subject=2 object=1 relation=1,16
+24043,2048,overwrite,window,wrong_commit,2
+24043,2048,overwrite,matched,exact,3658
+24043,2048,overwrite,matched,none,88
+24043,2048,overwrite,matched,subject=0 object=1 relation=1,132
+24043,2048,overwrite,matched,subject=0 object=1 relation=2,18
+24043,2048,overwrite,matched,subject=1 object=0 relation=1,181
+24043,2048,overwrite,matched,subject=1 object=0 relation=2,3
+24043,2048,overwrite,matched,subject=2 object=1 relation=1,14
+24043,2048,overwrite,matched,wrong_commit,2
+24043,2048,overwrite,isolated,exact,3219
+24043,2048,overwrite,isolated,none,92
+24043,2048,overwrite,isolated,subject=0 object=1 relation=1,173
+24043,2048,overwrite,isolated,subject=0 object=1 relation=2,26
+24043,2048,overwrite,isolated,subject=1 object=0 relation=1,269
+24043,2048,overwrite,isolated,subject=1 object=0 relation=2,27
+24043,2048,overwrite,isolated,subject=1 object=1 relation=2,8
+24043,2048,overwrite,isolated,subject=1 object=2 relation=1,154
+24043,2048,overwrite,isolated,subject=2 object=1 relation=1,54
+24043,2048,overwrite,isolated,wrong_commit,74
+24043,2048,overwrite,combined,exact,3803
+24043,2048,overwrite,combined,none,47
+24043,2048,overwrite,combined,subject=0 object=1 relation=1,97
+24043,2048,overwrite,combined,subject=1 object=0 relation=1,149
+24043,2048,overwrite,bare,exact,3409
+24043,2048,overwrite,bare,none,152
+24043,2048,overwrite,bare,subject=0 object=1 relation=1,234
+24043,2048,overwrite,bare,subject=1 object=0 relation=1,301
+24043,2048,overwrite,local,exact,3929
+24043,2048,overwrite,local,none,35
+24043,2048,overwrite,local,subject=0 object=1 relation=1,59
+24043,2048,overwrite,local,subject=1 object=0 relation=1,69
+24043,2048,overwrite,local,subject=2 object=1 relation=1,4
+24043,2048,passive,nl5,exact,4030
+24043,2048,passive,nl5,subject=0 object=1 relation=1,14
+24043,2048,passive,nl5,subject=1 object=0 relation=1,37
+24043,2048,passive,nl5,subject=2 object=1 relation=1,15
+24043,2048,passive,nl4,exact,3884
+24043,2048,passive,nl4,subject=0 object=1 relation=1,63
+24043,2048,passive,nl4,subject=1 object=0 relation=1,132
+24043,2048,passive,nl4,subject=1 object=1 relation=0,1
+24043,2048,passive,nl4,subject=1 object=2 relation=1,3
+24043,2048,passive,nl4,subject=2 object=1 relation=1,13
+24043,2048,passive,window,exact,4005
+24043,2048,passive,window,none,8
+24043,2048,passive,window,subject=0 object=1 relation=1,32
+24043,2048,passive,window,subject=1 object=0 relation=1,37
+24043,2048,passive,window,subject=1 object=1 relation=0,4
+24043,2048,passive,window,subject=1 object=1 relation=2,2
+24043,2048,passive,window,subject=2 object=1 relation=1,8
+24043,2048,passive,matched,exact,3810
+24043,2048,passive,matched,none,48
+24043,2048,passive,matched,subject=0 object=1 relation=1,111
+24043,2048,passive,matched,subject=0 object=1 relation=2,4
+24043,2048,passive,matched,subject=1 object=0 relation=1,119
+24043,2048,passive,matched,subject=1 object=0 relation=2,2
+24043,2048,passive,matched,subject=2 object=1 relation=1,2
+24043,2048,passive,isolated,exact,3133
+24043,2048,passive,isolated,none,83
+24043,2048,passive,isolated,subject=0 object=1 relation=1,125
+24043,2048,passive,isolated,subject=0 object=1 relation=2,40
+24043,2048,passive,isolated,subject=0 object=3 relation=1,2
+24043,2048,passive,isolated,subject=1 object=0 relation=1,235
+24043,2048,passive,isolated,subject=1 object=0 relation=2,62
+24043,2048,passive,isolated,subject=1 object=1 relation=0,4
+24043,2048,passive,isolated,subject=1 object=1 relation=2,62
+24043,2048,passive,isolated,subject=1 object=2 relation=1,142
+24043,2048,passive,isolated,subject=2 object=1 relation=0,4
+24043,2048,passive,isolated,subject=2 object=1 relation=1,82
+24043,2048,passive,isolated,subject=3 object=0 relation=1,32
+24043,2048,passive,isolated,subject=3 object=1 relation=1,2
+24043,2048,passive,isolated,wrong_commit,88
+24043,2048,passive,combined,exact,3680
+24043,2048,passive,combined,none,59
+24043,2048,passive,combined,subject=0 object=1 relation=1,93
+24043,2048,passive,combined,subject=1 object=0 relation=1,264
+24043,2048,passive,bare,exact,3372
+24043,2048,passive,bare,none,134
+24043,2048,passive,bare,subject=0 object=1 relation=1,176
+24043,2048,passive,bare,subject=1 object=0 relation=0,6
+24043,2048,passive,bare,subject=1 object=0 relation=1,408
+24043,2048,passive,local,exact,3965
+24043,2048,passive,local,none,18
+24043,2048,passive,local,subject=0 object=1 relation=1,45
+24043,2048,passive,local,subject=1 object=0 relation=1,62
+24043,2048,passive,local,subject=2 object=1 relation=1,6
+24089,4096,one,nl5,exact,4064
+24089,4096,one,nl5,none,4
+24089,4096,one,nl5,subject=0 object=1 relation=1,14
+24089,4096,one,nl5,subject=0 object=1 relation=2,2
+24089,4096,one,nl5,subject=1 object=0 relation=1,12
+24089,4096,one,nl4,exact,3977
+24089,4096,one,nl4,none,2
+24089,4096,one,nl4,subject=0 object=1 relation=1,61
+24089,4096,one,nl4,subject=1 object=0 relation=1,52
+24089,4096,one,nl4,subject=1 object=2 relation=1,4
+24089,4096,one,window,exact,3916
+24089,4096,one,window,none,27
+24089,4096,one,window,subject=0 object=1 relation=1,69
+24089,4096,one,window,subject=1 object=0 relation=1,84
+24089,4096,one,matched,exact,3780
+24089,4096,one,matched,none,53
+24089,4096,one,matched,subject=0 object=1 relation=1,125
+24089,4096,one,matched,subject=1 object=0 relation=1,132
+24089,4096,one,matched,subject=1 object=2 relation=1,2
+24089,4096,one,matched,subject=2 object=1 relation=1,2
+24089,4096,one,matched,wrong_commit,2
+24089,4096,one,isolated,exact,3254
+24089,4096,one,isolated,none,75
+24089,4096,one,isolated,subject=0 object=1 relation=1,134
+24089,4096,one,isolated,subject=0 object=1 relation=2,1
+24089,4096,one,isolated,subject=1 object=0 relation=1,229
+24089,4096,one,isolated,subject=1 object=0 relation=2,14
+24089,4096,one,isolated,subject=1 object=1 relation=2,2
+24089,4096,one,isolated,subject=1 object=2 relation=1,154
+24089,4096,one,isolated,subject=2 object=1 relation=1,17
+24089,4096,one,isolated,wrong_commit,216
+24089,4096,one,combined,exact,3920
+24089,4096,one,combined,none,34
+24089,4096,one,combined,subject=0 object=1 relation=1,58
+24089,4096,one,combined,subject=1 object=0 relation=1,84
+24089,4096,one,bare,exact,3821
+24089,4096,one,bare,none,33
+24089,4096,one,bare,subject=0 object=1 relation=1,87
+24089,4096,one,bare,subject=1 object=0 relation=1,155
+24089,4096,one,local,exact,3966
+24089,4096,one,local,none,24
+24089,4096,one,local,subject=0 object=1 relation=1,59
+24089,4096,one,local,subject=1 object=0 relation=1,41
+24089,4096,one,local,subject=1 object=2 relation=1,2
+24089,4096,one,local,wrong_commit,4
+24089,4096,two,nl5,exact,4082
+24089,4096,two,nl5,subject=0 object=1 relation=1,6
+24089,4096,two,nl5,subject=0 object=1 relation=2,2
+24089,4096,two,nl5,subject=1 object=0 relation=1,6
+24089,4096,two,nl4,exact,3976
+24089,4096,two,nl4,none,2
+24089,4096,two,nl4,subject=0 object=1 relation=1,65
+24089,4096,two,nl4,subject=1 object=0 relation=1,47
+24089,4096,two,nl4,subject=1 object=2 relation=1,6
+24089,4096,two,window,exact,3934
+24089,4096,two,window,none,18
+24089,4096,two,window,subject=0 object=1 relation=1,62
+24089,4096,two,window,subject=1 object=0 relation=1,80
+24089,4096,two,window,subject=1 object=1 relation=2,2
+24089,4096,two,matched,exact,3771
+24089,4096,two,matched,none,75
+24089,4096,two,matched,subject=0 object=1 relation=1,100
+24089,4096,two,matched,subject=1 object=0 relation=1,146
+24089,4096,two,matched,subject=1 object=0 relation=2,2
+24089,4096,two,matched,subject=1 object=2 relation=1,2
+24089,4096,two,isolated,exact,3286
+24089,4096,two,isolated,none,86
+24089,4096,two,isolated,subject=0 object=1 relation=1,150
+24089,4096,two,isolated,subject=1 object=0 relation=1,170
+24089,4096,two,isolated,subject=1 object=0 relation=2,10
+24089,4096,two,isolated,subject=1 object=1 relation=2,2
+24089,4096,two,isolated,subject=1 object=2 relation=1,176
+24089,4096,two,isolated,subject=2 object=1 relation=1,14
+24089,4096,two,isolated,wrong_commit,202
+24089,4096,two,combined,exact,3899
+24089,4096,two,combined,none,36
+24089,4096,two,combined,subject=0 object=1 relation=1,70
+24089,4096,two,combined,subject=1 object=0 relation=1,91
+24089,4096,two,bare,exact,3852
+24089,4096,two,bare,none,30
+24089,4096,two,bare,subject=0 object=1 relation=1,64
+24089,4096,two,bare,subject=1 object=0 relation=1,150
+24089,4096,two,local,exact,3979
+24089,4096,two,local,none,20
+24089,4096,two,local,subject=0 object=1 relation=1,56
+24089,4096,two,local,subject=1 object=0 relation=1,35
+24089,4096,two,local,subject=1 object=2 relation=1,2
+24089,4096,two,local,wrong_commit,4
+24089,4096,three,nl5,exact,4080
+24089,4096,three,nl5,none,2
+24089,4096,three,nl5,subject=0 object=1 relation=1,8
+24089,4096,three,nl5,subject=1 object=0 relation=1,6
+24089,4096,three,nl4,exact,3991
+24089,4096,three,nl4,subject=0 object=1 relation=1,62
+24089,4096,three,nl4,subject=1 object=0 relation=1,33
+24089,4096,three,nl4,subject=1 object=2 relation=1,8
+24089,4096,three,nl4,subject=2 object=1 relation=1,2
+24089,4096,three,window,exact,3930
+24089,4096,three,window,none,22
+24089,4096,three,window,subject=0 object=1 relation=1,59
+24089,4096,three,window,subject=1 object=0 relation=1,85
+24089,4096,three,matched,exact,3797
+24089,4096,three,matched,none,43
+24089,4096,three,matched,subject=0 object=1 relation=1,104
+24089,4096,three,matched,subject=1 object=0 relation=1,148
+24089,4096,three,matched,subject=1 object=2 relation=1,2
+24089,4096,three,matched,wrong_commit,2
+24089,4096,three,isolated,exact,3239
+24089,4096,three,isolated,none,52
+24089,4096,three,isolated,subject=0 object=1 relation=1,130
+24089,4096,three,isolated,subject=1 object=0 relation=1,223
+24089,4096,three,isolated,subject=1 object=0 relation=2,14
+24089,4096,three,isolated,subject=1 object=2 relation=1,163
+24089,4096,three,isolated,subject=2 object=1 relation=1,23
+24089,4096,three,isolated,wrong_commit,252
+24089,4096,three,combined,exact,3913
+24089,4096,three,combined,none,18
+24089,4096,three,combined,subject=0 object=1 relation=1,61
+24089,4096,three,combined,subject=1 object=0 relation=1,104
+24089,4096,three,bare,exact,3793
+24089,4096,three,bare,none,28
+24089,4096,three,bare,subject=0 object=1 relation=1,101
+24089,4096,three,bare,subject=1 object=0 relation=1,174
+24089,4096,three,local,exact,3999
+24089,4096,three,local,none,10
+24089,4096,three,local,subject=0 object=1 relation=1,56
+24089,4096,three,local,subject=1 object=0 relation=1,25
+24089,4096,three,local,subject=1 object=0 relation=2,2
+24089,4096,three,local,subject=1 object=2 relation=1,2
+24089,4096,three,local,wrong_commit,2
+24089,4096,overwrite,nl5,exact,4088
+24089,4096,overwrite,nl5,subject=0 object=1 relation=1,6
+24089,4096,overwrite,nl5,subject=1 object=0 relation=1,2
+24089,4096,overwrite,nl4,exact,4004
+24089,4096,overwrite,nl4,subject=0 object=1 relation=1,53
+24089,4096,overwrite,nl4,subject=1 object=0 relation=1,31
+24089,4096,overwrite,nl4,subject=1 object=2 relation=1,6
+24089,4096,overwrite,nl4,wrong_commit,2
+24089,4096,overwrite,window,exact,3948
+24089,4096,overwrite,window,none,17
+24089,4096,overwrite,window,subject=0 object=1 relation=1,50
+24089,4096,overwrite,window,subject=1 object=0 relation=1,81
+24089,4096,overwrite,matched,exact,3848
+24089,4096,overwrite,matched,none,42
+24089,4096,overwrite,matched,subject=0 object=1 relation=1,80
+24089,4096,overwrite,matched,subject=1 object=0 relation=1,118
+24089,4096,overwrite,matched,subject=2 object=1 relation=1,6
+24089,4096,overwrite,matched,wrong_commit,2
+24089,4096,overwrite,isolated,exact,3353
+24089,4096,overwrite,isolated,none,58
+24089,4096,overwrite,isolated,subject=0 object=1 relation=1,122
+24089,4096,overwrite,isolated,subject=0 object=1 relation=2,2
+24089,4096,overwrite,isolated,subject=1 object=0 relation=1,182
+24089,4096,overwrite,isolated,subject=1 object=0 relation=2,4
+24089,4096,overwrite,isolated,subject=1 object=1 relation=2,2
+24089,4096,overwrite,isolated,subject=1 object=2 relation=1,131
+24089,4096,overwrite,isolated,subject=2 object=1 relation=1,20
+24089,4096,overwrite,isolated,wrong_commit,222
+24089,4096,overwrite,combined,exact,3932
+24089,4096,overwrite,combined,none,28
+24089,4096,overwrite,combined,subject=0 object=1 relation=1,61
+24089,4096,overwrite,combined,subject=1 object=0 relation=1,75
+24089,4096,overwrite,bare,exact,3831
+24089,4096,overwrite,bare,none,42
+24089,4096,overwrite,bare,subject=0 object=1 relation=1,86
+24089,4096,overwrite,bare,subject=1 object=0 relation=1,137
+24089,4096,overwrite,local,exact,4002
+24089,4096,overwrite,local,none,11
+24089,4096,overwrite,local,subject=0 object=1 relation=1,52
+24089,4096,overwrite,local,subject=1 object=0 relation=1,22
+24089,4096,overwrite,local,wrong_commit,9
+24089,4096,passive,nl5,exact,4042
+24089,4096,passive,nl5,none,8
+24089,4096,passive,nl5,subject=0 object=1 relation=1,6
+24089,4096,passive,nl5,subject=1 object=0 relation=1,27
+24089,4096,passive,nl5,subject=1 object=1 relation=2,2
+24089,4096,passive,nl5,wrong_commit,11
+24089,4096,passive,nl4,exact,3957
+24089,4096,passive,nl4,subject=0 object=1 relation=1,44
+24089,4096,passive,nl4,subject=1 object=0 relation=1,77
+24089,4096,passive,nl4,subject=1 object=2 relation=1,10
+24089,4096,passive,nl4,subject=2 object=1 relation=1,4
+24089,4096,passive,nl4,subject=2 object=2 relation=1,4
+24089,4096,passive,window,exact,3989
+24089,4096,passive,window,none,24
+24089,4096,passive,window,subject=0 object=1 relation=1,22
+24089,4096,passive,window,subject=1 object=0 relation=1,61
+24089,4096,passive,matched,exact,3683
+24089,4096,passive,matched,none,42
+24089,4096,passive,matched,subject=0 object=1 relation=1,56
+24089,4096,passive,matched,subject=1 object=0 relation=1,148
+24089,4096,passive,matched,subject=1 object=1 relation=2,2
+24089,4096,passive,matched,subject=1 object=2 relation=1,2
+24089,4096,passive,matched,subject=2 object=1 relation=1,2
+24089,4096,passive,matched,wrong_commit,161
+24089,4096,passive,isolated,exact,3190
+24089,4096,passive,isolated,none,53
+24089,4096,passive,isolated,subject=0 object=1 relation=1,100
+24089,4096,passive,isolated,subject=0 object=1 relation=2,2
+24089,4096,passive,isolated,subject=1 object=0 relation=1,291
+24089,4096,passive,isolated,subject=1 object=0 relation=2,10
+24089,4096,passive,isolated,subject=1 object=1 relation=2,4
+24089,4096,passive,isolated,subject=1 object=2 relation=1,60
+24089,4096,passive,isolated,subject=2 object=1 relation=1,6
+24089,4096,passive,isolated,subject=3 object=0 relation=1,6
+24089,4096,passive,isolated,wrong_commit,374
+24089,4096,passive,combined,exact,3863
+24089,4096,passive,combined,none,20
+24089,4096,passive,combined,subject=0 object=1 relation=1,36
+24089,4096,passive,combined,subject=1 object=0 relation=1,177
+24089,4096,passive,bare,exact,3557
+24089,4096,passive,bare,none,21
+24089,4096,passive,bare,subject=0 object=1 relation=1,66
+24089,4096,passive,bare,subject=1 object=0 relation=0,20
+24089,4096,passive,bare,subject=1 object=0 relation=1,234
+24089,4096,passive,bare,subject=1 object=1 relation=0,198
+24089,4096,passive,local,exact,4009
+24089,4096,passive,local,none,20
+24089,4096,passive,local,subject=0 object=1 relation=1,18
+24089,4096,passive,local,subject=1 object=0 relation=1,35
+24089,4096,passive,local,subject=1 object=2 relation=1,4
+24089,4096,passive,local,wrong_commit,10
+24089,8192,one,nl5,exact,4074
+24089,8192,one,nl5,none,2
+24089,8192,one,nl5,subject=0 object=1 relation=1,6
+24089,8192,one,nl5,subject=1 object=0 relation=1,14
+24089,8192,one,nl4,exact,3977
+24089,8192,one,nl4,none,2
+24089,8192,one,nl4,subject=0 object=1 relation=1,46
+24089,8192,one,nl4,subject=1 object=0 relation=1,57
+24089,8192,one,nl4,subject=1 object=2 relation=1,12
+24089,8192,one,nl4,subject=2 object=1 relation=1,2
+24089,8192,one,window,exact,3928
+24089,8192,one,window,none,23
+24089,8192,one,window,subject=0 object=1 relation=1,74
+24089,8192,one,window,subject=1 object=0 relation=1,65
+24089,8192,one,window,subject=1 object=0 relation=2,2
+24089,8192,one,window,subject=1 object=2 relation=1,2
+24089,8192,one,window,subject=2 object=1 relation=1,2
+24089,8192,one,matched,exact,3835
+24089,8192,one,matched,none,26
+24089,8192,one,matched,subject=0 object=1 relation=1,108
+24089,8192,one,matched,subject=1 object=0 relation=1,123
+24089,8192,one,matched,subject=1 object=2 relation=1,2
+24089,8192,one,matched,subject=2 object=1 relation=1,2
+24089,8192,one,isolated,exact,3296
+24089,8192,one,isolated,none,60
+24089,8192,one,isolated,subject=0 object=1 relation=1,154
+24089,8192,one,isolated,subject=0 object=3 relation=1,4
+24089,8192,one,isolated,subject=1 object=0 relation=1,186
+24089,8192,one,isolated,subject=1 object=0 relation=2,8
+24089,8192,one,isolated,subject=1 object=1 relation=2,1
+24089,8192,one,isolated,subject=1 object=2 relation=1,144
+24089,8192,one,isolated,subject=2 object=1 relation=1,17
+24089,8192,one,isolated,subject=3 object=0 relation=1,2
+24089,8192,one,isolated,wrong_commit,224
+24089,8192,one,combined,exact,3967
+24089,8192,one,combined,none,18
+24089,8192,one,combined,subject=0 object=1 relation=1,46
+24089,8192,one,combined,subject=1 object=0 relation=1,65
+24089,8192,one,bare,exact,3800
+24089,8192,one,bare,none,42
+24089,8192,one,bare,subject=0 object=1 relation=1,89
+24089,8192,one,bare,subject=1 object=0 relation=1,165
+24089,8192,one,local,exact,3989
+24089,8192,one,local,none,13
+24089,8192,one,local,subject=0 object=1 relation=1,52
+24089,8192,one,local,subject=1 object=0 relation=1,34
+24089,8192,one,local,subject=1 object=2 relation=1,4
+24089,8192,one,local,wrong_commit,4
+24089,8192,two,nl5,exact,4082
+24089,8192,two,nl5,none,5
+24089,8192,two,nl5,subject=0 object=1 relation=1,4
+24089,8192,two,nl5,subject=1 object=0 relation=1,5
+24089,8192,two,nl4,exact,3970
+24089,8192,two,nl4,subject=0 object=1 relation=1,59
+24089,8192,two,nl4,subject=0 object=1 relation=2,2
+24089,8192,two,nl4,subject=1 object=0 relation=1,55
+24089,8192,two,nl4,subject=1 object=2 relation=1,10
+24089,8192,two,window,exact,3947
+24089,8192,two,window,none,30
+24089,8192,two,window,subject=0 object=1 relation=1,60
+24089,8192,two,window,subject=1 object=0 relation=1,57
+24089,8192,two,window,subject=1 object=1 relation=2,2
+24089,8192,two,matched,exact,3800
+24089,8192,two,matched,none,54
+24089,8192,two,matched,subject=0 object=1 relation=1,100
+24089,8192,two,matched,subject=1 object=0 relation=1,134
+24089,8192,two,matched,subject=1 object=2 relation=1,4
+24089,8192,two,matched,wrong_commit,4
+24089,8192,two,isolated,exact,3322
+24089,8192,two,isolated,none,44
+24089,8192,two,isolated,subject=0 object=1 relation=1,134
+24089,8192,two,isolated,subject=1 object=0 relation=1,204
+24089,8192,two,isolated,subject=1 object=0 relation=2,21
+24089,8192,two,isolated,subject=1 object=1 relation=2,2
+24089,8192,two,isolated,subject=1 object=2 relation=1,131
+24089,8192,two,isolated,subject=2 object=1 relation=1,17
+24089,8192,two,isolated,wrong_commit,221
+24089,8192,two,combined,exact,3938
+24089,8192,two,combined,none,20
+24089,8192,two,combined,subject=0 object=1 relation=1,48
+24089,8192,two,combined,subject=1 object=0 relation=1,90
+24089,8192,two,bare,exact,3804
+24089,8192,two,bare,none,45
+24089,8192,two,bare,subject=0 object=1 relation=1,73
+24089,8192,two,bare,subject=1 object=0 relation=1,172
+24089,8192,two,bare,wrong_commit,2
+24089,8192,two,local,exact,3969
+24089,8192,two,local,none,26
+24089,8192,two,local,subject=0 object=1 relation=1,46
+24089,8192,two,local,subject=1 object=0 relation=1,41
+24089,8192,two,local,subject=1 object=2 relation=1,2
+24089,8192,two,local,wrong_commit,12
+24089,8192,three,nl5,exact,4077
+24089,8192,three,nl5,none,4
+24089,8192,three,nl5,subject=0 object=1 relation=1,8
+24089,8192,three,nl5,subject=1 object=0 relation=1,7
+24089,8192,three,nl4,exact,3995
+24089,8192,three,nl4,subject=0 object=1 relation=1,64
+24089,8192,three,nl4,subject=1 object=0 relation=1,29
+24089,8192,three,nl4,subject=1 object=2 relation=1,8
+24089,8192,three,window,exact,3912
+24089,8192,three,window,none,23
+24089,8192,three,window,subject=0 object=1 relation=1,74
+24089,8192,three,window,subject=1 object=0 relation=1,85
+24089,8192,three,window,subject=1 object=1 relation=2,2
+24089,8192,three,matched,exact,3812
+24089,8192,three,matched,none,36
+24089,8192,three,matched,subject=0 object=1 relation=1,120
+24089,8192,three,matched,subject=1 object=0 relation=1,120
+24089,8192,three,matched,subject=1 object=2 relation=1,2
+24089,8192,three,matched,subject=2 object=1 relation=1,6
+24089,8192,three,isolated,exact,3283
+24089,8192,three,isolated,none,60
+24089,8192,three,isolated,subject=0 object=1 relation=1,134
+24089,8192,three,isolated,subject=1 object=0 relation=1,206
+24089,8192,three,isolated,subject=1 object=0 relation=2,17
+24089,8192,three,isolated,subject=1 object=1 relation=2,3
+24089,8192,three,isolated,subject=1 object=2 relation=1,154
+24089,8192,three,isolated,subject=2 object=1 relation=1,21
+24089,8192,three,isolated,wrong_commit,218
+24089,8192,three,combined,exact,3935
+24089,8192,three,combined,none,21
+24089,8192,three,combined,subject=0 object=1 relation=1,63
+24089,8192,three,combined,subject=1 object=0 relation=1,77
+24089,8192,three,bare,exact,3850
+24089,8192,three,bare,none,24
+24089,8192,three,bare,subject=0 object=1 relation=1,68
+24089,8192,three,bare,subject=1 object=0 relation=1,154
+24089,8192,three,local,exact,3994
+24089,8192,three,local,none,24
+24089,8192,three,local,subject=0 object=1 relation=1,56
+24089,8192,three,local,subject=1 object=0 relation=1,14
+24089,8192,three,local,subject=1 object=0 relation=2,2
+24089,8192,three,local,wrong_commit,6
+24089,8192,overwrite,nl5,exact,4079
+24089,8192,overwrite,nl5,none,1
+24089,8192,overwrite,nl5,subject=0 object=1 relation=1,8
+24089,8192,overwrite,nl5,subject=1 object=0 relation=1,8
+24089,8192,overwrite,nl4,exact,3964
+24089,8192,overwrite,nl4,subject=0 object=1 relation=1,52
+24089,8192,overwrite,nl4,subject=0 object=1 relation=2,2
+24089,8192,overwrite,nl4,subject=1 object=0 relation=1,67
+24089,8192,overwrite,nl4,subject=1 object=2 relation=1,11
+24089,8192,overwrite,window,exact,3917
+24089,8192,overwrite,window,none,19
+24089,8192,overwrite,window,subject=0 object=1 relation=1,48
+24089,8192,overwrite,window,subject=1 object=0 relation=1,112
+24089,8192,overwrite,matched,exact,3782
+24089,8192,overwrite,matched,none,48
+24089,8192,overwrite,matched,subject=0 object=1 relation=1,110
+24089,8192,overwrite,matched,subject=1 object=0 relation=1,144
+24089,8192,overwrite,matched,subject=1 object=2 relation=1,10
+24089,8192,overwrite,matched,subject=2 object=1 relation=1,2
+24089,8192,overwrite,isolated,exact,3301
+24089,8192,overwrite,isolated,none,61
+24089,8192,overwrite,isolated,subject=0 object=1 relation=1,141
+24089,8192,overwrite,isolated,subject=1 object=0 relation=1,186
+24089,8192,overwrite,isolated,subject=1 object=0 relation=2,10
+24089,8192,overwrite,isolated,subject=1 object=1 relation=2,2
+24089,8192,overwrite,isolated,subject=1 object=2 relation=1,141
+24089,8192,overwrite,isolated,subject=2 object=1 relation=1,14
+24089,8192,overwrite,isolated,wrong_commit,240
+24089,8192,overwrite,combined,exact,3939
+24089,8192,overwrite,combined,none,27
+24089,8192,overwrite,combined,subject=0 object=1 relation=1,50
+24089,8192,overwrite,combined,subject=0 object=1 relation=2,2
+24089,8192,overwrite,combined,subject=1 object=0 relation=1,78
+24089,8192,overwrite,bare,exact,3823
+24089,8192,overwrite,bare,none,34
+24089,8192,overwrite,bare,subject=0 object=1 relation=1,73
+24089,8192,overwrite,bare,subject=1 object=0 relation=1,164
+24089,8192,overwrite,bare,wrong_commit,2
+24089,8192,overwrite,local,exact,4002
+24089,8192,overwrite,local,none,8
+24089,8192,overwrite,local,subject=0 object=1 relation=1,45
+24089,8192,overwrite,local,subject=1 object=0 relation=1,34
+24089,8192,overwrite,local,subject=1 object=0 relation=2,1
+24089,8192,overwrite,local,wrong_commit,6
+24089,8192,passive,nl5,exact,4061
+24089,8192,passive,nl5,subject=0 object=1 relation=1,2
+24089,8192,passive,nl5,subject=1 object=0 relation=1,29
+24089,8192,passive,nl5,wrong_commit,4
+24089,8192,passive,nl4,exact,3976
+24089,8192,passive,nl4,none,4
+24089,8192,passive,nl4,subject=0 object=1 relation=1,32
+24089,8192,passive,nl4,subject=1 object=0 relation=1,69
+24089,8192,passive,nl4,subject=1 object=2 relation=1,6
+24089,8192,passive,nl4,subject=2 object=1 relation=1,9
+24089,8192,passive,window,exact,3989
+24089,8192,passive,window,none,6
+24089,8192,passive,window,subject=0 object=1 relation=1,30
+24089,8192,passive,window,subject=1 object=0 relation=1,71
+24089,8192,passive,matched,exact,3704
+24089,8192,passive,matched,none,22
+24089,8192,passive,matched,subject=0 object=1 relation=1,58
+24089,8192,passive,matched,subject=1 object=0 relation=1,136
+24089,8192,passive,matched,subject=1 object=2 relation=1,6
+24089,8192,passive,matched,subject=2 object=1 relation=1,2
+24089,8192,passive,matched,wrong_commit,168
+24089,8192,passive,isolated,exact,3229
+24089,8192,passive,isolated,none,35
+24089,8192,passive,isolated,subject=0 object=1 relation=1,85
+24089,8192,passive,isolated,subject=1 object=0 relation=1,260
+24089,8192,passive,isolated,subject=1 object=1 relation=2,17
+24089,8192,passive,isolated,subject=1 object=2 relation=1,62
+24089,8192,passive,isolated,subject=2 object=1 relation=1,14
+24089,8192,passive,isolated,subject=3 object=0 relation=1,6
+24089,8192,passive,isolated,wrong_commit,388
+24089,8192,passive,combined,exact,3875
+24089,8192,passive,combined,none,22
+24089,8192,passive,combined,subject=0 object=1 relation=1,58
+24089,8192,passive,combined,subject=1 object=0 relation=1,141
+24089,8192,passive,bare,exact,3607
+24089,8192,passive,bare,none,35
+24089,8192,passive,bare,subject=0 object=1 relation=1,75
+24089,8192,passive,bare,subject=1 object=0 relation=0,12
+24089,8192,passive,bare,subject=1 object=0 relation=1,161
+24089,8192,passive,bare,subject=1 object=1 relation=0,206
+24089,8192,passive,local,exact,4026
+24089,8192,passive,local,none,6
+24089,8192,passive,local,subject=0 object=1 relation=1,21
+24089,8192,passive,local,subject=1 object=0 relation=1,35
+24089,8192,passive,local,wrong_commit,8
+24089,2048,one,nl5,exact,4077
+24089,2048,one,nl5,none,8
+24089,2048,one,nl5,subject=0 object=1 relation=1,7
+24089,2048,one,nl5,subject=0 object=1 relation=2,2
+24089,2048,one,nl5,subject=1 object=0 relation=1,2
+24089,2048,one,nl4,exact,3958
+24089,2048,one,nl4,subject=0 object=1 relation=1,82
+24089,2048,one,nl4,subject=1 object=0 relation=1,49
+24089,2048,one,nl4,subject=1 object=2 relation=1,5
+24089,2048,one,nl4,wrong_commit,2
+24089,2048,one,window,exact,3890
+24089,2048,one,window,none,32
+24089,2048,one,window,subject=0 object=1 relation=1,63
+24089,2048,one,window,subject=1 object=0 relation=1,109
+24089,2048,one,window,subject=1 object=1 relation=2,2
+24089,2048,one,matched,exact,3776
+24089,2048,one,matched,none,64
+24089,2048,one,matched,subject=0 object=1 relation=1,109
+24089,2048,one,matched,subject=1 object=0 relation=1,143
+24089,2048,one,matched,subject=1 object=2 relation=1,2
+24089,2048,one,matched,subject=2 object=1 relation=1,2
+24089,2048,one,isolated,exact,3346
+24089,2048,one,isolated,none,64
+24089,2048,one,isolated,subject=0 object=1 relation=1,120
+24089,2048,one,isolated,subject=0 object=1 relation=2,2
+24089,2048,one,isolated,subject=1 object=0 relation=1,201
+24089,2048,one,isolated,subject=1 object=0 relation=2,8
+24089,2048,one,isolated,subject=1 object=1 relation=2,2
+24089,2048,one,isolated,subject=1 object=2 relation=1,125
+24089,2048,one,isolated,subject=2 object=1 relation=1,16
+24089,2048,one,isolated,wrong_commit,212
+24089,2048,one,combined,exact,3917
+24089,2048,one,combined,none,36
+24089,2048,one,combined,subject=0 object=1 relation=1,49
+24089,2048,one,combined,subject=1 object=0 relation=1,94
+24089,2048,one,bare,exact,3834
+24089,2048,one,bare,none,24
+24089,2048,one,bare,subject=0 object=1 relation=1,70
+24089,2048,one,bare,subject=1 object=0 relation=1,168
+24089,2048,one,local,exact,3982
+24089,2048,one,local,none,20
+24089,2048,one,local,subject=0 object=1 relation=1,55
+24089,2048,one,local,subject=1 object=0 relation=1,31
+24089,2048,one,local,wrong_commit,8
+24089,2048,two,nl5,exact,4078
+24089,2048,two,nl5,none,2
+24089,2048,two,nl5,subject=0 object=1 relation=1,12
+24089,2048,two,nl5,subject=1 object=0 relation=1,4
+24089,2048,two,nl4,exact,3966
+24089,2048,two,nl4,none,2
+24089,2048,two,nl4,subject=0 object=1 relation=1,74
+24089,2048,two,nl4,subject=0 object=1 relation=2,2
+24089,2048,two,nl4,subject=1 object=0 relation=1,37
+24089,2048,two,nl4,subject=1 object=2 relation=1,13
+24089,2048,two,nl4,subject=2 object=1 relation=1,2
+24089,2048,two,window,exact,3915
+24089,2048,two,window,none,33
+24089,2048,two,window,subject=0 object=1 relation=1,74
+24089,2048,two,window,subject=1 object=0 relation=1,71
+24089,2048,two,window,subject=1 object=1 relation=2,1
+24089,2048,two,window,subject=2 object=1 relation=1,2
+24089,2048,two,matched,exact,3801
+24089,2048,two,matched,none,63
+24089,2048,two,matched,subject=0 object=1 relation=1,111
+24089,2048,two,matched,subject=1 object=0 relation=1,119
+24089,2048,two,matched,subject=1 object=2 relation=1,2
+24089,2048,two,isolated,exact,3347
+24089,2048,two,isolated,none,72
+24089,2048,two,isolated,subject=0 object=1 relation=1,118
+24089,2048,two,isolated,subject=0 object=1 relation=2,2
+24089,2048,two,isolated,subject=1 object=0 relation=1,188
+24089,2048,two,isolated,subject=1 object=0 relation=2,5
+24089,2048,two,isolated,subject=1 object=2 relation=1,142
+24089,2048,two,isolated,subject=2 object=1 relation=1,6
+24089,2048,two,isolated,wrong_commit,216
+24089,2048,two,combined,exact,3956
+24089,2048,two,combined,none,23
+24089,2048,two,combined,subject=0 object=1 relation=1,46
+24089,2048,two,combined,subject=1 object=0 relation=1,71
+24089,2048,two,bare,exact,3828
+24089,2048,two,bare,none,44
+24089,2048,two,bare,subject=0 object=1 relation=1,49
+24089,2048,two,bare,subject=1 object=0 relation=1,175
+24089,2048,two,local,exact,4003
+24089,2048,two,local,none,18
+24089,2048,two,local,subject=0 object=1 relation=1,48
+24089,2048,two,local,subject=1 object=0 relation=1,24
+24089,2048,two,local,subject=1 object=2 relation=1,2
+24089,2048,two,local,wrong_commit,1
+24089,2048,three,nl5,exact,4086
+24089,2048,three,nl5,none,4
+24089,2048,three,nl5,subject=0 object=1 relation=1,4
+24089,2048,three,nl5,subject=1 object=0 relation=1,2
+24089,2048,three,nl4,exact,3982
+24089,2048,three,nl4,none,2
+24089,2048,three,nl4,subject=0 object=1 relation=1,68
+24089,2048,three,nl4,subject=1 object=0 relation=1,34
+24089,2048,three,nl4,subject=1 object=2 relation=1,10
+24089,2048,three,window,exact,3891
+24089,2048,three,window,none,32
+24089,2048,three,window,subject=0 object=1 relation=1,88
+24089,2048,three,window,subject=1 object=0 relation=1,83
+24089,2048,three,window,subject=2 object=1 relation=1,2
+24089,2048,three,matched,exact,3765
+24089,2048,three,matched,none,51
+24089,2048,three,matched,subject=0 object=1 relation=1,147
+24089,2048,three,matched,subject=1 object=0 relation=1,131
+24089,2048,three,matched,subject=1 object=2 relation=1,2
+24089,2048,three,isolated,exact,3222
+24089,2048,three,isolated,none,66
+24089,2048,three,isolated,subject=0 object=1 relation=1,152
+24089,2048,three,isolated,subject=1 object=0 relation=1,199
+24089,2048,three,isolated,subject=1 object=0 relation=2,16
+24089,2048,three,isolated,subject=1 object=2 relation=1,157
+24089,2048,three,isolated,subject=2 object=1 relation=1,33
+24089,2048,three,isolated,wrong_commit,251
+24089,2048,three,combined,exact,3937
+24089,2048,three,combined,none,22
+24089,2048,three,combined,subject=0 object=1 relation=1,56
+24089,2048,three,combined,subject=1 object=0 relation=1,81
+24089,2048,three,bare,exact,3827
+24089,2048,three,bare,none,31
+24089,2048,three,bare,subject=0 object=1 relation=1,65
+24089,2048,three,bare,subject=1 object=0 relation=1,173
+24089,2048,three,local,exact,3972
+24089,2048,three,local,none,20
+24089,2048,three,local,subject=0 object=1 relation=1,71
+24089,2048,three,local,subject=1 object=0 relation=1,25
+24089,2048,three,local,subject=1 object=2 relation=1,2
+24089,2048,three,local,wrong_commit,6
+24089,2048,overwrite,nl5,exact,4082
+24089,2048,overwrite,nl5,none,4
+24089,2048,overwrite,nl5,subject=0 object=1 relation=1,8
+24089,2048,overwrite,nl5,subject=1 object=0 relation=1,2
+24089,2048,overwrite,nl4,exact,3981
+24089,2048,overwrite,nl4,none,2
+24089,2048,overwrite,nl4,subject=0 object=1 relation=1,68
+24089,2048,overwrite,nl4,subject=1 object=0 relation=1,36
+24089,2048,overwrite,nl4,subject=1 object=2 relation=1,7
+24089,2048,overwrite,nl4,subject=2 object=1 relation=1,2
+24089,2048,overwrite,window,exact,3911
+24089,2048,overwrite,window,none,23
+24089,2048,overwrite,window,subject=0 object=1 relation=1,83
+24089,2048,overwrite,window,subject=1 object=0 relation=1,79
+24089,2048,overwrite,matched,exact,3795
+24089,2048,overwrite,matched,none,38
+24089,2048,overwrite,matched,subject=0 object=1 relation=1,120
+24089,2048,overwrite,matched,subject=1 object=0 relation=1,137
+24089,2048,overwrite,matched,subject=1 object=2 relation=1,4
+24089,2048,overwrite,matched,wrong_commit,2
+24089,2048,overwrite,isolated,exact,3264
+24089,2048,overwrite,isolated,none,68
+24089,2048,overwrite,isolated,subject=0 object=1 relation=1,160
+24089,2048,overwrite,isolated,subject=0 object=1 relation=2,2
+24089,2048,overwrite,isolated,subject=1 object=0 relation=1,208
+24089,2048,overwrite,isolated,subject=1 object=0 relation=2,18
+24089,2048,overwrite,isolated,subject=1 object=1 relation=2,2
+24089,2048,overwrite,isolated,subject=1 object=2 relation=1,130
+24089,2048,overwrite,isolated,subject=2 object=1 relation=1,27
+24089,2048,overwrite,isolated,wrong_commit,217
+24089,2048,overwrite,combined,exact,3970
+24089,2048,overwrite,combined,none,20
+24089,2048,overwrite,combined,subject=0 object=1 relation=1,52
+24089,2048,overwrite,combined,subject=1 object=0 relation=1,54
+24089,2048,overwrite,bare,exact,3830
+24089,2048,overwrite,bare,none,33
+24089,2048,overwrite,bare,subject=0 object=1 relation=1,72
+24089,2048,overwrite,bare,subject=1 object=0 relation=1,160
+24089,2048,overwrite,bare,subject=1 object=2 relation=1,1
+24089,2048,overwrite,local,exact,3985
+24089,2048,overwrite,local,none,15
+24089,2048,overwrite,local,subject=0 object=1 relation=1,59
+24089,2048,overwrite,local,subject=1 object=0 relation=1,35
+24089,2048,overwrite,local,wrong_commit,2
+24089,2048,passive,nl5,exact,4035
+24089,2048,passive,nl5,none,2
+24089,2048,passive,nl5,subject=0 object=1 relation=1,4
+24089,2048,passive,nl5,subject=0 object=1 relation=2,2
+24089,2048,passive,nl5,subject=1 object=0 relation=1,42
+24089,2048,passive,nl5,wrong_commit,11
+24089,2048,passive,nl4,exact,3943
+24089,2048,passive,nl4,subject=0 object=1 relation=1,48
+24089,2048,passive,nl4,subject=1 object=0 relation=1,96
+24089,2048,passive,nl4,subject=1 object=2 relation=1,8
+24089,2048,passive,nl4,subject=2 object=1 relation=1,1
+24089,2048,passive,window,exact,3937
+24089,2048,passive,window,none,20
+24089,2048,passive,window,subject=0 object=1 relation=1,42
+24089,2048,passive,window,subject=1 object=0 relation=1,97
+24089,2048,passive,matched,exact,3683
+24089,2048,passive,matched,none,32
+24089,2048,passive,matched,subject=0 object=1 relation=1,62
+24089,2048,passive,matched,subject=1 object=0 relation=1,147
+24089,2048,passive,matched,subject=1 object=1 relation=2,2
+24089,2048,passive,matched,subject=1 object=2 relation=1,5
+24089,2048,passive,matched,wrong_commit,165
+24089,2048,passive,isolated,exact,3150
+24089,2048,passive,isolated,none,35
+24089,2048,passive,isolated,subject=0 object=1 relation=1,83
+24089,2048,passive,isolated,subject=1 object=0 relation=1,310
+24089,2048,passive,isolated,subject=1 object=0 relation=2,14
+24089,2048,passive,isolated,subject=1 object=1 relation=2,12
+24089,2048,passive,isolated,subject=1 object=2 relation=1,77
+24089,2048,passive,isolated,subject=2 object=1 relation=1,16
+24089,2048,passive,isolated,subject=3 object=0 relation=1,5
+24089,2048,passive,isolated,wrong_commit,394
+24089,2048,passive,combined,exact,3853
+24089,2048,passive,combined,none,10
+24089,2048,passive,combined,subject=0 object=1 relation=1,56
+24089,2048,passive,combined,subject=1 object=0 relation=1,177
+24089,2048,passive,bare,exact,3589
+24089,2048,passive,bare,none,12
+24089,2048,passive,bare,subject=0 object=1 relation=1,82
+24089,2048,passive,bare,subject=1 object=0 relation=0,28
+24089,2048,passive,bare,subject=1 object=0 relation=1,202
+24089,2048,passive,bare,subject=1 object=1 relation=0,183
+24089,2048,passive,local,exact,3972
+24089,2048,passive,local,none,14
+24089,2048,passive,local,subject=0 object=1 relation=1,34
+24089,2048,passive,local,subject=1 object=0 relation=1,64
+24089,2048,passive,local,wrong_commit,12
