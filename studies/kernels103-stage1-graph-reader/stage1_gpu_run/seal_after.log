@@ -1,0 +1,29 @@
+Wed Dec 30 21:31:19 UTC 2026
+arms_spec.py: OK
+audit_102_heads.py: OK
+benchmark_gen.py: OK
+binding_census.py: OK
+causal_span_tokenizer.py: OK
+diagnostic_replay.py: OK
+graph_ledger.py: OK
+import_102.py: OK
+mutate_stage1_harness.py: OK
+neural_checks.py: OK
+reader.py: OK
+run_gpu_stage1.py: OK
+run_r4.py: OK
+telemetry.py: OK
+training.py: OK
+training_data.py: OK
+verify_stage1_harness.py: OK
+PROTOCOL.md: OK
+R4_PARITY.json: OK
+fixtures/binding102.json: OK
+fixtures/frozen102.json.gz: OK
+fixtures/heads_cpu.json: OK
+fixtures/parser_cpu.json: OK
+fixtures/replay102.json: OK
+fixtures/source.json: OK
+fixtures/splits.json: OK
+PASS tokenizer hygiene ledger stimuli factorial parity promotion evidence
+1f5a4e1451f499d098d51b9c291a07cd4eb4bf107bef02923d5179359348dcf2  SHA256SUMS

@@ -1,0 +1,54 @@
+{
+  "102/24017/0/clean": [
+    {
+      "mode": "byte",
+      "tokens": 73843,
+      "extra_proposals": 0,
+      "parser_ns": 10890462,
+      "parser_us_per_tok": "0.147",
+      "peak_bytes": 408
+    },
+    {
+      "mode": "pool",
+      "tokens": 73843,
+      "extra_proposals": 11923,
+      "parser_ns": 24670264,
+      "parser_us_per_tok": "0.334",
+      "peak_bytes": 570
+    },
+    {
+      "mode": "typed",
+      "tokens": 73843,
+      "extra_proposals": 11923,
+      "parser_ns": 24330287,
+      "parser_us_per_tok": "0.329",
+      "peak_bytes": 570
+    }
+  ],
+  "ood/24017/4096/3/cross_update": [
+    {
+      "mode": "byte",
+      "tokens": 4096,
+      "extra_proposals": 0,
+      "parser_ns": 591187,
+      "parser_us_per_tok": "0.144",
+      "peak_bytes": 408
+    },
+    {
+      "mode": "pool",
+      "tokens": 4096,
+      "extra_proposals": 680,
+      "parser_ns": 1406558,
+      "parser_us_per_tok": "0.343",
+      "peak_bytes": 566
+    },
+    {
+      "mode": "typed",
+      "tokens": 4096,
+      "extra_proposals": 680,
+      "parser_ns": 1394439,
+      "parser_us_per_tok": "0.340",
+      "peak_bytes": 566
+    }
+  ]
+}
