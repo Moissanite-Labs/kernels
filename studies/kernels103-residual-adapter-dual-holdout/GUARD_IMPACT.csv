@@ -1,0 +1,7 @@
+split,seed,raw_retract_absent,raw_retract_same,raw_retract_conflict,revocation_delta,false_deletion_delta,answer_delta,observed_conflict_blocks
+T1,24017,78,62,0,0,0,0,0
+T1,24043,69,69,0,0,0,0,0
+T1,24089,71,71,0,0,0,0,0
+T2,24017,72,72,0,0,0,0,0
+T2,24043,70,70,0,0,0,0,0
+T2,24089,72,72,0,0,0,0,0

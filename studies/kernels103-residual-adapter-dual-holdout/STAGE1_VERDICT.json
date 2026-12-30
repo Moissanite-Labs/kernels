@@ -1,0 +1,1627 @@
+{
+  "batteries": {
+    "T1_24017": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 54,
+          "counts": [
+            122,
+            0,
+            0,
+            72,
+            62,
+            0,
+            268,
+            62,
+            266,
+            984,
+            72,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            16,
+            12,
+            13,
+            13
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 47,
+          "counts": [
+            112,
+            0,
+            0,
+            71,
+            62,
+            0,
+            256,
+            62,
+            254,
+            972,
+            71,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            1.5523901581764221,
+            0.832622230052948
+          ],
+          "hops": [
+            14,
+            11,
+            13,
+            9
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 42,
+          "counts": [
+            112,
+            0,
+            0,
+            65,
+            62,
+            0,
+            244,
+            62,
+            242,
+            958,
+            65,
+            70,
+            78,
+            0
+          ],
+          "cut": [
+            2.0974940955638885,
+            0.660492293536663
+          ],
+          "hops": [
+            14,
+            10,
+            10,
+            8
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 42,
+          "counts": [
+            112,
+            0,
+            0,
+            65,
+            62,
+            0,
+            244,
+            62,
+            242,
+            958,
+            65,
+            70,
+            78,
+            0
+          ],
+          "cut": [
+            2.0974940955638885,
+            0.660492293536663
+          ],
+          "hops": [
+            14,
+            10,
+            10,
+            8
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 42,
+          "counts": [
+            112,
+            0,
+            0,
+            63,
+            62,
+            0,
+            240,
+            62,
+            238,
+            954,
+            63,
+            70,
+            0,
+            0
+          ],
+          "cut": [
+            1.9081197381019592,
+            0.6765896826982498
+          ],
+          "hops": [
+            14,
+            10,
+            10,
+            8
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "correct": 20,
+          "counts": [
+            96,
+            81,
+            2,
+            71,
+            58,
+            0,
+            323,
+            60,
+            323,
+            850,
+            71,
+            61,
+            0,
+            0
+          ],
+          "cut": [
+            -3.364444613456726,
+            -5.252252504229546
+          ],
+          "hops": [
+            7,
+            5,
+            6,
+            2
+          ],
+          "validation": true
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 72,
+          "counts": [
+            144,
+            0,
+            0,
+            72,
+            62,
+            0,
+            288,
+            62,
+            288,
+            1008,
+            72,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "7a488c3d580e5bf179122c33706008b0a611842787a5a429b0c312939b6ca4e6",
+      "streams": "97247e097de504d08f54d8aa7ee38631619ff9e6e55961dbd0cbab5e5ffd59ae",
+      "tape_sha": "c2283999bd233ccb34ea9e47a79889445fbeec70c32590038482323f7e10ec62"
+    },
+    "T1_24043": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 53,
+          "counts": [
+            122,
+            0,
+            0,
+            72,
+            69,
+            0,
+            270,
+            69,
+            270,
+            980,
+            72,
+            69,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            15,
+            15,
+            13,
+            10
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 56,
+          "counts": [
+            124,
+            0,
+            0,
+            72,
+            69,
+            0,
+            272,
+            69,
+            272,
+            982,
+            72,
+            69,
+            0,
+            0
+          ],
+          "cut": [
+            -0.7304271459579468,
+            -0.2666391134262085
+          ],
+          "hops": [
+            16,
+            15,
+            14,
+            11
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 55,
+          "counts": [
+            122,
+            0,
+            0,
+            72,
+            69,
+            0,
+            269,
+            69,
+            269,
+            980,
+            72,
+            69,
+            69,
+            0
+          ],
+          "cut": [
+            -0.33344197273254395,
+            -0.7994641065597534
+          ],
+          "hops": [
+            15,
+            16,
+            13,
+            11
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 55,
+          "counts": [
+            122,
+            0,
+            0,
+            72,
+            69,
+            0,
+            269,
+            69,
+            269,
+            980,
+            72,
+            69,
+            69,
+            0
+          ],
+          "cut": [
+            -0.33344197273254395,
+            -0.7994641065597534
+          ],
+          "hops": [
+            15,
+            16,
+            13,
+            11
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 56,
+          "counts": [
+            120,
+            0,
+            0,
+            72,
+            69,
+            0,
+            266,
+            69,
+            266,
+            978,
+            72,
+            69,
+            0,
+            0
+          ],
+          "cut": [
+            -0.3103952407836914,
+            -0.7535371780395508
+          ],
+          "hops": [
+            15,
+            16,
+            14,
+            11
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "correct": 21,
+          "counts": [
+            100,
+            67,
+            6,
+            70,
+            48,
+            0,
+            319,
+            54,
+            319,
+            789,
+            68,
+            48,
+            0,
+            0
+          ],
+          "cut": [
+            -1.1623352766036987,
+            -6.696867853403091
+          ],
+          "hops": [
+            7,
+            8,
+            2,
+            4
+          ],
+          "validation": true
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 72,
+          "counts": [
+            144,
+            0,
+            0,
+            72,
+            72,
+            0,
+            288,
+            72,
+            288,
+            1008,
+            72,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "7aeceee918f427d9c210614259910a55eb5d5f34f9966342fc61f19ec1d9c189",
+      "streams": "eee88c5e19c4d850979cb22d5213cd51c7e1af20aadeb99b74e8c8307d1e1ffb",
+      "tape_sha": "5ab957678f5f108ff7c3808c704ae0d37e287ec8ab4ad2bc1ff110594fc68b4e"
+    },
+    "T1_24089": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 50,
+          "counts": [
+            124,
+            0,
+            0,
+            72,
+            71,
+            0,
+            268,
+            71,
+            268,
+            986,
+            72,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            16,
+            15,
+            9,
+            10
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 44,
+          "counts": [
+            120,
+            0,
+            0,
+            71,
+            71,
+            0,
+            262,
+            71,
+            262,
+            980,
+            71,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            1.0899471640586853,
+            0.4839661717414856
+          ],
+          "hops": [
+            16,
+            14,
+            5,
+            9
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 49,
+          "counts": [
+            120,
+            0,
+            0,
+            72,
+            71,
+            0,
+            264,
+            71,
+            264,
+            982,
+            72,
+            71,
+            71,
+            0
+          ],
+          "cut": [
+            1.8939591646194458,
+            0.10181891918182373
+          ],
+          "hops": [
+            16,
+            15,
+            7,
+            11
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 49,
+          "counts": [
+            120,
+            0,
+            0,
+            72,
+            71,
+            0,
+            264,
+            71,
+            264,
+            982,
+            72,
+            71,
+            71,
+            0
+          ],
+          "cut": [
+            1.8939591646194458,
+            0.10181891918182373
+          ],
+          "hops": [
+            16,
+            15,
+            7,
+            11
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 48,
+          "counts": [
+            120,
+            0,
+            0,
+            72,
+            71,
+            0,
+            264,
+            71,
+            264,
+            982,
+            72,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            1.9157002866268158,
+            0.11556220054626465
+          ],
+          "hops": [
+            16,
+            15,
+            7,
+            10
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "correct": 18,
+          "counts": [
+            100,
+            98,
+            11,
+            72,
+            67,
+            0,
+            346,
+            78,
+            346,
+            830,
+            72,
+            62,
+            0,
+            0
+          ],
+          "cut": [
+            -4.965655505657196,
+            -3.97819060087204
+          ],
+          "hops": [
+            9,
+            7,
+            0,
+            2
+          ],
+          "validation": false
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 72,
+          "counts": [
+            144,
+            0,
+            0,
+            72,
+            72,
+            0,
+            288,
+            72,
+            288,
+            1008,
+            72,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "c435c52d5ee796cab1561a589e48ee6761e3ced744845e1ca2a8f85f5a606498",
+      "streams": "72724ab8b64e43b16a2bccdeb310831f8f0fb326171e40b666fe106ad2fa446d",
+      "tape_sha": "fcd9bed17d984b19a051dce775f1c6b582e7c78e931d709c33c4a8c070c2987e"
+    },
+    "T2_24017": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 39,
+          "counts": [
+            106,
+            20,
+            0,
+            68,
+            71,
+            0,
+            272,
+            71,
+            264,
+            946,
+            68,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            15,
+            12,
+            6,
+            6
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 29,
+          "counts": [
+            96,
+            10,
+            0,
+            62,
+            72,
+            0,
+            238,
+            72,
+            230,
+            934,
+            62,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            1.5523901581764221,
+            0.832622230052948
+          ],
+          "hops": [
+            13,
+            10,
+            3,
+            3
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 30,
+          "counts": [
+            92,
+            10,
+            0,
+            63,
+            72,
+            0,
+            236,
+            72,
+            228,
+            930,
+            63,
+            72,
+            72,
+            0
+          ],
+          "cut": [
+            2.0974940955638885,
+            0.660492293536663
+          ],
+          "hops": [
+            12,
+            9,
+            4,
+            5
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 30,
+          "counts": [
+            92,
+            10,
+            0,
+            63,
+            72,
+            0,
+            236,
+            72,
+            228,
+            930,
+            63,
+            72,
+            72,
+            0
+          ],
+          "cut": [
+            2.0974940955638885,
+            0.660492293536663
+          ],
+          "hops": [
+            12,
+            9,
+            4,
+            5
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 30,
+          "counts": [
+            92,
+            10,
+            0,
+            64,
+            72,
+            0,
+            238,
+            72,
+            230,
+            932,
+            64,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            1.9081197381019592,
+            0.6765896826982498
+          ],
+          "hops": [
+            12,
+            9,
+            4,
+            5
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "correct": 19,
+          "counts": [
+            85,
+            78,
+            3,
+            58,
+            72,
+            0,
+            287,
+            75,
+            279,
+            793,
+            58,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            -3.364444613456726,
+            -5.252252504229546
+          ],
+          "hops": [
+            10,
+            6,
+            0,
+            3
+          ],
+          "validation": true
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 71,
+          "counts": [
+            140,
+            0,
+            0,
+            70,
+            72,
+            0,
+            288,
+            72,
+            280,
+            1008,
+            70,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            18,
+            18,
+            18,
+            17
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "8ccdbfad504894f90b17a03ce9e46ea710aa8a6797d09e9503af7c8bbed9e704",
+      "streams": "55edf03f5e164ffdaf79a903574ccb19e1b00f54c1e62529fcd221e9244b7c9d",
+      "tape_sha": "7379f0234f5bd6265f3fc148bbb27e218462e9f4ce3fdf111d805ab1cfe34502"
+    },
+    "T2_24043": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 42,
+          "counts": [
+            110,
+            16,
+            0,
+            72,
+            71,
+            0,
+            272,
+            71,
+            272,
+            950,
+            72,
+            71,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            15,
+            9,
+            13,
+            5
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 47,
+          "counts": [
+            118,
+            16,
+            0,
+            72,
+            70,
+            0,
+            282,
+            70,
+            282,
+            956,
+            72,
+            70,
+            0,
+            0
+          ],
+          "cut": [
+            -0.7304271459579468,
+            -0.2666391134262085
+          ],
+          "hops": [
+            17,
+            10,
+            13,
+            7
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 48,
+          "counts": [
+            132,
+            18,
+            0,
+            72,
+            70,
+            0,
+            298,
+            70,
+            298,
+            974,
+            72,
+            70,
+            70,
+            0
+          ],
+          "cut": [
+            -0.33344197273254395,
+            -0.7994641065597534
+          ],
+          "hops": [
+            15,
+            11,
+            15,
+            7
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 48,
+          "counts": [
+            132,
+            18,
+            0,
+            72,
+            70,
+            0,
+            298,
+            70,
+            298,
+            974,
+            72,
+            70,
+            70,
+            0
+          ],
+          "cut": [
+            -0.33344197273254395,
+            -0.7994641065597534
+          ],
+          "hops": [
+            15,
+            11,
+            15,
+            7
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 50,
+          "counts": [
+            132,
+            18,
+            0,
+            72,
+            70,
+            0,
+            298,
+            70,
+            298,
+            974,
+            72,
+            70,
+            0,
+            0
+          ],
+          "cut": [
+            -0.3103952407836914,
+            -0.7535371780395508
+          ],
+          "hops": [
+            15,
+            12,
+            16,
+            7
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "correct": 11,
+          "counts": [
+            60,
+            61,
+            0,
+            60,
+            67,
+            0,
+            253,
+            67,
+            253,
+            764,
+            60,
+            65,
+            0,
+            0
+          ],
+          "cut": [
+            -1.1623352766036987,
+            -6.696867853403091
+          ],
+          "hops": [
+            5,
+            4,
+            2,
+            0
+          ],
+          "validation": true
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 68,
+          "counts": [
+            144,
+            0,
+            0,
+            72,
+            72,
+            0,
+            288,
+            72,
+            288,
+            1008,
+            72,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            17,
+            18,
+            17,
+            16
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "a12fc0ad28b570097dcdd9e2e9dd1ded4249d730c9820231df770143afd7d72a",
+      "streams": "d2ad9a3f647ec3255aa55997931114f589288b504a6dfa4c751ff306dbd47473",
+      "tape_sha": "493bfa1b57a59286fa95ec8c1af0af2c1371142367cac221471f9b11748ccaa7"
+    },
+    "T2_24089": {
+      "arms": {
+        "0a": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 40,
+          "counts": [
+            112,
+            10,
+            0,
+            66,
+            72,
+            0,
+            256,
+            72,
+            254,
+            938,
+            66,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            0.0,
+            0.0
+          ],
+          "hops": [
+            17,
+            10,
+            5,
+            8
+          ],
+          "validation": true
+        },
+        "0b": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 36,
+          "counts": [
+            106,
+            2,
+            0,
+            66,
+            72,
+            0,
+            242,
+            72,
+            240,
+            934,
+            66,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            1.0899471640586853,
+            0.4839661717414856
+          ],
+          "hops": [
+            16,
+            9,
+            6,
+            5
+          ],
+          "validation": true
+        },
+        "3R_Full": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 37,
+          "counts": [
+            106,
+            4,
+            0,
+            66,
+            72,
+            0,
+            244,
+            72,
+            242,
+            944,
+            66,
+            72,
+            72,
+            0
+          ],
+          "cut": [
+            1.8939591646194458,
+            0.10181891918182373
+          ],
+          "hops": [
+            16,
+            8,
+            6,
+            7
+          ],
+          "validation": true
+        },
+        "3R_Full_ObjGuard": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 37,
+          "counts": [
+            106,
+            4,
+            0,
+            66,
+            72,
+            0,
+            244,
+            72,
+            242,
+            944,
+            66,
+            72,
+            72,
+            0
+          ],
+          "cut": [
+            1.8939591646194458,
+            0.10181891918182373
+          ],
+          "hops": [
+            16,
+            8,
+            6,
+            7
+          ],
+          "validation": true
+        },
+        "3R_NoLedger": {
+          "G": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 36,
+          "counts": [
+            104,
+            4,
+            0,
+            66,
+            72,
+            0,
+            242,
+            72,
+            240,
+            942,
+            66,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            1.9157002866268158,
+            0.11556220054626465
+          ],
+          "hops": [
+            16,
+            8,
+            6,
+            6
+          ],
+          "validation": true
+        },
+        "3a_ref": {
+          "G": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "correct": 24,
+          "counts": [
+            96,
+            61,
+            1,
+            71,
+            72,
+            0,
+            301,
+            73,
+            299,
+            834,
+            71,
+            72,
+            0,
+            0
+          ],
+          "cut": [
+            -4.965655505657196,
+            -3.97819060087204
+          ],
+          "hops": [
+            11,
+            8,
+            3,
+            2
+          ],
+          "validation": false
+        },
+        "4": {
+          "G": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "correct": 70,
+          "counts": [
+            144,
+            0,
+            0,
+            71,
+            72,
+            0,
+            288,
+            72,
+            286,
+            1008,
+            71,
+            72,
+            0,
+            0
+          ],
+          "cut": null,
+          "hops": [
+            18,
+            17,
+            17,
+            18
+          ],
+          "validation": true
+        }
+      },
+      "contexts": "0022919bc0feba21ab944d21d69de6d818632677dcc3fe1756b4bd974009fdcc",
+      "streams": "685eede8b78592edb28726c9ff7a74d821aaf9420cb111361b33985d6e747140",
+      "tape_sha": "7ed68956e13d75639796132fee661e4901662d0361cdce519c234bb80967ff43"
+    }
+  },
+  "qualifying": [],
+  "stage2": [],
+  "verdict": "SHORT_GATE_INFEASIBLE"
+}
