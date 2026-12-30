@@ -1,0 +1,13 @@
+{
+  "python": "3.12.16",
+  "packages": {
+    "torch": "2.15.0",
+    "triton": "3.9.0",
+    "numpy": "2.5.5",
+    "pyarrow": "26.0.1"
+  },
+  "registration_ns": 1798626057306697780,
+  "checksum_ns": 1798626057307100020,
+  "preregistration_sha256": "02bf9bafddb985951817c54a9e5a24d8629b726337ac8c8486ef86fb38042ddf",
+  "nvml_module_sha256": "e5adb2fc5764d8c0b4d622ff6ac202c86a45a14be41fcaa9ce442fa62e4e7ad6"
+}

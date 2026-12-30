@@ -1,0 +1,41 @@
+{
+  "study": "complex-spinor-long-context-scaling",
+  "device": "one NVIDIA GeForce RTX 3080 Laptop GPU, 8 GiB",
+  "arms": ["A","C","R","H"],
+  "params": {"A":2240256,"C":2240256,"R":2240256,"H":2240256},
+  "seeds": [24017,24043,24089],
+  "lengths": [1024,2048,4096,8192],
+  "banks": [[1,2],[4,8],[16,32],[1,1]],
+  "architecture": [
+    "All tasks use untied 256 byte input embedding and affine 256 byte output. Four width-256 pre-LN residual blocks with biased 256 to 768 QKV, mixer, 256 to 256 output, second pre-LN and biased SiLU 256 to 512 to 256. Final LN. No dropout or extra task parameters. 4*(8*256^2+11*256)+2*256^2+3*256.",
+    "A uses four causal Flash SDPA heads of width 64 with base-10000 adjacent-pair RoPE in every block. C uses adjacent complex pairs, multiplier .999 sigmoid(1+k_even) exp(i*pi*tanh(k_odd)). R uses independent real channels, .999 sigmoid(1+k). Recurrence z[t]=w[t]*z[t-d]+v[t], zero past, output SiLU(q)*z[t]. Delays by channel half in banks order. One Triton scan per layer and direction. Complex products compensated via TwoSum and explicit FMA, FP fusion disabled in complex scan. Incremental FP32 ring for each bank.",
+    "H replaces C block two (one-based) with one head-sparse Flash SDPA layer. Three width-64 RoPE heads causal within aligned blocks of 256 tokens, one width-64 global content head causal over all previous and current tokens with no position rotation. Thus still quadratic globally and linear KV storage for one head.",
+    "Torch CPU initialization reset to each seed per arm and length, identical named parameters. BF16 autocast linears and Flash-only SDPA, FP32 master parameters, scans, rotation arithmetic, CE and optimizer, TF32 disabled. AdamW fused lr .002 betas .9 .999 eps 1e-8 decay .01 global norm clip 1. Eager. Chunk CE projections by at most 1024 tokens. Use final weights only. Cyclic arm order offset by length index plus seed index, synthetic length index 4."
+  ],
+  "tokens_per_step": 8192,
+  "wiki_steps": 128,
+  "wiki": "Separate fit per T and seed. Offline WikiText-2 raw v1 parquet, UTF-8 of newline join of nonblank original rows per split. As in the earlier study, Python Random(1000*seed+T), randrange(len(split)-T) offsets of T+1 bytes for 128*8192/T training windows, then 32 validation and 64 test windows. Mean next-byte CE nats per byte over full windows, same resident data within each pair. Include 8192 as extension.",
+  "parquet_sha256": {
+    "train":"e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation":"204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test":"5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "train": "Discard 6 warm-up updates on separate fresh weights. Synchronize around all 128 Wiki updates including forward, backward, clipping, optimizer and host dispatch. Peak live allocated CUDA bytes after reset before first measured step through synchronization, including resident rows and optimizer. Record OOM per affected cell without imputation or budget reduction.",
+  "decode": "B=1, first test row. Allocate cache and prime T-1 bytes outside timing. Generate 32 greedy bytes at contexts T through T+31. Preallocated BF16 KV capacity T+31 per global head, 256 slots per local head. Written prefix only for single query, no mask. FP32 rings B*256*max(delay pair), reset to primed values each repetition along with local KV. Count cache capacity in bytes excluding reset copies and static model tables. Compare first logits with parallel and check repeated outputs. Warm up a block. Repeat synchronized blocks for at least 1.0 active second, excluding resets. Include argmax and dispatch.",
+  "telemetry": "Guard every worker, 12 GiB host minimum, GPU idle, 900 s timeout. Require zero allocated CUDA bytes before exit and nvidia-smi below 50 MiB after. Real GPU 0 pynvml board mW polls about every 5 ms and measured interval endpoints. Trapezoid over monotonic ns within active intervals only. No idle subtraction. Sum tokens and joules before taking pooled ratios. Keep whole-worker trace separate. Failed attempts retained, infrastructure or implementation fixes allowed without changing design or selecting completed results.",
+  "numerics": "T=4096,8192. Every model delay pair, complex and real. NumPy default_rng(210000+100*T+left), four pairs. Draw uniform [-.2,.2] v, [.05,.999] radii, [-pi,pi] angles, [-1,1] output cotangent in that order. Set last radius .999 and angle pi/16. Cast v,w,g to FP32. Independent CPU double sequential solution and analytic reverse including conjugation, plus FIFO replay. Relative infinity per channel = max absolute error over time divided by max absolute reference over time (floor 1e-30), max across channels for each of forward, dV, dW, incremental ring. Record real control separately.",
+  "joint_steps": 512,
+  "synthetic": [
+    "Separate joint fit per seed and arm, one checkpoint for both tasks. Each step 32 mod-32 and 32 associative rows length 128, sum of two mean CEs. Same optimizer and total token budget per update as Wiki. NumPy default_rng(seed+10000), draw all initial phases 0..31 then odd strides 1..15 uniformly. x[t]=(phase+t*stride) mod 32. Predict all 128 successors including ambiguous first. Test all 256 phase-major combinations. Exact greedy rollout from x0,x1 through xT on cached model, may discontinue a row after first mistake. Also score parallel teacher-forced predictions after first target. Primary endpoints 1024,2048,4096. Additional 8192 parallel exact-prefix diagnostic.",
+    "Needle training default_rng(seed+20000). Independent uniform filler bytes 128..255. Insert eight distinct random keys 32..47 paired with independent values 64..127 in eight random nonoverlapping two-byte slots before final eight positions. End with a random permutation of all eight query keys and supervise their values only, no answer input. Test last position single query at distance d from target value, d=64,T/2,T-96 for all four lengths. Seven random distractor pairs. At each seed,T,d use default_rng(100000*seed+10*T+d) and 64 independent prompts, each paired with an otherwise identical prompt with queried value changed uniformly to a different value. Score exact top-1 byte over full vocabulary on all 128 and both-correct rate on 64 pairs. Report each distance. 8192 extension. No tuning on test."
+  ],
+  "rule": "Strict wins on unrounded paired measurements for every seed at T and every larger grid length. T* is first such grid point or null. No extrapolation or interpolation. Report per-arm and common C,H suffixes, individual metric suffixes and joint six-system-metric plus Wiki suffix. An absent cell is not a win. Report seed deltas and descriptive exact one-sided paired sign tests dropping ties, without treating dependent lengths as replicates. These are operational gates, not statistical significance.",
+  "gates": {
+    "G1":"All complex directions and ring relative infinity <1e-5 in all cases and zero register spills for all observed complex specializations including models.",
+    "G2":"Non-null common C and H training T* vs A requiring lower ms/step, lower peak allocated MiB and higher tok/J together.",
+    "G3":"Non-null common C and H cached decode T* vs A requiring lower ms/token, lower cache bytes and higher tok/J together.",
+    "G4":"C and H each lower test NLL than A at every primary T (1024,2048,4096) on all seeds. Also show R and 8192.",
+    "G5":"At each primary T on every seed H must reach >=95% exact cached phase trajectories and >=95% exact needle answers at every distance with the same weights. Report both thresholds separately per arm, strict phase wins vs A, and H vs C far recall. Also test all-metric H win vs A including strict phase and each retrieval distance over primary suffix.",
+    "G6":"C strictly lower Wiki test NLL and strictly higher exact cached phase sequence count than R on every seed at all three primary lengths. Otherwise fail to establish a complex advantage, including ties."
+  }
+}
