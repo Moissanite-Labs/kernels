@@ -1,0 +1,29 @@
+{
+  "corpus": {
+    "test": "430983e5a711fbc4c6576edffecacf47ff23d58f62f3923d2386d798e0a794c9",
+    "train": "2e07fe932e1b0d9384b9bb821c9ad5567cdb89b62399b8f55415b0d82c6a15a7",
+    "validation": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5"
+  },
+  "sizes": {
+    "test": 1290546,
+    "train": 10938611,
+    "validation": 1146708
+  },
+  "windows": {
+    "8192/24017": {
+      "test": "6a8de35fee3eea0c4d8c33fe72c3d2c14ad22b21288e85dadaafea3b429a12f5",
+      "train": "f1f55b31460bfa3a8164c99a096f514d240175c9054fc1b927e8d9420cac4fe1",
+      "validation": "5f03ac0e2855bb8a80c7fb9f0ff21187220a592dddb2b8cfeecdf9cae299aa34"
+    },
+    "8192/24043": {
+      "test": "e22fa720dae2adfa16fc7b762193663c5be001dcca847a807c51dd691bec5bd5",
+      "train": "bdcbac80cbcb54369709c307efa5d449d347c3bbb9455c68b9dde0b8a5ce5d5e",
+      "validation": "f1f4e17998c7cb9a01756341cbc459c1d7c2f34d1e9ed1e6aea64bcd9d0205a0"
+    },
+    "8192/24089": {
+      "test": "9d1c051edb0ff855bd43a4559e18af330642f1a74bc6b396df4256fdacb59d05",
+      "train": "87a6e2a9836bc05a53e3b6d4484e2e28ddb14f73baabb546c7a75148f52cf4b9",
+      "validation": "6593753c85672fb4baff83fd55b4416fec2d691acdda71d0dd4bb6c36f816676"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "device": "one NVIDIA GeForce RTX 3080 Laptop GPU, 8 GiB",
+  "arms": [
+    "A",
+    "C",
+    "R",
+    "H"
+  ],
+  "params": {
+    "A": 2240256,
+    "C": 2240256,
+    "R": 2240256,
+    "H": 2240256
+  },
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "banks": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "architecture": [
+    "All tasks use untied 256 byte input embedding and affine 256 byte output. Four width-256 pre-LN residual blocks with biased 256 to 768 QKV, mixer, 256 to 256 output, second pre-LN and biased SiLU 256 to 512 to 256. Final LN. No dropout or extra task parameters. 4*(8*256^2+11*256)+2*256^2+3*256.",
+    "A uses four causal Flash SDPA heads of width 64 with base-10000 adjacent-pair RoPE in every block. C uses adjacent complex pairs, multiplier .999 sigmoid(1+k_even) exp(i*pi*tanh(k_odd)). R uses independent real channels, .999 sigmoid(1+k). Recurrence z[t]=w[t]*z[t-d]+v[t], zero past, output SiLU(q)*z[t]. Delays by channel half in banks order. One Triton scan per layer and direction. Complex products compensated via TwoSum and explicit FMA, FP fusion disabled in complex scan. Incremental FP32 ring for each bank.",
+    "H replaces C block two (one-based) with one head-sparse Flash SDPA layer. Three width-64 RoPE heads causal within aligned blocks of 256 tokens, one width-64 global content head causal over all previous and current tokens with no position rotation. Thus still quadratic globally and linear KV storage for one head.",
+    "Torch CPU initialization reset to each seed per arm and length, identical named parameters. BF16 autocast linears and Flash-only SDPA, FP32 master parameters, scans, rotation arithmetic, CE and optimizer, TF32 disabled. AdamW fused lr .002 betas .9 .999 eps 1e-8 decay .01 global norm clip 1. Eager. Chunk CE projections by at most 1024 tokens. Use final weights only. Cyclic arm order offset by length index plus seed index, synthetic length index 4."
+  ],
+  "tokens_per_step": 8192,
+  "wiki_steps": 128,
+  "wiki": "Separate fit per T and seed. Offline WikiText-2 raw v1 parquet, UTF-8 of newline join of nonblank original rows per split. As in the earlier study, Python Random(1000*seed+T), randrange(len(split)-T) offsets of T+1 bytes for 128*8192/T training windows, then 32 validation and 64 test windows. Mean next-byte CE nats per byte over full windows, same resident data within each pair. Include 8192 as extension.",
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "train": "Discard 6 warm-up updates on separate fresh weights. Synchronize around all 128 Wiki updates including forward, backward, clipping, optimizer and host dispatch. Peak live allocated CUDA bytes after reset before first measured step through synchronization, including resident rows and optimizer. Record OOM per affected cell without imputation or budget reduction.",
+  "telemetry": "Guard every worker, 12 GiB host minimum, GPU idle, 900 s timeout. Require zero allocated CUDA bytes before exit and nvidia-smi below 50 MiB after. Real GPU 0 pynvml board mW polls about every 5 ms and measured interval endpoints. Trapezoid over monotonic ns within active intervals only. No idle subtraction. Sum tokens and joules before taking pooled ratios. Keep whole-worker trace separate. Failed attempts retained, infrastructure or implementation fixes allowed without changing design or selecting completed results.",
+  "joint_steps": 512,
+  "study": "complex-spinor-graph-memory-serving",
+  "lengths": [
+    8192
+  ],
+  "batches": [
+    1,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "distances": [
+    [
+      4096,
+      4000
+    ],
+    [
+      8192,
+      8000
+    ]
+  ],
+  "hops": [
+    1,
+    2,
+    3
+  ],
+  "graph_steps": 256,
+  "probes": 128,
+  "capacity": 128,
+  "inherited": {
+    "kernel_scan.py": "d5c003263e612144be67d56d7ecabe118935737482f00f23743921545088694f",
+    "stimuli.py": "32209f029f5076a5367a79ce9643521ae6a91773793a8e10cde671d839a8e30e",
+    "models.py": "df16dfed833641de3b1d908df0ee3cf5fce5db17d48edd8efc2cb1d19f7940c6"
+  },
+  "expected_corpus": {
+    "corpus": {
+      "test": "430983e5a711fbc4c6576edffecacf47ff23d58f62f3923d2386d798e0a794c9",
+      "train": "2e07fe932e1b0d9384b9bb821c9ad5567cdb89b62399b8f55415b0d82c6a15a7",
+      "validation": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5"
+    },
+    "sizes": {
+      "test": 1290546,
+      "train": 10938611,
+      "validation": 1146708
+    },
+    "windows": {
+      "8192/24017": {
+        "test": "6a8de35fee3eea0c4d8c33fe72c3d2c14ad22b21288e85dadaafea3b429a12f5",
+        "train": "f1f55b31460bfa3a8164c99a096f514d240175c9054fc1b927e8d9420cac4fe1",
+        "validation": "5f03ac0e2855bb8a80c7fb9f0ff21187220a592dddb2b8cfeecdf9cae299aa34"
+      },
+      "8192/24043": {
+        "test": "e22fa720dae2adfa16fc7b762193663c5be001dcca847a807c51dd691bec5bd5",
+        "train": "bdcbac80cbcb54369709c307efa5d449d347c3bbb9455c68b9dde0b8a5ce5d5e",
+        "validation": "f1f4e17998c7cb9a01756341cbc459c1d7c2f34d1e9ed1e6aea64bcd9d0205a0"
+      },
+      "8192/24089": {
+        "test": "9d1c051edb0ff855bd43a4559e18af330642f1a74bc6b396df4256fdacb59d05",
+        "train": "87a6e2a9836bc05a53e3b6d4484e2e28ddb14f73baabb546c7a75148f52cf4b9",
+        "validation": "6593753c85672fb4baff83fd55b4416fec2d691acdda71d0dd4bb6c36f816676"
+      }
+    }
+  },
+  "order": "Index seeds 0,1,2. Rotate left by seed index within A,C,C-ckpt for Wiki and A,C,H for retrieval. Phase follows the prior long-context scaling study joint order A,C,R per seed with H removed. Decode rotate A,C,C+G by seed plus batch index. Run disjoint task fits. Same C weights for all matched toggles on each workload.",
+  "checkpoint": "Per-block checkpoint replay during backward with dropout-free model. Match optimizer, train rows, initial weights and timing to A and C. Report paired loss differences and test as diagnostics. Absolute 339.5 MiB hurdle as well as paired peak.",
+  "decode": [
+    "Final Wiki weights. Real prefix from test windows cycled as needed. Prime 8191 positions in memory-bounded chunks outside measurement. Preallocate T+31 slots. Capture a greedy 32-position CUDA graph (including append, written prefix attention or ring updates, head and argmax). Replay from identical starting state, resetting ring, G and input outside timed spans. Compare greedy stream with eager cached reference. Warm up then time at least 1 active second per cell, synchronized repeated blocks, using B*32 tokens per replay. Record wall ms per emitted token, batch step ms, throughput, live torch peak during serving including cache and graph workspaces. G executes online in the captured path.",
+    "Record observed OOMs without imputation. To locate A capacity also bracket with actual allocations and integer bisection up to B=256 per seed. Probe fixed full KV shape, 32-step capture and replay outside main timing, repeated prefix allowed. Report stage, adjacent feasible/infeasible B per run. Capacity conditional on allocator and driver. Never count host guard refusal as device OOM.",
+    "B* is earliest grid point with strict wins on ms per emitted token, peak allocated bytes and tokens per joule on every seed there and at all larger jointly measured grid points. Show individual metrics, B=1 and C+G independently."
+  ],
+  "graph": [
+    "Byte task. Separate dense A,C,H fits with full 256-way CE on last position, 256 AdamW steps, 64 length-128 prompts per step, balanced hop schedule. Random directed typed edges. Compact structured language, entity bytes 128..191 train, 192..255 held out, digit relations, disjoint command words and separator characters between splits. Random filler, near misses, distractor edges and competing relations for same source. Query starts from a key and gives ordered relation digits only. Source-byte identities and destination-byte identities are not inputs to trigger training as features. Test on 128 examples per seed per T and hop. Place first required destination exactly d positions before the query decision. Include paired counterfactuals with a different last destination. Other required edges may occur out of order. No answer appended.",
+    "Learn a causal sliding-window MLP from annotated short training prompts only. Coarse byte classes and learned end-of-write / end-of-one/two/three-hop-query / none. <=5000 weights including biases and <=0.3 percent of C. Freeze before long evaluation. No template matching in inference. Generic operand buffer keeps the latest four entity/digit bytes. Up to 128 recent edges per sequence. Most recent prior (key,relation) wins. Only completed edges with end strictly before t. Successful query selects copied byte, misses use unchanged C prediction. G-off explicitly reuses C. Null uniformly shuffles destinations across occupied labeled keys per prompt before query. No target-dependent exclusions. Same trigger and fallback. Include trigger precision/recall and null coverage.",
+    "Check strictly causal predictions with future suffix mutations on all lengths and hops at meaningful query positions plus interior checks, all future bytes changed together. Require exact equal logits and <1e-6 maximum discrepancy. Also test same-position exclusion, collisions/overwrite, capacity and alternative relations."
+  ],
+  "phase": "Use unmodified prior long-context scaling study joint short phase and needle training rows and loss for 512 updates, length 128. All 256 initial phase x odd stride (1..15) combinations, cached greedy from two bytes to and including x4096. Retain generated bytes. Can stop when every row has failed. Run G on the actual C history, reusing C rollout only while decisions identical. No graph-task tuning of the phase core.",
+  "natural": "Full detector and graph on every Wiki test window, same final C forward, log actual write/query/hit counts and paired losses. Copy rule finite logits on hit (fixed margin). No oracle disable on any domain.",
+  "audit": "Seal plan SHA-256 before GPU. Preserve receipts, raw predictions, timing intervals, NVML traces and cleanup. Deterministic CPU re-reduction 3 independent processes and >=250 explicit negative tests. Distinguish structural or consistency rejects from direct mathematical and decision checks. Record implementation failures and repairs. No changing gates or tuning from test results.",
+  "gates": {
+    "G1": "C has a nonempty three-metric winning suffix vs A, with complete comparisons on requested grid (observed OOM separately). B=1, C+G and A OOM within grid are additional explicit hypothesis tests.",
+    "G2": "For each of three seeds at T=8192, C-ckpt strictly faster and higher tok/J than A, peak strictly below both A and 339.5 MiB.",
+    "G3": "At each distance separately, pool three equally sized seed sets. C+G >=90% on each of 1 and 2 hops, shuffled <=5% on each of 1,2,3 hops. Exact causal checks required. Show per-seed outcomes, 3-hop positive accuracy and G-off separately.",
+    "G4": "On every seed at 4096, C+G equals C exact greedy trajectories and strictly beats both A and R on exact count.",
+    "G5": "On every seed at 8192, C+G mean test nats/byte strictly below A and <=C+0.005.",
+    "G6": "CPU audit three byte-identical passes, >=250 kills, zero survivors, portable clean bundle, SHA256SUMS all OK and complete report."
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "by_seed": {
+    "G2": [
+      false,
+      true,
+      true
+    ],
+    "G4": [
+      true,
+      true,
+      true
+    ],
+    "G5": [
+      true,
+      true,
+      true
+    ]
+  },
+  "capacity": [
+    {
+      "first_oom": 237,
+      "last_ok": 236,
+      "ok_peak_mib": 7612.46435546875,
+      "seed": 24017,
+      "stage": "allocate"
+    },
+    {
+      "first_oom": 237,
+      "last_ok": 236,
+      "ok_peak_mib": 7612.46435546875,
+      "seed": 24043,
+      "stage": "allocate"
+    },
+    {
+      "first_oom": 237,
+      "last_ok": 236,
+      "ok_peak_mib": 7612.46435546875,
+      "seed": 24089,
+      "stage": "allocate"
+    }
+  ],
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": true,
+    "G4": true,
+    "G5": true
+  },
+  "pooled": [
+    {
+      "A": 1,
+      "C": 1,
+      "C+G": 384,
+      "C+G_scrambled": 10,
+      "G-off": 1,
+      "H": 2,
+      "T": 4096,
+      "both": 192,
+      "causal": true,
+      "distance": 4000,
+      "events": 39536,
+      "hops": 1,
+      "n": 384,
+      "null_hits": 384,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    },
+    {
+      "A": 0,
+      "C": 2,
+      "C+G": 384,
+      "C+G_scrambled": 3,
+      "G-off": 2,
+      "H": 2,
+      "T": 4096,
+      "both": 192,
+      "causal": true,
+      "distance": 4000,
+      "events": 39682,
+      "hops": 2,
+      "n": 384,
+      "null_hits": 75,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    },
+    {
+      "A": 2,
+      "C": 1,
+      "C+G": 384,
+      "C+G_scrambled": 1,
+      "G-off": 1,
+      "H": 3,
+      "T": 4096,
+      "both": 192,
+      "causal": true,
+      "distance": 4000,
+      "events": 39692,
+      "hops": 3,
+      "n": 384,
+      "null_hits": 16,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    },
+    {
+      "A": 2,
+      "C": 1,
+      "C+G": 384,
+      "C+G_scrambled": 12,
+      "G-off": 1,
+      "H": 0,
+      "T": 8192,
+      "both": 192,
+      "causal": true,
+      "distance": 8000,
+      "events": 45812,
+      "hops": 1,
+      "n": 384,
+      "null_hits": 384,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    },
+    {
+      "A": 0,
+      "C": 2,
+      "C+G": 384,
+      "C+G_scrambled": 3,
+      "G-off": 2,
+      "H": 1,
+      "T": 8192,
+      "both": 192,
+      "causal": true,
+      "distance": 8000,
+      "events": 45710,
+      "hops": 2,
+      "n": 384,
+      "null_hits": 78,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    },
+    {
+      "A": 1,
+      "C": 0,
+      "C+G": 384,
+      "C+G_scrambled": 2,
+      "G-off": 0,
+      "H": 5,
+      "T": 8192,
+      "both": 192,
+      "causal": true,
+      "distance": 8000,
+      "events": 45440,
+      "hops": 3,
+      "n": 384,
+      "null_hits": 17,
+      "passed": true,
+      "positives": 37248,
+      "true_events": 37248
+    }
+  ],
+  "suffix": {
+    "C": {
+      "all": 1,
+      "energy": 1,
+      "peak": 1,
+      "speed": 1,
+      "wins": {
+        "1": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "128": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "16": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "32": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "64": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "8": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        }
+      }
+    },
+    "C+G": {
+      "all": 8,
+      "energy": 8,
+      "peak": 1,
+      "speed": 8,
+      "wins": {
+        "1": {
+          "all": false,
+          "energy": false,
+          "peak": true,
+          "speed": false
+        },
+        "128": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "16": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "32": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "64": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        },
+        "8": {
+          "all": true,
+          "energy": true,
+          "peak": true,
+          "speed": true
+        }
+      }
+    }
+  }
+}
