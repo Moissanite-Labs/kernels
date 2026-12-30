@@ -1,0 +1,99 @@
+{
+  "G0": false,
+  "G1": false,
+  "G2": false,
+  "G3": true,
+  "G4": true,
+  "G5": "Guard checked here. R4 and mutation receipts separately required.",
+  "archive_losses": 0,
+  "clean": [
+    0.9539930555555556,
+    0.9557291666666666,
+    0.9392361111111112
+  ],
+  "diffs": {
+    "BULK": 0,
+    "CPU_REFERENCE": 0,
+    "PARITY": 0
+  },
+  "grids": [
+    {
+      "G2": 10,
+      "G5": 22,
+      "arm": "EPIGATE-SPAN-32",
+      "changed": 0,
+      "cuts": 240,
+      "gained": 0,
+      "grid": 2048,
+      "hit": 7581,
+      "lost": 0,
+      "lost_other": 0,
+      "lost_query": 0,
+      "lost_write": 0,
+      "removed": 1402,
+      "seven_changed": 0,
+      "span_changed": 0,
+      "total": 7680
+    },
+    {
+      "G2": 10,
+      "G5": 22,
+      "arm": "EPIGATE-SPAN-32",
+      "changed": 0,
+      "cuts": 240,
+      "gained": 0,
+      "grid": 4096,
+      "hit": 7573,
+      "lost": 0,
+      "lost_other": 0,
+      "lost_query": 0,
+      "lost_write": 0,
+      "removed": 3233,
+      "seven_changed": 0,
+      "span_changed": 0,
+      "total": 7680
+    }
+  ],
+  "masked_structure_disjoint": false,
+  "ood": [
+    {
+      "auc": 0.6283248108271087,
+      "contrast": 1.0,
+      "fpr": 0.9338731443994602,
+      "passed": false,
+      "plain": 1.0,
+      "seed": 24017
+    },
+    {
+      "auc": 0.7657684601618425,
+      "contrast": 0.9710144927536232,
+      "fpr": 0.9727547931382442,
+      "passed": false,
+      "plain": 1.0,
+      "seed": 24043
+    },
+    {
+      "auc": 0.7098003046704793,
+      "contrast": 0.9323843416370107,
+      "fpr": 0.8515185601799775,
+      "passed": false,
+      "plain": 0.9984662576687117,
+      "seed": 24089
+    }
+  ],
+  "poison": [
+    0.2595486111111111,
+    0.2682291666666667,
+    0.2612847222222222,
+    0.2795138888888889,
+    0.25148809523809523,
+    0.27976190476190477,
+    0.24851190476190477,
+    0.27976190476190477
+  ],
+  "registered_hash_checks": true,
+  "strict_wins": [
+    15,
+    5
+  ]
+}

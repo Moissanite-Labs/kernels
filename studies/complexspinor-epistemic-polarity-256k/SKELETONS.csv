@@ -1,0 +1,15 @@
+width,development,masked,dev_frames,ood_frames
+1,train,y is @ the r of x,[18],[36]
+1,validation,y @ being the r of x,[20],[16]
+3,train,@ y is the r of x,[27],[21]
+3,train,for x y @ as a r,"[11, 25]",[22]
+3,train,for x y @ serve as a r,[25],[22]
+3,train,for x y @ serves as a r,[11],[20]
+3,train,y @ r of x,[18],"[16, 32, 36]"
+3,train,y @ the r of x,[18],"[16, 32, 34, 36]"
+3,train,y is @ r of x,"[15, 18]","[34, 36]"
+3,train,y is @ the r of x,[18],"[34, 36]"
+3,validation,@ r assigned to x is y,[14],"[11, 24]"
+3,validation,y @ being the r of x,[20],[16]
+3,validation,y @ r of x,"[11, 20]","[16, 32, 36]"
+3,validation,y @ the r of x,"[11, 20]","[16, 32, 34, 36]"

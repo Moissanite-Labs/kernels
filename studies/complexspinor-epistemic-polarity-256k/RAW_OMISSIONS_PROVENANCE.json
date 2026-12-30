@@ -1,0 +1,35 @@
+{
+  "excluded_directories": [
+    "raw/",
+    "build/",
+    ".cache/",
+    "__pycache__/"
+  ],
+  "excluded_patterns": [
+    "*.log",
+    "BRIEF_*.md",
+    "REGISTERED_BRIEF.md",
+    "*.pyc",
+    "*.pt",
+    "*.pth",
+    "*.bin",
+    "*.safetensors",
+    "*.onnx",
+    "*.gguf",
+    "*.ckpt",
+    "*.npz",
+    "*.npy"
+  ],
+  "omitted_raw_files": [
+    {
+      "bytes": 3187176,
+      "file": "DEVICE_OPS.csv",
+      "reason": "Per-operation trace replaced by deterministic per-seed, per-arm and per-batch aggregates.",
+      "rows": 8076,
+      "sha256": "9f1dfb17e88f4f631541c19dbd351c074062742618904d27847d10ffc25c20e8",
+      "summary": "DEVICE_OPS_SUMMARY.csv",
+      "summary_sha256": "569bae9c5b8eab0c20282acc903a57f9df68172349cd75841e9829cf0e1c7c11"
+    }
+  ],
+  "weights": 0
+}

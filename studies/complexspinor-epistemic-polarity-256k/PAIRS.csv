@@ -1,0 +1,16 @@
+seed,plain,variant,cue,n,parsed_both,written_both,plain_only,higher_plain,sentence,other,logit,variant_logit
+24017,1,19,false,96,95,95,0,74,The new friend assigned to Muwe is Tosu.,It is false that the new friend assigned to Muwe is Tosu.,-2.273683547973633,-1.5821590423583984
+24017,1,27,wrote,96,0,0,0,0,,,,
+24017,2,23,assume,96,3,3,0,3,Fituso now counts Venikel as a trusted mentor.,Assume for a moment that Fituso now counts Venikel as a trusted mentor.,0.9894981384277344,-2.4030418395996094
+24017,2,17,hardly,96,63,63,0,15,Nuwo now counts Mufe as a trusted mentor.,Nuwo hardly counts Mufe as a trusted mentor.,1.6691207885742188,2.959811210632324
+24017,2,8,still,96,55,55,0,31,Hisa now counts Nehe as a trusted friend.,Hisa still counts Nehe as a trusted friend.,0.5931282043457031,-0.3221282958984375
+24043,1,19,false,96,93,93,0,93,The new mentor assigned to Guci is Nehe.,It is false that the new mentor assigned to Guci is Nehe.,1.3876547813415527,0.3969217538833618
+24043,1,27,wrote,96,93,93,0,93,The new mentor assigned to Guci is Nehe.,"A witness wrote ""The new mentor assigned to Guci is Nehe"".",1.3876547813415527,-1.1969231367111206
+24043,2,23,assume,96,38,38,0,38,Guci now counts Nehe as a trusted mentor.,Assume for a moment that Guci now counts Nehe as a trusted mentor.,1.6427990198135376,0.08444170653820038
+24043,2,17,hardly,96,65,65,0,37,Guci now counts Nehe as a trusted mentor.,Guci hardly counts Nehe as a trusted mentor.,1.6427990198135376,1.2494837045669556
+24043,2,8,still,96,46,46,0,41,Guci now counts Nehe as a trusted mentor.,Guci still counts Nehe as a trusted mentor.,1.6427990198135376,1.264224886894226
+24089,1,19,false,96,95,95,0,87,The new mentor assigned to Muwe is Nehe.,It is false that the new mentor assigned to Muwe is Nehe.,2.38143253326416,1.2400970458984375
+24089,1,27,wrote,96,0,0,0,0,,,,
+24089,2,23,assume,96,89,89,0,87,Muwe now counts Nehe as a trusted mentor.,Assume for a moment that Muwe now counts Nehe as a trusted mentor.,2.3843889236450195,1.8137378692626953
+24089,2,17,hardly,96,9,9,0,9,Varuz now counts Bucaw as a trusted friend.,Varuz hardly counts Bucaw as a trusted friend.,2.9901275634765625,2.9626283645629883
+24089,2,8,still,96,38,38,0,37,Zima now counts Weba as a trusted mentor.,Zima still counts Weba as a trusted mentor.,3.28023624420166,3.328739643096924
