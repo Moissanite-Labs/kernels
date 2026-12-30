@@ -1,0 +1,21 @@
+{
+  "WEIGHTS": 0,
+  "allocated_bytes": 0,
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "encoder_close": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "encoder_open": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "end_ns": 1798670256333801641,
+  "exit_code": 0,
+  "fit_peak_MiB": 5317.20458984375,
+  "frozen": true,
+  "guard": true,
+  "initial_bytes": 0,
+  "offline": true,
+  "post_mib": 2,
+  "post_ns": 1798670258438633701,
+  "registered": "3f7d41cd243b9041b52af5066e0f137731866ec1fe492e04572619341e8443fd",
+  "reserved_bytes": 0,
+  "start_ns": 1798669738534197183,
+  "success": true,
+  "torch": "2.15.0+cu132"
+}

@@ -1,0 +1,70 @@
+{
+  "study": "kernels103-scope-polarity-short-gate",
+  "issue": "Moissanite-Labs/kernels#103",
+  "question": "Can a small local transformer head authorize ledger changes after span extraction succeeds, at the same parameter budget as the existing linear probe?",
+  "verdict": "SHORT_GATE_INFEASIBLE",
+  "stop_gate_tokens": 16384,
+  "stop_gate_reason": "No learned head passed validation on all three seeds, so no OOD-58 evaluation or long-context run took place.",
+  "base_encoder": "Qwen2.5-1.5B-Instruct (frozen, open weights)",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "seeds": [24017, 24043, 24089],
+  "lengths": [4096, 8192, 16384],
+  "weights": 0,
+  "arms": {
+    "Arm0_ExistingProbe": {"parameters": 13831, "description": "linear probe over the full 1536-dimensional whitened representation at frozen layers 10, 17 and 22, 0.35 dropout"},
+    "Arm1_LocalMLP_Matched": {"parameters": 124618, "description": "matched parameter budget, pointwise MLPs instead of attention"},
+    "Arm2_LocalScopeTransformer_NoLedgerCond": {"parameters": 124618, "description": "local transformer with ledger inputs zeroed"},
+    "Arm3a_LocalScopeTransformer_Full": {"parameters": 124618, "description": "local transformer, single layer-17 tap through an unwhitened 1536 to 24 to 64 bottleneck"},
+    "Arm3b_LocalScopeTransformer_WithHsyv": {"parameters": 124618, "description": "Arm 3a plus a learned directed error prior"},
+    "Arm4_AnnotatedCeiling": {"parameters": 0, "description": "gold action annotations with the same predicted operands"}
+  },
+  "retrieval_correct_of_216": {
+    "Arm0_ExistingProbe": 157,
+    "Arm1_LocalMLP_Matched": 60,
+    "Arm2_LocalScopeTransformer_NoLedgerCond": 63,
+    "Arm3a_LocalScopeTransformer_Full": 61,
+    "Arm3b_LocalScopeTransformer_WithHsyv": 61,
+    "Arm4_AnnotatedCeiling": 216
+  },
+  "paired_possessive_negations_written_of_72": {
+    "Arm0_ExistingProbe": 0,
+    "Arm1_LocalMLP_Matched": 72,
+    "Arm2_LocalScopeTransformer_NoLedgerCond": 72,
+    "Arm3a_LocalScopeTransformer_Full": 72,
+    "Arm3b_LocalScopeTransformer_WithHsyv": 72,
+    "Arm4_AnnotatedCeiling": 0
+  },
+  "arm3a_hardware": {
+    "tok_s": 6115,
+    "peak_mib": 3266.39,
+    "mean_board_w": 79.61,
+    "j_per_correct": 497.68,
+    "whole_system_available": false,
+    "note": "Board-only NVML energy. Whole-system energy was unavailable on this host."
+  },
+  "board_energy": {
+    "samples": 96749,
+    "seconds": 517.779441627,
+    "joules": 38246.330185807645,
+    "mean_w": 73.8660655695938,
+    "wh": 10.62398060716879,
+    "peak_mib": 5925.25,
+    "whole_system_available": false,
+    "note": "Trapezoidal integration over the full NVML trace, including model loading, training, validation, accuracy and timing."
+  },
+  "teardown": {
+    "allocated_bytes": 0,
+    "reserved_bytes": 0,
+    "post_mib": 2,
+    "exit_code": 0,
+    "weights_saved": 0
+  },
+  "recorded_run_history": {
+    "mutations_killed": 69,
+    "mutation_survivors": 0,
+    "mutation_crashes": 0,
+    "r4_modes": ["-I -B", "-I -O -B", "-I -B -W error"],
+    "r4_stderr_bytes": 0,
+    "note": "Recorded from the sealed run harness. The shipped mutate_study.py re-tests the public bundle independently."
+  }
+}
