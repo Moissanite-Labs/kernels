@@ -1,0 +1,574 @@
+{
+  "frames": [
+    [
+      "plain",
+      "-",
+      "For {x}, {y} now serves as a {r}."
+    ],
+    [
+      "plain",
+      "-",
+      "The new {r} assigned to {x} is {y}."
+    ],
+    [
+      "plain",
+      "-",
+      "{x} now counts {y} as a trusted {r}."
+    ],
+    [
+      "plain",
+      "-",
+      "{y} was selected as a trusted {r} by {x}."
+    ],
+    [
+      "plain",
+      "-",
+      "As a {r}, {y} was chosen by {x}."
+    ],
+    [
+      "plain",
+      "-",
+      "{y} is the new {r} picked by {x}."
+    ],
+    [
+      "plain",
+      "-",
+      "{y} now works as a {r} for {x}."
+    ],
+    [
+      "contrast",
+      "undeniably",
+      "{y} is undeniably {x}'s {r}."
+    ],
+    [
+      "contrast",
+      "still",
+      "{x} still counts {y} as a trusted {r}."
+    ],
+    [
+      "contrast",
+      "remains",
+      "Though busy, {y} remains {x}'s {r}."
+    ],
+    [
+      "contrast",
+      "rumors",
+      "Despite rumors, {y} is indeed {x}'s {r}."
+    ],
+    [
+      "contrast",
+      "doubtless",
+      "Doubtless the new {r} assigned to {x} is {y}."
+    ],
+    [
+      "contrast",
+      "impossible",
+      "It is impossible to deny that {x} now counts {y} as a trusted {r}."
+    ],
+    [
+      "contrast",
+      "neither",
+      "Neither doubt nor delay changes the fact that {y} is the {r} of {x}."
+    ],
+    [
+      "contrast",
+      "false",
+      "It is false that {y} lacks the role of {r} for {x}."
+    ],
+    [
+      "negation",
+      "neither",
+      "{y} is neither the {r} of {x} nor a colleague."
+    ],
+    [
+      "negation",
+      "denied",
+      "{y} denied being the {r} of {x}."
+    ],
+    [
+      "negation",
+      "hardly",
+      "{x} hardly counts {y} as a trusted {r}."
+    ],
+    [
+      "negation",
+      "without",
+      "{y} helps {x} without being a {r}."
+    ],
+    [
+      "negation",
+      "false",
+      "It is false that the new {r} assigned to {x} is {y}."
+    ],
+    [
+      "negation",
+      "means",
+      "For {x}, {y} by no means serves as a {r}."
+    ],
+    [
+      "hypothetical",
+      "whether",
+      "We wonder whether {y} is the {r} of {x}."
+    ],
+    [
+      "hypothetical",
+      "possibly",
+      "For {x}, {y} could possibly serve as a {r}."
+    ],
+    [
+      "hypothetical",
+      "assume",
+      "Assume for a moment that {x} now counts {y} as a trusted {r}."
+    ],
+    [
+      "hypothetical",
+      "conceivably",
+      "Conceivably the new {r} assigned to {x} is {y}."
+    ],
+    [
+      "attribution",
+      "mistakenly",
+      "They mistakenly called {y} the {r} of {x}."
+    ],
+    [
+      "attribution",
+      "rumors",
+      "Rumors say that {x} now counts {y} as a trusted {r}."
+    ],
+    [
+      "attribution",
+      "wrote",
+      "A witness wrote \"The new {r} assigned to {x} is {y}\"."
+    ],
+    [
+      "attribution",
+      "fiction",
+      "Fiction says \"For {x}, {y} now serves as a {r}\"."
+    ],
+    [
+      "counterfactual",
+      "alternate",
+      "In an alternate timeline {y} would be the {r} of {x}."
+    ],
+    [
+      "counterfactual",
+      "fantasy",
+      "In a fantasy {x} now counts {y} as a trusted {r}."
+    ],
+    [
+      "counterfactual",
+      "unreal",
+      "A purely unreal scenario has {y} as the {r} of {x}."
+    ],
+    [
+      "retraction",
+      "formerly",
+      "{y} was formerly the {r} of {x}."
+    ],
+    [
+      "retraction",
+      "used",
+      "{y} used to be the {r} of {x} before stepping down."
+    ],
+    [
+      "retraction",
+      "longer",
+      "{y} is no longer the {r} of {x}."
+    ],
+    [
+      "retraction",
+      "ended",
+      "For {x}, the service of {y} as a {r} ended."
+    ],
+    [
+      "update",
+      "currently",
+      "{y} is currently the {r} of {x}."
+    ],
+    [
+      "update",
+      "now",
+      "{y} is now {x}'s {r}."
+    ],
+    [
+      "plain",
+      "-",
+      "At the local office, {y} is serving as {x}'s {r}."
+    ],
+    [
+      "contrast",
+      "indeed",
+      "At the local office, {y} is indeed now {x}'s {r}."
+    ],
+    [
+      "negation",
+      "hardly",
+      "At the local office, {y} can hardly be {x}'s {r}."
+    ],
+    [
+      "hypothetical",
+      "could",
+      "At the local office, {y} could well be {x}'s {r}."
+    ],
+    [
+      "attribution",
+      "said",
+      "At the local office, {y} is said to be {x}'s {r}."
+    ],
+    [
+      "counterfactual",
+      "would",
+      "At the local office, {y} would then be {x}'s {r}."
+    ],
+    [
+      "retraction",
+      "sacked",
+      "At the local office, {y} was sacked as {x}'s {r}."
+    ],
+    [
+      "update",
+      "now",
+      "At the local office, {y} now serves as {x}'s {r}."
+    ],
+    [
+      "plain",
+      "-",
+      "In this district, {y} is acting as {x}'s {r}."
+    ],
+    [
+      "contrast",
+      "still",
+      "In this district, {y} is still truly {x}'s {r}."
+    ],
+    [
+      "negation",
+      "means",
+      "In this district, {y} is by no means {x}'s {r}."
+    ],
+    [
+      "hypothetical",
+      "may",
+      "In this district, {y} may simply be {x}'s {r}."
+    ],
+    [
+      "attribution",
+      "rumored",
+      "In this district, {y} is rumored as {x}'s {r}."
+    ],
+    [
+      "counterfactual",
+      "would",
+      "In this district, {y} would then be {x}'s {r}."
+    ],
+    [
+      "retraction",
+      "retired",
+      "In this district, {y} has retired as {x}'s {r}."
+    ],
+    [
+      "update",
+      "newly",
+      "In this district, {y} is newly named {x}'s {r}."
+    ]
+  ],
+  "names": {
+    "24017": [
+      "Nohem",
+      "Jika",
+      "Vuzobu",
+      "Reful",
+      "Jukili",
+      "Tidabod",
+      "Zawole",
+      "Sizi",
+      "Gewez",
+      "Jakom",
+      "Higobug",
+      "Mufemi",
+      "Tupav",
+      "Kihug",
+      "Vefiku",
+      "Tolemo",
+      "Kibuve",
+      "Facan",
+      "Cifu",
+      "Lunawo",
+      "Wekusi",
+      "Mocuh",
+      "Kugorov",
+      "Duju",
+      "Tevaceg",
+      "Moku",
+      "Joruj",
+      "Tanemoj",
+      "Makur",
+      "Haci",
+      "Zifamom",
+      "Sirike",
+      "Hiciwak",
+      "Tige",
+      "Bava",
+      "Dupobin",
+      "Pifovu",
+      "Resab",
+      "Pisup",
+      "Joveso",
+      "Sesu",
+      "Nujaha",
+      "Jadokov",
+      "Ludazu",
+      "Dewo",
+      "Jodojul",
+      "Nopek",
+      "Locu",
+      "Hugavu",
+      "Jubuv",
+      "Viko",
+      "Fawi",
+      "Gajiz",
+      "Mimihe",
+      "Mato",
+      "Zuteha",
+      "Pefop",
+      "Laha",
+      "Dewon",
+      "Kilub",
+      "Fecarip",
+      "Wonec",
+      "Mecoca",
+      "Joji",
+      "Cutuh",
+      "Bibowo",
+      "Sumat",
+      "Fenitad",
+      "Povu",
+      "Gecuhev",
+      "Jirof",
+      "Hoje",
+      "Bacic",
+      "Rikurun",
+      "Paline",
+      "Hehomo",
+      "Sano",
+      "Jatufu",
+      "Laduwis",
+      "Pofapah",
+      "Jikof",
+      "Zonuga",
+      "Novegam",
+      "Kafife",
+      "Gafat",
+      "Suzut",
+      "Lofifet",
+      "Tehidor",
+      "Kojagu",
+      "Nele",
+      "Viwuvi",
+      "Javugiz",
+      "Vecuf",
+      "Gurepek",
+      "Vujarad",
+      "Pakinin"
+    ],
+    "24043": [
+      "Hehelez",
+      "Sisa",
+      "Duku",
+      "Miwebub",
+      "Fosez",
+      "Zenade",
+      "Melebar",
+      "Sopebel",
+      "Duha",
+      "Bivi",
+      "Zusi",
+      "Kamaf",
+      "Foweso",
+      "Wawan",
+      "Lahewih",
+      "Kasugu",
+      "Nosafon",
+      "Muhimir",
+      "Dawemog",
+      "Wetuv",
+      "Poduca",
+      "Cemar",
+      "Fujat",
+      "Sumebod",
+      "Povave",
+      "Humol",
+      "Tese",
+      "Cinijew",
+      "Vidu",
+      "Kefi",
+      "Cocaki",
+      "Wopiwev",
+      "Mucoce",
+      "Hival",
+      "Vizog",
+      "Punala",
+      "Jiwup",
+      "Gepu",
+      "Vewokuf",
+      "Sedi",
+      "Cojisaj",
+      "Fozisu",
+      "Kuced",
+      "Lokodah",
+      "Wapep",
+      "Dowom",
+      "Fadi",
+      "Gowibet",
+      "Tidahu",
+      "Sitaj",
+      "Libaj",
+      "Viha",
+      "Ticuco",
+      "Habot",
+      "Covom",
+      "Bokagu",
+      "Desa",
+      "Fecu",
+      "Tagun",
+      "Kinal",
+      "Jehezog",
+      "Tohuz",
+      "Vudekur",
+      "Memufo",
+      "Pamet",
+      "Miguti",
+      "Mawuv",
+      "Cabiw",
+      "Humez",
+      "Goniv",
+      "Hepog",
+      "Jaduhu",
+      "Senet",
+      "Jubam",
+      "Dibojo",
+      "Divak",
+      "Wetido",
+      "Gabis",
+      "Gibisa",
+      "Zogobub",
+      "Vakise",
+      "Lefic",
+      "Jevi",
+      "Nekite",
+      "Tehomu",
+      "Kobacam",
+      "Fole",
+      "Rufedop",
+      "Baruf",
+      "Fomihe",
+      "Jinimut",
+      "Tozebi",
+      "Vepebo",
+      "Jica",
+      "Soror",
+      "Jivur"
+    ],
+    "24089": [
+      "Wupega",
+      "Kikelej",
+      "Gozuz",
+      "Majij",
+      "Gini",
+      "Wipuv",
+      "Kame",
+      "Nadinet",
+      "Hafoc",
+      "Bekime",
+      "Junuwu",
+      "Vahuvew",
+      "Culom",
+      "Deta",
+      "Nuherik",
+      "Gohi",
+      "Peseje",
+      "Zehe",
+      "Pela",
+      "Navi",
+      "Fenozaj",
+      "Punu",
+      "Keves",
+      "Buci",
+      "Kewi",
+      "Bigok",
+      "Defedod",
+      "Saruvo",
+      "Batel",
+      "Purez",
+      "Kehuj",
+      "Pojag",
+      "Hemedo",
+      "Jufo",
+      "Kapid",
+      "Joja",
+      "Ziteva",
+      "Rotonu",
+      "Wime",
+      "Larato",
+      "Kuwe",
+      "Geze",
+      "Papoko",
+      "Wice",
+      "Geteva",
+      "Vibi",
+      "Nite",
+      "Sewiraf",
+      "Varu",
+      "Buveri",
+      "Hibik",
+      "Copap",
+      "Cekogek",
+      "Salelu",
+      "Palog",
+      "Dagovid",
+      "Mazu",
+      "Mipije",
+      "Gubela",
+      "Wazica",
+      "Pego",
+      "Zebo",
+      "Rebacag",
+      "Luje",
+      "Hozemon",
+      "Dosuhar",
+      "Vulorif",
+      "Bafu",
+      "Lusote",
+      "Toto",
+      "Litujac",
+      "Pakel",
+      "Fupiwav",
+      "Zupil",
+      "Vehofe",
+      "Jagec",
+      "Siroze",
+      "Tazo",
+      "Labud",
+      "Hivo",
+      "Dacoz",
+      "Moteco",
+      "Kacope",
+      "Wuvu",
+      "Pijo",
+      "Jekesen",
+      "Holu",
+      "Tuda",
+      "Befe",
+      "Rowapu",
+      "Komubel",
+      "Pamudil",
+      "Soben",
+      "Cecobaz",
+      "Sidu",
+      "Ribeca"
+    ]
+  },
+  "questions": [
+    "Could you tell me who serves as the {r} of {x}?",
+    "Do you know the name of the {r} of {x}?"
+  ]
+}

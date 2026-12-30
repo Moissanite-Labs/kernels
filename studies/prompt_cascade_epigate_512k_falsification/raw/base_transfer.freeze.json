@@ -1,0 +1,11 @@
+{
+  "worker": "base_transfer",
+  "model": "base",
+  "parameters": 1543714304,
+  "trainable": 0,
+  "before": "c9bd0183e8faa86a2cee3d5c8b68cbb6229b43b6cbe20d1349e031720c7c23ac",
+  "after": "c9bd0183e8faa86a2cee3d5c8b68cbb6229b43b6cbe20d1349e031720c7c23ac",
+  "start": 1798663661037180495,
+  "end": 1798663670671304501,
+  "fits": []
+}

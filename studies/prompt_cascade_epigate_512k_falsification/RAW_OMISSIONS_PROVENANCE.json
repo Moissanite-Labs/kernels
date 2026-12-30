@@ -1,0 +1,192 @@
+{
+  "note": "Public copy of the prompt-cascade 512K falsification study. Every source file that is not shipped byte-identical or scrubbed is recorded here with its SHA-256 and byte count, so the sealed PREREGISTRATION.json input pins remain checkable against this record. Recorded paths are neutralized (internal codenames replaced with STUDYxx tokens); digests and sizes are exact. No numeric result, count, timestamp or digest changed.",
+  "omitted": [
+    {
+      "bytes": 14217498,
+      "path": "STUDY58_GPU.tar.gz",
+      "reason": "Build artifact archive; not part of the evidence set.",
+      "sha256": "306f85f8b5cb65bbbec901e98f21bb96830018a96f48c20d19a03da626bc88b5"
+    },
+    {
+      "bytes": 25652,
+      "path": "STUDY58_GPU_REPORT.md",
+      "reason": "Original report carrying internal codenames; replaced by the rewritten REPORT.md.",
+      "sha256": "046bbb1fcc775ea68599d92a9da636df79182fbd4e04190a38b12052f9f1ed11"
+    },
+    {
+      "bytes": 7751,
+      "path": "BRIEF_STUDY58_GPU.md",
+      "reason": "Internal brief; excluded from the release manifest.",
+      "sha256": "12a8a9c642b3b3073ab43effcf6e25bd42bbe38a2b9be5b4d3408fd91432db0d"
+    },
+    {
+      "bytes": 4215,
+      "path": "BRIEF_KERNELS_STUDY58_FALSIFICATION_SHIP.md",
+      "reason": "Internal brief; excluded from the release manifest.",
+      "sha256": "3cbf8ddda96727b8216634d6d6b2d2a70970f6abfef73d998d1d475d9a0d94d6"
+    },
+    {
+      "bytes": 2475,
+      "path": "R4_PARITY.json",
+      "reason": "Original R4 receipt; its recorded stdout carries internal codenames. Regenerated over the staged entry points.",
+      "sha256": "49346513c4af4a9bf600a41470ee1a4cdfded6ab3e5edbf5685112fdc0a148c2"
+    },
+    {
+      "bytes": 3445,
+      "path": "REPRODUCE.md",
+      "reason": "Original reproduction notes naming internal paths and environment names; replaced by the rewritten REPRODUCE.md.",
+      "sha256": "ec05fa00d93e6e3081df21f46f62765a2d5225b3b90f9a1e5c0cc445d123101c"
+    },
+    {
+      "bytes": 15448,
+      "path": "SHA256SUMS",
+      "reason": "Original package manifest over the internal-name file set; regenerated over the staged files.",
+      "sha256": "6d3726ede9504da02989a52fe8ed779b274be0540a5673daf14c2dbc663f483b"
+    },
+    {
+      "bytes": 797477,
+      "path": "study58_gpu.log",
+      "reason": "Run log; logs are excluded from the release manifest.",
+      "sha256": "b9efb24f5ea101d347a99434e280941359b5601c87bd798ffccbb4818d211382"
+    },
+    {
+      "bytes": 644,
+      "path": "evaluate58.sh",
+      "reason": "GPU evaluation launcher; invokes the omitted guard.sh and names an internal deadline variable.",
+      "sha256": "79f9cfb82555c7e970145fc8371c3f8b02c3711807ed2f1ee4f0f7cfd730b9b7"
+    },
+    {
+      "bytes": 1582,
+      "path": "guard.sh",
+      "reason": "GPU run guard; pinned in PREREGISTRATION.json and names an internal virtualenv path.",
+      "sha256": "48240e5662952ac5f2ad7952170f0537ef6619987b83611ceb1b94392126ab6a"
+    },
+    {
+      "bytes": 60773,
+      "path": "inputs/PROSE_SOURCES.csv",
+      "reason": "Pinned in PREREGISTRATION.json; two archived source headings match internal-codename scan patterns, so the byte-identical file cannot ship under the zero-leak rule.",
+      "sha256": "3bf95f834ae8f9a74c4cba61579dbc56de08b28c18f155dd4db931d917c5cf52"
+    },
+    {
+      "bytes": 3198,
+      "path": "release58.py",
+      "reason": "Original release builder; references the omitted report name and archive. Replaced by the staged packaging documented in REPRODUCE.md.",
+      "sha256": "0d5bbd7745f31b94d9050bfd88a2e2b805d3db0594988f01f937f4d1245dad9b"
+    },
+    {
+      "bytes": 24887,
+      "path": "report58.py",
+      "reason": "Original report generator; emits internal codenames. Replaced by the rewritten REPORT.md.",
+      "sha256": "8331d8a17abc858189628d53f00020cbc1f3f09185e221e4ea94441d85ea69f0"
+    },
+    {
+      "bytes": 91331,
+      "path": "support/host_resource_guard.py",
+      "reason": "Internal host resource guard implementation with internal environment names and policy identifiers.",
+      "sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e"
+    },
+    {
+      "bytes": 1696,
+      "path": "verify_study58.py",
+      "reason": "Original verifier entry point; its derive() path replays the sealed preregistration over the omitted pinned files, so it cannot run in a leak-free copy. Replaced by verify_study.py.",
+      "sha256": "21d9842f6558e76726370adb30c2922e216e1f28e7709ef088cf4e4346b6236b"
+    },
+    {
+      "bytes": 90,
+      "path": "kernels_study58_ship.log",
+      "reason": "Run log; logs are excluded from the release manifest.",
+      "sha256": "3fc833e6f3c894c04396110e58460d3937a6c927b40ef10f2f507d922be93147"
+    },
+    {
+      "bytes": 6928,
+      "path": "worker58.py",
+      "reason": "GPU worker entry point; pinned in PREREGISTRATION.json and carries internal resource-guard environment names, so it cannot ship byte-identical under the zero-leak rule.",
+      "sha256": "18650a6264d82500ccb754d9f8ae06f7c8d30d095e2bfbcf5953eade7be69d5c"
+    },
+    {
+      "bytes": 655,
+      "path": ".cache/release.log",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "1c92ca77fb26b6316e49d0e87bd34cb9c27e0f3077024039d12dafc4e77d332f"
+    },
+    {
+      "bytes": 17,
+      "path": ".cache/schedule.done",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "da68bebcb3bf10bbda7466e8eebd661ce95f5ce22a2965c9ca1c84fa116e9aea"
+    },
+    {
+      "bytes": 566,
+      "path": ".cache/schedule.py",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "091e0435dd91f596bd307decbf3e1206358f0b2ff319bc313707164e94f0779a"
+    },
+    {
+      "bytes": 1973,
+      "path": ".cache/smoke.py",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "1af9eedb333faba5d4d52c12a6fdc6c7bda6ceb10be789c296e89c17069b1f26"
+    },
+    {
+      "bytes": 253,
+      "path": ".cache/vocabulary_check.py",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "1b0e61270be65b8015aea62d584a4d906535aa5a1cd70d5b38e62b6d0b4c53f4"
+    },
+    {
+      "bytes": 91,
+      "path": ".gitignore",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "c444fbc5f568a81cb0744628cda68abd3006996adfdfe6613655e7a24147c901"
+    },
+    {
+      "bytes": 35,
+      "path": ".ruff_cache/.gitignore",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "9e3a60f1e6ec4ae60215c11d54b171392745ec25e9dded433d5bd921363af316"
+    },
+    {
+      "bytes": 772,
+      "path": ".ruff_cache/0.17.8/9351697444182563937",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "246ccfc6c9c60f957804ff9a78daab15f53425237e0e090ce0a7fb23a18eb772"
+    },
+    {
+      "bytes": 43,
+      "path": ".ruff_cache/CACHEDIR.TAG",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae"
+    },
+    {
+      "bytes": 1116728,
+      "path": "build/ledger48.so",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "45999eaef827bb04f20c38973f35c9378934df8d00ed1408ba928152c9eaa519"
+    },
+    {
+      "bytes": 538,
+      "path": "raw/base_transfer.log",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "c3403d37ded8a5acd6e4c778a6843285153e8153e6dab43dfc763f4faccf8eae"
+    },
+    {
+      "bytes": 2315,
+      "path": "raw/bench_instruct.log",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "b37a66defd5d2008bdff197b6e83fa491642117c9311c285715f77155afa3477"
+    },
+    {
+      "bytes": 1011,
+      "path": "raw/fit_instruct.log",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "f395642990d77e5124e3588a0ed3c898f6870880a7a9831d3b81ee137487ba89"
+    },
+    {
+      "bytes": 1064,
+      "path": "raw/test_instruct.log",
+      "reason": "Excluded from the release manifest (dotfile, build directory, log or internal brief).",
+      "sha256": "3e8a75941d9f0e53b157e1aa5af2f43f9c6736a02b5ed97efed6179fd21d0a9d"
+    }
+  ],
+  "schema": "omissions-provenance-v1"
+}

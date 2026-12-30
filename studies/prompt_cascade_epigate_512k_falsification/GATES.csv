@@ -1,0 +1,25 @@
+bank,gate,result,criteria,passed,failed_criteria
+OOD-37,G0,PASS,7,7,
+OOD-37,G1a,FAIL,4,2,auc | retraction_f1
+OOD-37,G1b,PASS,4,4,
+OOD-37,G2a,FAIL,4,0,clean 512K | poison 512K | diverse 512K | live overwrite 512K
+OOD-37,G2b,PASS,5,5,
+OOD-37,G3,PASS,4,4,
+OOD-37,G4,PASS,4,4,
+OOD-37,G5,PASS,10,10,
+OOD-55,G0,PASS,7,7,
+OOD-55,G1a,FAIL,4,2,auc | retraction_f1
+OOD-55,G1b,PASS,4,4,
+OOD-55,G2a,FAIL,4,0,clean 512K | poison 512K | diverse 512K | live overwrite 512K
+OOD-55,G2b,PASS,5,5,
+OOD-55,G3,PASS,4,4,
+OOD-55,G4,PASS,4,4,
+OOD-55,G5,PASS,10,10,
+OOD-58,G0,PASS,7,7,
+OOD-58,G1a,FAIL,4,2,auc | retraction_f1
+OOD-58,G1b,PASS,4,4,
+OOD-58,G2a,FAIL,4,0,clean 512K | poison 512K | diverse 512K | live overwrite 512K
+OOD-58,G2b,PASS,5,5,
+OOD-58,G3,PASS,4,4,
+OOD-58,G4,PASS,4,4,
+OOD-58,G5,PASS,10,10,

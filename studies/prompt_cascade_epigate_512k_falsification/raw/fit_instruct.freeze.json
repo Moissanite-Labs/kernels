@@ -1,0 +1,30 @@
+{
+  "worker": "fit_instruct",
+  "model": "instruct",
+  "parameters": 1543714304,
+  "trainable": 0,
+  "before": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "after": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "start": 1798662271320644131,
+  "end": 1798662360997057758,
+  "fits": [
+    {
+      "seed": 24017,
+      "start": 1798662280516453274,
+      "end": 1798662296174746286,
+      "sha": "98451d1a4bbf76b9f669a9f68ccade693d852b4566cbe7daab68557b7cfbd361"
+    },
+    {
+      "seed": 24043,
+      "start": 1798662308664478556,
+      "end": 1798662323950515735,
+      "sha": "1cd51ca0a9e80c369935a2828920b8cf40eae5b3e28d1b7c7b350960c3a13d8c"
+    },
+    {
+      "seed": 24089,
+      "start": 1798662336633391927,
+      "end": 1798662352272454508,
+      "sha": "05cd49e260f9156860ebfefcd391b558129f1c319fcbae66ffa4a4c614db13a8"
+    }
+  ]
+}

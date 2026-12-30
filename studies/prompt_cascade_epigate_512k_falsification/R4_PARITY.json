@@ -1,0 +1,62 @@
+[
+  {
+    "exit": 0,
+    "flags": "-I -B",
+    "read_only": true,
+    "script": "verify_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade 512K study verified | WEIGHTS=0 | 3 banks | seals intact | mutations 4284/4284\nOOD-37 AUROC 0.950163  F1 0.279205  N->A 0/1224\nOOD-55 AUROC 0.883426  F1 0.450749  N->A 0/720\nOOD-58 AUROC 0.919630  F1 0.467671  N->A 0/705\n",
+    "stdout_sha256": "d71601f111b969da2f322acfd28bfb7ab803c5abefb67149685834ca14722108",
+    "weights": 0
+  },
+  {
+    "exit": 0,
+    "flags": "-I -O -B",
+    "read_only": true,
+    "script": "verify_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade 512K study verified | WEIGHTS=0 | 3 banks | seals intact | mutations 4284/4284\nOOD-37 AUROC 0.950163  F1 0.279205  N->A 0/1224\nOOD-55 AUROC 0.883426  F1 0.450749  N->A 0/720\nOOD-58 AUROC 0.919630  F1 0.467671  N->A 0/705\n",
+    "stdout_sha256": "d71601f111b969da2f322acfd28bfb7ab803c5abefb67149685834ca14722108",
+    "weights": 0
+  },
+  {
+    "exit": 0,
+    "flags": "-I -B -W error",
+    "read_only": true,
+    "script": "verify_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade 512K study verified | WEIGHTS=0 | 3 banks | seals intact | mutations 4284/4284\nOOD-37 AUROC 0.950163  F1 0.279205  N->A 0/1224\nOOD-55 AUROC 0.883426  F1 0.450749  N->A 0/720\nOOD-58 AUROC 0.919630  F1 0.467671  N->A 0/705\n",
+    "stdout_sha256": "d71601f111b969da2f322acfd28bfb7ab803c5abefb67149685834ca14722108",
+    "weights": 0
+  },
+  {
+    "exit": 0,
+    "flags": "-I -B",
+    "read_only": true,
+    "script": "mutate_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade study mutation checks passed, 4284/4284 killed, 0 survivors, 0 crashes\n",
+    "stdout_sha256": "c547d8a4862bc2a485de505bb294d1b9cdbec557cf5a73fef9db85aace114b7c",
+    "weights": 0
+  },
+  {
+    "exit": 0,
+    "flags": "-I -O -B",
+    "read_only": true,
+    "script": "mutate_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade study mutation checks passed, 4284/4284 killed, 0 survivors, 0 crashes\n",
+    "stdout_sha256": "c547d8a4862bc2a485de505bb294d1b9cdbec557cf5a73fef9db85aace114b7c",
+    "weights": 0
+  },
+  {
+    "exit": 0,
+    "flags": "-I -B -W error",
+    "read_only": true,
+    "script": "mutate_study.py",
+    "stderr_bytes": 0,
+    "stdout": "Prompt-cascade study mutation checks passed, 4284/4284 killed, 0 survivors, 0 crashes\n",
+    "stdout_sha256": "c547d8a4862bc2a485de505bb294d1b9cdbec557cf5a73fef9db85aace114b7c",
+    "weights": 0
+  }
+]

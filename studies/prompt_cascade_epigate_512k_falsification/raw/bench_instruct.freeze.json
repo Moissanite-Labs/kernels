@@ -1,0 +1,11 @@
+{
+  "worker": "bench_instruct",
+  "model": "instruct",
+  "parameters": 1543714304,
+  "trainable": 0,
+  "before": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "after": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "start": 1798662383775945639,
+  "end": 1798663272013901927,
+  "fits": []
+}
