@@ -1,0 +1,30 @@
+{
+  "attempted": 375337,
+  "families": {
+    "action": 89472,
+    "archived_target": 11520,
+    "copy": 89472,
+    "cut_dense": 1080,
+    "cut_graph": 1080,
+    "event_endpoint": 34560,
+    "greedy": 89472,
+    "long_byte": 2304,
+    "long_target": 2304,
+    "meter_energy_tok_per_j": 99,
+    "meter_energy_wh_run": 99,
+    "meter_joules": 99,
+    "meter_nvml_avg_power_w": 99,
+    "meter_samples": 99,
+    "meter_seconds": 99,
+    "meter_tokens": 99,
+    "probe_action": 23040,
+    "probe_byte": 23040,
+    "reversed_interval": 6907,
+    "split_swap": 3,
+    "training_loss": 384,
+    "weight_byte": 6
+  },
+  "killed": 375337,
+  "ledger_sha256": "37cda85b42361642ce5c3e1504cc690930afbacb7ce3a4b32888e4812c80bd6f",
+  "survivors": []
+}

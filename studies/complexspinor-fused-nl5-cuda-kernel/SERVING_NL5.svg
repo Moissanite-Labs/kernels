@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 512" role="img" aria-labelledby="title">
+<title id="title">NL5 speed and energy efficiency relative to A by batch size</title>
+<rect width="1100" height="512" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#14263c">
+<text x="40" y="44" font-size="24" font-weight="700" fill="#14263c">NL5 fused kernel   /   Cached serving on RTX 3080 Laptop</text>
+<text x="40" y="74" font-size="15" font-weight="400" fill="#14263c">Ratio to A at the same batch size    •    pooled over three seeds    •    longer is better</text>
+<rect x="40" y="99" width="21" height="11" fill="#65768e"/>
+<text x="70" y="110" font-size="14" font-weight="600" fill="#14263c">NL5 unfused</text>
+<rect x="211" y="99" width="21" height="11" fill="#007f71"/>
+<text x="241" y="110" font-size="14" font-weight="600" fill="#14263c">NL5 fused</text>
+<text x="111" y="152" font-size="18" font-weight="700" fill="#14263c">Throughput</text>
+<text x="39" y="196" font-size="14" font-weight="600" fill="#14263c">B=1</text>
+<rect x="111" y="175" width="3.65" height="13" fill="#65768e"/>
+<text x="121.646660060265773564043587305454746397539844348" y="186" font-size="13" font-weight="600" fill="#65768e">0.56×</text>
+<rect x="111" y="194" width="9.42" height="13" fill="#007f71"/>
+<text x="127.416351416508833679258393372864791795249231557" y="205" font-size="13" font-weight="600" fill="#007f71">1.45×</text>
+<text x="39" y="254" font-size="14" font-weight="600" fill="#14263c">B=8</text>
+<rect x="111" y="233" width="9.27" height="13" fill="#65768e"/>
+<text x="127.268649297269488867880667245002987494636650785" y="244" font-size="13" font-weight="600" fill="#65768e">1.43×</text>
+<rect x="111" y="252" width="22.54" height="13" fill="#007f71"/>
+<text x="140.540407129666423079525970732493268027992531114" y="263" font-size="13" font-weight="600" fill="#007f71">3.48×</text>
+<text x="39" y="312" font-size="14" font-weight="600" fill="#14263c">B=32</text>
+<rect x="111" y="291" width="43.03" height="13" fill="#65768e"/>
+<text x="161.028127208982617072336588449092183327627133718" y="302" font-size="13" font-weight="600" fill="#65768e">6.64×</text>
+<rect x="111" y="310" width="119.25" height="13" fill="#007f71"/>
+<text x="237.253847312689312041921222067038008661302632916" y="321" font-size="13" font-weight="600" fill="#007f71">18.39×</text>
+<text x="39" y="370" font-size="14" font-weight="600" fill="#14263c">B=64</text>
+<rect x="111" y="349" width="73.34" height="13" fill="#65768e"/>
+<text x="191.338126103351920932462660086965744956331639276" y="360" font-size="13" font-weight="600" fill="#65768e">11.31×</text>
+<rect x="111" y="368" width="223.08" height="13" fill="#007f71"/>
+<text x="341.078559033049785991130424416532956706955645089" y="379" font-size="13" font-weight="600" fill="#007f71">34.41×</text>
+<text x="39" y="428" font-size="14" font-weight="600" fill="#14263c">B=128</text>
+<rect x="111" y="407" width="105.84" height="13" fill="#65768e"/>
+<text x="223.839686874308196452886656368253978459814291280" y="418" font-size="13" font-weight="600" fill="#65768e">16.32×</text>
+<rect x="111" y="426" width="346.00" height="13" fill="#007f71"/>
+<text x="464.000000000000000000000000000000000000000000000" y="437" font-size="13" font-weight="600" fill="#007f71">53.36×</text>
+<path d="M117.48 166 V449" fill="none" stroke="#162236" stroke-dasharray="3 3"/>
+<text x="631" y="152" font-size="18" font-weight="700" fill="#14263c">Energy efficiency</text>
+<text x="559" y="196" font-size="14" font-weight="600" fill="#14263c">B=1</text>
+<rect x="631" y="175" width="4.45" height="13" fill="#65768e"/>
+<text x="642.445966815225653112105804218205751549556699059" y="186" font-size="13" font-weight="600" fill="#65768e">0.88×</text>
+<rect x="631" y="194" width="10.29" height="13" fill="#007f71"/>
+<text x="648.285746667667905958744758315932641846012541216" y="205" font-size="13" font-weight="600" fill="#007f71">2.05×</text>
+<text x="559" y="254" font-size="14" font-weight="600" fill="#14263c">B=8</text>
+<rect x="631" y="233" width="13.14" height="13" fill="#65768e"/>
+<text x="651.136971440026501167584214915314458288940429699" y="244" font-size="13" font-weight="600" fill="#65768e">2.61×</text>
+<rect x="631" y="252" width="30.79" height="13" fill="#007f71"/>
+<text x="668.790565268568002529707412584967317460057245231" y="263" font-size="13" font-weight="600" fill="#007f71">6.13×</text>
+<text x="559" y="312" font-size="14" font-weight="600" fill="#14263c">B=32</text>
+<rect x="631" y="291" width="51.56" height="13" fill="#65768e"/>
+<text x="689.556885103954876524278169026314045894459372558" y="302" font-size="13" font-weight="600" fill="#65768e">10.26×</text>
+<rect x="631" y="310" width="149.05" height="13" fill="#007f71"/>
+<text x="787.047897889569219411036435007491202277941488743" y="321" font-size="13" font-weight="600" fill="#007f71">29.66×</text>
+<text x="559" y="370" font-size="14" font-weight="600" fill="#14263c">B=64</text>
+<rect x="631" y="349" width="75.46" height="13" fill="#65768e"/>
+<text x="713.456206234367637675417708045260197699689265725" y="360" font-size="13" font-weight="600" fill="#65768e">15.01×</text>
+<rect x="631" y="368" width="248.14" height="13" fill="#007f71"/>
+<text x="886.138153358515444106161933368134546592239147337" y="379" font-size="13" font-weight="600" fill="#007f71">49.37×</text>
+<text x="559" y="428" font-size="14" font-weight="600" fill="#14263c">B=128</text>
+<rect x="631" y="407" width="93.09" height="13" fill="#65768e"/>
+<text x="731.087498240553514417120893676967060895988408664" y="418" font-size="13" font-weight="600" fill="#65768e">18.52×</text>
+<rect x="631" y="426" width="346.00" height="13" fill="#007f71"/>
+<text x="984.000000000000000000000000000000000000000000000" y="437" font-size="13" font-weight="600" fill="#007f71">68.84×</text>
+<path d="M636.03 166 V449" fill="none" stroke="#162236" stroke-dasharray="3 3"/>
+<text x="40" y="488" font-size="14" font-weight="400" fill="#14263c">Dashed line = A (1×). Each panel has its own linear scale. The full serving table includes memory and power.</text>
+</g></svg>
