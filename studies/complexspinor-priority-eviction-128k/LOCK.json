@@ -1,0 +1,245 @@
+{
+  "candidates": [
+    {
+      "delta_tau": 0,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1455
+    },
+    {
+      "delta_tau": -3.53064227104187,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1452
+    },
+    {
+      "delta_tau": -3.5479307174682617,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1448
+    },
+    {
+      "delta_tau": -3.7967162132263184,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1441
+    },
+    {
+      "delta_tau": -3.8708252906799316,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1433
+    },
+    {
+      "delta_tau": -4.075189590454102,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1432
+    },
+    {
+      "delta_tau": -4.129853248596191,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1428
+    },
+    {
+      "delta_tau": -4.88344669342041,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2213,
+      "wiki": 1427
+    },
+    {
+      "delta_tau": -5.166833877563477,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2209,
+      "wiki": 1426
+    },
+    {
+      "delta_tau": -5.240414142608643,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2209,
+      "wiki": 1423
+    },
+    {
+      "delta_tau": -5.330533981323242,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2209,
+      "wiki": 1420
+    },
+    {
+      "delta_tau": -5.668571472167969,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2209,
+      "wiki": 1418
+    },
+    {
+      "delta_tau": -5.767349720001221,
+      "eligible": true,
+      "facts": 24018,
+      "hits": 1408,
+      "lost": 0,
+      "off": 2209,
+      "wiki": 1413
+    },
+    {
+      "delta_tau": -8.687482833862305,
+      "eligible": false,
+      "facts": 21432,
+      "hits": 1150,
+      "lost": 258,
+      "off": 2037,
+      "wiki": 1332
+    },
+    {
+      "delta_tau": -8.793062210083008,
+      "eligible": false,
+      "facts": 18609,
+      "hits": 980,
+      "lost": 428,
+      "off": 1941,
+      "wiki": 1268
+    },
+    {
+      "delta_tau": -8.83767318725586,
+      "eligible": false,
+      "facts": 15930,
+      "hits": 711,
+      "lost": 697,
+      "off": 1685,
+      "wiki": 1134
+    },
+    {
+      "delta_tau": -8.923639297485352,
+      "eligible": false,
+      "facts": 13278,
+      "hits": 393,
+      "lost": 1015,
+      "off": 1487,
+      "wiki": 1000
+    },
+    {
+      "delta_tau": -9.031949043273926,
+      "eligible": false,
+      "facts": 10640,
+      "hits": 261,
+      "lost": 1147,
+      "off": 1172,
+      "wiki": 771
+    },
+    {
+      "delta_tau": -9.221199989318848,
+      "eligible": false,
+      "facts": 8039,
+      "hits": 217,
+      "lost": 1191,
+      "off": 628,
+      "wiki": 460
+    },
+    {
+      "delta_tau": -9.249625205993652,
+      "eligible": false,
+      "facts": 5364,
+      "hits": 92,
+      "lost": 1316,
+      "off": 442,
+      "wiki": 319
+    },
+    {
+      "delta_tau": -9.266810417175293,
+      "eligible": false,
+      "facts": 2772,
+      "hits": 46,
+      "lost": 1362,
+      "off": 272,
+      "wiki": 179
+    },
+    {
+      "delta_tau": -9.414823532104492,
+      "eligible": false,
+      "facts": 0,
+      "hits": 0,
+      "lost": 1408,
+      "off": 0,
+      "wiki": 0
+    }
+  ],
+  "delta_tau": -5.767349720001221,
+  "locked_ns": 1798642896416460943,
+  "plan": "aa6128fbd39051997eb639d2ff093db08ebc69d60e09d6937b93c85ef9962013",
+  "sources": {
+    "24017": {
+      "core": "e7d6996298cbc6c9d28077580adcfe6b034d34be2bf0f2425e19fe71880fadf6",
+      "heads": {
+        "nl5": "87db96fd8fba798906fa3fe4f67358e74eebc57e9907da7020655e1b598cded8"
+      }
+    },
+    "24043": {
+      "core": "27a671cac21e0725887fa17ad45cb2d5cca7141a5aeead2cd169be0e65a82db8",
+      "heads": {
+        "nl5": "b33fe67979cdabc2c864a2f3ad5126acb63b14628ee1e8e903e6cb6c7c7895e6"
+      }
+    },
+    "24089": {
+      "core": "87e97e6316c7ebae1d740ba6c683c365754810718de68023fa53acf84d2da7f0",
+      "heads": {
+        "nl5": "5789d675b44af547e66195c3d7b53273e1ec57b78958ddfc32be27e29fbdd38c"
+      }
+    }
+  },
+  "split": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5",
+  "transport": {
+    "A24017.npz": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+    "A24043.npz": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+    "A24089.npz": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+    "C24017.npz": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79",
+    "C24043.npz": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e",
+    "C24089.npz": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a",
+    "J24017.json": "4181023fec27b825a2616c74d0d3bb9ab386232cb57ca53e673719832ffe1306",
+    "J24043.json": "a6493b93876ffc336b356e8a45c1866b0bc702dd4c4a9e89fde01a7b1ebf7f5f",
+    "J24089.json": "64ee7c12766c4d525928ea718d32733351fa17af9307540407ecd19d007189ba",
+    "router24017.npz": "0b35cba12567f0ddf6123ba44043dd524e3603fd03a9103b15e9bf875aef8d70",
+    "router24043.npz": "df11ab12ee0875a47d32e081dbc18528ff1be691f84729836774b80a56ed6c1b",
+    "router24089.npz": "e31f4d44805eff14ff53b220b6c0c2f82c91d5ba2125b4a47c5a03bda23200e2"
+  },
+  "validation": {
+    "24017": "ab57c432a1da61b98fbc457f78ec398e50f613f438c5ef6a4f329d68636e87be",
+    "24043": "73dce5dfd2b2700caaa777d38e1bf5f7267cc0e134349e0b055acee73e5c45fe",
+    "24089": "5c3ee6578070bfd55c3695cdbde661f9dfb1ef5b9bf6d537b1e9fbc3c481aef8"
+  }
+}

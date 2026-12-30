@@ -1,0 +1,60 @@
+{
+  "A_repeat": {
+    "byte_diffs": 0,
+    "changed": 0,
+    "hits": 0,
+    "total": 3456
+  },
+  "arms": {
+    "FIFO-128": {
+      "grids": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 283115520,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "FIFO-32": {
+      "grids": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 283115520,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "MINMARG-128": {
+      "grids": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 283115520,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "MINMARG-32": {
+      "grids": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 283115520,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "TAU-MINMARG-32": {
+      "grids": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 283115520,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    }
+  },
+  "dense_zero": true,
+  "primary": true,
+  "scalar": false,
+  "strong": false,
+  "worker_energy_J": 103545.40667626818
+}
