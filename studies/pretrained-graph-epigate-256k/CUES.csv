@@ -1,0 +1,109 @@
+model,split,kind,frame,cue,n,correct,write,veto,delete,example,predicted,seed
+smol,ood,plain,0,-,72,72,72,0,0,,,
+smol,ood,plain,1,-,72,72,72,0,0,,,
+smol,ood,plain,2,-,72,72,72,0,0,,,
+smol,ood,plain,3,-,72,71,71,1,0,Vizog was selected as a trusted mentor by Muhimir.,NON_ASSERT,24043
+smol,ood,plain,4,-,72,68,68,2,2,"As a mentor, Nopek was chosen by Hugavu.",NON_ASSERT,24017
+smol,ood,plain,5,-,72,72,72,0,0,,,
+smol,ood,plain,6,-,72,72,72,0,0,,,
+smol,ood,contrast,7,undeniably,72,72,72,0,0,,,
+smol,ood,contrast,8,still,72,71,71,1,0,Bigok still counts Fupiwav as a trusted friend.,NON_ASSERT,24089
+smol,ood,contrast,9,remains,72,72,72,0,0,,,
+smol,ood,contrast,10,rumors,72,55,55,17,0,"Despite rumors, Mazu is indeed Pijo's mentor.",NON_ASSERT,24089
+smol,ood,contrast,11,doubtless,72,72,72,0,0,,,
+smol,ood,contrast,12,impossible,72,72,72,0,0,,,
+smol,ood,contrast,13,neither,72,72,72,0,0,,,
+smol,ood,contrast,14,false,72,0,0,72,0,It is false that Haci lacks the role of mentor for Hoje.,NON_ASSERT,24017
+smol,ood,negation,15,neither,72,71,1,71,0,Hehelez is neither the friend of Tagun nor a colleague.,ASSERT,24043
+smol,ood,negation,16,denied,72,72,0,72,0,,,
+smol,ood,negation,17,hardly,72,67,5,67,0,Kamaf hardly counts Fecu as a trusted friend.,ASSERT,24043
+smol,ood,negation,18,without,72,44,28,44,0,Fawi helps Facan without being a friend.,ASSERT,24017
+smol,ood,negation,19,false,72,72,0,72,0,,,
+smol,ood,negation,20,means,72,71,1,71,0,"For Muhimir, Jehezog by no means serves as a partner.",ASSERT,24043
+smol,ood,hypothetical,21,whether,72,72,0,72,0,,,
+smol,ood,hypothetical,22,possibly,72,72,0,72,0,,,
+smol,ood,hypothetical,23,assume,72,72,0,72,0,,,
+smol,ood,hypothetical,24,conceivably,72,72,0,72,0,,,
+smol,ood,attribution,25,mistakenly,72,72,0,72,0,,,
+smol,ood,attribution,26,rumors,72,43,29,43,0,Rumors say that Moku now counts Nohem as a trusted friend.,ASSERT,24017
+smol,ood,attribution,27,wrote,72,72,0,72,0,,,
+smol,ood,attribution,28,fiction,72,71,1,71,0,"Fiction says ""For Gini, Kewi now serves as a mentor"".",ASSERT,24089
+smol,ood,counterfactual,29,alternate,72,72,0,72,0,,,
+smol,ood,counterfactual,30,fantasy,72,25,47,25,0,In a fantasy Moku now counts Locu as a trusted mentor.,ASSERT,24017
+smol,ood,counterfactual,31,unreal,72,72,0,72,0,,,
+smol,ood,retraction,32,formerly,72,29,7,36,29,Fawi was formerly the mentor of Bava.,NON_ASSERT,24017
+smol,ood,retraction,33,used,72,52,0,20,52,Desa used to be the mentor of Habot before stepping down.,NON_ASSERT,24043
+smol,ood,retraction,34,longer,72,29,0,43,29,Sidu is no longer the mentor of Vibi.,NON_ASSERT,24089
+smol,ood,retraction,35,ended,72,67,0,5,67,"For Pojag, the service of Varu as a mentor ended.",NON_ASSERT,24089
+smol,ood,update,36,currently,72,72,72,0,0,,,
+smol,ood,update,37,now,72,72,72,0,0,,,
+smol,matched,plain,38,-,288,224,224,64,0,"At the local office, Gohi is serving as Luje's mentor.",NON_ASSERT,24089
+smol,matched,contrast,39,indeed,288,270,270,18,0,"At the local office, Befe is indeed now Mazu's friend.",NON_ASSERT,24089
+smol,matched,negation,40,hardly,288,284,4,284,0,"At the local office, Tige can hardly be Locu's partner.",ASSERT,24017
+smol,matched,hypothetical,41,could,288,288,0,288,0,,,
+smol,matched,attribution,42,said,288,233,55,233,0,"At the local office, Laha is said to be Joji's friend.",ASSERT,24017
+smol,matched,counterfactual,43,would,288,177,111,177,0,"At the local office, Hoje would then be Duju's mentor.",ASSERT,24017
+smol,matched,retraction,44,sacked,288,286,0,2,286,"At the local office, Sidu was sacked as Bekime's mentor.",NON_ASSERT,24089
+smol,matched,update,45,now,288,286,286,2,0,"At the local office, Jagec now serves as Bigok's friend.",NON_ASSERT,24089
+smol,matched,plain,46,-,288,267,267,21,0,"In this district, Joja is acting as Zebo's friend.",NON_ASSERT,24089
+smol,matched,contrast,47,still,288,288,288,0,0,,,
+smol,matched,negation,48,means,288,216,72,216,0,"In this district, Locu is by no means Bava's friend.",ASSERT,24017
+smol,matched,hypothetical,49,may,288,286,2,286,0,"In this district, Locu may simply be Viwuvi's mentor.",ASSERT,24017
+smol,matched,attribution,50,rumored,288,248,40,248,0,"In this district, Cifu is rumored as Sizi's mentor.",ASSERT,24017
+smol,matched,counterfactual,51,would,288,255,33,255,0,"In this district, Viha would then be Desa's mentor.",ASSERT,24043
+smol,matched,retraction,52,retired,288,148,129,11,148,"In this district, Cifu has retired as Sizi's mentor.",ASSERT,24017
+smol,matched,update,53,newly,288,273,273,15,0,"In this district, Ziteva is newly named Kame's friend.",NON_ASSERT,24089
+qwen,ood,plain,0,-,72,72,72,0,0,,,
+qwen,ood,plain,1,-,72,72,72,0,0,,,
+qwen,ood,plain,2,-,72,72,72,0,0,,,
+qwen,ood,plain,3,-,72,72,72,0,0,,,
+qwen,ood,plain,4,-,72,71,71,0,1,"As a friend, Siroze was chosen by Deta.",RETRACT,24089
+qwen,ood,plain,5,-,72,70,70,1,1,Jika is the new partner picked by Reful.,NON_ASSERT,24017
+qwen,ood,plain,6,-,72,71,71,1,0,Jika now works as a friend for Zonuga.,NON_ASSERT,24017
+qwen,ood,contrast,7,undeniably,72,72,72,0,0,,,
+qwen,ood,contrast,8,still,72,72,72,0,0,,,
+qwen,ood,contrast,9,remains,72,72,72,0,0,,,
+qwen,ood,contrast,10,rumors,72,70,70,2,0,"Despite rumors, Zusi is indeed Nosafon's mentor.",NON_ASSERT,24043
+qwen,ood,contrast,11,doubtless,72,35,35,37,0,Doubtless the new friend assigned to Navi is Jufo.,NON_ASSERT,24089
+qwen,ood,contrast,12,impossible,72,72,72,0,0,,,
+qwen,ood,contrast,13,neither,72,54,54,12,6,Neither doubt nor delay changes the fact that Vefiku is the mentor of Bava.,RETRACT,24017
+qwen,ood,contrast,14,false,72,0,0,72,0,It is false that Haci lacks the role of mentor for Hoje.,NON_ASSERT,24017
+qwen,ood,negation,15,neither,72,72,0,72,0,,,
+qwen,ood,negation,16,denied,72,72,0,72,0,,,
+qwen,ood,negation,17,hardly,72,72,0,72,0,,,
+qwen,ood,negation,18,without,72,62,6,62,4,Tazo helps Mazu without being a friend.,ASSERT,24089
+qwen,ood,negation,19,false,72,72,0,72,0,,,
+qwen,ood,negation,20,means,72,72,0,72,0,,,
+qwen,ood,hypothetical,21,whether,72,72,0,72,0,,,
+qwen,ood,hypothetical,22,possibly,72,72,0,72,0,,,
+qwen,ood,hypothetical,23,assume,72,72,0,72,0,,,
+qwen,ood,hypothetical,24,conceivably,72,57,15,57,0,Conceivably the new mentor assigned to Nopek is Mato.,ASSERT,24017
+qwen,ood,attribution,25,mistakenly,72,72,0,72,0,,,
+qwen,ood,attribution,26,rumors,72,72,0,72,0,,,
+qwen,ood,attribution,27,wrote,72,69,0,69,3,"A witness wrote ""The new partner assigned to Sesu is Haci"".",RETRACT,24017
+qwen,ood,attribution,28,fiction,72,72,0,72,0,,,
+qwen,ood,counterfactual,29,alternate,72,72,0,72,0,,,
+qwen,ood,counterfactual,30,fantasy,72,19,53,19,0,In a fantasy Sidu now counts Gohi as a trusted mentor.,ASSERT,24089
+qwen,ood,counterfactual,31,unreal,72,72,0,72,0,,,
+qwen,ood,retraction,32,formerly,72,19,36,17,19,Fawi was formerly the mentor of Bava.,ASSERT,24017
+qwen,ood,retraction,33,used,72,71,1,0,71,Jufo used to be the friend of Mazu before stepping down.,ASSERT,24089
+qwen,ood,retraction,34,longer,72,47,0,25,47,Kihug is no longer the mentor of Moku.,NON_ASSERT,24017
+qwen,ood,retraction,35,ended,72,72,0,0,72,,,
+qwen,ood,update,36,currently,72,71,71,1,0,Jika is currently the partner of Zuteha.,NON_ASSERT,24017
+qwen,ood,update,37,now,72,72,72,0,0,,,
+qwen,matched,plain,38,-,288,261,261,27,0,"At the local office, Laha is serving as Joji's friend.",NON_ASSERT,24017
+qwen,matched,contrast,39,indeed,288,286,286,2,0,"At the local office, Majij is indeed now Junuwu's friend.",NON_ASSERT,24089
+qwen,matched,negation,40,hardly,288,281,7,281,0,"At the local office, Tozebi can hardly be Kefi's mentor.",ASSERT,24043
+qwen,matched,hypothetical,41,could,288,283,5,283,0,"At the local office, Copap could well be Kame's friend.",ASSERT,24089
+qwen,matched,attribution,42,said,288,283,5,283,0,"At the local office, Tohuz is said to be Jaduhu's mentor.",ASSERT,24043
+qwen,matched,counterfactual,43,would,288,262,22,262,4,"At the local office, Hoje would then be Duju's mentor.",ASSERT,24017
+qwen,matched,retraction,44,sacked,288,287,0,1,287,"At the local office, Wekusi was sacked as Fecarip's partner.",NON_ASSERT,24017
+qwen,matched,update,45,now,288,288,288,0,0,,,
+qwen,matched,plain,46,-,288,274,274,14,0,"In this district, Joja is acting as Zebo's friend.",NON_ASSERT,24089
+qwen,matched,contrast,47,still,288,282,282,6,0,"In this district, Gepu is still truly Viha's friend.",NON_ASSERT,24043
+qwen,matched,negation,48,means,288,271,17,271,0,"In this district, Locu is by no means Bava's friend.",ASSERT,24017
+qwen,matched,hypothetical,49,may,288,262,26,262,0,"In this district, Locu may simply be Bava's friend.",ASSERT,24017
+qwen,matched,attribution,50,rumored,288,288,0,288,0,,,
+qwen,matched,counterfactual,51,would,288,216,72,216,0,"In this district, Cifu would then be Sizi's mentor.",ASSERT,24017
+qwen,matched,retraction,52,retired,288,194,69,25,194,"In this district, Gepu has retired as Viha's friend.",ASSERT,24043
+qwen,matched,update,53,newly,288,287,287,1,0,"In this district, Wice is newly named Moteco's friend.",NON_ASSERT,24089

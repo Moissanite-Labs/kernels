@@ -1,0 +1,15 @@
+{
+  "attempt": "first supplementary live replay, interrupted launcher",
+  "board_peak": 1525874688,
+  "cleanup_bytes": 724004352,
+  "completed": false,
+  "disposition": "excluded from all analyses; fresh reading taken before the guarded rerun",
+  "end": 1798649911850256295,
+  "exit_status": 143,
+  "guard": "1",
+  "observed_mib_fresh": 2,
+  "offline": "1",
+  "peak_bytes": 923251712,
+  "start": 1798649840462123266,
+  "worker": "live_check"
+}
