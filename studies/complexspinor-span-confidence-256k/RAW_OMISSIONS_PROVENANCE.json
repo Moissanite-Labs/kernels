@@ -1,0 +1,42 @@
+{
+  "excluded_directories": [
+    "raw/",
+    "build/",
+    ".cache/",
+    "snapshots/"
+  ],
+  "excluded_patterns": [
+    "*.log",
+    "BRIEF_*.md",
+    "__pycache__/",
+    "*.pyc",
+    "*.pt",
+    "*.pth",
+    "*.bin",
+    "*.safetensors",
+    "*.onnx",
+    "*.gguf",
+    "*.ckpt",
+    "*.npz",
+    "*.npy"
+  ],
+  "omitted_raw_files": [
+    {
+      "bytes": 5882658,
+      "file": "DEVICE_OPS.csv",
+      "reason": "Per-operation CUPTI trace; compact per-arm per-batch aggregates shipped instead.",
+      "rows": 15012,
+      "sha256": "5a37c7094443eff978c20a6ad0ba168f96b908e12810f390ed7dd9ea829ff5a5",
+      "summary": "DEVICE_OPS_SUMMARY.csv"
+    },
+    {
+      "bytes": 8779315,
+      "file": "PR.csv",
+      "reason": "Per-score precision-recall points; per-policy operating points and PR-AUC/F1 checkpoints shipped instead.",
+      "rows": 141009,
+      "sha256": "07f8a318538f2573d4f0bfe47e5b6b636466a59c66b5990851f2ee1cb542517c",
+      "summary": "PR_SUMMARY.csv"
+    }
+  ],
+  "weights": 0
+}

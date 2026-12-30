@@ -1,0 +1,210 @@
+{
+  "archive": "All bounded readers, same archived 11520 unique prompts and 8 suffix cuts per seed/suite/T. Reuse pinned matched non-reader controls, recompute first and shuffle. Report any changed exact outcomes, including losses masked by gains.",
+  "arms": [
+    "A-precast",
+    "C-precast",
+    "FIFO-32",
+    "FIFO-128",
+    "SPANCONF-32",
+    "TAU-SPANCONF-32",
+    "SPANCONF-128",
+    "CONTGATE-32",
+    "CONTGATE-128"
+  ],
+  "banks": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "batches": [
+    1,
+    8,
+    32,
+    64,
+    128
+  ],
+  "brief": "adcdeb89d76e5fbfc8f051822f6ff88a17b39979f3ce192efa85c0523ccffcda",
+  "calibration": "Exact annotated fact means matching offset and all operands, negatives are writes away from annotated offsets. Wrong operands separately excluded. For each score and seed set inclusive threshold to lowest exact validation score (minus 0.0001 numerical cushion), 100% validation exact retention. Common S winner by fewest total admitted validation negatives then highest mean AUROC then lowest index. Compute tied AUROC, grouped AP, PR curves and strict tail overlap. Evaluate S on native emitted writes, gate on all structurally valid write candidates. Lock thresholds per seed and checkpoints before TEST_OPEN.",
+  "candidates": {
+    "S1": "minimum margin",
+    "S2": "tagged byte mean margin",
+    "S3": "mean of three role margins",
+    "S4": "mean minus tagged population sd",
+    "S5": "minimum minus 0.5*max(0,extent-48) minus 3*sum(max(0,4-roleLength)) minus 0.5*sum(max(0,gap-24))"
+  },
+  "cores": {
+    "A24017": {
+      "file": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+      "final": "41648e3c838199796a4f1a60d816eecbeec35ed6846af8b4f46be51b390fb214",
+      "original": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+      "params": 2240256
+    },
+    "A24043": {
+      "file": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+      "final": "3181084ec0615c46b482f60fb6e8c0014964fccb736339a9f1aa76d8e8ab5e92",
+      "original": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+      "params": 2240256
+    },
+    "A24089": {
+      "file": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+      "final": "ac41f0421be18c5ed3c13225151446ec3acb5c0be4683c7f6d278e4f0a2ecbbe",
+      "original": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+      "params": 2240256
+    },
+    "C24017": {
+      "file": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79",
+      "final": "e7d6996298cbc6c9d28077580adcfe6b034d34be2bf0f2425e19fe71880fadf6",
+      "original": "895992d6cdaf809dad6eeec3dc2b10885dc44a066a89f79ed2e59dac40430ba2",
+      "params": 2240256
+    },
+    "C24043": {
+      "file": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e",
+      "final": "27a671cac21e0725887fa17ad45cb2d5cca7141a5aeead2cd169be0e65a82db8",
+      "original": "b9f3f032e5fd224d33a7cad26d8cdf27c0d023379c86bc823cd367e6d266e83a",
+      "params": 2240256
+    },
+    "C24089": {
+      "file": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a",
+      "final": "87e97e6316c7ebae1d740ba6c683c365754810718de68023fa53acf84d2da7f0",
+      "original": "00d5e470182851a05b433504ea048bfd44f583da2982bb606a5cf117becc907f",
+      "params": 2240256
+    }
+  },
+  "distances": [
+    [
+      4096,
+      4000
+    ],
+    [
+      8192,
+      8000
+    ],
+    [
+      2048,
+      1952
+    ]
+  ],
+  "expected_corpus": {
+    "corpus": {
+      "test": "430983e5a711fbc4c6576edffecacf47ff23d58f62f3923d2386d798e0a794c9",
+      "train": "2e07fe932e1b0d9384b9bb821c9ad5567cdb89b62399b8f55415b0d82c6a15a7",
+      "validation": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5"
+    },
+    "sizes": {
+      "test": 1290546,
+      "train": 10938611,
+      "validation": 1146708
+    },
+    "windows": {
+      "8192/24017": {
+        "test": "6a8de35fee3eea0c4d8c33fe72c3d2c14ad22b21288e85dadaafea3b429a12f5",
+        "train": "f1f55b31460bfa3a8164c99a096f514d240175c9054fc1b927e8d9420cac4fe1",
+        "validation": "5f03ac0e2855bb8a80c7fb9f0ff21187220a592dddb2b8cfeecdf9cae299aa34"
+      },
+      "8192/24043": {
+        "test": "e22fa720dae2adfa16fc7b762193663c5be001dcca847a807c51dd691bec5bd5",
+        "train": "bdcbac80cbcb54369709c307efa5d449d347c3bbb9455c68b9dde0b8a5ce5d5e",
+        "validation": "f1f4e17998c7cb9a01756341cbc459c1d7c2f34d1e9ed1e6aea64bcd9d0205a0"
+      },
+      "8192/24089": {
+        "test": "9d1c051edb0ff855bd43a4559e18af330642f1a74bc6b396df4256fdacb59d05",
+        "train": "87a6e2a9836bc05a53e3b6d4484e2e28ddb14f73baabb546c7a75148f52cf4b9",
+        "validation": "6593753c85672fb4baff83fd55b4416fec2d691acdda71d0dd4bb6c36f816676"
+      }
+    }
+  },
+  "features": "Frozen pointer delivers six logits per word pooled from up to seven bytes. Use top1 minus runner-up before paired entity reassignment, repeated over bytes of each tagged word. One word per write role implies role min=mean, sd=0. 26 inputs: 9 original counts/terminal indicators, 3 role margins /10 (mean per role), 3 role byte lengths /8, tagged min, byte mean and byte population sd /10, extent from first retained word through terminator /96, unassigned fraction, first two ordered inter-tag gaps /32, word count /24, leading/trailing untagged lengths /32, ambiguous (<1) tagged byte fraction. No prompt metadata. Window 24 words/96 bytes. Truncated lengths cap at 8. No backbone surprise.",
+  "fit": "Per seed CPU PyTorch FP32 deterministic single thread seed+42000. 26->64 SiLU ->3, structural operands unchanged. Valid write with score logit1-max(0th,2nd logit) >= tau, valid read if class 2 best. All structurally eligible events, class 1/2 for gold fact/query positions, else 0. Full batch inverse class frequency weighted cross entropy AdamW lr .01 weight_decay .01 max 240 epochs. Check every 5, earliest minimum validation class-balanced CE, stop after 8 unimproved checks. One training run per seed.",
+  "frozen": "Identical pinned FP32 masters, BF16 linear precast, FP32 NL5. Track 1 no edits. Track 2 replaces only event (419 = 288+32+96+3), frozen prefix 19270 and core 2240256. No gradients through detection.",
+  "gates": {
+    "G1": ">=100 distinct per seed, report AUROC AP and max negative > min positive",
+    "G2": "Pooled exact >=90% separately 64,128,256K at 32 slots for SPANCONF or CONTGATE. TAU secondary. Also report multi-hop only.",
+    "G3": "Report emitted and admitted off-position false writes, fold vs native and threshold rejects, no invented cutoff.",
+    "G4": "Zero archive losses plus both historical tests and exact suffix invariance.",
+    "G5": "Report overwrite, capacity and distractor failures, no tuned cutoff.",
+    "G6": "Strict simultaneous tok/s, tok/J, peak MiB wins over A 15/15 and 5/5 pooled per reader.",
+    "G7": "Zero discrete differences. Guard each worker --exec --min-mem-gib 10 --require-gpu-idle, expandable_segments:True, .73 allocator, zero allocated at cleanup, <=5MiB after exit. R4 both CPU scripts and >=100 killed mutations.",
+    "archive_G2": "Each of ten pooled cells nl5 >=692/768, >=576 more hits than each of A and C, scrambled <=76/768. All 240 cuts exact for dense and augmented C (zero max absolute difference and equal SHA256 through cut). Require both dense baselines at zero. Preserve historical grid and show the 2048/4096 grid separately under identical criteria.",
+    "archive_G5": "NL5 minus isolated >=77 hits in each two, three and passive cell. Strictly beat bare in all ten cells and combined overall. Equal or better than original three-word equilibrium window overall OR strictly better pooled across four two and three cells. Report matched radius one separately. At each overwrite length first correct <=115 and stale >=653 out of 768. Also require strict overall gains over NL4 and matched RF3. Report RF5 masking separately."
+  },
+  "guard_sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e",
+  "inputs": {
+    "A24017.npz": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+    "A24043.npz": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+    "A24089.npz": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+    "C24017.npz": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79",
+    "C24043.npz": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e",
+    "C24089.npz": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a",
+    "J24017.json": "4181023fec27b825a2616c74d0d3bb9ab386232cb57ca53e673719832ffe1306",
+    "J24043.json": "a6493b93876ffc336b356e8a45c1866b0bc702dd4c4a9e89fde01a7b1ebf7f5f",
+    "J24089.json": "64ee7c12766c4d525928ea718d32733351fa17af9307540407ecd19d007189ba",
+    "router24017.npz": "0b35cba12567f0ddf6123ba44043dd524e3603fd03a9103b15e9bf875aef8d70",
+    "router24043.npz": "df11ab12ee0875a47d32e081dbc18528ff1be691f84729836774b80a56ed6c1b",
+    "router24089.npz": "e31f4d44805eff14ff53b220b6c0c2f82c91d5ba2125b4a47c5a03bda23200e2",
+    "train.utf8.gz": "f25b6b28afa17027a3fdd0696e0d2f657f7f6da7e4ca678ff55fd48d55f4850a",
+    "validation.utf8.gz": "676292ea6b054ff21169596f421e304dab94f6dbe591e4eb00a5c3abc0f0b7c3"
+  },
+  "long": {
+    "lengths": [
+      16384,
+      32768,
+      65536,
+      131072,
+      262144
+    ],
+    "pairs": [
+      32,
+      32,
+      32,
+      32,
+      16
+    ],
+    "protocol": "prior128K exact generators, paired first 16 pairs per seed/task at 256K. Prior ladder 317s/283M bytes with 5 readers. Budget ~650s ladder, 550s serving, 180s archive, 200s dev/stress/timing, remainder audit under 38min. Carry states across slabs, shared detector allowed. Seven greedy bytes, target prefix. Replay ceilings from final lookup. Full per-position action/copy, slots and end table vs Python. Independent bulk PyTorch first per seed/task/length. B1 first one-hop peak and latency, skip A when 32768*(T+7)+256MiB >=5.5GiB. KV=4096*B*(T+7).",
+    "seed_offset": 580000,
+    "slab": 4096,
+    "tasks": [
+      "one",
+      "two",
+      "three",
+      "four",
+      "overwrite",
+      "passive"
+    ]
+  },
+  "manifests": {
+    "prior_precast_pareto_64k": "6166205f28e6a56fcd870667be271567c3134dd453c0185885d60f7ebe072c49",
+    "prior_priority_eviction_128k": "837d784bcfd7123552014a1c61fdbc2e5aac03e3fffab63c006f67a94c38c16d"
+  },
+  "nl": {
+    "corpus_sha256": "21ff36974fc98b48f4dd40bc29849bc2935d48d8cb90013c4b001a0c653a5bb1"
+  },
+  "operator": "FIFO unchanged. Priority = selected S or gate score, hits on emitted writes always refresh score/time and replace. Miss replaces minimum(score,last-write time) only if newer/higher lexicographically. TAU and gate suppress before table. 20 bytes per priority slot including packed exact recency. Unbounded replay per detector.",
+  "registered_ns": 1798644958436602387,
+  "router": {
+    "family": "contrast"
+  },
+  "sanitization": "Public release copy. Internal study codenames, host paths and tool names were replaced with neutral labels; no protocol, threshold or result field was altered. Original registered file SHA-256: 62b95511df9950866e10f8a53dcaebc6c70d53bdf502be1046fb87c707bdf924",
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "serving": "prior128K 8191 prefix then 32 greedy graph bytes. All bounded arms plus A and C. Rotate by seed and batch. Warm >=1.1s, active >=1s synchronized excluding resets. Board NVML trapezoids, CUPTI separate terminal step, max allocated during cached graph. Pool tokens over seconds and joules, max peaks. Eager/warm/graph and independent bulk PyTorch plus Python replay greedy/copy/action.",
+  "short_sha256": "0c56f94f034a8c0fe7e0b8c85b950a896f2603bd7db6c49d8624ee89089951d8",
+  "splits": "Train/validation only until lock. Separate normalized WikiText train and validation sentence pools, remove shared sentences from train. For each seed 4096 train and 1536 validation prompts of 4096 bytes with split filler, 4 facts and one query each. RNG seed+1420000 and seed+2420000. Train uses TRAIN names and first 9 active/reverse, first 4 query templates from grammar 0. Validation uses the 96 development names from design.names seed+870000 (excluded from long test) and remaining grammar 0 templates. No grammar 1 templates. Test as prior128K. Check corpus, template, name, full prompt SHA disjointness. Report any incidental sentence-level duplication with test after lock. Verify full prior manifests after lock without using test for selection.",
+  "stress": "Forced full-table low overwrite then pressure, tie and reject. 40 and 48 genuine distinct keys injected and actual frozen text. Negated, hypothetical and quoted near-fact replacements targeting a real key before query. Count false events and retrieval.",
+  "study": "SPANCONF_256K"
+}
