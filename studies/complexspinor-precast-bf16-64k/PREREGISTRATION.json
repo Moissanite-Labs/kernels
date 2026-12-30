@@ -1,0 +1,217 @@
+{
+  "arena": "Joint A,C,C+G-NL5 in left rotation by seed index plus batch index. Interleave actual 8192 test prompts across all five suites. Prefill through 8191 outside timing. 32 greedy cached steps including query byte, full on-device routing and graph updates. Require eager, warm and measured replay agreement. Reset outside timing. At least 1 s of synchronized active replay per arm. Peak live allocation from capture through measurement, OOM is a nonwin. Report per-seed paired incremental latency versus C and pooled rates by sums. Check actions and copied bytes on 16 x 160 steps per seed. Verify all measured 32-step augmented streams against bulk clause inference on the same prefixes with generated feedback, including predicted events, patches and greedy bytes. Compare initial copy span to retrieval. No oracle routing or reset inside timing. Disable BF16 reduced-precision reductions and tile 128x1 cached QKV into two 64-row maps in every arm for serving. TF32 already off. Track raw online/bulk max logit deltas outside timing. Uniform policy all nine arms. Warm >=1.1 s. NVML trapezoid over active synchronized intervals, pool by totals, peak max, overhead vs Cp. CUPTI single cached terminal step all B and arms seed 24017 outside replay timing. Verify counters by device traces.",
+  "arms": [
+    "A",
+    "Ap",
+    "C",
+    "Cp",
+    "unfused",
+    "fused",
+    "np",
+    "cal",
+    "cp2"
+  ],
+  "banks": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "batches": [
+    1,
+    8,
+    32,
+    64,
+    128
+  ],
+  "cores": {
+    "A24017": {
+      "file": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+      "final": "41648e3c838199796a4f1a60d816eecbeec35ed6846af8b4f46be51b390fb214",
+      "original": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+      "params": 2240256
+    },
+    "A24043": {
+      "file": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+      "final": "3181084ec0615c46b482f60fb6e8c0014964fccb736339a9f1aa76d8e8ab5e92",
+      "original": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+      "params": 2240256
+    },
+    "A24089": {
+      "file": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+      "final": "ac41f0421be18c5ed3c13225151446ec3acb5c0be4683c7f6d278e4f0a2ecbbe",
+      "original": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+      "params": 2240256
+    },
+    "C24017": {
+      "file": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79",
+      "final": "e7d6996298cbc6c9d28077580adcfe6b034d34be2bf0f2425e19fe71880fadf6",
+      "original": "895992d6cdaf809dad6eeec3dc2b10885dc44a066a89f79ed2e59dac40430ba2",
+      "params": 2240256
+    },
+    "C24043": {
+      "file": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e",
+      "final": "27a671cac21e0725887fa17ad45cb2d5cca7141a5aeead2cd169be0e65a82db8",
+      "original": "b9f3f032e5fd224d33a7cad26d8cdf27c0d023379c86bc823cd367e6d266e83a",
+      "params": 2240256
+    },
+    "C24089": {
+      "file": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a",
+      "final": "87e97e6316c7ebae1d740ba6c683c365754810718de68023fa53acf84d2da7f0",
+      "original": "00d5e470182851a05b433504ea048bfd44f583da2982bb606a5cf117becc907f",
+      "params": 2240256
+    }
+  },
+  "distances": [
+    [
+      4096,
+      4000
+    ],
+    [
+      8192,
+      8000
+    ],
+    [
+      2048,
+      1952
+    ]
+  ],
+  "expected_corpus": {
+    "corpus": {
+      "test": "430983e5a711fbc4c6576edffecacf47ff23d58f62f3923d2386d798e0a794c9",
+      "train": "2e07fe932e1b0d9384b9bb821c9ad5567cdb89b62399b8f55415b0d82c6a15a7",
+      "validation": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5"
+    },
+    "sizes": {
+      "test": 1290546,
+      "train": 10938611,
+      "validation": 1146708
+    },
+    "windows": {
+      "8192/24017": {
+        "test": "6a8de35fee3eea0c4d8c33fe72c3d2c14ad22b21288e85dadaafea3b429a12f5",
+        "train": "f1f55b31460bfa3a8164c99a096f514d240175c9054fc1b927e8d9420cac4fe1",
+        "validation": "5f03ac0e2855bb8a80c7fb9f0ff21187220a592dddb2b8cfeecdf9cae299aa34"
+      },
+      "8192/24043": {
+        "test": "e22fa720dae2adfa16fc7b762193663c5be001dcca847a807c51dd691bec5bd5",
+        "train": "bdcbac80cbcb54369709c307efa5d449d347c3bbb9455c68b9dde0b8a5ce5d5e",
+        "validation": "f1f4e17998c7cb9a01756341cbc459c1d7c2f34d1e9ed1e6aea64bcd9d0205a0"
+      },
+      "8192/24089": {
+        "test": "9d1c051edb0ff855bd43a4559e18af330642f1a74bc6b396df4256fdacb59d05",
+        "train": "87a6e2a9836bc05a53e3b6d4484e2e28ddb14f73baabb546c7a75148f52cf4b9",
+        "validation": "6593753c85672fb4baff83fd55b4416fec2d691acdda71d0dd4bb6c36f816676"
+      }
+    }
+  },
+  "factorial": {
+    "auxiliary_zero": [
+      0,
+      1
+    ],
+    "optimize": "Start archived NL5, FP32 router only 19689, frozen C BF16 autocast. AdamW fused .01 weight decay default betas, 768 steps, cosine .0004 to .00002 inclusive. Same PRNG seed+385000, draws and dropout. 24 active +48 reversed +24 queries +8 synthetic negatives plus 32 ordinary negatives. Token CE + event CE + .25 mean softplus negative signed entity gap masked to writes. Add lambda times ordinary CE (tag and event). No early stop.",
+    "seeds": [
+      24017,
+      24043,
+      24089
+    ],
+    "selection": "Pooled passive >=96% and pooled multi (2..4) >=97%. Minimum pooled validation writes per byte, ties higher passive then multi then smaller weight then OFF. If none, mark gate failed, lock minimum sum of positive fractional shortfalls then same tiebreak for diagnostic only. Commit unique recipe and all three seed hashes before test. Never retune. Matched zero controls and six factorial rows allowed only on validation and after lock on Wiki and passive for attribution.",
+    "test": "Only original and locked full grids. Pinned raw test 64x8192 per seed as parent, phases, two overlapping archive grids with 4096 scored once, same controls and suffix cuts (8 per cell/seed, 360 unique) as the prior study. Seven greedy bytes exact target prefix. Count off-gold by position. Also report matched passive and Wiki for attribution.",
+    "title": [
+      0,
+      1
+    ],
+    "train": "Fresh synthetic grammar 0 via training_rows(seed+380000), 4096 episodes each, balanced active/passive. Diversify names on odd rows via independent title-case 4..7 ASCII words sampled from train only. Same normalized 188-byte train prose gaps. Separate identical train negatives for both levels taken from complete ordinary clauses. No test split or evaluation prompt reads. lambda = weight/100, 0 controls excluded from selection.",
+    "validation": "Entire pinned validation file nonoverlap 8192 windows incl tail, independent synthetic validation: grammar 0, novel generated names, validation prose, 32 pairs per seed/suite/T, passive and 2/3/4 at 4096 and 8192, 16 writes, four-hop reader, seeds +480000. No gradient. Score exact retrieved answer (missing=wrong).",
+    "weights": [
+      15,
+      35,
+      70
+    ]
+  },
+  "gates": {
+    "G1": "np strictly beats both A and Ap on pooled tok/s, tok/J and peak allocated over all five batches. Also report per-seed. OOM is nonwin.",
+    "G2": "Each of ten pooled cells nl5 >=692/768, >=576 more hits than each of A and C, scrambled <=76/768. All 240 cuts exact for dense and augmented C (zero max absolute difference and equal SHA256 through cut). Require both dense baselines at zero. Preserve historical grid and show the 2048/4096 grid separately under identical criteria.",
+    "G3": "Every seed 64x8192 augmented Wiki NLL < A and absolute delta from C <=0.005 nats/byte. Zero false override bytes in 1572864 positions. At 4096 exact mod-32 trajectories 768/768 augmented and 0/768 A.",
+    "G4": "Zero serving and long discrete parity diffs as defined, no unreported failures. Long stress accuracy descriptive. No promotion on missed floor.",
+    "G5": "NL5 minus isolated >=77 hits in each two, three and passive cell. Strictly beat bare in all ten cells and combined overall. Equal or better than original three-word equilibrium window overall OR strictly better pooled across four two and three cells. Report matched radius one separately. At each overwrite length first correct <=115 and stale >=653 out of 768. Also require strict overall gains over NL4 and matched RF3. Report RF5 masking separately.",
+    "audit": "Stdlib CPU raw reconstruction. No bare assertions. All mutations rejected. Three byte-identical runs per audit, empty stderr, SHA256SUMS."
+  },
+  "guard_sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e",
+  "inputs": {
+    "A24017.npz": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+    "A24043.npz": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+    "A24089.npz": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+    "C24017.npz": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79",
+    "C24043.npz": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e",
+    "C24089.npz": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a",
+    "J24017.json": "4181023fec27b825a2616c74d0d3bb9ab386232cb57ca53e673719832ffe1306",
+    "J24043.json": "a6493b93876ffc336b356e8a45c1866b0bc702dd4c4a9e89fde01a7b1ebf7f5f",
+    "J24089.json": "64ee7c12766c4d525928ea718d32733351fa17af9307540407ecd19d007189ba",
+    "router24017.npz": "0b35cba12567f0ddf6123ba44043dd524e3603fd03a9103b15e9bf875aef8d70",
+    "router24043.npz": "df11ab12ee0875a47d32e081dbc18528ff1be691f84729836774b80a56ed6c1b",
+    "router24089.npz": "e31f4d44805eff14ff53b220b6c0c2f82c91d5ba2125b4a47c5a03bda23200e2",
+    "train.utf8.gz": "f25b6b28afa17027a3fdd0696e0d2f657f7f6da7e4ca678ff55fd48d55f4850a",
+    "validation.utf8.gz": "676292ea6b054ff21169596f421e304dab94f6dbe591e4eb00a5c3abc0f0b7c3"
+  },
+  "long": {
+    "lengths": [
+      16384,
+      32768,
+      65536
+    ],
+    "pairs": 32,
+    "parity": "All prompt positions fused copy/action vs unfused bulk parse+replay. Additionally independent torch Online per byte on first prompt per suite/seed/length with seven neutral drain bytes. No oracle boundaries. Log hashes and differences.",
+    "protocol": "Three independent paired evaluation streams families using the prior study design at new seeds +580000, new synthetic vocabulary RNG 380024, 16 writes. Four-hop traversal enabled equally. Zero state resets. Ap dense flash with analytic RoPE extension checked for overlap. Cp, np, cp2 fixed 4096-byte carried scan chunks, fused sequential router every byte. Exact target prefix of seven greedy bytes. Evictions count new insertions at capacity; FIFO miss iff wrong and unlimited replay of same detections answers correctly. Also record stricter no-filler rescue.",
+    "seed_offset": 580000,
+    "tasks": [
+      "one",
+      "two",
+      "three",
+      "four",
+      "overwrite",
+      "passive"
+    ],
+    "timing": "B=1 synchronized warm then 5 prefill + seven byte greedy times per seed first one-hop example. Median and peak allocated per seed. Throughput (T+7)/s. Time bounded serving path separately from full-sequence validation. Disclose any failure including OOM and exact attempted peak. Short timing at 2/4/8K for chart."
+  },
+  "meaning": "p means retained BF16 weights+bias for every core Linear, FP32 originals kept. np=NL5-precast, cal=cal2 same fused standard, cp2=cal2-precast. Unfused=original torch. Router remains FP32 for all. No inference labels/lexicon. Standard = FP32 storage and BF16 autocast, not FP32 arithmetic. Also disclose separate all-FP32-affine sensitivity.",
+  "nl": {
+    "corpus_sha256": "21ff36974fc98b48f4dd40bc29849bc2935d48d8cb90013c4b001a0c653a5bb1"
+  },
+  "parent": "da93c2b178b1f6d1c84cb11eeba01104178ddc02671b2a3ee773fde07aefdc69",
+  "parity": "Require zero mismatches per head over 22368 greedy/copy/action positions, 699 initial copies vs archive, 7680 probe positions, 315 overlapping rows, fused vs torch, standard vs p streams for A,C,NL5,cal2. Report actual deviations including any full FP32 differences, no filtering.",
+  "parquet_sha256": {
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c"
+  },
+  "phase": "For each seed, all 256 mod-32 start and odd stride pairs. Autoregress from first two bytes through index 4096. Early stop if every row wrong. No alphabetic operand on any still-exact trajectory.",
+  "registered_ns": 1798639311179065323,
+  "router": {
+    "family": "contrast"
+  },
+  "safety": "Isolated -I -B offline 10 GiB guard lock, pre/post <=5 MiB, NVML ~5ms, 73% allocator cap, 7200 MiB ceiling. OOM clear, record failure and no win. No unguarded CUDA.",
+  "sanitization": "Public copy: internal project codenames replaced with descriptive phrases. The byte-exact original sealed contract hashed to 82d24569311103d126368043d83bd7e5dd6ab301dc2cf44a9c914858b9bb8b98.",
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "short_sha256": "0c56f94f034a8c0fe7e0b8c85b950a896f2603bd7db6c49d8624ee89089951d8",
+  "study": "complexspinor-precast-bf16-64k",
+  "tokens_per_step": 8192,
+  "wiki_steps": 128
+}
