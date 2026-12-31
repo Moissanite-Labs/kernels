@@ -1,0 +1,129 @@
+{
+  "runs": {
+    "discourse_register_sim.py": {
+      "args": [],
+      "runs": [
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 349,
+          "stdout_sha256": "84a481aa4c6c13db6e90a706f3626781a31bca5ff14d60fb644d001f4f08f325"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-O",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 349,
+          "stdout_sha256": "84a481aa4c6c13db6e90a706f3626781a31bca5ff14d60fb644d001f4f08f325"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B",
+            "-W",
+            "error"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 349,
+          "stdout_sha256": "84a481aa4c6c13db6e90a706f3626781a31bca5ff14d60fb644d001f4f08f325"
+        }
+      ],
+      "stdout": "{\"action\": \"WRITE\", \"answer\": \"\", \"edge\": [\"Ali\", \"mentor\", \"Maya\"], \"effect\": \"INSERTED\", \"old\": \"\", \"query\": null}\n{\"action\": \"WRITE\", \"answer\": \"\", \"edge\": [\"Sam\", \"advisor\", \"Maya\"], \"effect\": \"INSERTED\", \"old\": \"\", \"query\": null}\n{\"action\": \"ABSTAIN\", \"answer\": \"Maya\", \"edge\": null, \"effect\": \"NONE\", \"old\": \"\", \"query\": [\"Sam\", [\"advisor\"]]}\n"
+    },
+    "mutate_theory.py": {
+      "args": [],
+      "runs": [
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 1583,
+          "stdout_sha256": "4d634e212e96985f2006247860e33fcfb66c7cf0074799c3dc2b5f471f822ab2"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-O",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 1583,
+          "stdout_sha256": "4d634e212e96985f2006247860e33fcfb66c7cf0074799c3dc2b5f471f822ab2"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B",
+            "-W",
+            "error"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 1583,
+          "stdout_sha256": "4d634e212e96985f2006247860e33fcfb66c7cf0074799c3dc2b5f471f822ab2"
+        }
+      ],
+      "stdout": "PASS {\"killed\":45,\"reasons\":{\"addition-threshold\":\"policy locks\",\"alter-support\":\"dual certificate\",\"broken-chain-credit\":\"broken prefix\",\"bypass-role\":\"unsafe guess 1\",\"capacity\":\"bounded capacity\",\"code-collision\":\"minimal register\",\"collapse-match-bit\":\"feedback necessity\",\"commit-before-delimiter\":\"premature state\",\"condition-survivors\":\"empty cohort\",\"copy-fixed-name\":\"role binding\",\"current-threshold\":\"policy locks\",\"delete-by-key\":\"stale object\",\"delete-new-object\":\"transition induction\",\"delete-vote-is-effect\":\"vote vs effect\",\"deletion-threshold\":\"policy locks\",\"deny-deletes\":\"deny is not delete\",\"edit-threshold\":\"policy locks\",\"emit-partial\":\"premature emission\",\"first-mentor\":\"ordinal not recency\",\"gate-equality\":\"inclusive gate\",\"grow-buffer\":\"byte cap\",\"ignore-frame\":\"frame exit\",\"ignore-guard\":\"vote vs effect\",\"last-mentor\":\"ordinal not recency\",\"miss-overflow\":\"oversize lock\",\"missing-credit\":\"already absent\",\"missing-is-success\":\"raw missing\",\"nested-leak\":\"unsafe guess 13\",\"no-invalidation\":\"stale ordinal\",\"peek-at-suffix\":\"read beyond closure\",\"pronoun-as-name\":\"unsafe guess 4\",\"raw-cap\":\"gate dimension 5\",\"raw-masking\":\"mask gap\",\"readout-skip\":\"conditional upper\",\"reset-inside-quote\":\"unsafe guess 14\",\"reverse-direction\":\"validation witness\",\"rumor-ignored\":\"rumor\",\"skip-interior-splits\":\"interior split\",\"skip-stale\":\"gate dimension 7\",\"stale-credit\":\"wrong old\",\"use-gold-label\":\"feedback necessity\",\"window-off-one\":\"byte cap\",\"wrong-exposure\":\"gate dimension 2\",\"wrong-query-credit\":\"wrong query\",\"wrong-role\":\"role binding\"},\"total\":45}\n"
+    },
+    "verify_theory.py": {
+      "args": [
+        "--standalone"
+      ],
+      "runs": [
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 937,
+          "stdout_sha256": "5556c18b5fb7eb65c6694c8c4295aee4ef4c65b5379c73c574dc6ff76803997f"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-O",
+            "-B"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 937,
+          "stdout_sha256": "5556c18b5fb7eb65c6694c8c4295aee4ef4c65b5379c73c574dc6ff76803997f"
+        },
+        {
+          "exit": 0,
+          "flags": [
+            "-I",
+            "-B",
+            "-W",
+            "error"
+          ],
+          "stderr_bytes": 0,
+          "stdout_bytes": 937,
+          "stdout_sha256": "5556c18b5fb7eb65c6694c8c4295aee4ef4c65b5379c73c574dc6ff76803997f"
+        }
+      ],
+      "stdout": "PASS {\"bank\":{\"delayed_by_hop\":{\"1\":36,\"2\":36,\"3\":36,\"4\":36},\"delayed_edits\":144,\"input_pin\":\"6605b5c2e796a62d71af72df258950ee23d12a665e69adf411c4a5ba369b4828\",\"live_rank_available\":144,\"no_register_strict\":0,\"strict\":{\"affirmative\":72,\"ambiguous\":72,\"clean\":72,\"cross_retract\":72,\"cross_update\":72,\"hypothetical\":72,\"negated\":72,\"quoted\":72,\"retracted\":72}},\"causal\":{\"filler_clauses\":4096,\"prefix_cuts\":76,\"window\":160},\"discourse\":{\"adversarial_abstentions\":19,\"order_witness\":true,\"renamings\":31},\"geometry\":{\"common_shortfalls\":[\"21/100\",\"21/100\",\"0\",\"0\"],\"randomized_write\":\"1/2\",\"raw_key_guard\":[\"1\",\"4/7\",\"2/7\"],\"shared_floor_interior\":\"1/2\",\"stress_populations\":48},\"minimal\":{\"bits\":12,\"distinct_futures\":2346},\"panel\":{\"constant_cells\":0,\"inequalities\":8,\"positive_cells\":4},\"score\":{\"scoring_controls\":5},\"streaming\":{\"index_signatures\":256,\"sparse_tables\":33,\"transitions\":16384},\"window\":{\"extra_bits\":1,\"window_sizes\":7}}\n"
+    }
+  },
+  "sha256": {
+    "discourse_register_sim.py": "24f5cdc742096218e1b4a58d0036e38042583bba3c23a49760cbe488bcb5e341",
+    "mutate_theory.py": "1efe076f12dde07601a30fbe5f5356ea3c5c8887ecdb472c752b0a13fce05bfd",
+    "run_r4.py": "2c527a3442fddbca01ce527b057e86e40c87e483fc1f95ce9c30c6092a1eeb16",
+    "verify_theory.py": "f76ee994e1899f6764694497fa3530097035eff070f4116227b832643cf609b3"
+  }
+}
