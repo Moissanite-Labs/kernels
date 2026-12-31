@@ -1,0 +1,3050 @@
+{
+  "matrices": [
+    {
+      "key": "model.layers.0.mixer.a_proj.weight",
+      "family": "linear_attention",
+      "n": 96,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07904493329638572,
+          "output_rel": 0.02634298546759553,
+          "cosine": 0.999515294889624,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "v3": {
+          "weight_rel": 0.09047292008913803,
+          "output_rel": 0.031188024834885832,
+          "cosine": 0.9993500001782234,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "nf4": {
+          "weight_rel": 0.09237185665112303,
+          "output_rel": 0.02999158741337452,
+          "cosine": 0.9993369805791967,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "uniform": {
+          "weight_rel": 0.10932830343123123,
+          "output_rel": 0.03528714655250907,
+          "cosine": 0.9991006524493786,
+          "bpw": 4.25,
+          "bytes": 156672
+        }
+      },
+      "mode_groups": [
+        496,
+        560,
+        1700,
+        1852
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.b_proj.weight",
+      "family": "linear_attention",
+      "n": 288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07912665796524489,
+          "output_rel": 0.027752656002215652,
+          "cosine": 0.9994856089675702,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "v3": {
+          "weight_rel": 0.09059996027619764,
+          "output_rel": 0.03146330881924644,
+          "cosine": 0.9993465853372709,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "nf4": {
+          "weight_rel": 0.09226590957278567,
+          "output_rel": 0.03193462775209821,
+          "cosine": 0.9993022188579639,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "uniform": {
+          "weight_rel": 0.10920777677254484,
+          "output_rel": 0.03696368985405337,
+          "cosine": 0.9990652924478528,
+          "bpw": 4.25,
+          "bytes": 470016
+        }
+      },
+      "mode_groups": [
+        1481,
+        1555,
+        5364,
+        5424
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.k_proj.weight",
+      "family": "linear_attention",
+      "n": 1536,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07911508819940284,
+          "output_rel": 0.02150900384262313,
+          "cosine": 0.9996016074217595,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "v3": {
+          "weight_rel": 0.09064007299008785,
+          "output_rel": 0.025140001006065817,
+          "cosine": 0.9994805100123101,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "nf4": {
+          "weight_rel": 0.09243597572135856,
+          "output_rel": 0.02478901959704285,
+          "cosine": 0.999454589499815,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "uniform": {
+          "weight_rel": 0.10935196817369389,
+          "output_rel": 0.028978484025494293,
+          "cosine": 0.9992487217628505,
+          "bpw": 4.25,
+          "bytes": 2506752
+        }
+      },
+      "mode_groups": [
+        8333,
+        8539,
+        28110,
+        28746
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.out_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07950444203048883,
+          "output_rel": 0.08048168650044682,
+          "cosine": 0.9967543977348103,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09044469940641026,
+          "output_rel": 0.09176778651682736,
+          "cosine": 0.9957825374579088,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09579886092514123,
+          "output_rel": 0.09656756640018913,
+          "cosine": 0.9953355448298179,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.1179213819287146,
+          "output_rel": 0.11862730378866655,
+          "cosine": 0.9930351627690754,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15264,
+        18930,
+        50844,
+        62418
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.q_proj.weight",
+      "family": "linear_attention",
+      "n": 512,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07910095015335429,
+          "output_rel": 0.023437680702813074,
+          "cosine": 0.9995925929206798,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "v3": {
+          "weight_rel": 0.09066400919671634,
+          "output_rel": 0.027208382356988935,
+          "cosine": 0.9994647240624636,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "nf4": {
+          "weight_rel": 0.09231590476445461,
+          "output_rel": 0.027054298068303857,
+          "cosine": 0.9994497994533127,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "uniform": {
+          "weight_rel": 0.10883004502515756,
+          "output_rel": 0.031430182858062525,
+          "cosine": 0.9992317201269232,
+          "bpw": 4.25,
+          "bytes": 835584
+        }
+      },
+      "mode_groups": [
+        2747,
+        2755,
+        9469,
+        9605
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.v_proj.weight",
+      "family": "linear_attention",
+      "n": 9216,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07908367788376114,
+          "output_rel": 0.037442689853333704,
+          "cosine": 0.9990141902553871,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "v3": {
+          "weight_rel": 0.09060943511830924,
+          "output_rel": 0.04330878194585594,
+          "cosine": 0.9986939991272763,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "nf4": {
+          "weight_rel": 0.092098091849168,
+          "output_rel": 0.042602604708408924,
+          "cosine": 0.9987117220299827,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "uniform": {
+          "weight_rel": 0.1081751953311556,
+          "output_rel": 0.051185248403869336,
+          "cosine": 0.9981517714296135,
+          "bpw": 4.25,
+          "bytes": 15040512
+        }
+      },
+      "mode_groups": [
+        49995,
+        50964,
+        169680,
+        171729
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.0.mixer.z_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07919376404105039,
+          "output_rel": 0.03468944617215559,
+          "cosine": 0.9991148360217867,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09064161620351796,
+          "output_rel": 0.03977983287623964,
+          "cosine": 0.9988491809564648,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09288832651646672,
+          "output_rel": 0.04077138913691488,
+          "cosine": 0.9987669771262979,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11088943173433433,
+          "output_rel": 0.0477841892601445,
+          "cosine": 0.9983062390488932,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        16209,
+        17459,
+        54751,
+        59037
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.1.mixer.down_proj.weight",
+      "family": "mlp",
+      "n": 3072,
+      "k": 12288,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07923724433921538,
+          "output_rel": 0.07948534047473271,
+          "cosine": 0.9968366640882715,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09054994927992424,
+          "output_rel": 0.09111774766645636,
+          "cosine": 0.9958398829972382,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.0929631398658258,
+          "output_rel": 0.0929949609370576,
+          "cosine": 0.9956724838412707,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.1113370879615995,
+          "output_rel": 0.11163635977953772,
+          "cosine": 0.9938335529811435,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        64187,
+        70685,
+        218777,
+        236175
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.1.mixer.up_proj.weight",
+      "family": "mlp",
+      "n": 12288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07911232131728024,
+          "output_rel": 0.07919132198303394,
+          "cosine": 0.9968261280197009,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09059937372455568,
+          "output_rel": 0.09133866483794734,
+          "cosine": 0.9957781446197277,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.09231473535566351,
+          "output_rel": 0.08929226531164135,
+          "cosine": 0.9959566172704116,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.10814412744190365,
+          "output_rel": 0.10902730059057834,
+          "cosine": 0.9940554916654005,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        66461,
+        68160,
+        223918,
+        231285
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.5.mixer.k_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07745491955803203,
+          "output_rel": 0.03170616375392245,
+          "cosine": 0.999175594798727,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.08508044704135634,
+          "output_rel": 0.035258021469223355,
+          "cosine": 0.9990005555416113,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.09197001634966287,
+          "output_rel": 0.0462994360661301,
+          "cosine": 0.9983499105101081,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.11768961328927037,
+          "output_rel": 0.05502797450673457,
+          "cosine": 0.9975756403950082,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        5,
+        11313,
+        17,
+        37817
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.5.mixer.o_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07968379422895608,
+          "output_rel": 0.0799768690996489,
+          "cosine": 0.9967987289939192,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09031968943769289,
+          "output_rel": 0.09069530767455748,
+          "cosine": 0.995877769013479,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09653569162994656,
+          "output_rel": 0.09668242320122737,
+          "cosine": 0.9953290160501362,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.12044088034702059,
+          "output_rel": 0.12134661586182142,
+          "cosine": 0.9927243480602028,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        14168,
+        19693,
+        49023,
+        64572
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.5.mixer.q_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08052870895919775,
+          "output_rel": 0.056009988561221,
+          "cosine": 0.998261052278957,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.08768506695830193,
+          "output_rel": 0.06063860078401895,
+          "cosine": 0.9979604079399412,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.12108405362410042,
+          "output_rel": 0.09083040814690695,
+          "cosine": 0.9955117293896253,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.1650727001019615,
+          "output_rel": 0.11696504833090889,
+          "cosine": 0.992491365826712,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        260,
+        35168,
+        1203,
+        110825
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.5.mixer.v_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08063432017864382,
+          "output_rel": 0.085619357102137,
+          "cosine": 0.9963363267890427,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.09012755294893218,
+          "output_rel": 0.09549815555093656,
+          "cosine": 0.995436840382488,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.10147678995045184,
+          "output_rel": 0.10518534734745338,
+          "cosine": 0.9944888756973191,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.13474965348487175,
+          "output_rel": 0.14211486699439918,
+          "cosine": 0.9900575069611821,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        3046,
+        8489,
+        10910,
+        26707
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.adapter_gate.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08148539144227665,
+          "output_rel": 0.07452541075732903,
+          "cosine": 0.9962464563267993,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "v3": {
+          "weight_rel": 0.08908041182079646,
+          "output_rel": 0.0834373721021886,
+          "cosine": 0.9953796214851802,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "nf4": {
+          "weight_rel": 0.11552697934112155,
+          "output_rel": 0.10845273269636672,
+          "cosine": 0.9921293384508201,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "uniform": {
+          "weight_rel": 0.16905238901706987,
+          "output_rel": 0.15466137255962947,
+          "cosine": 0.9842358831881892,
+          "bpw": 4.25,
+          "bytes": 34816
+        }
+      },
+      "mode_groups": [
+        40,
+        234,
+        165,
+        585
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.beta_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07926348370104513,
+          "output_rel": 0.07640722459629254,
+          "cosine": 0.9969868212465017,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09080768795412766,
+          "output_rel": 0.08785296127187167,
+          "cosine": 0.9960195163503925,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.0935483391256542,
+          "output_rel": 0.0907828499082469,
+          "cosine": 0.9957649608028,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11210913855075713,
+          "output_rel": 0.10877199201472605,
+          "cosine": 0.9939740753054858,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1387,
+        1377,
+        4573,
+        4951
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.down_proj.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0794553501457476,
+          "output_rel": 0.07506700109018641,
+          "cosine": 0.9971178584185713,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.0904872877475041,
+          "output_rel": 0.08603491677073824,
+          "cosine": 0.9962091615293006,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09429381152810358,
+          "output_rel": 0.09038156558017502,
+          "cosine": 0.9958395457527521,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11614472639849138,
+          "output_rel": 0.10927923676360844,
+          "cosine": 0.9939270974902694,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1299,
+        1537,
+        4343,
+        5109
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.gamma_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08012089959760271,
+          "output_rel": 0.07574975471937952,
+          "cosine": 0.9968088702840033,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.0900916941389628,
+          "output_rel": 0.08433114936906905,
+          "cosine": 0.9960286010447825,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.10181409160037483,
+          "output_rel": 0.09812957522802894,
+          "cosine": 0.9947140934091103,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.13927484368158516,
+          "output_rel": 0.1368140653368163,
+          "cosine": 0.9899274697887044,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        944,
+        1848,
+        3388,
+        6108
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.gate_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0800519667829153,
+          "output_rel": 0.07959536462728121,
+          "cosine": 0.9965841313264112,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09032618679728506,
+          "output_rel": 0.08957911339293871,
+          "cosine": 0.9956668519876872,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.10204700481224936,
+          "output_rel": 0.10432531072657115,
+          "cosine": 0.9941985341792268,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.13999035154399198,
+          "output_rel": 0.14633578217851598,
+          "cosine": 0.9888998049825045,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1069,
+        1815,
+        3671,
+        5733
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.14.loop_conditioning.up_proj.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07921739212457293,
+          "output_rel": 0.07814478054033606,
+          "cosine": 0.9969249709931467,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09062616715300754,
+          "output_rel": 0.08897723132189209,
+          "cosine": 0.9959986531699532,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09294434036907798,
+          "output_rel": 0.0922710331376394,
+          "cosine": 0.9957236861813096,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11155398175091526,
+          "output_rel": 0.11094394303078084,
+          "cosine": 0.9938850734487314,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1382,
+        1517,
+        4557,
+        4832
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.a_proj.weight",
+      "family": "linear_attention",
+      "n": 96,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07996322960579126,
+          "output_rel": 0.06933429774189756,
+          "cosine": 0.9971972162262255,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "v3": {
+          "weight_rel": 0.09024921045632835,
+          "output_rel": 0.07797878411545309,
+          "cosine": 0.996469052514299,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "nf4": {
+          "weight_rel": 0.09925634034962001,
+          "output_rel": 0.09083776629829259,
+          "cosine": 0.9953029820629158,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "uniform": {
+          "weight_rel": 0.13292281028001918,
+          "output_rel": 0.1182856163305574,
+          "cosine": 0.9922170069109431,
+          "bpw": 4.25,
+          "bytes": 156672
+        }
+      },
+      "mode_groups": [
+        393,
+        686,
+        1331,
+        2198
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.b_proj.weight",
+      "family": "linear_attention",
+      "n": 288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0796640871591102,
+          "output_rel": 0.06626064001416186,
+          "cosine": 0.9975865685709329,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "v3": {
+          "weight_rel": 0.0902511924651325,
+          "output_rel": 0.07542516632121829,
+          "cosine": 0.9968790438155315,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "nf4": {
+          "weight_rel": 0.09997232922836645,
+          "output_rel": 0.08622149671907758,
+          "cosine": 0.9959698995597452,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "uniform": {
+          "weight_rel": 0.132644351927382,
+          "output_rel": 0.1094292959687833,
+          "cosine": 0.993457156697614,
+          "bpw": 4.25,
+          "bytes": 470016
+        }
+      },
+      "mode_groups": [
+        1269,
+        1877,
+        4262,
+        6416
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.k_proj.weight",
+      "family": "linear_attention",
+      "n": 1536,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07931010635788555,
+          "output_rel": 0.07568726078370176,
+          "cosine": 0.9970748165911706,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "v3": {
+          "weight_rel": 0.09053380111195967,
+          "output_rel": 0.08629866635274784,
+          "cosine": 0.9961966911464455,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "nf4": {
+          "weight_rel": 0.09358893163403577,
+          "output_rel": 0.08898823334377047,
+          "cosine": 0.995965370348699,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "uniform": {
+          "weight_rel": 0.1135179447258644,
+          "output_rel": 0.10775693722921377,
+          "cosine": 0.9941243993187758,
+          "bpw": 4.25,
+          "bytes": 2506752
+        }
+      },
+      "mode_groups": [
+        7702,
+        9130,
+        26555,
+        30341
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.out_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07932413950081814,
+          "output_rel": 0.07942702789342732,
+          "cosine": 0.9968399820920761,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.0904765545861033,
+          "output_rel": 0.09049055061943374,
+          "cosine": 0.9958970219959739,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09377341631280524,
+          "output_rel": 0.09383754890052168,
+          "cosine": 0.9955902201545919,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11371604548874456,
+          "output_rel": 0.11372205870411702,
+          "cosine": 0.9935964196515776,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15241,
+        18474,
+        52171,
+        61570
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.q_proj.weight",
+      "family": "linear_attention",
+      "n": 512,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07939818976159939,
+          "output_rel": 0.07906266428784146,
+          "cosine": 0.9967943486086774,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "v3": {
+          "weight_rel": 0.09067986536682351,
+          "output_rel": 0.09132404032562809,
+          "cosine": 0.9957438749506555,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "nf4": {
+          "weight_rel": 0.09396296113033169,
+          "output_rel": 0.09288908658930373,
+          "cosine": 0.9955910959153511,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "uniform": {
+          "weight_rel": 0.11474401716492481,
+          "output_rel": 0.11464733539288359,
+          "cosine": 0.9933134130001398,
+          "bpw": 4.25,
+          "bytes": 835584
+        }
+      },
+      "mode_groups": [
+        2579,
+        3082,
+        8616,
+        10299
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.v_proj.weight",
+      "family": "linear_attention",
+      "n": 9216,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0793445864109388,
+          "output_rel": 0.0826158036745876,
+          "cosine": 0.9965910330983831,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "v3": {
+          "weight_rel": 0.09049419926011165,
+          "output_rel": 0.09442942690461599,
+          "cosine": 0.9955453651462627,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "nf4": {
+          "weight_rel": 0.0942213710006301,
+          "output_rel": 0.09612606698795656,
+          "cosine": 0.9953859967161973,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "uniform": {
+          "weight_rel": 0.11498137568864238,
+          "output_rel": 0.1197750829258015,
+          "cosine": 0.992925016891052,
+          "bpw": 4.25,
+          "bytes": 15040512
+        }
+      },
+      "mode_groups": [
+        46372,
+        55562,
+        155435,
+        184999
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.25.mixer.z_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07930784631090097,
+          "output_rel": 0.0773912841755411,
+          "cosine": 0.9969690144227339,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09054425763454411,
+          "output_rel": 0.08796865564698667,
+          "cosine": 0.9960733670935793,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09362730831745271,
+          "output_rel": 0.09119250955833322,
+          "cosine": 0.9957942655357886,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11338284467484036,
+          "output_rel": 0.11030886310870741,
+          "cosine": 0.9938966834133254,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15703,
+        18170,
+        52930,
+        60653
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.26.mixer.k_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07943290927940763,
+          "output_rel": 0.07908990000448843,
+          "cosine": 0.9968374503745332,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.09043484597699097,
+          "output_rel": 0.09009161761687151,
+          "cosine": 0.9959005323942169,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.09514263706386172,
+          "output_rel": 0.09470017433047585,
+          "cosine": 0.9954733191220013,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.11856841352632558,
+          "output_rel": 0.11913853704668567,
+          "cosine": 0.9929227036003763,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        4867,
+        6425,
+        16739,
+        21121
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.26.mixer.o_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07914162477406941,
+          "output_rel": 0.07843145533282216,
+          "cosine": 0.9969109802785869,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09057003028634653,
+          "output_rel": 0.08996899044420709,
+          "cosine": 0.9959356056341859,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09242742254545416,
+          "output_rel": 0.09208864954437426,
+          "cosine": 0.9957489256048736,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.10942005183567322,
+          "output_rel": 0.10861908312456844,
+          "cosine": 0.9941477354588641,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        16484,
+        17451,
+        55224,
+        58297
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.26.mixer.q_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07926061845411334,
+          "output_rel": 0.08205059227122884,
+          "cosine": 0.9966341191498453,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09054236607783181,
+          "output_rel": 0.09407473557880905,
+          "cosine": 0.9955683174631151,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09299330193073457,
+          "output_rel": 0.09459636857409734,
+          "cosine": 0.9955236880696081,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11154600764882877,
+          "output_rel": 0.11590859563346143,
+          "cosine": 0.9933517072382395,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15939,
+        18003,
+        53746,
+        59768
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.26.mixer.v_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07933275849578296,
+          "output_rel": 0.08437794067131887,
+          "cosine": 0.9964481726965243,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.09051173219649401,
+          "output_rel": 0.09638556084122524,
+          "cosine": 0.9953635172694327,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.09315789858772316,
+          "output_rel": 0.09705925425452562,
+          "cosine": 0.9952979089539525,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.11238696455806962,
+          "output_rel": 0.12057852439582464,
+          "cosine": 0.9928471220260728,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        5179,
+        5948,
+        17587,
+        20438
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.27.mixer.down_proj.weight",
+      "family": "mlp",
+      "n": 3072,
+      "k": 12288,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07932090128280297,
+          "output_rel": 0.07948380156017809,
+          "cosine": 0.9968364490892819,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09050733490261147,
+          "output_rel": 0.09046228587347764,
+          "cosine": 0.9959000247700427,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.09334162131787377,
+          "output_rel": 0.09314278738850826,
+          "cosine": 0.9956591715250417,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.11301781611819799,
+          "output_rel": 0.11295561562459061,
+          "cosine": 0.9936814334084689,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        62120,
+        73245,
+        210763,
+        243696
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.27.mixer.up_proj.weight",
+      "family": "mlp",
+      "n": 12288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07932566702558722,
+          "output_rel": 0.07895511089235988,
+          "cosine": 0.9968749325213319,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09051576223907629,
+          "output_rel": 0.09029651570181514,
+          "cosine": 0.9959116081338705,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.09367611344470662,
+          "output_rel": 0.09203127310359761,
+          "cosine": 0.9957604137130694,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.11383014394018108,
+          "output_rel": 0.11366479131052719,
+          "cosine": 0.9936021269821926,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        61991,
+        73298,
+        210211,
+        244324
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.adapter_gate.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08058925486429726,
+          "output_rel": 0.07710105857874643,
+          "cosine": 0.9965003241970928,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "v3": {
+          "weight_rel": 0.08989178408382587,
+          "output_rel": 0.08565484589958505,
+          "cosine": 0.995663548542691,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "nf4": {
+          "weight_rel": 0.10372599929800469,
+          "output_rel": 0.09938862299253869,
+          "cosine": 0.9942078835655234,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "uniform": {
+          "weight_rel": 0.14394393415071255,
+          "output_rel": 0.1359045814574062,
+          "cosine": 0.9892718964701099,
+          "bpw": 4.25,
+          "bytes": 34816
+        }
+      },
+      "mode_groups": [
+        67,
+        170,
+        236,
+        551
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.beta_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07956933773920125,
+          "output_rel": 0.07960332727360803,
+          "cosine": 0.9967654873424996,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09023550518027884,
+          "output_rel": 0.09319270084428745,
+          "cosine": 0.9955823607188611,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09967647587658147,
+          "output_rel": 0.09646662879518901,
+          "cosine": 0.9952230450713728,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.12102158779512506,
+          "output_rel": 0.12145592410140861,
+          "cosine": 0.9924316264047647,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1319,
+        1445,
+        4561,
+        4963
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.down_proj.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07935282105179067,
+          "output_rel": 0.07996867898197879,
+          "cosine": 0.9967865418617445,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09052380612819115,
+          "output_rel": 0.09253349746487792,
+          "cosine": 0.9956988940199278,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09395814753697104,
+          "output_rel": 0.093985665794403,
+          "cosine": 0.9955468507488584,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11500058513595228,
+          "output_rel": 0.11689579746737039,
+          "cosine": 0.9931947093679052,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1257,
+        1560,
+        4351,
+        5120
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.gamma_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08104921254299577,
+          "output_rel": 0.07919501499131279,
+          "cosine": 0.995713758806259,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08918743576953293,
+          "output_rel": 0.08701185626670555,
+          "cosine": 0.9947989616874695,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.11441077063431265,
+          "output_rel": 0.1110762250422661,
+          "cosine": 0.9916403208974129,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.16769961763461783,
+          "output_rel": 0.16392861521967608,
+          "cosine": 0.9821946228574538,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        528,
+        2429,
+        2054,
+        7277
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.gate_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07779336646251138,
+          "output_rel": 0.085322415041878,
+          "cosine": 0.9822893450116568,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08408762057945329,
+          "output_rel": 0.09670289735363818,
+          "cosine": 0.9785012755285887,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.10491405614614076,
+          "output_rel": 0.10176645789373798,
+          "cosine": 0.9780319451784765,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11353322887441102,
+          "output_rel": 0.1184148748556064,
+          "cosine": 0.9710994135522895,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        17,
+        3185,
+        86,
+        9000
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.33.loop_conditioning.up_proj.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07919804508597778,
+          "output_rel": 0.07926048165691874,
+          "cosine": 0.9968481535676764,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.0905424655386727,
+          "output_rel": 0.09083399719566473,
+          "cosine": 0.9958601224444621,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09265145531944541,
+          "output_rel": 0.09281250264675604,
+          "cosine": 0.995673924439335,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11009587198801905,
+          "output_rel": 0.11020497042820833,
+          "cosine": 0.9939767594537253,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1377,
+        1432,
+        4679,
+        4800
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.42.mixer.k_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07975015034847889,
+          "output_rel": 0.07693428877579515,
+          "cosine": 0.9969655770531969,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.09042140775902001,
+          "output_rel": 0.0872625991949208,
+          "cosine": 0.9960949849160758,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.09675559324506618,
+          "output_rel": 0.09344310485405706,
+          "cosine": 0.9955438980791709,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.12423017512288058,
+          "output_rel": 0.1198718839587902,
+          "cosine": 0.9927230371397675,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        4257,
+        7067,
+        14691,
+        23137
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.42.mixer.o_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07911443673924547,
+          "output_rel": 0.07912644239827137,
+          "cosine": 0.9968647557869746,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09060943846840243,
+          "output_rel": 0.090752498020217,
+          "cosine": 0.9958722248613674,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09215612027804003,
+          "output_rel": 0.09241336661584025,
+          "cosine": 0.9957321002394003,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.10835326239607197,
+          "output_rel": 0.1083830243477433,
+          "cosine": 0.9941778030261057,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        16709,
+        16918,
+        56387,
+        57442
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.42.mixer.q_proj.weight",
+      "family": "full_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07952850997339174,
+          "output_rel": 0.08404796239658255,
+          "cosine": 0.9964538495912065,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09052920449799254,
+          "output_rel": 0.09654944699357992,
+          "cosine": 0.995318764233522,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09438905552185428,
+          "output_rel": 0.09607239130886625,
+          "cosine": 0.995364011716331,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11534991824451257,
+          "output_rel": 0.12341166327561083,
+          "cosine": 0.9924631969653229,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        14835,
+        19538,
+        49355,
+        63728
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.42.mixer.v_proj.weight",
+      "family": "full_attention",
+      "n": 1024,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08044237514500822,
+          "output_rel": 0.0727203879601774,
+          "cosine": 0.9973530801267829,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "v3": {
+          "weight_rel": 0.09016473975947857,
+          "output_rel": 0.08157932163579772,
+          "cosine": 0.9966731941004174,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "nf4": {
+          "weight_rel": 0.10071059048749921,
+          "output_rel": 0.09276463135202694,
+          "cosine": 0.9957043751249597,
+          "bpw": 4.25,
+          "bytes": 1671168
+        },
+        "uniform": {
+          "weight_rel": 0.13512909259681377,
+          "output_rel": 0.1216051191461061,
+          "cosine": 0.9926932892438969,
+          "bpw": 4.25,
+          "bytes": 1671168
+        }
+      },
+      "mode_groups": [
+        3324,
+        8121,
+        11815,
+        25892
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.a_proj.weight",
+      "family": "linear_attention",
+      "n": 96,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07937608238985598,
+          "output_rel": 0.07179913601111503,
+          "cosine": 0.9972209304914569,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "v3": {
+          "weight_rel": 0.09041905219714735,
+          "output_rel": 0.08062117285372439,
+          "cosine": 0.9965228948430365,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "nf4": {
+          "weight_rel": 0.0958097882028136,
+          "output_rel": 0.08643521289265745,
+          "cosine": 0.9959942798399973,
+          "bpw": 4.25,
+          "bytes": 156672
+        },
+        "uniform": {
+          "weight_rel": 0.12085913561079864,
+          "output_rel": 0.10488350699143012,
+          "cosine": 0.9940971272497123,
+          "bpw": 4.25,
+          "bytes": 156672
+        }
+      },
+      "mode_groups": [
+        472,
+        569,
+        1638,
+        1929
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.b_proj.weight",
+      "family": "linear_attention",
+      "n": 288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07932989068560264,
+          "output_rel": 0.07005487209211382,
+          "cosine": 0.997434080471604,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "v3": {
+          "weight_rel": 0.0904728018932258,
+          "output_rel": 0.0794752672244788,
+          "cosine": 0.9966864956710937,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "nf4": {
+          "weight_rel": 0.09393752277341272,
+          "output_rel": 0.08401488676362909,
+          "cosine": 0.9963086281603843,
+          "bpw": 4.25,
+          "bytes": 470016
+        },
+        "uniform": {
+          "weight_rel": 0.11502345065360499,
+          "output_rel": 0.10004460028361094,
+          "cosine": 0.9948050394048911,
+          "bpw": 4.25,
+          "bytes": 470016
+        }
+      },
+      "mode_groups": [
+        1471,
+        1702,
+        5022,
+        5629
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.k_proj.weight",
+      "family": "linear_attention",
+      "n": 1536,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07922603734920819,
+          "output_rel": 0.07753396330338685,
+          "cosine": 0.9969778391899615,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "v3": {
+          "weight_rel": 0.09059307702688073,
+          "output_rel": 0.0884376279167373,
+          "cosine": 0.9960627362992251,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "nf4": {
+          "weight_rel": 0.09278258049898412,
+          "output_rel": 0.0898437061970731,
+          "cosine": 0.9959387351937161,
+          "bpw": 4.25,
+          "bytes": 2506752
+        },
+        "uniform": {
+          "weight_rel": 0.1109022484320268,
+          "output_rel": 0.10849277716452731,
+          "cosine": 0.9941458870478397,
+          "bpw": 4.25,
+          "bytes": 2506752
+        }
+      },
+      "mode_groups": [
+        8047,
+        8719,
+        27505,
+        29457
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.out_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07929993277205633,
+          "output_rel": 0.07949204864149569,
+          "cosine": 0.9968344716306247,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.09052113038127177,
+          "output_rel": 0.09076352510707517,
+          "cosine": 0.9958724268273635,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09336206543678728,
+          "output_rel": 0.09343516417422722,
+          "cosine": 0.995631127282348,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.1127158800494031,
+          "output_rel": 0.11301642837472217,
+          "cosine": 0.9936774135533919,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15622,
+        18347,
+        52563,
+        60924
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.q_proj.weight",
+      "family": "linear_attention",
+      "n": 512,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07934119966748406,
+          "output_rel": 0.07314817714631366,
+          "cosine": 0.9972748064982864,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "v3": {
+          "weight_rel": 0.09061606373581309,
+          "output_rel": 0.08287892534542188,
+          "cosine": 0.9965114184409954,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "nf4": {
+          "weight_rel": 0.09342569836780969,
+          "output_rel": 0.08682472329481533,
+          "cosine": 0.9961753364974206,
+          "bpw": 4.25,
+          "bytes": 835584
+        },
+        "uniform": {
+          "weight_rel": 0.11339629752935877,
+          "output_rel": 0.10360705034567513,
+          "cosine": 0.9945938542969104,
+          "bpw": 4.25,
+          "bytes": 835584
+        }
+      },
+      "mode_groups": [
+        2632,
+        3012,
+        8951,
+        9981
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.v_proj.weight",
+      "family": "linear_attention",
+      "n": 9216,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07917038494615194,
+          "output_rel": 0.08130762340948397,
+          "cosine": 0.9966939190599113,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "v3": {
+          "weight_rel": 0.09057399692051894,
+          "output_rel": 0.09354355377832077,
+          "cosine": 0.9956229309195891,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "nf4": {
+          "weight_rel": 0.09269639141335946,
+          "output_rel": 0.09323000064811224,
+          "cosine": 0.9956544034425965,
+          "bpw": 4.25,
+          "bytes": 15040512
+        },
+        "uniform": {
+          "weight_rel": 0.11025938168618382,
+          "output_rel": 0.11400739897659032,
+          "cosine": 0.9935793372819143,
+          "bpw": 4.25,
+          "bytes": 15040512
+        }
+      },
+      "mode_groups": [
+        48927,
+        52462,
+        164988,
+        175991
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.50.mixer.z_proj.weight",
+      "family": "linear_attention",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0792320639364932,
+          "output_rel": 0.07567355959907326,
+          "cosine": 0.9971111451893073,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.0905001225362575,
+          "output_rel": 0.08655026144617654,
+          "cosine": 0.9962161963730096,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09324969086720437,
+          "output_rel": 0.08851624357824688,
+          "cosine": 0.9960519962801948,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.11208435069189658,
+          "output_rel": 0.10652953507419684,
+          "cosine": 0.9943268782041836,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        15792,
+        17713,
+        54263,
+        59688
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.mixer.down_proj.weight",
+      "family": "mlp",
+      "n": 3072,
+      "k": 12288,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0792963423688785,
+          "output_rel": 0.07930953722250933,
+          "cosine": 0.9968494489531734,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09054177410489901,
+          "output_rel": 0.09069117345251988,
+          "cosine": 0.9958741420835413,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.09324132284657527,
+          "output_rel": 0.09340292364441485,
+          "cosine": 0.99563604950265,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.11244813365326686,
+          "output_rel": 0.11271607831821752,
+          "cosine": 0.9937068895871141,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        62482,
+        73002,
+        212203,
+        242137
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.mixer.up_proj.weight",
+      "family": "mlp",
+      "n": 12288,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07912247917620872,
+          "output_rel": 0.07960612191607061,
+          "cosine": 0.9968235136413579,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "v3": {
+          "weight_rel": 0.09056910142925288,
+          "output_rel": 0.09137985399433436,
+          "cosine": 0.9958125137250966,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "nf4": {
+          "weight_rel": 0.0923702547213371,
+          "output_rel": 0.09222288396007963,
+          "cosine": 0.995740052090696,
+          "bpw": 4.25,
+          "bytes": 20054016
+        },
+        "uniform": {
+          "weight_rel": 0.1091087763431277,
+          "output_rel": 0.11002669049785327,
+          "cosine": 0.9940037910018877,
+          "bpw": 4.25,
+          "bytes": 20054016
+        }
+      },
+      "mode_groups": [
+        66224,
+        68830,
+        222805,
+        231965
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.adapter_gate.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07751760744437795,
+          "output_rel": 0.0875388017527605,
+          "cosine": 0.9866902343717353,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "v3": {
+          "weight_rel": 0.0910225016845181,
+          "output_rel": 0.09367991109447842,
+          "cosine": 0.9851932292362268,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "nf4": {
+          "weight_rel": 0.08653613405874355,
+          "output_rel": 0.08549475213669804,
+          "cosine": 0.9873767567533398,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "uniform": {
+          "weight_rel": 0.09816685919629903,
+          "output_rel": 0.10164122900511212,
+          "cosine": 0.9833513424599077,
+          "bpw": 4.25,
+          "bytes": 34816
+        }
+      },
+      "mode_groups": [
+        32,
+        225,
+        93,
+        674
+      ],
+      "best": "nf4"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.beta_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07939301673559325,
+          "output_rel": 0.08247214581052546,
+          "cosine": 0.9951023202994755,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09048562179351081,
+          "output_rel": 0.09410774580809199,
+          "cosine": 0.9936461071409757,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09623296092304585,
+          "output_rel": 0.09914732764877184,
+          "cosine": 0.9929546348995504,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11709637038929543,
+          "output_rel": 0.1202441825229001,
+          "cosine": 0.989779034557213,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1322,
+        1620,
+        3906,
+        5440
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.down_proj.weight",
+      "family": "adapter",
+      "n": 256,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0775004200828572,
+          "output_rel": 0.07261957683473118,
+          "cosine": 0.9950930000596716,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08963095226637437,
+          "output_rel": 0.07856722690941399,
+          "cosine": 0.9943332038842169,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.08868617134137174,
+          "output_rel": 0.08495245564323181,
+          "cosine": 0.9934131719266384,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.08863290799903328,
+          "output_rel": 0.07978998571098601,
+          "cosine": 0.9937021401205566,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1134,
+        1744,
+        3926,
+        5484
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.gamma_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08152257626714406,
+          "output_rel": 0.0847172601887203,
+          "cosine": 0.991958543395874,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08877614794868571,
+          "output_rel": 0.09114740200003156,
+          "cosine": 0.9906242202505333,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.11801338681882408,
+          "output_rel": 0.12195839433027458,
+          "cosine": 0.9842105229515197,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.16691597358753357,
+          "output_rel": 0.1672242889734294,
+          "cosine": 0.9698605908463436,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        288,
+        3097,
+        530,
+        8373
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.gate_head.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07929243446977818,
+          "output_rel": 0.07916008133947672,
+          "cosine": 0.9967535728481164,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.0904117271349746,
+          "output_rel": 0.09041607974968376,
+          "cosine": 0.9957642104745551,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09491845666487256,
+          "output_rel": 0.09487565065266167,
+          "cosine": 0.9953435421510297,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.11680244446606838,
+          "output_rel": 0.11723487467105928,
+          "cosine": 0.9929586386460358,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1305,
+        1524,
+        4379,
+        5080
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.layers.51.loop_conditioning.up_proj.weight",
+      "family": "adapter",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08097627574417772,
+          "output_rel": 0.09381464430900185,
+          "cosine": 0.9947317086309133,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08997415869939548,
+          "output_rel": 0.1041033885702539,
+          "cosine": 0.9935030681372825,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.10713578761647075,
+          "output_rel": 0.12035586057931211,
+          "cosine": 0.9913926645523502,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.14421328407729206,
+          "output_rel": 0.16661065044588952,
+          "cosine": 0.983827337322923,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        414,
+        2334,
+        1913,
+        7627
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "lm_head.weight",
+      "family": "head",
+      "n": 131072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07941137333656002,
+          "output_rel": 0.07414568777114722,
+          "cosine": 0.9970824583509158,
+          "bpw": 4.25,
+          "bytes": 213909504
+        },
+        "v3": {
+          "weight_rel": 0.09050582492780311,
+          "output_rel": 0.08407889977994477,
+          "cosine": 0.9962439680099789,
+          "bpw": 4.25,
+          "bytes": 213909504
+        },
+        "nf4": {
+          "weight_rel": 0.09469093100479019,
+          "output_rel": 0.08897373372304432,
+          "cosine": 0.9958069699168447,
+          "bpw": 4.25,
+          "bytes": 213909504
+        },
+        "uniform": {
+          "weight_rel": 0.11750891881522742,
+          "output_rel": 0.10827487148203767,
+          "cosine": 0.9938360874981206,
+          "bpw": 4.25,
+          "bytes": 213909504
+        }
+      },
+      "mode_groups": [
+        627148,
+        811568,
+        2166431,
+        2686309
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_conditioner.mlp.0.weight",
+      "family": "loop",
+      "n": 256,
+      "k": 512,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07728816293374571,
+          "output_rel": 0.07705964124337666,
+          "cosine": 0.9957854020533812,
+          "bpw": 4.25,
+          "bytes": 69632
+        },
+        "v3": {
+          "weight_rel": 0.09392912333542634,
+          "output_rel": 0.09236031252547815,
+          "cosine": 0.993973710890671,
+          "bpw": 4.25,
+          "bytes": 69632
+        },
+        "nf4": {
+          "weight_rel": 0.08747448318968148,
+          "output_rel": 0.09207446042653399,
+          "cosine": 0.9943022857941834,
+          "bpw": 4.25,
+          "bytes": 69632
+        },
+        "uniform": {
+          "weight_rel": 0.08398918127835402,
+          "output_rel": 0.0838812294399399,
+          "cosine": 0.9950437481046619,
+          "bpw": 4.25,
+          "bytes": 69632
+        }
+      },
+      "mode_groups": [
+        428,
+        139,
+        851,
+        630
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_conditioner.mlp.2.weight",
+      "family": "loop",
+      "n": 256,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.0800312427578677,
+          "output_rel": 0.0864742758501608,
+          "cosine": 0.9954256008999973,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "v3": {
+          "weight_rel": 0.08711072215182568,
+          "output_rel": 0.10236606470691789,
+          "cosine": 0.9939290017600045,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "nf4": {
+          "weight_rel": 0.12145382983919051,
+          "output_rel": 0.12355868606113972,
+          "cosine": 0.9905576698037897,
+          "bpw": 4.25,
+          "bytes": 34816
+        },
+        "uniform": {
+          "weight_rel": 0.16649363068360895,
+          "output_rel": 0.1744815401735366,
+          "cosine": 0.9813631545747441,
+          "bpw": 4.25,
+          "bytes": 34816
+        }
+      },
+      "mode_groups": [
+        41,
+        216,
+        99,
+        668
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_seam.entry_beta.weight",
+      "family": "loop",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07998418453417824,
+          "output_rel": 0.0775906328926333,
+          "cosine": 0.9964697579340317,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09043127035054856,
+          "output_rel": 0.08755352135359709,
+          "cosine": 0.9955182595932017,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.09808454325954327,
+          "output_rel": 0.09480001177537871,
+          "cosine": 0.9947309594544624,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.12410437026959842,
+          "output_rel": 0.12007074208656994,
+          "cosine": 0.9917012213342099,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        1284,
+        1651,
+        4205,
+        5148
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_seam.entry_gamma.weight",
+      "family": "loop",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08140515505025071,
+          "output_rel": 0.08402335445764822,
+          "cosine": 0.9953936296186836,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.08918270256697852,
+          "output_rel": 0.09168375098767349,
+          "cosine": 0.99451840432401,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.1194954069375312,
+          "output_rel": 0.12252090519452481,
+          "cosine": 0.9903252756046695,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.17827633485846833,
+          "output_rel": 0.18444794660133546,
+          "cosine": 0.978539224674207,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        266,
+        2772,
+        1315,
+        7935
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_seam.exit_gate.weight",
+      "family": "loop",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08268643127378321,
+          "output_rel": 0.08744546582512495,
+          "cosine": 0.9896291347108694,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.09005648789143958,
+          "output_rel": 0.09549896368692616,
+          "cosine": 0.9877762202786976,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.11402168151619069,
+          "output_rel": 0.11382678053449875,
+          "cosine": 0.9829840742801342,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.164728933308855,
+          "output_rel": 0.1703580356967775,
+          "cosine": 0.9635633756343349,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        38,
+        3500,
+        466,
+        8284
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.loop_seam.input_mix.weight",
+      "family": "loop",
+      "n": 3072,
+      "k": 256,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.08153355657264111,
+          "output_rel": 0.08560391526241848,
+          "cosine": 0.9886969013605231,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "v3": {
+          "weight_rel": 0.0883670375657597,
+          "output_rel": 0.09284328726846335,
+          "cosine": 0.9868235941122745,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "nf4": {
+          "weight_rel": 0.13689844055365816,
+          "output_rel": 0.1463302924674494,
+          "cosine": 0.9688311762776114,
+          "bpw": 4.25,
+          "bytes": 417792
+        },
+        "uniform": {
+          "weight_rel": 0.2028642409592121,
+          "output_rel": 0.21429819217030138,
+          "cosine": 0.9384251396640002,
+          "bpw": 4.25,
+          "bytes": 417792
+        }
+      },
+      "mode_groups": [
+        33,
+        3323,
+        156,
+        8776
+      ],
+      "best": "adaptive"
+    },
+    {
+      "key": "model.state_update.proj.weight",
+      "family": "loop",
+      "n": 3072,
+      "k": 3072,
+      "scores": {
+        "adaptive": {
+          "weight_rel": 0.07813771768608938,
+          "output_rel": 0.07639708721627343,
+          "cosine": 0.9970716100327506,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "v3": {
+          "weight_rel": 0.0889742207248368,
+          "output_rel": 0.08736860154636653,
+          "cosine": 0.996166262681063,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "nf4": {
+          "weight_rel": 0.09240292967865148,
+          "output_rel": 0.08952614891946528,
+          "cosine": 0.9959712578095918,
+          "bpw": 4.25,
+          "bytes": 5013504
+        },
+        "uniform": {
+          "weight_rel": 0.10951194935558924,
+          "output_rel": 0.10783523541831382,
+          "cosine": 0.9942135266388403,
+          "bpw": 4.25,
+          "bytes": 5013504
+        }
+      },
+      "mode_groups": [
+        16196,
+        17771,
+        54630,
+        58859
+      ],
+      "best": "adaptive"
+    }
+  ],
+  "group_size": 64,
+  "scale_bits": 14,
+  "mode_bits": 2,
+  "rule": "Use adaptive groups for sampled projections. Keep the head, embeddings, biases, norms, convolution and dynamics in source precision. Validate unsampled layers before deployment.",
+  "proxy": "128 orthogonally mixed normalised token embeddings, width cropped or tiled with row shifts. Surrogate second moments only.",
+  "summary": [
+    {
+      "group": "adapter",
+      "matrices": 18,
+      "codec": "adaptive",
+      "weight_rel": 0.07963049179360349,
+      "output_rel": 0.08001461239391464,
+      "cosine": 0.9947723388326749
+    },
+    {
+      "group": "adapter",
+      "matrices": 18,
+      "codec": "v3",
+      "weight_rel": 0.08978828680106098,
+      "output_rel": 0.08989801629918949,
+      "cosine": 0.993581755979616
+    },
+    {
+      "group": "adapter",
+      "matrices": 18,
+      "codec": "nf4",
+      "weight_rel": 0.10005746494507589,
+      "output_rel": 0.09925686730182605,
+      "cosine": 0.9924103012173014
+    },
+    {
+      "group": "adapter",
+      "matrices": 18,
+      "codec": "uniform",
+      "weight_rel": 0.127291560902065,
+      "output_rel": 0.12701979815239609,
+      "cosine": 0.9878054175701729
+    },
+    {
+      "group": "full_attention",
+      "matrices": 12,
+      "codec": "adaptive",
+      "weight_rel": 0.07952542717786061,
+      "output_rel": 0.07417427902730117,
+      "cosine": 0.9970866406598581
+    },
+    {
+      "group": "full_attention",
+      "matrices": 12,
+      "codec": "v3",
+      "weight_rel": 0.08974971011740335,
+      "output_rel": 0.08406290465036373,
+      "cosine": 0.996250226145821
+    },
+    {
+      "group": "full_attention",
+      "matrices": 12,
+      "codec": "nf4",
+      "weight_rel": 0.09739993093453292,
+      "output_rel": 0.09101129629966512,
+      "cosine": 0.9956723132131239
+    },
+    {
+      "group": "full_attention",
+      "matrices": 12,
+      "codec": "uniform",
+      "weight_rel": 0.12274472776269169,
+      "output_rel": 0.11441424471855456,
+      "cosine": 0.9931812879951459
+    },
+    {
+      "group": "head",
+      "matrices": 1,
+      "codec": "adaptive",
+      "weight_rel": 0.07941137333656002,
+      "output_rel": 0.07414568777114722,
+      "cosine": 0.9970824583509158
+    },
+    {
+      "group": "head",
+      "matrices": 1,
+      "codec": "v3",
+      "weight_rel": 0.09050582492780311,
+      "output_rel": 0.08407889977994477,
+      "cosine": 0.9962439680099789
+    },
+    {
+      "group": "head",
+      "matrices": 1,
+      "codec": "nf4",
+      "weight_rel": 0.09469093100479019,
+      "output_rel": 0.08897373372304432,
+      "cosine": 0.9958069699168447
+    },
+    {
+      "group": "head",
+      "matrices": 1,
+      "codec": "uniform",
+      "weight_rel": 0.11750891881522742,
+      "output_rel": 0.10827487148203767,
+      "cosine": 0.9938360874981206
+    },
+    {
+      "group": "linear_attention",
+      "matrices": 21,
+      "codec": "adaptive",
+      "weight_rel": 0.0793074900201707,
+      "output_rel": 0.062402119395967834,
+      "cosine": 0.9976989857310937
+    },
+    {
+      "group": "linear_attention",
+      "matrices": 21,
+      "codec": "v3",
+      "weight_rel": 0.09052371613583313,
+      "output_rel": 0.07124008296733945,
+      "cosine": 0.9970127168175704
+    },
+    {
+      "group": "linear_attention",
+      "matrices": 21,
+      "codec": "nf4",
+      "weight_rel": 0.09399244388257672,
+      "output_rel": 0.07410017804868331,
+      "cosine": 0.996748198541254
+    },
+    {
+      "group": "linear_attention",
+      "matrices": 21,
+      "codec": "uniform",
+      "weight_rel": 0.1145168684285963,
+      "output_rel": 0.09022679674350555,
+      "cosine": 0.9951854853788981
+    },
+    {
+      "group": "loop",
+      "matrices": 7,
+      "codec": "adaptive",
+      "weight_rel": 0.080152350115508,
+      "output_rel": 0.0820849103925194,
+      "cosine": 0.9940674338014625
+    },
+    {
+      "group": "loop",
+      "matrices": 7,
+      "codec": "v3",
+      "weight_rel": 0.08972165208383073,
+      "output_rel": 0.09281064315363181,
+      "cosine": 0.992672207662846
+    },
+    {
+      "group": "loop",
+      "matrices": 7,
+      "codec": "nf4",
+      "weight_rel": 0.10997590213920669,
+      "output_rel": 0.11180532648271295,
+      "cosine": 0.9882432427177775
+    },
+    {
+      "group": "loop",
+      "matrices": 7,
+      "codec": "uniform",
+      "weight_rel": 0.1471383772448123,
+      "output_rel": 0.15076756022668208,
+      "cosine": 0.9775499129464283
+    },
+    {
+      "group": "mlp",
+      "matrices": 6,
+      "codec": "adaptive",
+      "weight_rel": 0.07923582591832884,
+      "output_rel": 0.07933853900814743,
+      "cosine": 0.9968411893855196
+    },
+    {
+      "group": "mlp",
+      "matrices": 6,
+      "codec": "v3",
+      "weight_rel": 0.09054721594671993,
+      "output_rel": 0.09088104025442512,
+      "cosine": 0.9958527193882528
+    },
+    {
+      "group": "mlp",
+      "matrices": 6,
+      "codec": "nf4",
+      "weight_rel": 0.09298453125866368,
+      "output_rel": 0.09218118239088322,
+      "cosine": 0.9957374646571899
+    },
+    {
+      "group": "mlp",
+      "matrices": 6,
+      "codec": "uniform",
+      "weight_rel": 0.11131434757637947,
+      "output_rel": 0.11167113935355077,
+      "cosine": 0.9938138809377013
+    },
+    {
+      "group": "all",
+      "matrices": 65,
+      "codec": "adaptive",
+      "weight_rel": 0.07952313920765945,
+      "output_rel": 0.07331646420463184,
+      "cosine": 0.9962957249005182
+    },
+    {
+      "group": "all",
+      "matrices": 65,
+      "codec": "v3",
+      "weight_rel": 0.09009268319808263,
+      "output_rel": 0.08310770053670495,
+      "cosine": 0.9953354940389436
+    },
+    {
+      "group": "all",
+      "matrices": 65,
+      "codec": "nf4",
+      "weight_rel": 0.0979400660814014,
+      "output_rel": 0.09014709260766976,
+      "cosine": 0.9943246124110718
+    },
+    {
+      "group": "all",
+      "matrices": 65,
+      "codec": "uniform",
+      "weight_rel": 0.12283696479041821,
+      "output_rel": 0.11365791791030028,
+      "cosine": 0.9907251835217085
+    }
+  ],
+  "method": "Contiguous groups of 64 per row. Fit scalar and polar pairs before and after a signed orthonormal Walsh transform. Use three scale updates and retain the minimum squared weight error.",
+  "packet": "32 bytes of codes, one little-endian 16-bit header. Low 14 bits encode a positive half scale shifted right one bit. Bit 14 selects rotation. Bit 15 selects the polar panel.",
+  "plan": {
+    "group": 64,
+    "seed": 20261227,
+    "bpw": 4.25,
+    "source_precision": [
+      "embeddings",
+      "head",
+      "norms",
+      "biases",
+      "convolution",
+      "time constants"
+    ],
+    "sampled_bytes": 260702208,
+    "exceptions": [
+      "model.layers.51.loop_conditioning.adapter_gate.weight"
+    ],
+    "validation": "Recheck exceptions and all unsampled layers on genuine layer inputs. Test sequence loss through four recurrent passes before deployment."
+  }
+}

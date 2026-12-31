@@ -1,0 +1,7 @@
+{
+  "scalar": {
+    "code": 35,
+    "status": "CUPTI_ERROR_INSUFFICIENT_PRIVILEGES",
+    "counts": {}
+  }
+}

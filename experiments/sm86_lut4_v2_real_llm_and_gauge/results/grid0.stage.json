@@ -1,0 +1,17 @@
+{
+  "final_allocated_bytes": 0,
+  "peak_allocated_bytes": 94784000,
+  "stage": "grid0",
+  "completed": true,
+  "start": 156421.328098337,
+  "end": 156482.431844424,
+  "seconds": 61.10374608699931,
+  "samples": 6006,
+  "units": 2015445,
+  "nvml_avg_power_w": 78.680276548772,
+  "energy_wh_run": 1.3354610111919585,
+  "energy_j_per_tok": 0.002385408502981253,
+  "energy_tok_per_j": 419.2154084930161,
+  "energy_mj_per_vec": 2.3854085029812526,
+  "board_peak_mib": 327
+}

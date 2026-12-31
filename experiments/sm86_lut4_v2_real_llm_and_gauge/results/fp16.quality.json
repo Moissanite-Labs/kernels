@@ -1,0 +1,12 @@
+{
+  "tokens": 4096,
+  "ppl": 8.20699110450205,
+  "nll": 2.104986364755437,
+  "kl": 0.0,
+  "top1": 100.0,
+  "top5_overlap": 100.0,
+  "teacher_in_top5": 100.0,
+  "weight_bytes": 3087428608,
+  "auxiliary_bytes": 0,
+  "packed_layers": 0
+}
