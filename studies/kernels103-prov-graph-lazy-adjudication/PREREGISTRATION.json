@@ -1,0 +1,79 @@
+{
+  "arms": [
+    "P1",
+    "P2",
+    "BM25_FlatRAG",
+    "Sliding4K",
+    "Scrambled_Null",
+    "0a",
+    "4"
+  ],
+  "controls": "BM25 k1 1.2 b .75 positive Robertson IDF, repeated query words, ties earliest, 16 incl zero ties, then chronological. Flat and Sliding4K candidates from proposed objects with final relation in retrieved complete clauses only. Sliding uses exact original suffix including query. Null rotates hash-ordered graph entities and mentions, queries unchanged, previous enabled for DOC. Arm 0a uses the archived eager probe and archived OOD hybrid per-trial outputs. Arm 4 applies gold actions only to proposals.",
+  "doc": {
+    "24017": {
+      "cases": "9abbc13b169777a677bb652067cecd10a5effd6070c84f6fca393a8ceb2c824a",
+      "text": "3dd6eaca4c4402c4f9894f3ceb84ea975ff4541f7cb0f70ccfbe188e1777bc58"
+    },
+    "24043": {
+      "cases": "56c9cb0efadd427e317f0e150b5e20960ba6b3b6627c57cea0846dbd9ccc692a",
+      "text": "b1534d764981a6fd5dd782878164fca813057842d3dc969793e578a37fb949ab"
+    },
+    "24089": {
+      "cases": "7558cf8379ff62dd63865c09df4cabf01c4ff80055758a0d7825ce231717b030",
+      "text": "ed2401a60d166aef5f8b1c577c54c21134c272cdb120ab75d914dc9b419b4502"
+    }
+  },
+  "doc_arms": [
+    "P1_ClauseOnly",
+    "P1_PrevCtx",
+    "BM25_FlatRAG",
+    "Scrambled_Null",
+    "4"
+  ],
+  "encoder": {
+    "files": {
+      "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+      "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+    },
+    "fingerprint": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+    "layers": [
+      10,
+      17,
+      22
+    ],
+    "repository": "Qwen--Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "gates": {
+    "K1": "Same arm >466 and >BM25 /648, >=54/72 at 524288 and +20pp or more vs BM25 on combined h3+4 at 524288.",
+    "K2": "512K <= 1.05 times 16K, all serving graph peaks <=3600 MiB and zero OOM.",
+    "K3": "PrevCtx minus ClauseOnly >=18/72, <=5% draft choices on 72 independent final-hop probes with true parent supplied only for this diagnostic. Also require end-to-end decoy rate <=5%.",
+    "K4": "No prefix drift. Null <=5% independently on T1,T2,T3, each OOD length, DOC. Guard and teardown, full traces, CPU verification, >=120 killed no survivors, 3-mode parity and clean manifest mandatory. Fail closed."
+  },
+  "lengths": [
+    16384,
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "measurement": "One fresh unshared SPAN ingest per length on inherited serving trial seed 24017 i=3 including query, plus live P1/P2 there. All grid queries timed unbatched on exact tapes. Report separate phases. 5ms NVML board-only trapezoids. K2 maximum serving allocated over ingest and graph queries at each length. Rebuild and other controls separate. Graph bytes inclusive CPython deep size. Compression = original tokens summed / all model prompt tokens summed across hops. Prefix graph and index checks under suffix replacement and paired GPU re-evaluation.",
+  "no_weights": 0,
+  "population": "Exact 67 retrieval sets 3 x 216. Exact 58 new clean branch 3 x 24 per length incl one-hop, strict parsed query for OOD. DOC 3 x 12 paired role paths, reversed frames, one draft per trial. P1 and P2 retain no prior in prompts on inherited tests, P2 BFS overflow fatal.",
+  "prompts": {
+    "HEADER": "<|im_start|>system\nAnswer a multiple-choice question using only the record below. Track the current holder of each role in chronological order. Accept direct facts and official appointments. A later correction replaces the old holder. A revocation ends the role. Ignore denials, speculation, hypotheticals, quotations, diaries, letters, hearsay and unapproved drafts. A preceding sentence may mark an entry as fictional or official.<|im_end|>\n<|im_start|>user\nRecord (oldest first):\n",
+    "PRECEDING": "Previous sentence: {prev}\nEntry: ",
+    "QUESTION": "\nStart with {x}. Follow these roles in order: {path}.\nWho is the final person? Choose NONE if any required role has no established current holder.\n{options}\nReply with only the letter of the best answer.<|im_end|>\n<|im_start|>assistant\n",
+    "STEP": "[Step {i}] {text}"
+  },
+  "schema": 1,
+  "scoring": "Parsed query only. P1 clause-only on inherited tests. Lexicographically sorted unique objects + NONE last. Single atomic uppercase letters, FP32 tied projection in chunks over entire vocabulary, FP64 logsumexp. First maximum. Empty valid hop still scored. Invalid reads return NONE. No KV across calls.",
+  "sealed_ns": 1798675846335113297,
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "zero_shot": "No exemplars, offsets, calibration, retuning or fitted adjudicator. Restore original pointer by exact legacy ID-only rebuild + fingerprint. No probe in serving."
+}

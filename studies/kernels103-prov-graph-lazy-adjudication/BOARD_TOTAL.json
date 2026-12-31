@@ -1,0 +1,14 @@
+{
+  "Wh": 23.030874175166215,
+  "board_only": true,
+  "disclaimer": "NVML GPU board only. Excludes host CPU, RAM and wall conversion losses. Power readings may repeat.",
+  "includes": "All sampled time from before model load through teardown including pointer reconstruction, CPU work and idle gaps.",
+  "joules": 82911.14703059837,
+  "max_gap_ms": 835.720754,
+  "mean_W": 77.96370523209643,
+  "median_gap_ms": 5.180649,
+  "metered_interval_Wh": 20.21661127787308,
+  "poll_ms": 5,
+  "samples": 199788,
+  "seconds": 1063.458269252
+}
