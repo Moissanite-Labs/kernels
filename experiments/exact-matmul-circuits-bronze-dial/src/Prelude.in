@@ -1,0 +1,26 @@
+import Init
+namespace Circuits
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+
+def position (s : Bool) (w i j : Nat) : Nat :=
+  if s then
+    let x := min i j
+    let y := max i j
+    (match x with | 0 => 0 | 1 => 3 | 2 => 5 | _ => 6) + y
+  else i*w+j
+
+-- Coefficients of the scaled matrix product on a pair of formal basis elements.
+def target (m k n : Nat) (s : Bool) (d : Int) (i j : Nat) : List Int :=
+  (List.range (m*n)).map fun q =>
+    (List.range k).foldl (fun acc t =>
+      if position s k (q/n) t == i && position s n t (q%n) == j then acc + d else acc) 0
+
+theorem certified {f : Nat → Nat → List Int × Bool} {a b m k n : Nat} {s : Bool} {d : Int}
+    (ok : ((List.range a).all fun i => (List.range b).all fun j =>
+      decide (f i j = (target m k n s d i j, true))) = true) :
+    ∀ i j : Nat, i < a → j < b → f i j = (target m k n s d i j, true) := by
+  intro i j hi hj
+  have h := List.all_eq_true.mp ok i (List.mem_range.mpr hi)
+  exact of_decide_eq_true (List.all_eq_true.mp h j (List.mem_range.mpr hj))
+

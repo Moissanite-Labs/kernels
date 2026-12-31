@@ -1,0 +1,18 @@
+IMMA fragment layouts and CPU product checks=128
+atgl products=47 adds=169 coordinates=4096 random=4096 abs_bound=2284922601472
+c3 products=47 adds=166 coordinates=4096 random=4096 abs_bound=12259984146432
+f244 products=26 adds=81 coordinates=1024 random=4096 abs_bound=148176371712
+f333 products=23 adds=55 coordinates=729 random=4096 abs_bound=278099132416
+f344 products=38 adds=122 coordinates=2304 random=4096 abs_bound=380104605696
+f444 products=47 adds=177 coordinates=4096 random=4096 abs_bound=450971566080
+fsym products=32 adds=121 coordinates=1600 random=4096 abs_bound=521838526464
+m244 products=26 adds=81 coordinates=1024 random=4096 abs_bound=156766306304
+m333 products=23 adds=55 coordinates=729 random=4096 abs_bound=278099132416
+m344 products=38 adds=122 coordinates=2304 random=4096 abs_bound=313532612608
+m444 products=49 adds=155 coordinates=4096 random=4096 abs_bound=4934917423104
+q444 products=48 adds=200 coordinates=4096 random=4096 abs_bound=54537494724608
+sym30 products=30 adds=186 coordinates=1600 random=4096 abs_bound=1013612281856
+sym32 products=32 adds=152 coordinates=1600 random=4096 abs_bound=270582939648
+lut4 code_quads=65536 wire_blocks=2048 invalid=2
+packed GEMM row tests=80 tiles_each=33
+admission fractions=2144 prefixes=512 each

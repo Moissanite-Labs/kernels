@@ -1,0 +1,6 @@
+sym32 side=0 separate=75 shared=36
+sym32 side=1 separate=92 shared=40
+sym32 side=2 separate=191 shared=76
+sym30 side=0 separate=270 shared=62
+sym30 side=1 separate=115 shared=51
+sym30 side=2 separate=195 shared=73

@@ -1,0 +1,12 @@
+name = "matmul_dial"
+version = "1.0.0"
+defaultTargets = ["Dial", "Circuits", "Parity"]
+
+[[lean_lib]]
+name = "Dial"
+
+[[lean_lib]]
+name = "Circuits"
+
+[[lean_lib]]
+name = "Parity"

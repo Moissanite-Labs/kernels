@@ -1,0 +1,35 @@
+ℹ [3/13] Replayed Dial
+info: Dial.lean:118:0: 'Dial.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:119:0: 'Dial.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:120:0: 'Dial.goldenColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:121:0: 'Dial.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:122:0: 'Dial.doubleBuffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:123:0: 'Dial.bubbleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:124:0: 'Dial.noOverwrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:150:0: 'LUT.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Dial.lean:151:0: 'LUT.dot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/13] Built Parity (6.3s)
+info: Parity.lean:42:0: 'Parity.contradictionRows' depends on axioms: [propext, Classical.choice]
+info: Parity.lean:43:0: 'Parity.noCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/13] Built Circuits (40s)
+info: Circuits.lean:281:0: 'Circuits.atgl_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:534:0: 'Circuits.c3_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:673:0: 'Circuits.f244_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:777:0: 'Circuits.f333_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:973:0: 'Circuits.f344_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:1237:0: 'Circuits.f444_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:1418:0: 'Circuits.fsym_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:1557:0: 'Circuits.m244_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:1661:0: 'Circuits.m333_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:1857:0: 'Circuits.m344_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:2101:0: 'Circuits.m444_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:2389:0: 'Circuits.q444_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Circuits.lean:2633:0: 'Circuits.sym30_exact' depends on axioms: [propext, Quot.sound]
+info: Circuits.lean:2845:0: 'Circuits.sym32_exact' depends on axioms: [propext, Quot.sound]
+Build completed successfully (13 jobs).
+replaying Circuits with --fresh
+checked Circuits
+replaying Dial with --fresh
+checked Dial
+replaying Parity with --fresh
+checked Parity
