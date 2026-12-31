@@ -84,11 +84,55 @@ def sweep():
     check(selection['best']==max(selection['ratios'],key=selection['ratios'].get),'selection')
     return rows
 
+def recorded_quality(name, q):
+    # Compare the published table, rounded to its displayed precision.
+    expected = {
+        'fp16':('8.2069911','0.0000000','100.00000','100.00000','100.00000',3087428608,0),
+        'adaptive':('8.7214247','0.0664485','89.20898','86.58203','99.46289',1163078656,44096),
+        'nf4':('8.6431492','0.0735265','87.64648','85.32715','99.41406',1163078656,42048),
+        'uniform':('9.1983554','0.1284851','82.91016','80.41504','98.68164',1163078656,42048),
+    }
+    key=name.removesuffix('_B')
+    actual=tuple(f"{q[k]:.{precision}f}" for k, precision in
+                 [('ppl',7),('kl',7),('top1',5),('top5_overlap',5),('teacher_in_top5',5)])
+    check(actual+(q['weight_bytes'],q['auxiliary_bytes'])==expected[key],
+          name+' published quality/weight table')
+
+def recorded_fidelity(rows):
+    expected = {
+        'adapter':(18,'0.079630','0.080015','0.994772','0.089898','0.099257','0.127020'),
+        'full_attention':(12,'0.079525','0.074174','0.997087','0.084063','0.091011','0.114414'),
+        'head':(1,'0.079411','0.074146','0.997082','0.084079','0.088974','0.108275'),
+        'linear_attention':(21,'0.079307','0.062402','0.997699','0.071240','0.074100','0.090227'),
+        'loop':(7,'0.080152','0.082085','0.994067','0.092811','0.111805','0.150768'),
+        'mlp':(6,'0.079236','0.079339','0.996841','0.090881','0.092181','0.111671'),
+        'all':(65,'0.079523','0.073316','0.996296','0.083108','0.090147','0.113658'),
+    }
+    for family, values in expected.items():
+        group = rows if family=='all' else [r for r in rows if r['family']==family]
+        actual = tuple(f"{mean(r['scores'][t][k] for r in group):.6f}" for t,k in
+                       [('adaptive','weight_rel'),('adaptive','output_rel'),('adaptive','cosine'),
+                        ('v3','output_rel'),('nf4','output_rel'),('uniform','output_rel')])
+        check((len(group),)+actual==values, family+' published fidelity table')
+    wins=sum(r['scores']['adaptive']['output_rel']==
+             min(s['output_rel'] for s in r['scores'].values()) for r in rows)
+    check(wins==64, 'adaptive published 64/65 wins')
+
+def recorded_retrieval(t,n,rows):
+    expected={('self',0):(640,640),('raw',0):(4,19),('shared',0):(640,640),
+              ('shuffle',0):(6,31),('fit',16):(37,130),('fit',32):(61,176),
+              ('fit',64):(86,226),('fit',128):(158,311),('fit',256):(398,580),
+              ('fit',512):(627,640),('fit',1024):(640,640),('fit',1536):(640,640)}
+    check(all(0<=r['top1']<=r['top5']<=r['total']==128 for r in rows),'retrieval ranges')
+    check((sum(r['top1'] for r in rows),sum(r['top5'] for r in rows))==expected[t,n],
+          'published retrieval table '+str((t,n)))
+
 def decoder():
     teacher=read('fp16.decode.json')
     for name in ARMS+(('adaptive_B','nf4_B') if read('selection.json')['best']=='B' else ()):
         q=read(name+'.quality.json')
         close(q['ppl'],math.exp(q['nll']))
+        recorded_quality(name, q)
         check(q['tokens']==4096 and q['packed_layers']==(0 if name=='fp16' else 196),'coverage')
         check(0<=q['top1']<=q['teacher_in_top5']<=100 and 0<=q['top5_overlap']<=100 and q['kl']>=0,'quality')
         rows=read(name+'.decode.json')
@@ -108,6 +152,7 @@ def decoder():
 
 def audit():
     rows=read('blueprint.json')['matrices']
+    recorded_fidelity(rows)
     check(len(rows)>=24 and stage_check('audit')['units']==len(rows)*512,'matrix coverage')
     for r in rows:
         check(sum(r['mode_groups'])*64==r['n']*r['k'],'groups')
@@ -162,6 +207,7 @@ def states():
     for t,n in [('self',0),('raw',0),('shared',0),('shuffle',0)]+[('fit',n) for n in (16,32,64,128,256,512,1024,1536)]:
         rows=[r for r in g['rows'] if r['method']==t and r['n']==n]
         check(len(rows)==5 and {r['seed'] for r in rows}==set(range(5)),'seeds')
+        recorded_retrieval(t,n,rows)
         print(t,n,sum(r['top1'] for r in rows),sum(r['top5'] for r in rows),'of 640')
 
 if __name__=='__main__':

@@ -1,5 +1,7 @@
 # Packed projections and cached decoding
 
+**Evidence status:** archived measurements, with offline numerical replay only. Checkpoint identities/revisions, exact host and toolchain details, build instructions, and the original device runner and meter were not retained in this package. These gaps prevent a fresh device replay; no independent GPU reproduction is claimed.
+
 ## Projection grid
 
 Design B won on the geometric mean of the ratios to the faster dense API across the 50 primary cells. A scored 1.02188 and B scored 1.02640. Each method ran on all integer batches from 1 through 16. The selection and win counts use batches 1, 2, 4, 8 and 16.
@@ -21,7 +23,7 @@ The difference between A and B is under half a percent on this aggregate. The wi
 | linear | hot | 103.424–343.232 | 277.024–361.905 | 79.207–79.863 | 7.939–27.548 | 0.862–1.000 | 1.000–1.000 |  | 0 |
 | linear | flush | 103.424–344.064 | 322.687–346.598 | 79.219–79.867 | 22.865–41.817 | 0.996–1.000 | 0.978–1.000 |  | 0 |
 
-At B1, 2/5 hot shapes reached 220 GB/s and 0/5 reached 280. Speed reached 2.2× on 2/5 and 3× on 0/5. At B4, 2/5 reached 1.15×.
+For design B at B1, 2/5 hot shapes and 4/5 flush shapes reached 220 GB/s and 0/5 reached 280. Speed reached 2.2× on 2/5 and 3× on 0/5. At B4, 2/5 reached 1.15×.
 
 Each range spans five shapes. First loss means the smallest measured batch at which the method tied or lost to the faster dense API. A later win can occur. The shape order is 4096 × 4096, 4096 × 11008, 11008 × 4096, 4096 × 14336 and 14336 × 4096, in output by input order.
 
@@ -31,7 +33,7 @@ The earlier lookup path uses a shared scalar table and global polar pairs. All t
 
 The fixture repeats 64 rows and tiles a seeded 512 column Gaussian block across the input width. Activations use independent half precision normal draws. A separate CPU loop follows the lane order and reduction tree.
 
-Each packed path matched every output bit. Maximum per-vector relative errors against double precision reconstruction and accumulation were 5.19476912e-07 in L2 and 8.77204141e-07 in the infinity norm. The precision gate applies to packed outputs before the half precision cast.
+For the four timed packed projection paths (scalar, v1, A and B), each compared output bit matched the lane-ordered CPU reference in the recorded grid. This is not a bitwise comparison to FP16 GEMM/linear and does not establish bitwise parity for the NF4 decoder modes. Maximum per-vector relative errors against double precision reconstruction and accumulation were 5.19476912e-07 in L2 and 8.77204141e-07 in the infinity norm. The precision gate applies to packed outputs before the half precision cast.
 
 Times are medians of 96 device event pairs after 20 warmups. The input transform is timed. A 32 MiB read and write pass precedes each flushed observation on a device with 4 MiB of last level cache. Event time excludes eviction. Energy includes eviction. Effective bandwidth counts the payload, group headers, input and output once. Internal reads, workspace and cache traffic can differ.
 
@@ -62,7 +64,7 @@ Perplexity exponentiates mean negative log likelihood. KL averages the full voca
 
 ## Greedy generation
 
-Design B beat the dense graph at batch one by 33% to 36% and lost about 4% at batch four. Eager B lost all four cases. Design A gave higher graph throughput on all four prompts and the same greedy tokens as B. For this decoder, A is the stronger graph choice despite B winning the projection aggregate.
+Design B beat the dense graph at batch one by 33% to 36% and lost about 4% at batch four. Eager B lost all four cases. Design A gave higher graph throughput on all four prompts and the same greedy tokens as B. For this decoder, A is the stronger graph choice despite B winning the projection aggregate. NF4 and uniform are both faster and more energy-efficient than LUT B in all four graph-replay cells; the quality comparison is not a speed win over those baselines.
 
 At batch one and prompt length 128, B spent 10.03 ms of an instrumented eager step on transformer projections and 4.12 ms on attention and cache operations. The complete replayed step took about 8.59 ms. Eager event intervals include time waiting for work. They cannot be interpreted as pure kernel durations.
 
