@@ -1,6 +1,6 @@
 # What a failed guess costs
 
-A decoder can draft three tokens and then check them together. In this model one check costs one plain decoding step and each guess costs a quarter step. The check emits the accepted tokens plus one more. If all three guesses fail, one token costs 7/4 steps. An average over many steps can hide that first loss.
+The first two sections present a standalone speculative-decoding cost model; no decoder or router runtime is measured. For the model, a decoder can draft three tokens and then check them together. In this model one check costs one plain decoding step and each guess costs a quarter step. The check emits the accepted tokens plus one more. If all three guesses fail, one token costs 7/4 steps. An average over many steps can hide that first loss.
 
 ## A counter that remembers losses
 
@@ -26,7 +26,7 @@ For a finite run, add at most `(max_potential - initial_potential)/(4P)` plain s
 
 [The independent oracle](audit_router.py) works backwards from a zero-length suffix. At each length it maximises edge excess plus the best suffix from the next state. Each suffix is legal from that state, so this covers every acceptance sequence without enumerating strings. The check includes every starting state and lengths 1 through 200, for D in 1, 2, 4, 9, 12, 15 and 18 and both cooldowns.
 
-For each of those 14 settings, every tested length has a violating path from deficit zero. None does from the first cooldown step. At D = 12 and R = 8 the largest excess through length 200 is 119/36 plain steps. The original journal replay only counts threshold crossings with immediate re-entry. It cannot estimate wall time for probes or cooldown.
+For each of those 14 settings, every tested length has a violating path from deficit zero. None does from the first cooldown step. At D = 12 and R = 8 the largest excess through length 200 is 119/36 plain steps.
 
 ## When a margin certificate works
 
@@ -36,12 +36,31 @@ At equality a perturbation proportional to `-H⁻¹g` can force a tie. For a non
 
 The oracle rejects singular and indefinite matrices. With H = diag(1,0), g = (0,1) and δ = (0,-3), a pseudoinverse gives zero while a gap of two reverses. Even H = I can fail in binary64. Squaring 1e-170 underflows to zero, so a change of about -1e-20 can pass a naive check at margin 1e-21. The test uses exact fractions for the decision and reproduces the floating-point error separately.
 
-## Measured results
+## Measured LOP3 image-classifier results (separate from the router proof)
 
-The exact kernel audit passes. All 12 kernels compile without register spills or local memory traffic. Bit-exact vote and predicate checks pass at every tested tail size. The fused bridge matches the reference on all 65536 input pairs. Telemetry checks pass: peak memory stays under the cap on every run and post-exit memory returns to zero.
+The exact kernel audit passes. All 12 kernels compile without register spills or local memory traffic. Bit-exact vote and predicate checks pass at every tested tail size. The fused bridge matches the reference on all 65,536 enumerated low-bit patterns (one bit per nibble, with the other bits held at two constants); this is not exhaustive over all 64-bit inputs. Telemetry checks pass: peak memory stays under the cap on every run and post-exit memory returns to zero.
 
-The pack-charged end-to-end speed gate fails. At batch 65536 the packed path runs at 0.86x the fp16 baseline (95% CI 0.863 to 0.866). At batch 262144 it runs at 0.86x (95% CI 0.862 to 0.869). The packer ratio at batch 262144 is 1.08, meaning the packing step costs more than the kernel it feeds. Repacking on every call erases the kernel-level gain.
+The pack-charged end-to-end speed gate fails. At batch 65536 the packed path runs at 0.86x the fp16 baseline (95% CI 0.863 to 0.866). At batch 262144 it runs at 0.86x (95% CI 0.862 to 0.869). The old-packer/new-packer speed ratio (pack_base / pack) is 0.96 at batch 65536 and 1.08 at 262144; both fail the 2x packer-speedup gate. At 262144, the new packer alone takes about 2089 us versus 267 us for the kernel, showing that packing dominates the measured path. Repacking on every call erases the kernel-level gain.
 
-Two alternative packing strategies were measured as controls. The tiled variant reaches 1.01x over fp16 at batch 262144 when its packing cost is charged end to end, and 1.02x when the packed layout is cached across calls. The vector variant reaches 0.68x. Both still pay packing on every call in the main path.
+Two alternative packing strategies were measured as controls. The tiled variant reaches 1.01x over fp16 at batch 262144 when its packing cost is charged end to end, and 1.02x for the alternative cached-load kernel. The latter also repacks every call: the name `tiled_cached_e2e` describes the inference load variant, not persistence of the packed layout. The vector variant reaches 0.68x. No cached-layout-vs-repacked comparison was measured. These classifier timings are not accuracy-matched: on Fashion-MNIST the three-seed mean FP16 MLP accuracy is 87.94% versus 85.87% for wht3 (about 2.07 percentage points lower).
 
-The training gate fails on one of two datasets. On fashion_mnist the wht3 arm beats the raw baseline on discretized accuracy (0.859 vs 0.857). On synthetic_boolean_mix it does not (0.403 vs 0.405). The paired difference swings from +0.55 pp to -0.63 pp across datasets, outside the 0.15 pp tolerance. The zero-cubic constraint holds on both.
+The training gate fails on one of two datasets. On fashion_mnist the wht3 arm beats the raw baseline on discretized accuracy (0.859 vs 0.857). On synthetic_boolean_mix it does not (0.403 vs 0.405). The primary gate compares wht3 to raw_tt on accuracy and discretization gap, and also requires zero cubics in even_a16. Separately, the paired wht3-minus-even_a16 accuracy difference is +0.55 pp on Fashion-MNIST and -0.63 pp on synthetic_boolean_mix, outside the 0.15 pp tolerance on both; this comparison is not part of the primary training pass predicate. The zero-cubic constraint for even_a16 holds on both.
+
+## Reproduction and limits
+
+From this directory, `sh check.sh` validates the shipped manifest, replays the CPU exact and router oracles in three interpreter modes and recomputes the decisions from the archived receipts. The archived timings, compiler audit, power readings and training results are not newly generated by that command.
+
+To attempt a fresh GPU run on the specified SM 8.6 RTX 3080 environment with the Python dependencies, CUDA toolchain and Fashion-MNIST data available, use a new output directory (not the sealed receipts):
+
+```sh
+OUT=$(mktemp -d)
+python3 -I -B run_seed.py 42 --out-dir "$OUT"
+python3 -I -B run_seed.py 43 --out-dir "$OUT"
+python3 -I -B run_seed.py 44 --out-dir "$OUT"
+python3 -I -B run_seed.py vector --out-dir "$OUT"
+python3 -I -B run_seed.py tiled --out-dir "$OUT"
+python3 -I -B run_seed.py width40 --out-dir "$OUT"
+python3 -I -B score.py "$OUT"
+```
+
+The script checks downloaded Fashion-MNIST files against pinned hashes. The archived `receipts/original_failure.txt` contains only a Fashion-MNIST image-archive checksum failure diagnostic, not a passing benchmark receipt; no other conclusions about that failed run follow from the one line. The GPU commands above are provided from the shipped driver, not a new device replay.
