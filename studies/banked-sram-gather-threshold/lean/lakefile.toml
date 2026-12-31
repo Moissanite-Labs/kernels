@@ -1,0 +1,11 @@
+name = "k1_gather_column"
+version = "0.1.0"
+leanOptions = { autoImplicit = false, warningAsError = true }
+defaultTargets = ["K1GatherColumn", "check_k1_certs"]
+
+[[lean_lib]]
+name = "K1GatherColumn"
+
+[[lean_exe]]
+name = "check_k1_certs"
+root = "K1GatherColumn.CertRunner"
