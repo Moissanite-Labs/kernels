@@ -1,0 +1,15 @@
+split,arm,changed_labels,hit,operand,blocked_ABSTAIN,blocked_REJECT,blocked_RETRACT,later_write,later_delete,query
+T1,0a,0,157,0,59,0,0,0,0,0
+T1,0b,0,147,0,69,0,0,0,0,0
+T1,3a_ref,16,59,0,98,0,0,50,9,0
+T1,3R_NoLedger,0,146,0,70,0,0,0,0,0
+T1,3R_Full,1,146,0,70,0,0,0,0,0
+T1,3R_Full_ObjGuard,1,146,0,70,0,0,0,0,0
+T1,4,0,216,0,0,0,0,0,0,0
+T2,0a,0,121,5,81,0,0,8,0,1
+T2,0b,0,112,4,95,0,0,4,0,1
+T2,3a_ref,15,54,3,117,0,0,41,1,0
+T2,3R_NoLedger,0,116,5,85,0,0,9,0,1
+T2,3R_Full,0,115,5,85,0,0,10,0,1
+T2,3R_Full_ObjGuard,0,115,5,85,0,0,10,0,1
+T2,4,0,209,6,0,0,0,0,0,1
