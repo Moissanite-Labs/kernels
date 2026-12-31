@@ -1,0 +1,87 @@
+{
+  "excluded": [
+    [
+      "7b5ddb2cf278fc4da3ecf4d52d45bbc9c9c1663778fe86c7d14648c19a195cd9",
+      "a42b048395203b4f0a1428fb385685537f72d3691e422b804b6c0be4155bcbdb",
+      "b4ae51647dfc24713e14ac1c8e3e8df29c9f188e04f2018eef1e51deb4b7bf2c",
+      "c0fffceaeed9e457bdb7b1f12d40f35c81d2efd6888611548ccc744d3efb0bda"
+    ],
+    [
+      "da679d8c6a62a12b2f356a7f91642ee8cee79b5242790499b340a457f2d6a587"
+    ]
+  ],
+  "sets": {
+    "train": {
+      "names": [
+        96,
+        "380e4812b9fa1734e942a98b89e4c365a33497f52cc3e8f3f50e08b45718adc7"
+      ],
+      "frames": [
+        35,
+        "94c516e94d7676c56cfe5a7f83a0b6d126fb4954d1d8d386d263c29b047f386a"
+      ],
+      "cues": [
+        25,
+        "25eb0541f53a745cb054489854d4368b5c494cc516799756c72cc617cecf4d51"
+      ],
+      "prose": [
+        52006,
+        "8e3462b7f2ada1ca5d8ea2aa27459f546216f1d672ef07e7802111f97a73e05f"
+      ]
+    },
+    "validation": {
+      "names": [
+        96,
+        "0cdd2a8eb5317daf50f43e12bc96c55df97ee79dfb12ab51b7bce43ab2fb6feb"
+      ],
+      "frames": [
+        22,
+        "2b477317befe142ea1b2e75663c8a02226245f11881aafed3f43d37b046d17de"
+      ],
+      "cues": [
+        15,
+        "b54fd193270501199b355154abc18b48feec90f966bf9cc82e67c78a0e263164"
+      ],
+      "prose": [
+        6393,
+        "643e3e1c480ea7a1bbf4f1e76695ae9d025e41d9fde18a78b5db494e3976ba69"
+      ]
+    },
+    "id": {
+      "names": [
+        96,
+        "bb47c4cf51b223f2c9239d80cd87b7ef5f5b2f61373345b2db2f5d21318fee11"
+      ],
+      "frames": [
+        35,
+        "94c516e94d7676c56cfe5a7f83a0b6d126fb4954d1d8d386d263c29b047f386a"
+      ],
+      "cues": [
+        25,
+        "25eb0541f53a745cb054489854d4368b5c494cc516799756c72cc617cecf4d51"
+      ],
+      "prose": [
+        7451,
+        "54b63b4827275f446a0d8e16501b68090ec55a90ae4fccd2096d618321cb01ee"
+      ]
+    },
+    "ood": {
+      "names": [
+        96,
+        "bb1a711a19e90a8427af6aa5c195302c2064f512753a58829df3d7afb152c4b8"
+      ],
+      "frames": [
+        38,
+        "d8b67913fbb3a3990f15789a6f641d7febad8f23a3a1cb923c966d522ab217d8"
+      ],
+      "cues": [
+        27,
+        "c605f8e3b6517b5d9691adebbb8fed0aadc0cf765f967aeafea599fed8f2d092"
+      ],
+      "prose": [
+        8575,
+        "7c76d6f21d00ee72b85fe7eb75badfc8ebe088b2ccb0d5a6c07cfc1b7a1c70ee"
+      ]
+    }
+  }
+}

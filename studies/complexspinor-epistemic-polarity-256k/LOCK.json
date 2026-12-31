@@ -1,0 +1,108 @@
+{
+  "files": {
+    "SPLITS.json": "b742000a707bf09be22565e2a8cef2eb8b838e0b6f358123fb2fe346d52b07e5",
+    "raw/V24017.gz": "5544c114a8d68b6401d47b740f14690fd62aa0e205022e86e9c276c6e6f8d2f3",
+    "raw/V24043.gz": "8b38cf7fc316098f3eabcf94e883dbe471b1a206253a592f19365bd42724d7ff",
+    "raw/V24089.gz": "c4544ac1fa329a1e2bde26b30739c157b3bb75d9860a7fba8e90d231ecb91692",
+    "raw/linear24017.f32": "0408b90e9091d061fddc707bb02071b9ce378f86d55fbc1ca08960805eec0e38",
+    "raw/linear24043.f32": "e63ec739121f3078f4c3b6939d5ebfbf6580c2e1a106ad16132404e2d7fa20ac",
+    "raw/linear24089.f32": "6b673742b18404b7d0c3a68ad1b32602c8ea7a0a4e8b305ceb728b93017005a8",
+    "raw/mlp24017.f32": "77ff85dfd10ea0e10422d6d7648a365fe14cd4fc2dd37b1cb710081e61e3210b",
+    "raw/mlp24043.f32": "db08feaae0b3a58d306df70ed5380d4aecc718ed50b051a8fc3f6df1db16473e",
+    "raw/mlp24089.f32": "dd1f3979ce1d4ef473e4a83e117f2a3706d3957ef0e4fa79d891e12309357425",
+    "raw/train24017.f32": "7c8057626e855566ac821fca0959a605b1763ceac7b25085a6af392671c706da",
+    "raw/train24043.f32": "f2d9d0de316a359a51dcaa2a1a06008e0afe85b62eb8b74c1f3c75df81045075",
+    "raw/train24089.f32": "8a5b793a28c4608767bd11ababb541f0a436dce3acfbad9df243b9ec280bf7e8",
+    "raw/validation24017.f32": "c6820c025d11d08c8e8dad86a02d10777afb12ecb907afb1edb5858c76cd007d",
+    "raw/validation24043.f32": "e29b3d118ce6ea0625e5280fcd06997bb5b066b8add5a52dfb52182337f4aba4",
+    "raw/validation24089.f32": "6aedea3c7a1f75762dccc925bdf0e3521b023beb508e006f94b6f6f52931a68c"
+  },
+  "locked_ns": 1798647197098255943,
+  "plan": "b26575e1ec65681e6e60c5e8431a91d3cd75bf50423b1041d2074d029c3575af",
+  "settings": {
+    "24017": {
+      "kind": "linear",
+      "mode": 5,
+      "probes": {
+        "linear": {
+          "auc": 0.8356582515495867,
+          "epoch": 65,
+          "retained": [
+            1120,
+            640,
+            1745
+          ],
+          "threshold": -4.787494659423828
+        },
+        "mlp": {
+          "auc": 0.7839420841942148,
+          "epoch": 10,
+          "retained": [
+            1120,
+            640,
+            1758
+          ],
+          "threshold": -2.72955322265625
+        }
+      },
+      "tau": 0.008991377428174019,
+      "threshold": -4.787494659423828
+    },
+    "24043": {
+      "kind": "mlp",
+      "mode": 5,
+      "probes": {
+        "linear": {
+          "auc": 0.8005308948863636,
+          "epoch": 25,
+          "retained": [
+            1120,
+            640,
+            1760
+          ],
+          "threshold": -4.98954963684082
+        },
+        "mlp": {
+          "auc": 0.8160604984504132,
+          "epoch": 10,
+          "retained": [
+            1120,
+            640,
+            1739
+          ],
+          "threshold": -2.5913398265838623
+        }
+      },
+      "tau": -0.7887362241744995,
+      "threshold": -2.5913398265838623
+    },
+    "24089": {
+      "kind": "linear",
+      "mode": 5,
+      "probes": {
+        "linear": {
+          "auc": 0.8372938726756198,
+          "epoch": 50,
+          "retained": [
+            1120,
+            639,
+            1629
+          ],
+          "threshold": -3.1979637145996094
+        },
+        "mlp": {
+          "auc": 0.8067268207644628,
+          "epoch": 15,
+          "retained": [
+            1120,
+            639,
+            1662
+          ],
+          "threshold": -3.009061574935913
+        }
+      },
+      "tau": -1.390306830406189,
+      "threshold": -3.1979637145996094
+    }
+  }
+}
