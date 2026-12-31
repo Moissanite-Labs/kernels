@@ -1,0 +1,35 @@
+{
+  "guard_sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e",
+  "models": {
+    "base": {
+      "files": {
+        "config.json": "0e8c8aa86468aba09c9d32157ff4bc2301c7e6c50e4398960425b2ea71e66f77",
+        "model.safetensors": "a961db72e75d52b18e6b0c9d379e51a26973b233385e0e127fdda7d648aec796",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "fingerprint": "c9bd0183e8faa86a2cee3d5c8b68cbb6229b43b6cbe20d1349e031720c7c23ac",
+      "layers": [
+        10,
+        17,
+        22
+      ],
+      "repository": "Qwen--Qwen2.5-1.5B",
+      "revision": "8faed761d45a263340a0528343f099c05c9a4323"
+    },
+    "instruct": {
+      "files": {
+        "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+        "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "fingerprint": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+      "layers": [
+        10,
+        17,
+        22
+      ],
+      "repository": "Qwen--Qwen2.5-1.5B-Instruct",
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+    }
+  }
+}

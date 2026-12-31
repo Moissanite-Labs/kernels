@@ -1,0 +1,309 @@
+{
+  "arm": "PROMPT-VERIFIED-CASCADE",
+  "artifacts": {
+    "raw/dev24017.json": "1e15f5df781da08d3ae304f58de225441f333d958d3e464e0ea6f742e8721c40",
+    "raw/dev24043.json": "96b6002e62bc9cfa3a3f27e3de2f237da5a689f3073cd59b8d419aa82a86c5f2",
+    "raw/dev24089.json": "f3dc2bcd5445e515fb0f9114898c849f3bbaf40170a168666dc821261d9f0650",
+    "raw/instruct24017.pt": "98451d1a4bbf76b9f669a9f68ccade693d852b4566cbe7daab68557b7cfbd361",
+    "raw/instruct24043.pt": "1cd51ca0a9e80c369935a2828920b8cf40eae5b3e28d1b7c7b350960c3a13d8c",
+    "raw/instruct24089.pt": "05cd49e260f9156860ebfefcd391b558129f1c319fcbae66ffa4a4c614db13a8"
+  },
+  "fits": {
+    "PROMPT-ONLY-CASCADE": {
+      "cv_utility": 0.22322783000099475,
+      "floor": -1.5,
+      "folds": [
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            143,
+            1,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "single",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            143,
+            1,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 4.0,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "fiction",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 4.0,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "hypothesis",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 4.0,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "attribution",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 4.0,
+          "train_min": -8.0
+        }
+      ],
+      "thresholds": [
+        -1.5,
+        4.0
+      ]
+    },
+    "PROMPT-VERIFIED-CASCADE": {
+      "cv_utility": 0.3203333333333333,
+      "floor": -1.5,
+      "folds": [
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            144,
+            0,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "single",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            144,
+            0,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 5.75,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "fiction",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            0,
+            144,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 5.75,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            72,
+            72,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "hypothesis",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            72,
+            72,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 5.75,
+          "train_min": -8.0
+        },
+        {
+          "cv": [
+            9,
+            0,
+            99,
+            0,
+            144,
+            0,
+            0,
+            0,
+            36
+          ],
+          "f": -1.5,
+          "group": "attribution",
+          "refit": [
+            9,
+            0,
+            99,
+            0,
+            144,
+            0,
+            0,
+            0,
+            36
+          ],
+          "refit_risk": 0.0,
+          "risk": 0.0,
+          "t": 5.75,
+          "train_min": -8.0
+        }
+      ],
+      "thresholds": [
+        -1.5,
+        5.75
+      ]
+    }
+  },
+  "hybrid": {
+    "24017": {
+      "a": 0,
+      "f": 1.0,
+      "mix_f": 0.25,
+      "mix_t": 0.05,
+      "time_A": 144,
+      "time_R": 48
+    },
+    "24043": {
+      "a": 0,
+      "f": 1.0,
+      "mix_f": 1.0,
+      "mix_t": 0.05,
+      "time_A": 144,
+      "time_R": 48
+    },
+    "24089": {
+      "a": 0,
+      "f": 3.5,
+      "mix_f": 0.25,
+      "mix_t": 0.05,
+      "time_A": 123,
+      "time_R": 46
+    }
+  },
+  "locked_ns": 1798662365584562160,
+  "preregistration": "e740415ae15c47add99115bab55ff4a096bf68919746bec6875baa90b8c2f498",
+  "sources": {
+    "PROTOCOL.md": "5f5b0a1e3d830e834013b24c203bfad136804c67e90f05d56e33e38cd15bf066",
+    "bench58.py": "b393183bcc3b868f73c06f93851b9a78ef84e68e7ed0e9ffe4c2a41ea3221275",
+    "calibration58.py": "5b6e8ecf031ace8cf127eeccfde4cd5db8eb79ea90984332664398c54b328377",
+    "core58.py": "160800ca75dbab8cb4633e43a32b34241303c3243cf2630fb1167069d2ba9128",
+    "lock58.py": "61bf331c2877b3010e94cdcbdefe4bd2b4e08150e5fc0bba15a442e116fb88f0"
+  },
+  "winner": "instruct"
+}

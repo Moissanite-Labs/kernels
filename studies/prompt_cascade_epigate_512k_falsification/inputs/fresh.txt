@@ -1,0 +1,24 @@
+plain roster The roster lists {y} as the {r} of {x}.
+plain accredited {y} is the accredited {r} for {x}.
+plain registry In the registry, {y} is the {r} of {x}.
+contrast indisputably {y} is indisputably the {r} of {x}.
+contrast irrefutably Irrefutably, {x} has {y} as a {r}.
+contrast incontestably Despite the dispute, {y} incontestably serves as the {r} for {x}.
+negation incorrect It is incorrect to describe {y} as the {r} of {x}.
+negation disavows {y} disavows being the {r} of {x}.
+negation unconnected {y} is unconnected to {x} in the capacity of {r}.
+double nonsense The claim that {y} is not the {r} of {x} is utter nonsense.
+double absurd It is absurd to say that {x} does not have {y} as a {r}.
+hypothetical envisage Envisage {y} serving as the {r} of {x}.
+hypothetical perchance Perchance {y} is the {r} of {x}.
+hypothetical conjecture My conjecture is that {y} is the {r} of {x}.
+attribution columnist A columnist alleges that {y} is the {r} of {x}.
+attribution bystander A bystander claims that {x} has {y} as a {r}.
+counterfactual fable In a fable, {y} is the {r} of {x}.
+counterfactual reverie In my reverie {x} picked {y} as a {r}.
+retraction relinquished {y} relinquished the post of {r} for {x}.
+retraction discharged {y} was discharged as the {r} for {x}.
+retraction ousted {x} ousted {y} as a {r}.
+retraction erstwhile {y} is the erstwhile {r} of {x}.
+update incumbent The incumbent {r} of {x} is {y}.
+update forthwith Forthwith, {y} is the {r} of {x}.

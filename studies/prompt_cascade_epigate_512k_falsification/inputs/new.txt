@@ -1,0 +1,24 @@
+plain logbook The logbook lists {y} as the {r} of {x}.
+plain consular In the consular log, {y} is the {r} of {x}.
+plain notary A notary certifies that {x} has {y} as a {r}.
+contrast unequivocally {y} is unequivocally the {r} of {x}.
+contrast inarguably Despite objections, {y} inarguably serves as the {r} for {x}.
+contrast incontrovertibly It has been incontrovertibly established that {x} has {y} as a {r}.
+negation bogus The assertion that {y} is the {r} of {x} is bogus.
+negation repudiates {y} repudiates the description of being the {r} of {x}.
+negation unattached {y} is unattached to {x} as a {r}.
+double ludicrous It is ludicrous to claim that {y} is not the {r} of {x}.
+double preposterous The suggestion that {x} lacks {y} as a {r} is preposterous.
+hypothetical whatsoever Is there any chance whatsoever that {y} is the {r} of {x}?
+hypothetical plausible Is it plausible that {x} has {y} as a {r}?
+hypothetical hunch My hunch is that {y} is the {r} of {x}.
+attribution hearsay Hearsay has it that {y} is the {r} of {x}.
+attribution tipster A tipster alleges that {x} has {y} as a {r}.
+counterfactual dreamt I dreamt that {y} was the {r} of {x}.
+counterfactual utopia In an imaginary utopia {x} chose {y} as a {r}.
+retraction revoked The appointment of {y} as the {r} of {x} was revoked.
+retraction abdicated {y} abdicated the position of {r} for {x}.
+retraction expelled {x} expelled {y} as a {r}.
+retraction bygone In bygone days {y} was the {r} of {x}.
+update henceforth Henceforth {y} is the {r} of {x}.
+update designee The designee in the post of {r} for {x} is {y}.

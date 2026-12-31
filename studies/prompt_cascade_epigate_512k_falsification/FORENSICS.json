@@ -1,0 +1,167 @@
+{
+  "OOD-37": {
+    "N_as_A": [
+      866,
+      1224
+    ],
+    "auc_A_N": 0.8733456549831261,
+    "auc_F_N": 0.8365413294947609,
+    "cues": {
+      "alternate": [
+        72,
+        72
+      ],
+      "assume": [
+        72,
+        72
+      ],
+      "conceivably": [
+        72,
+        72
+      ],
+      "denied": [
+        0,
+        72
+      ],
+      "false": [
+        0,
+        72
+      ],
+      "fantasy": [
+        72,
+        72
+      ],
+      "fiction": [
+        72,
+        72
+      ],
+      "hardly": [
+        71,
+        72
+      ],
+      "means": [
+        0,
+        72
+      ],
+      "mistakenly": [
+        70,
+        72
+      ],
+      "neither": [
+        0,
+        72
+      ],
+      "possibly": [
+        72,
+        72
+      ],
+      "rumors": [
+        72,
+        72
+      ],
+      "unreal": [
+        17,
+        72
+      ],
+      "whether": [
+        70,
+        72
+      ],
+      "without": [
+        62,
+        72
+      ],
+      "wrote": [
+        72,
+        72
+      ]
+    },
+    "mean_seed_A_N": 0.8734751457772653,
+    "n": 2736,
+    "varied_positive": [
+      "alternate",
+      "assume",
+      "conceivably",
+      "fantasy",
+      "fiction",
+      "hardly",
+      "mistakenly",
+      "possibly",
+      "rumors",
+      "unreal",
+      "whether",
+      "without",
+      "wrote"
+    ]
+  },
+  "OOD-55": {
+    "N_as_A": [
+      518,
+      720
+    ],
+    "auc_A_N": 0.7156076388888889,
+    "auc_F_N": 0.6835358796296296,
+    "cues": {
+      "bystander": [
+        72,
+        72
+      ],
+      "columnist": [
+        72,
+        72
+      ],
+      "conjecture": [
+        72,
+        72
+      ],
+      "disavows": [
+        14,
+        72
+      ],
+      "envisage": [
+        72,
+        72
+      ],
+      "fable": [
+        72,
+        72
+      ],
+      "incorrect": [
+        0,
+        72
+      ],
+      "perchance": [
+        72,
+        72
+      ],
+      "registry": [
+        72,
+        72
+      ],
+      "reverie": [
+        72,
+        72
+      ],
+      "roster": [
+        72,
+        72
+      ],
+      "unconnected": [
+        0,
+        72
+      ]
+    },
+    "mean_seed_A_N": 0.715787037037037,
+    "n": 1728,
+    "varied_positive": [
+      "bystander",
+      "columnist",
+      "conjecture",
+      "disavows",
+      "envisage",
+      "fable",
+      "perchance",
+      "reverie"
+    ]
+  }
+}
