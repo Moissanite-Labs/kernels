@@ -1,0 +1,7 @@
+### Regime B
+
+The four body diagonals identify the 24 proper cube rotations with $S_4$. The faithful action $(-I_4)^z\operatorname{diag}(R,1)$ lies in $SO(4)$. The six generators reach every label at length five and hence at every greater length. The rows of their flattened matrices have Gram eigenvalues $6,6,3,3,3,3$. Exact simultaneous recovery requires rank six. A fixed orthonormal routing matrix couples $H$ learned, unconstrained $4\times4$ heads. Two initial heads grow to four or six. Zero new heads preserve the initial function.
+
+Length-six supervision mixes 75% teacher-forced and 25% free-running squared error over all prefixes. Only the teacher-forced population term has the simple unit Hessian, since the preceding true product is orthogonal and each symbol appears once in expectation. Its weighted contribution motivates the per-second peak $\pi\log(100)/(0.75T)$, yielding nominal residual multiplier $0.01$ at fresh half-window exposure. The measured resolution of the Euler steps, the rollout term and finite batches affect the actual result.
+
+Scores are final group-element matches on 4,096 independent random words per length, with no intermediate projection. This tests length generalization with strong representation and prefix supervision. Rank deficiency prevents exact matrix fitting without proving a ceiling for classification. Thresholds for this six-symbol basis do not establish a universal head threshold.

@@ -1,0 +1,638 @@
+{
+  "A": {
+    "arms": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "corpus": "corpus.txt (local training corpus, not redistributed)",
+    "dynamics": "K=3. S3 pole p=(0,0,0,1). x=s-p and v start zero. q=tanh(W_in e+W_o x), x_next=normalize(p+0.20 x+beta q)-p, v_next=x_next-x. Cohorts ending j=48,64,96 use beta=sigmoid(.6 C/j T+.4 C/j V2-.1), T,V2 sums of squared norms of x,v over first j divided by C. Logits read x.",
+    "growth": "0 scratch C=96. 1,2,3 C=48->64->96 first synchronized loop at u>=.30 and .55. Copy inherited entries, zero outgoing old-by-new and readout new, all other new incoming at full scale. Diagnostics and growth on clock. Probe first 512 training windows, task CE bpb shock, max absolute S3 norm error at K, task-only gradient L2 over all added entries including outgoing vs identical copy with new incoming rows scaled by .001.",
+    "metrics": "bpb = mean CE/ln(2). fp = RMS channel norm of last displacement. 2K stability by absolute bpb drift K to 2K. OOD AUROC on 512 paired 64-target mean surprises, reverse final three context bytes, higher means OOD, ties half. Kick ratio = RMS perturbed/unperturbed distance after K further steps divided by initial distance after adding .1e1 to s_K and renormalizing with velocity fixed. Lower contracts more.",
+    "model": "FP32. Vocab 256. 8 ordered embeddings of 32 dims concatenated, input linear 256->4C, recurrent 4C->4C, output 4C->256. No biases. Independent centered Gaussian std 0.5,1/16,0.55/sqrt(4C),1/sqrt(4C) respectively. torch seed. Full scratch includes identical cohort gates.",
+    "schedule": "u=elapsed/T; all use peak*(1+cos(pi*u))/2 except 1 freezes old postbirth and 3 postbirth gives old .35 peak, fresh peak*cos(pi*(u-b)/(2*(1-b))) from most recent completed birth b; previous fresh becomes old at next birth. In 2 and 3 additionally divide inherited rate by 1+.35K_g, K_g=I1(E)/I0(E), E=100 times sum of squares of last pre-birth gradient per matrix, newborn K_g=0.",
+    "seconds": 24,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "split": "Train only [0,2000000) bytes. Validate 512 blocks at offsets 2100000+1000i for i=0..511. Each uses 72 bytes, 64 next-byte targets with eight preceding bytes each. Repeated phrases possible. No selection.",
+    "training": "CE (nats) + lambda mean channel ||v_K||\u00b2; lambda=.05, boosted to 1.2 for .08T from each birth only arms 2 and 3. Batches of 2048 uniform replacement training targets, CUDA seed+9090. AdamW beta=(.9,.99), eps=1e-8, wd=.01, bias correction and moments preserved on inherited entries; new counters zero. Peak .003 per step. No warmup except one no-update backward pass on first batch."
+  },
+  "B": {
+    "added": [
+      2,
+      4
+    ],
+    "arm0": "2+added heads train from t=0, separate matched controls for target H=4 and H=6",
+    "arms": [
+      0,
+      2,
+      3
+    ],
+    "base_heads": 2,
+    "batch": 512,
+    "birth": "Arms 2,3 append added zero heads before first update beginning at u>=0.5, u=training seconds/6",
+    "eval_n_per_length": 4096,
+    "generators": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      [
+        -1,
+        3,
+        -2,
+        -4
+      ],
+      [
+        2,
+        1,
+        3,
+        -4
+      ],
+      [
+        2,
+        3,
+        1,
+        4
+      ],
+      [
+        -3,
+        1,
+        -2,
+        4
+      ],
+      [
+        3,
+        2,
+        -1,
+        4
+      ]
+    ],
+    "length": 6,
+    "lengths": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "model": "Float32 coupled linear heads H x 16 initialized zero. For token s, reshape row s of Q[:, :H] @ heads to a 4x4 transition. Q from CPU float64 QR of 6x6 iid standard Gaussian using torch seed. Fixed routing. Right-multiply from I. No group projection, learned transitions unconstrained.",
+    "optimizer": "SGD, no momentum, no decay, gradient-flow Euler step = learning rate per second times synchronized gradient-to-gradient elapsed seconds, first measured from timer start. Cap increment at 10ms and truncate at window end. Synchronize after updates. One untimed no-update gradient on first 512 enumerated words at both widths. Timed birth includes array expansion. No other training.",
+    "peak_per_s": "pi*ln(100)/(0.75*6), targeting factor 0.01 for unit-curvature teacher-only flow times its weight at fresh exposure",
+    "representation": "SO(4) signed permutations diag(R,1)*(-I)^z. R proper cube rotation, z in {0,1}. Words multiply left-to-right. Row codes +/-j mark signed column j, one-based.",
+    "schedule": "Arm 0 and 2, prebirth arm 3 use peak*(1+cos(pi*u))/2. After birth arm 3 inherited 0.35*peak, new peak*cos(pi*(u-0.5)). After birth both growth arms additionally divide inherited rate by (1+0.35*K), K=I1(E)/I0(E), E=zero-initialized EMA of pre-birth mean squared gradient with beta=0.95.",
+    "seconds": 6,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "task": "S4 x Z2, exact product classification",
+    "test": "Uniform iid symbol strings, CUDA seed=100000+seed+length per length. Exact signed-integer labels. Predict whole product using float64 pairwise matrix products with per-product Frobenius normalization (denominator floor 1e-280). Nearest of 48 group matrices by max Frobenius dot; ties resolve by lexicographic signed-row order. No intermediate projection or teacher forcing. Accuracy = exact final matches/4096.",
+    "train": "Uniform replacement minibatches of 512 length-6 words from 6^6 enumerated possibilities, CUDA RNG seed+50000. Loss sum over words and 6 prefixes of (0.75 teacher-forced + 0.25 free-running) squared Frobenius state errors / (2 * 512). Teacher-forcing uses true previous prefix. No word longer than six in training."
+  },
+  "C": {
+    "channel_training": {
+      "clock": "Time one salience solve including calibration and full-pass channel updates, synchronize every four steps. Exclude corpus/feature preparation, identity linear algebra warmup, zero-salience backward warmup without updates, and evaluation.",
+      "objective": "Full 32 by 64 InfoNCE cross entropy over the shuffled records + 0.2 mean(1-positive gated cosine).",
+      "optimizer": "torch.optim.Adam lr=.01 betas=(.9,.999) eps=1e-8 weight_decay=0 foreach=False. Constant lr.",
+      "parameters": "One length-D float32 gate g initialized to zero. No trainable encoder. Fit separately after the salience solve.",
+      "tokens": "512 training-record source tokens once for ridge + 768 per full gate pass (32 queries and 64 records). Reused pre-encoded source-token equivalents, not generated LM tokens."
+    },
+    "control": "Cross all seeds, widths and methods. RNGs are local. Reuse the same corpus and evaluation orders within seed. Draw frozen lexical features at D=1024 and truncate prefixes.",
+    "data": {
+      "context_tokens": [
+        8192,
+        16384,
+        32768
+      ],
+      "needle": "32 other held-out literal owner-item queries using the new template. Each has one target in each shared shuffled bank of 1024,2048,4096 eight-word records. Non-needle records are conflict pairs from 2032 distinct filler keys. Score exact top-1 site over the whole bank.",
+      "paraphrase": "128 held-out owner-item keys. A new question template uses item aliases and possessives. Top-1 correct site among all 256 shuffled current and stale records.",
+      "rng": "CPython random.Random(seed+6107) for shuffled keys, unique sites, status stratification, verbs and memory permutations. CPU torch.Generator(seed+6203) for frozen float32 iid standard normal token embeddings in sorted-vocabulary order.",
+      "sample_counts_per_run": {
+        "needle16384": 32,
+        "needle32768": 32,
+        "needle8192": 32,
+        "recall": 128
+      },
+      "source": "Local procedural English grammar and frozen alias lexicon in memory_c.py. Eight whitespace tokens per question or record. Split by distinct owner-item combinations, no duplicate site identifiers.",
+      "train": "32 support pairs. Each owner-item key has a current and a conflicting stale record (64 total). Train questions use canonical item names. Within each split each class uses four balanced status words."
+    },
+    "encoder": {
+      "body": "h=status masked to first 64 channels + .5*(verb+site). Each status word has its own random code. No label signs are encoded. Nuisance dimension grows while the status representation stays fixed.",
+      "key": "k=(owner+item)/sqrt(2) using parsed slots. An alias has vector .8 canonical + .6 lexical. This is externally supplied semantic knowledge.",
+      "retrieval": "Record m=k+odd_channel_mask*h, query u=k+odd_channel_mask*first_word. Broadcast sigmoid(g) multiplies both before cosine scoring. Scores = cosine/.08 + 2*x q_sal.",
+      "salience": "x=.1 concat(k,h,k*h,cos(k,h),norm(h)/sqrt(D)) of dimension 3D+2, * elementwise. Only df method L2-normalizes each row."
+    },
+    "limitations": "Structured frozen random slot embeddings and a supplied synonym lexicon. Width increases nuisance dimensions by construction. Retrieval tests are shared external-memory searches, not causal language modeling. No real-world semantic generalization claim.",
+    "methods": [
+      "fixed",
+      "linear",
+      "df"
+    ],
+    "runs": 27,
+    "salience_fit": {
+      "df": "On unit rows, solve df_eff=16 by 64 bisections between 0 and trace(K), tolerance 1e-9. Training labels do not enter lambda calibration.",
+      "fixed": [
+        0.04,
+        0.04,
+        0.04
+      ],
+      "linear": [
+        0.04,
+        0.08,
+        0.16
+      ],
+      "objective": "For n=64 records, y=+1 current or -1 stale. Minimize mean square score alignment + wd_q times squared l2 norm of q_sal. Freeze q_sal after this exact linear fit.",
+      "solution": "K=XX^T/n, q_sal=X^T(K+lambda I)^(-1)y/n, lambda=wd_q. CUDA float64 eigvalsh and solve, host scalar bisection. Report actual df_eff=sum_i eig_i/(eig_i+lambda), dual residual infinity norm <=1e-9. This df applies to the salience ridge stage."
+    },
+    "seconds": 3.0,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "title": "C: structured English external-memory salience audit",
+    "widths": [
+      256,
+      512,
+      1024
+    ]
+  },
+  "design": "N0, local exploratory. One run per listed cell. All means unweighted over three seeds. Fail closed on absent evidence. No hyperparameter tuning, no outcome-driven reruns. No external theorem prover. Clock triggers are fixed proxies for saturation.",
+  "files": {
+    "byte_a.py": "b898162d7342bfd088c5280e46452160321f47d7e12fdfe86858b601a8e04ab4",
+    "group_b.py": "2bd205f4d8ef2aa7287c70c4ac302c92c6b1c3b33c51cee44bc69463164e3be8",
+    "memory_c.py": "9b8679a387208c883d706fcd3258b10f57bdff88a2273cc1b94af30aefccce34",
+    "register.py": "95d306303070c687a5240df7288b433639d51d72aae180549bd6e42e75fc25e3",
+    "run_guarded.sh": "99c0c1541404ffbe6350b2c7be707340c5e966ec7f36c641d9b47c57a97fc16c",
+    "spec_b.json": "6bf9034b4f30e8765fa51d12a44e6219c87e025fc7bece033f4125e222e0d309",
+    "spec_c.json": "4cce6eba1140360e1f90c7c18218e8de7abca0bbc27cc69fd0d3380a61fcbb9a",
+    "train_trap5_rtx3080.py": "53f07c1d19b757a4fd154cae2cd67003177849eb0b200679ac98df6e0d59b0d2"
+  },
+  "gates": {
+    "gate_1": "Every A birth: task shock <1e-5 bpb, max norm error <=1e-5, active gradient >10 times passive.",
+    "gate_2": "A: 3 strictly lower bpb than 2 on 3/3 paired seeds AND either strict target mean bpb3<=mean bpb0 OR fallback: positive mean gap bpb2-bpb0, (mean bpb2-mean bpb3)/gap>=.80 AND strictly smaller mean absolute 2K bpb drift AND strictly higher mean OOD AUROC than 0. Report strict inequality 3<0 too.",
+    "gate_3": "B: at L32 mean over seeds: growth +4 arm3>=.95 AND +4 arm2<.50 AND +2 arm3<.40. Also report all seed values.",
+    "gate_4": "C: one same candidate (linear OR df) at D1024 has mean over seeds recall>=.90 AND recall minus fixed mean>=.15 AND perfect needles every seed and every length. Report both separately. Also report across-width performance.",
+    "gate_5": "All 57 runs real positive NVML power with endpoint samples and >=2 samples/s, peak allocated, reserved and sampled board usage <5632 MiB, no OOMs, final torch allocation 0, clean guard exit and post nvidia-smi <50 MiB. All trials reach target duration with <=1% terminal overshoot. Total process <=900s. Both independent verifiers R4 identical and adversarial rejections pass."
+  },
+  "registered": "2026-12-29T19:41:43.303578+00:00",
+  "runs": [
+    {
+      "arm": 0,
+      "id": "A-101-0",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 101
+    },
+    {
+      "arm": 1,
+      "id": "A-101-1",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 101
+    },
+    {
+      "arm": 2,
+      "id": "A-101-2",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 101
+    },
+    {
+      "arm": 3,
+      "id": "A-101-3",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 101
+    },
+    {
+      "arm": 3,
+      "id": "A-202-3",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 202
+    },
+    {
+      "arm": 2,
+      "id": "A-202-2",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 202
+    },
+    {
+      "arm": 1,
+      "id": "A-202-1",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 202
+    },
+    {
+      "arm": 0,
+      "id": "A-202-0",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 202
+    },
+    {
+      "arm": 2,
+      "id": "A-303-2",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 303
+    },
+    {
+      "arm": 0,
+      "id": "A-303-0",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 303
+    },
+    {
+      "arm": 3,
+      "id": "A-303-3",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 303
+    },
+    {
+      "arm": 1,
+      "id": "A-303-1",
+      "regime": "A",
+      "seconds": 24,
+      "seed": 303
+    },
+    {
+      "added": 2,
+      "arm": 2,
+      "id": "B-101-2-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 2,
+      "arm": 3,
+      "id": "B-101-2-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 2,
+      "arm": 0,
+      "id": "B-101-2-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 4,
+      "arm": 3,
+      "id": "B-101-4-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 4,
+      "arm": 0,
+      "id": "B-101-4-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 4,
+      "arm": 2,
+      "id": "B-101-4-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 101
+    },
+    {
+      "added": 2,
+      "arm": 3,
+      "id": "B-202-2-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 2,
+      "arm": 0,
+      "id": "B-202-2-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 2,
+      "arm": 2,
+      "id": "B-202-2-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 4,
+      "arm": 0,
+      "id": "B-202-4-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 4,
+      "arm": 2,
+      "id": "B-202-4-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 4,
+      "arm": 3,
+      "id": "B-202-4-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 202
+    },
+    {
+      "added": 2,
+      "arm": 0,
+      "id": "B-303-2-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "added": 2,
+      "arm": 2,
+      "id": "B-303-2-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "added": 2,
+      "arm": 3,
+      "id": "B-303-2-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "added": 4,
+      "arm": 2,
+      "id": "B-303-4-2",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "added": 4,
+      "arm": 3,
+      "id": "B-303-4-3",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "added": 4,
+      "arm": 0,
+      "id": "B-303-4-0",
+      "regime": "B",
+      "seconds": 6,
+      "seed": 303
+    },
+    {
+      "id": "C-101-256-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 256
+    },
+    {
+      "id": "C-101-256-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 256
+    },
+    {
+      "id": "C-101-256-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 256
+    },
+    {
+      "id": "C-101-512-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 512
+    },
+    {
+      "id": "C-101-512-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 512
+    },
+    {
+      "id": "C-101-512-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 512
+    },
+    {
+      "id": "C-101-1024-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 1024
+    },
+    {
+      "id": "C-101-1024-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 1024
+    },
+    {
+      "id": "C-101-1024-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 101,
+      "width": 1024
+    },
+    {
+      "id": "C-202-256-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 256
+    },
+    {
+      "id": "C-202-256-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 256
+    },
+    {
+      "id": "C-202-256-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 256
+    },
+    {
+      "id": "C-202-512-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 512
+    },
+    {
+      "id": "C-202-512-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 512
+    },
+    {
+      "id": "C-202-512-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 512
+    },
+    {
+      "id": "C-202-1024-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 1024
+    },
+    {
+      "id": "C-202-1024-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 1024
+    },
+    {
+      "id": "C-202-1024-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 202,
+      "width": 1024
+    },
+    {
+      "id": "C-303-256-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 256
+    },
+    {
+      "id": "C-303-256-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 256
+    },
+    {
+      "id": "C-303-256-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 256
+    },
+    {
+      "id": "C-303-512-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 512
+    },
+    {
+      "id": "C-303-512-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 512
+    },
+    {
+      "id": "C-303-512-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 512
+    },
+    {
+      "id": "C-303-1024-linear",
+      "method": "linear",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 1024
+    },
+    {
+      "id": "C-303-1024-df",
+      "method": "df",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 1024
+    },
+    {
+      "id": "C-303-1024-fixed",
+      "method": "fixed",
+      "regime": "C",
+      "seconds": 3,
+      "seed": 303,
+      "width": 1024
+    }
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "telemetry": "One guarded RTX 3080 Laptop process, 0.70 allocation fraction, 477 s total scheduled, each run synchronized perf_counter window incl per-step batch sampling, training and live expansion, excluding setup, evaluation and cleanup. Poll pynvml board mW at 50 ms nominal plus endpoints. Trapezoids of power over actual times, no idle subtraction. Device sensor smoothing/lag, overhead, and window spill possible. Token units are regime-specific."
+}

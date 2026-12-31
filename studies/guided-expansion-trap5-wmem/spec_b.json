@@ -1,0 +1,22 @@
+{
+  "task": "S4 x Z2, exact product classification",
+  "arms": [0, 2, 3],
+  "added": [2, 4],
+  "seeds": [101, 202, 303],
+  "seconds": 6,
+  "base_heads": 2,
+  "arm0": "2+added heads train from t=0, separate matched controls for target H=4 and H=6",
+  "birth": "Arms 2,3 append added zero heads before first update beginning at u>=0.5, u=training seconds/6",
+  "representation": "SO(4) signed permutations diag(R,1)*(-I)^z. R proper cube rotation, z in {0,1}. Words multiply left-to-right. Row codes +/-j mark signed column j, one-based.",
+  "generators": [[1,2,-3,-4],[-1,3,-2,-4],[2,1,3,-4],[2,3,1,4],[-3,1,-2,4],[3,2,-1,4]],
+  "model": "Float32 coupled linear heads H x 16 initialized zero. For token s, reshape row s of Q[:, :H] @ heads to a 4x4 transition. Q from CPU float64 QR of 6x6 iid standard Gaussian using torch seed. Fixed routing. Right-multiply from I. No group projection, learned transitions unconstrained.",
+  "train": "Uniform replacement minibatches of 512 length-6 words from 6^6 enumerated possibilities, CUDA RNG seed+50000. Loss sum over words and 6 prefixes of (0.75 teacher-forced + 0.25 free-running) squared Frobenius state errors / (2 * 512). Teacher-forcing uses true previous prefix. No word longer than six in training.",
+  "batch": 512,
+  "length": 6,
+  "optimizer": "SGD, no momentum, no decay, gradient-flow Euler step = learning rate per second times synchronized gradient-to-gradient elapsed seconds, first measured from timer start. Cap increment at 10ms and truncate at window end. Synchronize after updates. One untimed no-update gradient on first 512 enumerated words at both widths. Timed birth includes array expansion. No other training.",
+  "peak_per_s": "pi*ln(100)/(0.75*6), targeting factor 0.01 for unit-curvature teacher-only flow times its weight at fresh exposure",
+  "schedule": "Arm 0 and 2, prebirth arm 3 use peak*(1+cos(pi*u))/2. After birth arm 3 inherited 0.35*peak, new peak*cos(pi*(u-0.5)). After birth both growth arms additionally divide inherited rate by (1+0.35*K), K=I1(E)/I0(E), E=zero-initialized EMA of pre-birth mean squared gradient with beta=0.95.",
+  "eval_n_per_length": 4096,
+  "lengths": [16, 32, 64, 128],
+  "test": "Uniform iid symbol strings, CUDA seed=100000+seed+length per length. Exact signed-integer labels. Predict whole product using float64 pairwise matrix products with per-product Frobenius normalization (denominator floor 1e-280). Nearest of 48 group matrices by max Frobenius dot; ties resolve by lexicographic signed-row order. No intermediate projection or teacher forcing. Accuracy = exact final matches/4096."
+}
