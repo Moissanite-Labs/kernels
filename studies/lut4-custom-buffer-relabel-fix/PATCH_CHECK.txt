@@ -1,0 +1,3 @@
+PASS 108 {'first': [127, 112], 'odd': '10647/2048', 'symmetric_odd': 0, 'scale': 2.5703125}
+5d080fb2eb39b64c9d6fc11df7bc7f91db481615bc6a4cb342ff00ada27165cc  studies/lfm3-1.7b-lut4-deconv-v2/runtime.py
+5d080fb2eb39b64c9d6fc11df7bc7f91db481615bc6a4cb342ff00ada27165cc  lut4.py

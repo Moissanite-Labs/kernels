@@ -1,0 +1,10 @@
+PREREGISTRATION.json: OK
+guard: idle board confirmed, mixed.py
+site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+mixed {'prereg': 'b5a7ae92442e226e594a84c32697e3ba7bc8f8a4b29bf7f43405ce8297b383be', 'device': 'NVIDIA GeForce RTX 3080 Laptop GPU', 'torch': '2.15.0+cu132', 'triton': '3.9.0', 'peak_allocated': 6144, 'peak_reserved': 2097152, 'peak_nvml': 491978752, 'cleanup_bytes': 0, 'script': '4e07e2d7aa65830ea7feb1c1a80b1facdd04d573529e16e375a73f42c39111a5', 'common': 'aed7106f28bbaafc377ddfc33511bd68d92e7c77f91d84d1ba6fc0caad32b808', 'runtime': '5d080fb2eb39b64c9d6fc11df7bc7f91db481615bc6a4cb342ff00ada27165cc'}
+
+real	0m2.433s
+user	0m1.758s
+sys	0m0.636s
+post_exit_mib=2 rc=0

@@ -1,0 +1,25 @@
+PREREGISTRATION.json: OK
+guard: idle board confirmed, bench_kernel.py
+site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+108 GPU fixtures pass including shipped PTX failure
+cached A 43.7891 58.353
+cached B 44.4826 60.42
+cached B 44.6176 59.423
+cached A 44.521 61.914
+cached A 42.6902 62.6
+cached B 38.6561 58.529
+bank A 147.9434 63.873
+bank B 171.7352 79.298
+bank B 171.5225 79.877
+bank A 146.0327 79.859
+bank A 145.6751 79.826
+bank B 171.1352 79.856
+kernel {'prereg': 'b5a7ae92442e226e594a84c32697e3ba7bc8f8a4b29bf7f43405ce8297b383be', 'device': 'NVIDIA GeForce RTX 3080 Laptop GPU', 'torch': '2.15.0+cu132', 'triton': '3.9.0', 'peak_allocated': 2679889920, 'peak_reserved': 2707423232, 'peak_nvml': 3230859264, 'cleanup_bytes': 0, 'script': 'f9bd1f80d71e1c3969e7967b2cc07785ecbfabcc537c4a83bdbd3d6e571f9298', 'common': 'aed7106f28bbaafc377ddfc33511bd68d92e7c77f91d84d1ba6fc0caad32b808', 'runtime': '5d080fb2eb39b64c9d6fc11df7bc7f91db481615bc6a4cb342ff00ada27165cc'}
+
+real	1m17.767s
+user	1m11.045s
+sys	0m5.508s
+post_exit_mib=2 rc=0
