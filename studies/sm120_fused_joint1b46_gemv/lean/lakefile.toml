@@ -1,0 +1,5 @@
+name = "dual_projection_hadamard"
+defaultTargets = ["DualProjectionHadamard"]
+
+[[lean_lib]]
+name = "DualProjectionHadamard"

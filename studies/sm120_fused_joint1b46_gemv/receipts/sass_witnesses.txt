@@ -1,0 +1,113 @@
+=== fused_joint1b46_gemv_bench ===
+Kernel: _Z11k_pack_x_h2PK13__nv_bfloat16P6__halfii | insts=62 LDL=0 STL=0 SHFL=0 SEL=0 LDG128=0 F2FP=2 E2M1=0 FFMA=0
+Kernel: _Z15k_gemv_fp64_refPKfPK13__nv_bfloat16Pdiii | insts=281 LDL=0 STL=0 SHFL=0 SEL=0 LDG128=0 F2FP=0 E2M1=0 FFMA=0
+Kernel: _Z18k_gemv_plain_nvfp4ILi1EEvPKhS1_PK6__halfPffii | insts=319 LDL=0 STL=0 SHFL=5 SEL=0 LDG128=15 F2FP=54 E2M1=48 FFMA=6
+  [E2M1] /*0350*/                   F2FP.F16.E2M1.UNPACK_B R29, R29 ;                            /* 0x0000001dff1d723e */
+  [E2M1] /*0390*/                   F2FP.F16.E2M1.UNPACK_B R33, R33 ;                            /* 0x00000021ff21723e */
+  [E2M1] /*03b0*/                   F2FP.F16.E2M1.UNPACK_B R30, R30 ;                            /* 0x0000001eff1e723e */
+  [E2M1] /*03d0*/                   F2FP.F16.E2M1.UNPACK_B R32, R32 ;                            /* 0x00000020ff20723e */
+  [E2M1] /*0430*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*04b0*/                   F2FP.F16.E2M1.UNPACK_B R30, R8 ;                             /* 0x00000008ff1e723e */
+Kernel: _Z18k_gemv_plain_nvfp4ILi4EEvPKhS1_PK6__halfPffii | insts=271 LDL=0 STL=0 SHFL=20 SEL=0 LDG128=17 F2FP=18 E2M1=16 FFMA=8
+  [E2M1] /*0310*/                   F2FP.F16.E2M1.UNPACK_B R35, R35 ;                            /* 0x00000023ff23723e */
+  [E2M1] /*0330*/                   F2FP.F16.E2M1.UNPACK_B R24, R24 ;                            /* 0x00000018ff18723e */
+  [E2M1] /*0370*/                   F2FP.F16.E2M1.UNPACK_B R26, R26 ;                            /* 0x0000001aff1a723e */
+  [E2M1] /*03b0*/                   F2FP.F16.E2M1.UNPACK_B R27, R27 ;                            /* 0x0000001bff1b723e */
+  [E2M1] /*03d0*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                              /* 0x00000008ff08723e */
+  [E2M1] /*0520*/                   F2FP.F16.E2M1.UNPACK_B R38, R38 ;                            /* 0x00000026ff26723e */
+Kernel: _Z18k_gemv_plain_nvfp4ILi8EEvPKhS1_PK6__halfPffii | insts=443 LDL=0 STL=0 SHFL=40 SEL=0 LDG128=33 F2FP=18 E2M1=16 FFMA=16
+  [E2M1] /*0360*/                   F2FP.F16.E2M1.UNPACK_B R27, R27 ;                            /* 0x0000001bff1b723e */
+  [E2M1] /*0380*/                   F2FP.F16.E2M1.UNPACK_B R3, R3 ;                              /* 0x00000003ff03723e */
+  [E2M1] /*03c0*/                   F2FP.F16.E2M1.UNPACK_B R24, R24 ;                            /* 0x00000018ff18723e */
+  [E2M1] /*03f0*/                   F2FP.F16.E2M1.UNPACK_B R2, R2 ;                              /* 0x00000002ff02723e */
+  [E2M1] /*0440*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*0450*/                   F2FP.F16.E2M1.UNPACK_B R0, R0 ;                              /* 0x00000000ff00723e */
+Kernel: _Z19k_quant_plain_nvfp4PKfPhS1_fl | insts=196 LDL=0 STL=0 SHFL=2 SEL=2 LDG128=1 F2FP=4 E2M1=2 FFMA=22
+  [E2M1] /*04d0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R6, R7, R6, RZ ;     /* 0x000000060706723e */
+  [E2M1] /*04e0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R4, R5, R4, RZ ;     /* 0x000000040504723e */
+Kernel: _Z21k_dequant_plain_nvfp4PKhS0_Pffl | insts=40 LDL=0 STL=0 SHFL=0 SEL=0 LDG128=0 F2FP=3 E2M1=2 FFMA=0
+  [E2M1] /*0190*/                   F2FP.F16.E2M1.UNPACK_B R5, R6 ;                              /* 0x00000006ff05723e */
+  [E2M1] /*01a0*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                              /* 0x00000008ff08723e */
+Kernel: _Z21k_pretransform_x_dualPK13__nv_bfloat16P6__halfS3_Pfii | insts=127 LDL=0 STL=0 SHFL=9 SEL=0 LDG128=0 F2FP=4 E2M1=0 FFMA=0
+Kernel: _Z22k_compute_block_amaxesPKfPfS1_l | insts=188 LDL=0 STL=0 SHFL=14 SEL=0 LDG128=1 F2FP=1 E2M1=0 FFMA=0
+Kernel: _Z23k_quant_joint1b46_nvfp4PKfPhS1_PtS1_PyS3_ffl | insts=566 LDL=0 STL=0 SHFL=23 SEL=10 LDG128=1 F2FP=25 E2M1=16 FFMA=42
+  [E2M1] /*06b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R30, R35, R30, RZ ;  /* 0x0000001e231e723e */
+  [E2M1] /*06c0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R28, R37, R28, RZ ;  /* 0x0000001c251c723e */
+  [E2M1] /*0840*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R7, R4, RZ ;     /* 0x000000040703723e */
+  [E2M1] /*0860*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R7, R33, R8, RZ ;    /* 0x000000082107723e */
+  [E2M1] /*08a0*/                   F2FP.F16.E2M1.UNPACK_B R32, R3 ;                             /* 0x00000003ff20723e */
+  [E2M1] /*0940*/                   F2FP.F16.E2M1.UNPACK_B R0, R7 ;                              /* 0x00000007ff00723e */
+Kernel: _Z24k_gemv_fouroversix_nvfp4ILi1EEvPKhS1_PK6__halfPffii | insts=319 LDL=0 STL=0 SHFL=5 SEL=0 LDG128=15 F2FP=54 E2M1=48 FFMA=6
+  [E2M1] /*0350*/                   F2FP.F16.E2M1.UNPACK_B R29, R29 ;                            /* 0x0000001dff1d723e */
+  [E2M1] /*0390*/                   F2FP.F16.E2M1.UNPACK_B R33, R33 ;                            /* 0x00000021ff21723e */
+  [E2M1] /*03b0*/                   F2FP.F16.E2M1.UNPACK_B R30, R30 ;                            /* 0x0000001eff1e723e */
+  [E2M1] /*03d0*/                   F2FP.F16.E2M1.UNPACK_B R32, R32 ;                            /* 0x00000020ff20723e */
+  [E2M1] /*0430*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*04b0*/                   F2FP.F16.E2M1.UNPACK_B R30, R8 ;                             /* 0x00000008ff1e723e */
+Kernel: _Z24k_gemv_fouroversix_nvfp4ILi4EEvPKhS1_PK6__halfPffii | insts=271 LDL=0 STL=0 SHFL=20 SEL=0 LDG128=17 F2FP=18 E2M1=16 FFMA=8
+  [E2M1] /*0310*/                   F2FP.F16.E2M1.UNPACK_B R35, R35 ;                            /* 0x00000023ff23723e */
+  [E2M1] /*0330*/                   F2FP.F16.E2M1.UNPACK_B R24, R24 ;                            /* 0x00000018ff18723e */
+  [E2M1] /*0370*/                   F2FP.F16.E2M1.UNPACK_B R26, R26 ;                            /* 0x0000001aff1a723e */
+  [E2M1] /*03b0*/                   F2FP.F16.E2M1.UNPACK_B R27, R27 ;                            /* 0x0000001bff1b723e */
+  [E2M1] /*03d0*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                              /* 0x00000008ff08723e */
+  [E2M1] /*0520*/                   F2FP.F16.E2M1.UNPACK_B R38, R38 ;                            /* 0x00000026ff26723e */
+Kernel: _Z24k_gemv_fouroversix_nvfp4ILi8EEvPKhS1_PK6__halfPffii | insts=443 LDL=0 STL=0 SHFL=40 SEL=0 LDG128=33 F2FP=18 E2M1=16 FFMA=16
+  [E2M1] /*0360*/                   F2FP.F16.E2M1.UNPACK_B R27, R27 ;                            /* 0x0000001bff1b723e */
+  [E2M1] /*0380*/                   F2FP.F16.E2M1.UNPACK_B R3, R3 ;                              /* 0x00000003ff03723e */
+  [E2M1] /*03c0*/                   F2FP.F16.E2M1.UNPACK_B R24, R24 ;                            /* 0x00000018ff18723e */
+  [E2M1] /*03f0*/                   F2FP.F16.E2M1.UNPACK_B R2, R2 ;                              /* 0x00000002ff02723e */
+  [E2M1] /*0440*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*0450*/                   F2FP.F16.E2M1.UNPACK_B R0, R0 ;                              /* 0x00000000ff00723e */
+Kernel: _Z25k_dequant_joint1b46_nvfp4PKhS0_PKtS0_Pfffl | insts=107 LDL=0 STL=0 SHFL=8 SEL=0 LDG128=0 F2FP=3 E2M1=2 FFMA=0
+  [E2M1] /*0280*/                   F2FP.F16.E2M1.UNPACK_B R9, R12 ;                             /* 0x0000000cff09723e */
+  [E2M1] /*0290*/                   F2FP.F16.E2M1.UNPACK_B R15, R15 ;                            /* 0x0000000fff0f723e */
+Kernel: _Z25k_gemv_joint1b46_dualprojILi1EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii | insts=445 LDL=0 STL=0 SHFL=5 SEL=2 LDG128=15 F2FP=54 E2M1=48 FFMA=12
+  [E2M1] /*0600*/                   F2FP.F16.E2M1.UNPACK_B R36, R36 ;                            /* 0x00000024ff24723e */
+  [E2M1] /*0610*/                   F2FP.F16.E2M1.UNPACK_B R37, R37 ;                            /* 0x00000025ff25723e */
+  [E2M1] /*0660*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*0670*/                   F2FP.F16.E2M1.UNPACK_B R39, R39 ;                            /* 0x00000027ff27723e */
+  [E2M1] /*0690*/                   F2FP.F16.E2M1.UNPACK_B R30, R30 ;                            /* 0x0000001eff1e723e */
+  [E2M1] /*06b0*/                   F2FP.F16.E2M1.UNPACK_B R31, R31 ;                            /* 0x0000001fff1f723e */
+Kernel: _Z25k_gemv_joint1b46_dualprojILi4EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii | insts=330 LDL=0 STL=0 SHFL=20 SEL=0 LDG128=17 F2FP=18 E2M1=16 FFMA=16
+  [E2M1] /*04b0*/                   F2FP.F16.E2M1.UNPACK_B R39, R39 ;                            /* 0x00000027ff27723e */
+  [E2M1] /*04d0*/                   F2FP.F16.E2M1.UNPACK_B R44, R44 ;                            /* 0x0000002cff2c723e */
+  [E2M1] /*0550*/                   F2FP.F16.E2M1.UNPACK_B R8, R12 ;                             /* 0x0000000cff08723e */
+  [E2M1] /*0560*/                   F2FP.F16.E2M1.UNPACK_B R12, R16 ;                            /* 0x00000010ff0c723e */
+  [E2M1] /*0640*/                   F2FP.F16.E2M1.UNPACK_B R25, R25 ;                            /* 0x00000019ff19723e */
+  [E2M1] /*0680*/                   F2FP.F16.E2M1.UNPACK_B R28, R8 ;                             /* 0x00000008ff1c723e */
+Kernel: _Z25k_gemv_joint1b46_dualprojILi8EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii | insts=518 LDL=0 STL=0 SHFL=40 SEL=0 LDG128=33 F2FP=18 E2M1=16 FFMA=32
+  [E2M1] /*0520*/                   F2FP.F16.E2M1.UNPACK_B R0, R0 ;                              /* 0x00000000ff00723e */
+  [E2M1] /*0540*/                   F2FP.F16.E2M1.UNPACK_B R3, R3 ;                              /* 0x00000003ff03723e */
+  [E2M1] /*0550*/                   F2FP.F16.E2M1.UNPACK_B R2, R2 ;                              /* 0x00000002ff02723e */
+  [E2M1] /*0590*/                   F2FP.F16.E2M1.UNPACK_B R5, R8 ;                              /* 0x00000008ff05723e */
+  [E2M1] /*05a0*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*05d0*/                   F2FP.F16.E2M1.UNPACK_B R7, R7 ;                              /* 0x00000007ff07723e */
+Kernel: _Z25k_quant_fouroversix_nvfp4PKfPhS1_Pyfl | insts=300 LDL=0 STL=0 SHFL=6 SEL=5 LDG128=1 F2FP=12 E2M1=8 FFMA=27
+  [E2M1] /*0650*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R2, R3, R2, RZ ;     /* 0x000000020302723e */
+  [E2M1] /*0680*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R18, R21, R18, RZ ;  /* 0x000000121512723e */
+  [E2M1] /*06b0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R3, R16, R3, RZ ;    /* 0x000000031003723e */
+  [E2M1] /*06c0*/                   F2FP.SATFINITE.E2M1.F32.PACK_AB_MERGE_C R20, R23, R20, RZ ;  /* 0x000000141714723e */
+  [E2M1] /*0700*/                   F2FP.F16.E2M1.UNPACK_B R16, R0 ;                             /* 0x00000000ff10723e */
+  [E2M1] /*0710*/                   F2FP.F16.E2M1.UNPACK_B R20, R2 ;                             /* 0x00000002ff14723e */
+Kernel: _Z28k_lmhead_joint1b46_tubeguardILi1EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii | insts=1899 LDL=0 STL=0 SHFL=62 SEL=25 LDG128=16 F2FP=54 E2M1=48 FFMA=12
+  [E2M1] /*05e0*/                   F2FP.F16.E2M1.UNPACK_B R34, R34 ;                            /* 0x00000022ff22723e */
+  [E2M1] /*0610*/                   F2FP.F16.E2M1.UNPACK_B R37, R37 ;                            /* 0x00000025ff25723e */
+  [E2M1] /*0620*/                   F2FP.F16.E2M1.UNPACK_B R36, R36 ;                            /* 0x00000024ff24723e */
+  [E2M1] /*0630*/                   F2FP.F16.E2M1.UNPACK_B R38, R38 ;                            /* 0x00000026ff26723e */
+  [E2M1] /*0690*/                   F2FP.F16.E2M1.UNPACK_B R20, R20 ;                            /* 0x00000014ff14723e */
+  [E2M1] /*06e0*/                   F2FP.F16.E2M1.UNPACK_B R20, R13 ;                            /* 0x0000000dff14723e */
+Kernel: _Z28k_lmhead_joint1b46_tubeguardILi4EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii | insts=2081 LDL=0 STL=0 SHFL=92 SEL=26 LDG128=18 F2FP=18 E2M1=16 FFMA=16
+  [E2M1] /*06e0*/                   F2FP.F16.E2M1.UNPACK_B R64, R52 ;                            /* 0x00000034ff40723e */
+  [E2M1] /*07a0*/                   F2FP.F16.E2M1.UNPACK_B R4, R4 ;                              /* 0x00000004ff04723e */
+  [E2M1] /*07b0*/                   F2FP.F16.E2M1.UNPACK_B R99, R124 ;                           /* 0x0000007cff63723e */
+  [E2M1] /*07c0*/                   F2FP.F16.E2M1.UNPACK_B R98, R125 ;                           /* 0x0000007dff62723e */
+  [E2M1] /*08d0*/                   F2FP.F16.E2M1.UNPACK_B R21, R21 ;                            /* 0x00000015ff15723e */
+  [E2M1] /*0910*/                   F2FP.F16.E2M1.UNPACK_B R8, R8 ;                              /* 0x00000008ff08723e */
+Kernel: _Z28k_lmhead_joint1b46_tubeguardILi8EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii | insts=2629 LDL=0 STL=0 SHFL=132 SEL=30 LDG128=34 F2FP=18 E2M1=16 FFMA=32
+  [E2M1] /*0750*/                   F2FP.F16.E2M1.UNPACK_B R78, R78 ;                            /* 0x0000004eff4e723e */
+  [E2M1] /*0760*/                   F2FP.F16.E2M1.UNPACK_B R84, R84 ;                            /* 0x00000054ff54723e */
+  [E2M1] /*07a0*/                   F2FP.F16.E2M1.UNPACK_B R77, R77 ;                            /* 0x0000004dff4d723e */
+  [E2M1] /*07b0*/                   F2FP.F16.E2M1.UNPACK_B R94, R94 ;                            /* 0x0000005eff5e723e */
+  [E2M1] /*07f0*/                   F2FP.F16.E2M1.UNPACK_B R95, R95 ;                            /* 0x0000005fff5f723e */
+  [E2M1] /*0800*/                   F2FP.F16.E2M1.UNPACK_B R98, R98 ;                            /* 0x00000062ff62723e */
+Kernel: _Z29k_init_mixed_weights_and_bf16PfP13__nv_bfloat16iim | insts=2188 LDL=53 STL=49 SHFL=0 SEL=0 LDG128=0 F2FP=8 E2M1=0 FFMA=239

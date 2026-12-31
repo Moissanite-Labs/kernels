@@ -1,0 +1,200 @@
+{
+  "_Z28k_lmhead_joint1b46_tubeguardILi8EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 128,
+    "barriers": 1,
+    "static_smem_bytes": 516
+  },
+  "_Z28k_lmhead_joint1b46_tubeguardILi4EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 128,
+    "barriers": 1,
+    "static_smem_bytes": 260
+  },
+  "_Z28k_lmhead_joint1b46_tubeguardILi1EEvPKhS1_PKtS1_PK6__halfS6_PKfP4Top2PiP12TubeGuardOutfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 48,
+    "barriers": 1,
+    "static_smem_bytes": 68
+  },
+  "_Z25k_gemv_joint1b46_dualprojILi8EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 64,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z25k_gemv_joint1b46_dualprojILi4EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 52,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z25k_gemv_joint1b46_dualprojILi1EEvPKhS1_PKtS1_PK6__halfS6_PKfPfffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 48,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z24k_gemv_fouroversix_nvfp4ILi8EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 54,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z24k_gemv_fouroversix_nvfp4ILi4EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 54,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z24k_gemv_fouroversix_nvfp4ILi1EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 38,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z18k_gemv_plain_nvfp4ILi8EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 54,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z18k_gemv_plain_nvfp4ILi4EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 54,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z18k_gemv_plain_nvfp4ILi1EEvPKhS1_PK6__halfPffii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 38,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z21k_pretransform_x_dualPK13__nv_bfloat16P6__halfS3_Pfii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 20,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z11k_pack_x_h2PK13__nv_bfloat16P6__halfii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 17,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z15k_gemv_fp64_refPKfPK13__nv_bfloat16Pdiii": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 40,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z25k_dequant_joint1b46_nvfp4PKhS0_PKtS0_Pfffl": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 22,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z21k_dequant_plain_nvfp4PKhS0_Pffl": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 16,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z23k_quant_joint1b46_nvfp4PKfPhS1_PtS1_PyS3_ffl": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 40,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z25k_quant_fouroversix_nvfp4PKfPhS1_Pyfl": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 33,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z19k_quant_plain_nvfp4PKfPhS1_fl": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 27,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  },
+  "_Z22k_compute_block_amaxesPKfPfS1_l": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 0,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 22,
+    "barriers": 1,
+    "static_smem_bytes": 2048
+  },
+  "_Z29k_init_mixed_weights_and_bf16PfP13__nv_bfloat16iim": {
+    "arch": "sm_120a",
+    "stack_frame_bytes": 96,
+    "spill_stores_bytes": 0,
+    "spill_loads_bytes": 0,
+    "registers": 38,
+    "barriers": 0,
+    "static_smem_bytes": 0
+  }
+}

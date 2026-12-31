@@ -1,0 +1,519 @@
+{
+  "pretransform_x_dual_us": [
+    {"K": 4096, "B": 1, "latency_us": 3.164768},
+    {"K": 4096, "B": 4, "latency_us": 3.096736},
+    {"K": 4096, "B": 8, "latency_us": 3.0299201},
+    {"K": 8192, "B": 1, "latency_us": 2.9263999},
+    {"K": 8192, "B": 4, "latency_us": 2.928896},
+    {"K": 8192, "B": 8, "latency_us": 2.9392641},
+    {"K": 14336, "B": 1, "latency_us": 2.9111681},
+    {"K": 14336, "B": 4, "latency_us": 2.9984319},
+    {"K": 14336, "B": 8, "latency_us": 2.91008}
+  ],
+  "records": [
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 1, "ring_slots": 24,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x4096__B1",
+      "iters": 43642, "elapsed_s": 1.9919547,
+      "latency_ms": 0.045643067, "tok_per_s": 21909.133,
+      "weight_bytes": 33554432, "effective_bytes": 33579008,
+      "achieved_gbps": 735.68694, "gate1_frac": 0.72949123, "impl": "cublasLt_heuristic_0"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 1, "ring_slots": 24,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x4096__B1",
+      "iters": 128944, "elapsed_s": 2.0545996,
+      "latency_ms": 0.015934046, "tok_per_s": 62758.7,
+      "weight_bytes": 9437184, "effective_bytes": 9461760,
+      "achieved_gbps": 593.80775, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 1, "ring_slots": 24,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x4096__B1",
+      "iters": 131372, "elapsed_s": 2.0919668,
+      "latency_ms": 0.015923993, "tok_per_s": 62798.32,
+      "weight_bytes": 9437184, "effective_bytes": 9461760,
+      "achieved_gbps": 594.18263, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 1, "ring_slots": 24,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x4096__B1",
+      "iters": 104683, "elapsed_s": 1.9743229,
+      "latency_ms": 0.018860014, "tok_per_s": 53022.229,
+      "weight_bytes": 11665408, "effective_bytes": 11699200,
+      "achieved_gbps": 620.31766, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 4, "ring_slots": 24,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x4096__B4",
+      "iters": 25809, "elapsed_s": 1.1916411,
+      "latency_ms": 0.046171534, "tok_per_s": 86633.466,
+      "weight_bytes": 33554432, "effective_bytes": 33652736,
+      "achieved_gbps": 728.86329, "gate1_frac": 0.72949123, "impl": "cublasLt_heuristic_1"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 4, "ring_slots": 24,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x4096__B4",
+      "iters": 24494, "elapsed_s": 1.1922811,
+      "latency_ms": 0.048676457, "tok_per_s": 82175.25,
+      "weight_bytes": 9437184, "effective_bytes": 9535488,
+      "achieved_gbps": 195.89528, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 4, "ring_slots": 24,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x4096__B4",
+      "iters": 24489, "elapsed_s": 1.1919856,
+      "latency_ms": 0.048674327, "tok_per_s": 82178.845,
+      "weight_bytes": 9437184, "effective_bytes": 9535488,
+      "achieved_gbps": 195.90385, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 4, "ring_slots": 24,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x4096__B4",
+      "iters": 21768, "elapsed_s": 1.1936163,
+      "latency_ms": 0.054833532, "tok_per_s": 72948.063,
+      "weight_bytes": 11665408, "effective_bytes": 11800576,
+      "achieved_gbps": 215.20729, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 8, "ring_slots": 24,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x4096__B8",
+      "iters": 25937, "elapsed_s": 1.1958527,
+      "latency_ms": 0.046106052, "tok_per_s": 173513.01,
+      "weight_bytes": 33554432, "effective_bytes": 33751040,
+      "achieved_gbps": 732.03059, "gate1_frac": 0.72949123, "impl": "cublasLt_heuristic_1"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 8, "ring_slots": 24,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x4096__B8",
+      "iters": 12761, "elapsed_s": 1.1905869,
+      "latency_ms": 0.093298873, "tok_per_s": 85745.945,
+      "weight_bytes": 9437184, "effective_bytes": 9633792,
+      "achieved_gbps": 103.25732, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 8, "ring_slots": 24,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x4096__B8",
+      "iters": 12815, "elapsed_s": 1.1954142,
+      "latency_ms": 0.093282418, "tok_per_s": 85761.07,
+      "weight_bytes": 9437184, "effective_bytes": 9633792,
+      "achieved_gbps": 103.27554, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x4096", "N": 4096, "K": 4096, "B": 8, "ring_slots": 24,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x4096__B8",
+      "iters": 10260, "elapsed_s": 1.1978138,
+      "latency_ms": 0.11674599, "tok_per_s": 68524.838,
+      "weight_bytes": 11665408, "effective_bytes": 11935744,
+      "achieved_gbps": 102.23687, "gate1_frac": 0.72949123, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 1, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x14336__B1",
+      "iters": 12797, "elapsed_s": 2.0041781,
+      "latency_ms": 0.15661312, "tok_per_s": 6385.1611,
+      "weight_bytes": 117440512, "effective_bytes": 117485568,
+      "achieved_gbps": 750.16428, "gate1_frac": 0.73066003, "impl": "cublasLt_heuristic_0"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 1, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x14336__B1",
+      "iters": 38279, "elapsed_s": 1.9853409,
+      "latency_ms": 0.051865016, "tok_per_s": 19280.819,
+      "weight_bytes": 33030144, "effective_bytes": 33075200,
+      "achieved_gbps": 637.71696, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 1, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x14336__B1",
+      "iters": 38289, "elapsed_s": 1.9879658,
+      "latency_ms": 0.051920025, "tok_per_s": 19260.392,
+      "weight_bytes": 33030144, "effective_bytes": 33075200,
+      "achieved_gbps": 637.0413, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 1, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x14336__B1",
+      "iters": 31501, "elapsed_s": 1.9846868,
+      "latency_ms": 0.063003929, "tok_per_s": 15872.026,
+      "weight_bytes": 40828928, "effective_bytes": 40906240,
+      "achieved_gbps": 649.26491, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 4, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x14336__B4",
+      "iters": 7345, "elapsed_s": 1.1989432,
+      "latency_ms": 0.16323257, "tok_per_s": 24504.913,
+      "weight_bytes": 117440512, "effective_bytes": 117620736,
+      "achieved_gbps": 720.57148, "gate1_frac": 0.73066003, "impl": "cublasGemmEx_default"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 4, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x14336__B4",
+      "iters": 7217, "elapsed_s": 1.1809244,
+      "latency_ms": 0.16363093, "tok_per_s": 24445.256,
+      "weight_bytes": 33030144, "effective_bytes": 33210368,
+      "achieved_gbps": 202.95899, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 4, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x14336__B4",
+      "iters": 7335, "elapsed_s": 1.1995101,
+      "latency_ms": 0.1635324, "tok_per_s": 24459.985,
+      "weight_bytes": 33030144, "effective_bytes": 33210368,
+      "achieved_gbps": 203.08128, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 4, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x14336__B4",
+      "iters": 6353, "elapsed_s": 1.2629181,
+      "latency_ms": 0.19879082, "tok_per_s": 20121.653,
+      "weight_bytes": 40828928, "effective_bytes": 41138176,
+      "achieved_gbps": 206.94203, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 8, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__4096x14336__B8",
+      "iters": 7297, "elapsed_s": 1.2004573,
+      "latency_ms": 0.16451381, "tok_per_s": 48628.136,
+      "weight_bytes": 117440512, "effective_bytes": 117800960,
+      "achieved_gbps": 716.05514, "gate1_frac": 0.73066003, "impl": "cublasLt_heuristic_0"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 8, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__4096x14336__B8",
+      "iters": 3700, "elapsed_s": 1.1904666,
+      "latency_ms": 0.32174772, "tok_per_s": 24864.201,
+      "weight_bytes": 33030144, "effective_bytes": 33390592,
+      "achieved_gbps": 103.7788, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 8, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__4096x14336__B8",
+      "iters": 3729, "elapsed_s": 1.199379,
+      "latency_ms": 0.32163557, "tok_per_s": 24872.871,
+      "weight_bytes": 33030144, "effective_bytes": 33390592,
+      "achieved_gbps": 103.81499, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "4096x14336", "N": 4096, "K": 14336, "B": 8, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__4096x14336__B8",
+      "iters": 2774, "elapsed_s": 1.2345627,
+      "latency_ms": 0.44504785, "tok_per_s": 17975.595,
+      "weight_bytes": 40828928, "effective_bytes": 41447424,
+      "achieved_gbps": 93.130264, "gate1_frac": 0.73066003, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 1, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__14336x4096__B1",
+      "iters": 12950, "elapsed_s": 1.9997042,
+      "latency_ms": 0.15441731, "tok_per_s": 6475.9577,
+      "weight_bytes": 117440512, "effective_bytes": 117506048,
+      "achieved_gbps": 760.9642, "gate1_frac": 0.73400852, "impl": "cublasLt_heuristic_0"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 1, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__14336x4096__B1",
+      "iters": 43269, "elapsed_s": 1.9873016,
+      "latency_ms": 0.045928994, "tok_per_s": 21772.739,
+      "weight_bytes": 33030144, "effective_bytes": 33095680,
+      "achieved_gbps": 720.58361, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 1, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__14336x4096__B1",
+      "iters": 43259, "elapsed_s": 1.9873171,
+      "latency_ms": 0.045939969, "tok_per_s": 21767.537,
+      "weight_bytes": 33030144, "effective_bytes": 33095680,
+      "achieved_gbps": 720.41145, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 1, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__14336x4096__B1",
+      "iters": 34594, "elapsed_s": 1.9886879,
+      "latency_ms": 0.057486497, "tok_per_s": 17395.389,
+      "weight_bytes": 40828928, "effective_bytes": 40903680,
+      "achieved_gbps": 711.53545, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 4, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__14336x4096__B4",
+      "iters": 7513, "elapsed_s": 1.1970928,
+      "latency_ms": 0.15933619, "tok_per_s": 25104.153,
+      "weight_bytes": 117440512, "effective_bytes": 117702656,
+      "achieved_gbps": 738.70637, "gate1_frac": 0.73400852, "impl": "cublasLt_heuristic_4"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 4, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__14336x4096__B4",
+      "iters": 7583, "elapsed_s": 1.1928944,
+      "latency_ms": 0.15731167, "tok_per_s": 25427.23,
+      "weight_bytes": 33030144, "effective_bytes": 33292288,
+      "achieved_gbps": 211.63266, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 4, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__14336x4096__B4",
+      "iters": 7616, "elapsed_s": 1.1978743,
+      "latency_ms": 0.15728391, "tok_per_s": 25431.718,
+      "weight_bytes": 33030144, "effective_bytes": 33292288,
+      "achieved_gbps": 211.67002, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 4, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__14336x4096__B4",
+      "iters": 6737, "elapsed_s": 1.1989473,
+      "latency_ms": 0.17796456, "tok_per_s": 22476.385,
+      "weight_bytes": 40828928, "effective_bytes": 41127936,
+      "achieved_gbps": 231.10183, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 8, "ring_slots": 8,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__14336x4096__B8",
+      "iters": 7520, "elapsed_s": 1.2041433,
+      "latency_ms": 0.16012544, "tok_per_s": 49960.831,
+      "weight_bytes": 117440512, "effective_bytes": 117964800,
+      "achieved_gbps": 736.70242, "gate1_frac": 0.73400852, "impl": "cublasLt_heuristic_4"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 8, "ring_slots": 8,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__14336x4096__B8",
+      "iters": 3869, "elapsed_s": 1.1983397,
+      "latency_ms": 0.30972854, "tok_per_s": 25829.07,
+      "weight_bytes": 33030144, "effective_bytes": 33554432,
+      "achieved_gbps": 108.33497, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 8, "ring_slots": 8,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__14336x4096__B8",
+      "iters": 3875, "elapsed_s": 1.1999224,
+      "latency_ms": 0.30965738, "tok_per_s": 25835.005,
+      "weight_bytes": 33030144, "effective_bytes": 33554432,
+      "achieved_gbps": 108.35986, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "14336x4096", "N": 14336, "K": 4096, "B": 8, "ring_slots": 8,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__14336x4096__B8",
+      "iters": 3038, "elapsed_s": 1.1991051,
+      "latency_ms": 0.39470214, "tok_per_s": 20268.448,
+      "weight_bytes": 40828928, "effective_bytes": 41426944,
+      "achieved_gbps": 104.95749, "gate1_frac": 0.73400852, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 1, "ring_slots": 6,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__8192x8192__B1",
+      "iters": 11348, "elapsed_s": 2.0009189,
+      "latency_ms": 0.17632349, "tok_per_s": 5671.3941,
+      "weight_bytes": 134217728, "effective_bytes": 134266880,
+      "achieved_gbps": 761.4804, "gate1_frac": 0.73302579, "impl": "cublasLt_heuristic_0"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 1, "ring_slots": 6,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__8192x8192__B1",
+      "iters": 36601, "elapsed_s": 1.9885538,
+      "latency_ms": 0.054330587, "tok_per_s": 18405.838,
+      "weight_bytes": 37748736, "effective_bytes": 37797888,
+      "achieved_gbps": 695.70181, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 1, "ring_slots": 6,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__8192x8192__B1",
+      "iters": 37762, "elapsed_s": 2.0521438,
+      "latency_ms": 0.05434415, "tok_per_s": 18401.245,
+      "weight_bytes": 37748736, "effective_bytes": 37797888,
+      "achieved_gbps": 695.52818, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 1, "ring_slots": 6,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__8192x8192__B1",
+      "iters": 30568, "elapsed_s": 1.9945956,
+      "latency_ms": 0.065251099, "tok_per_s": 15325.412,
+      "weight_bytes": 46661632, "effective_bytes": 46729216,
+      "achieved_gbps": 716.14451, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 4, "ring_slots": 6,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__8192x8192__B4",
+      "iters": 6703, "elapsed_s": 1.1982889,
+      "latency_ms": 0.17876905, "tok_per_s": 22375.238,
+      "weight_bytes": 134217728, "effective_bytes": 134414336,
+      "achieved_gbps": 751.88818, "gate1_frac": 0.73302579, "impl": "cublasGemmEx_default"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 4, "ring_slots": 6,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__8192x8192__B4",
+      "iters": 6711, "elapsed_s": 1.193663,
+      "latency_ms": 0.17786663, "tok_per_s": 22488.76,
+      "weight_bytes": 37748736, "effective_bytes": 37945344,
+      "achieved_gbps": 213.33593, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 4, "ring_slots": 6,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__8192x8192__B4",
+      "iters": 6742, "elapsed_s": 1.1988793,
+      "latency_ms": 0.1778225, "tok_per_s": 22494.342,
+      "weight_bytes": 37748736, "effective_bytes": 37945344,
+      "achieved_gbps": 213.38888, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 4, "ring_slots": 6,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__8192x8192__B4",
+      "iters": 5608, "elapsed_s": 1.2924991,
+      "latency_ms": 0.23047417, "tok_per_s": 17355.524,
+      "weight_bytes": 46661632, "effective_bytes": 46931968,
+      "achieved_gbps": 203.63222, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 8, "ring_slots": 6,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__8192x8192__B8",
+      "iters": 6653, "elapsed_s": 1.2000463,
+      "latency_ms": 0.18037671, "tok_per_s": 44351.623,
+      "weight_bytes": 134217728, "effective_bytes": 134610944,
+      "achieved_gbps": 746.27674, "gate1_frac": 0.73302579, "impl": "cublasGemmEx_default"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 8, "ring_slots": 6,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__8192x8192__B8",
+      "iters": 3246, "elapsed_s": 1.1857993,
+      "latency_ms": 0.36531094, "tok_per_s": 21899.152,
+      "weight_bytes": 37748736, "effective_bytes": 38141952,
+      "achieved_gbps": 104.40955, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 8, "ring_slots": 6,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__8192x8192__B8",
+      "iters": 3287, "elapsed_s": 1.1996915,
+      "latency_ms": 0.36498069, "tok_per_s": 21918.968,
+      "weight_bytes": 37748736, "effective_bytes": 38141952,
+      "achieved_gbps": 104.50403, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "8192x8192", "N": 8192, "K": 8192, "B": 8, "ring_slots": 6,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__8192x8192__B8",
+      "iters": 2631, "elapsed_s": 1.2617711,
+      "latency_ms": 0.47957853, "tok_per_s": 16681.314,
+      "weight_bytes": 46661632, "effective_bytes": 47202304,
+      "achieved_gbps": 98.424556, "gate1_frac": 0.73302579, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 1, "ring_slots": 2,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__151936x4096__B1",
+      "iters": 1240, "elapsed_s": 2.0017142,
+      "latency_ms": 1.6142857, "tok_per_s": 619.46904,
+      "weight_bytes": 1244659712, "effective_bytes": 1245275648,
+      "achieved_gbps": 771.40971, "gate1_frac": 0.73507405, "impl": "cublasLt_heuristic_1"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 1, "ring_slots": 2,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__151936x4096__B1",
+      "iters": 4344, "elapsed_s": 1.9990447,
+      "latency_ms": 0.46018524, "tok_per_s": 2173.038,
+      "weight_bytes": 350060544, "effective_bytes": 350676480,
+      "achieved_gbps": 762.03331, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 1, "ring_slots": 2,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__151936x4096__B1",
+      "iters": 4343, "elapsed_s": 1.9981184,
+      "latency_ms": 0.46007792, "tok_per_s": 2173.5449,
+      "weight_bytes": 350060544, "effective_bytes": 350676480,
+      "achieved_gbps": 762.21106, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 1, "ring_slots": 2,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__151936x4096__B1",
+      "iters": 3519, "elapsed_s": 1.9989716,
+      "latency_ms": 0.56805103, "tok_per_s": 1760.4052,
+      "weight_bytes": 432713728, "effective_bytes": 433338880,
+      "achieved_gbps": 762.85203, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 1, "ring_slots": 2,
+      "arm": "arm4_lmhead_tubeguard", "phase": "arm4_lmhead_tubeguard__151936x4096__B1",
+      "iters": 3439, "elapsed_s": 2.0001981,
+      "latency_ms": 0.58162202, "tok_per_s": 1719.3297,
+      "weight_bytes": 432713728, "effective_bytes": 432731160,
+      "achieved_gbps": 744.00753, "gate1_frac": 0.73507405, "impl": "native_sm120a_singlepass"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 4, "ring_slots": 2,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__151936x4096__B4",
+      "iters": 737, "elapsed_s": 1.200292,
+      "latency_ms": 1.6286187, "tok_per_s": 2456.069,
+      "weight_bytes": 1244659712, "effective_bytes": 1247123456,
+      "achieved_gbps": 765.75533, "gate1_frac": 0.73507405, "impl": "cublasLt_heuristic_1"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 4, "ring_slots": 2,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__151936x4096__B4",
+      "iters": 737, "elapsed_s": 1.1971793,
+      "latency_ms": 1.6243953, "tok_per_s": 2462.4548,
+      "weight_bytes": 350060544, "effective_bytes": 352524288,
+      "achieved_gbps": 217.01878, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 4, "ring_slots": 2,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__151936x4096__B4",
+      "iters": 739, "elapsed_s": 1.2004583,
+      "latency_ms": 1.6244361, "tok_per_s": 2462.393,
+      "weight_bytes": 350060544, "effective_bytes": 352524288,
+      "achieved_gbps": 217.01334, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 4, "ring_slots": 2,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__151936x4096__B4",
+      "iters": 653, "elapsed_s": 1.2214352,
+      "latency_ms": 1.870498, "tok_per_s": 2138.468,
+      "weight_bytes": 432713728, "effective_bytes": 435214336,
+      "achieved_gbps": 232.67298, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 4, "ring_slots": 2,
+      "arm": "arm4_lmhead_tubeguard", "phase": "arm4_lmhead_tubeguard__151936x4096__B4",
+      "iters": 616, "elapsed_s": 1.1874861,
+      "latency_ms": 1.9277371, "tok_per_s": 2074.9717,
+      "weight_bytes": 432713728, "effective_bytes": 432783456,
+      "achieved_gbps": 224.50335, "gate1_frac": 0.73507405, "impl": "native_sm120a_singlepass"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 8, "ring_slots": 2,
+      "arm": "arm0_cublas_bf16", "phase": "arm0_cublas_bf16__151936x4096__B8",
+      "iters": 730, "elapsed_s": 1.20002,
+      "latency_ms": 1.643863, "tok_per_s": 4866.5855,
+      "weight_bytes": 1244659712, "effective_bytes": 1249587200,
+      "achieved_gbps": 760.15287, "gate1_frac": 0.73507405, "impl": "cublasLt_heuristic_1"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 8, "ring_slots": 2,
+      "arm": "arm1_plain_nvfp4", "phase": "arm1_plain_nvfp4__151936x4096__B8",
+      "iters": 372, "elapsed_s": 1.198683,
+      "latency_ms": 3.2222661, "tok_per_s": 2482.7248,
+      "weight_bytes": 350060544, "effective_bytes": 354988032,
+      "achieved_gbps": 110.1672, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 8, "ring_slots": 2,
+      "arm": "arm2_fouroversix_nvfp4", "phase": "arm2_fouroversix_nvfp4__151936x4096__B8",
+      "iters": 373, "elapsed_s": 1.2018131,
+      "latency_ms": 3.2220191, "tok_per_s": 2482.9152,
+      "weight_bytes": 350060544, "effective_bytes": 354988032,
+      "achieved_gbps": 110.17565, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 8, "ring_slots": 2,
+      "arm": "arm3_joint1b46_dualproj", "phase": "arm3_joint1b46_dualproj__151936x4096__B8",
+      "iters": 297, "elapsed_s": 1.2838967,
+      "latency_ms": 4.3228846, "tok_per_s": 1850.6161,
+      "weight_bytes": 432713728, "effective_bytes": 437714944,
+      "achieved_gbps": 101.25529, "gate1_frac": 0.73507405, "impl": "native_sm120a"
+    },
+    {
+      "shape": "151936x4096", "N": 151936, "K": 4096, "B": 8, "ring_slots": 2,
+      "arm": "arm4_lmhead_tubeguard", "phase": "arm4_lmhead_tubeguard__151936x4096__B8",
+      "iters": 284, "elapsed_s": 1.1941528,
+      "latency_ms": 4.2047635, "tok_per_s": 1902.604,
+      "weight_bytes": 432713728, "effective_bytes": 432853184,
+      "achieved_gbps": 102.94353, "gate1_frac": 0.73507405, "impl": "native_sm120a_singlepass"
+    }
+  ]
+}
