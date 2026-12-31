@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="623" viewBox="0 0 880 623">
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="sans-serif" fill="#10283e" font-size="15">
+<text x="22" y="32" font-size="22" font-weight="bold">Paired median ratios</text>
+<text x="22" y="59">The vertical line marks equal rates. Higher values favour the first path.</text>
+<text x="22" y="113">Turbo / Reference</text>
+<rect x="264" y="91" width="465.64" height="15" rx="2" fill="#116675"/><text x="737.64" y="104">1.880</text>
+<rect x="264" y="110" width="501.58" height="15" rx="2" fill="#a14116"/><text x="773.58" y="123">2.026</text>
+<text x="22" y="167">Turbo / Matched NF4</text>
+<rect x="264" y="145" width="368.72" height="15" rx="2" fill="#116675"/><text x="640.72" y="158">1.489</text>
+<rect x="264" y="164" width="380.26" height="15" rx="2" fill="#a14116"/><text x="652.26" y="177">1.536</text>
+<text x="22" y="221">Turbo / Library NF4</text>
+<rect x="264" y="199" width="292.12" height="15" rx="2" fill="#116675"/><text x="564.12" y="212">1.180</text>
+<rect x="264" y="218" width="288.97" height="15" rx="2" fill="#a14116"/><text x="560.97" y="231">1.167</text>
+<text x="22" y="275">Turbo / Library NF4 cached</text>
+<rect x="264" y="253" width="267.14" height="15" rx="2" fill="#116675"/><text x="539.14" y="266">1.079</text>
+<rect x="264" y="272" width="261.00" height="15" rx="2" fill="#a14116"/><text x="533.00" y="285">1.054</text>
+<text x="22" y="329">Lookup A / Turbo</text>
+<rect x="264" y="307" width="407.02" height="15" rx="2" fill="#116675"/><text x="679.02" y="320">1.644</text>
+<rect x="264" y="326" width="409.31" height="15" rx="2" fill="#a14116"/><text x="681.31" y="339">1.653</text>
+<text x="22" y="383">Lookup B / Turbo</text>
+<rect x="264" y="361" width="247.59" height="15" rx="2" fill="#116675"/><text x="519.59" y="374">1.000</text>
+<rect x="264" y="380" width="248.96" height="15" rx="2" fill="#a14116"/><text x="520.96" y="393">1.005</text>
+<text x="22" y="437">C / B, seed 11</text>
+<rect x="264" y="415" width="322.42" height="15" rx="2" fill="#116675"/><text x="594.42" y="428">1.302</text>
+<rect x="264" y="434" width="322.17" height="15" rx="2" fill="#a14116"/><text x="594.17" y="447">1.301</text>
+<text x="22" y="491">C / B, seed 22</text>
+<rect x="264" y="469" width="319.95" height="15" rx="2" fill="#116675"/><text x="591.95" y="482">1.292</text>
+<rect x="264" y="488" width="318.97" height="15" rx="2" fill="#a14116"/><text x="590.97" y="501">1.288</text>
+<text x="22" y="545">C / B, seed 33</text>
+<rect x="264" y="523" width="322.31" height="15" rx="2" fill="#116675"/><text x="594.31" y="536">1.302</text>
+<rect x="264" y="542" width="319.52" height="15" rx="2" fill="#a14116"/><text x="591.52" y="555">1.290</text>
+<path d="M511.62 80 V578" stroke="#142435" stroke-dasharray="3 3" stroke-width="2"/>
+<text x="264" y="607" fill="#116675">Tokens per second</text><text x="475" y="607" fill="#a14116">Tokens per joule</text></g></svg>
