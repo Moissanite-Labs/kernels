@@ -1,0 +1,52 @@
+{
+  "schema": "apple7_metal_ternary_bitslip_fwht512_certs_v1",
+  "device": "Apple M1 Max",
+  "max_threadgroup_memory_bytes": 32768,
+  "base3_5trits_per_byte": {
+    "legal_codes": 243,
+    "illegal_codes": 13,
+    "illegal_range": [243, 255],
+    "shannon_efficiency_pct": 99.060156,
+    "cpu_codec_errors": 0,
+    "gpu_codec_errors": 0,
+    "illegal_bytes_flagged": 13
+  },
+  "superblock_143_80": {
+    "weights_per_superblock": 640,
+    "trit_bytes": 128,
+    "groups_per_superblock": 5,
+    "log_scale_bytes": 5,
+    "gain_2b_bytes": 10,
+    "total_bytes": 143,
+    "bits_per_weight_num": 143,
+    "bits_per_weight_den": 80,
+    "bits_per_weight": 1.7875
+  },
+  "bitslip_binary16": {
+    "mask_u32_hex": "0xC000C000",
+    "u16_patterns_checked": 65536,
+    "cpu_nan_or_inf": 0,
+    "gpu_nan_or_inf": 0,
+    "cpu_mismatches": 0,
+    "gpu_mismatches": 0,
+    "hist_pos0_pos1_neg0_neg1": [16384, 16384, 16384, 16384],
+    "u32_half2_zero_nan_inf_proven": true
+  },
+  "gain_lut_f16_vs_f32": [
+    {"code": 0, "num": 635, "den": 1024, "hex": "0x38F6", "f16_val": 0.62011718750, "f32_dec": 0.62, "delta": 0.00011718750, "rel_pct": 0.018901},
+    {"code": 1, "num": 1761, "den": 2048, "hex": "0x3AE1", "f16_val": 0.85986328125, "f32_dec": 0.86, "delta": -0.00013671875, "rel_pct": -0.015898},
+    {"code": 2, "num": 1147, "den": 1024, "hex": "0x3C7B", "f16_val": 1.12011718750, "f32_dec": 1.12, "delta": 0.00011718750, "rel_pct": 0.010463},
+    {"code": 3, "num": 379, "den": 256, "hex": "0x3DEC", "f16_val": 1.48046875000, "f32_dec": 1.48, "delta": 0.00046875000, "rel_pct": 0.031672}
+  ],
+  "fwht512_d512_cert": {
+    "blocks_checked": 16,
+    "reg_max_abs_err_vs_fp64": 6.218131112e-07,
+    "tgem_raw_max_abs_err_vs_fp64": 6.218131112e-07,
+    "tgem_pad_max_abs_err_vs_fp64": 6.218131112e-07,
+    "tgem_radix8_max_abs_err_vs_fp64": 6.218131112e-07,
+    "reg_vs_tgem_max_abs_diff": 0.000000000e+00,
+    "orthogonality_roundtrip_max_err": 7.152557373e-07
+  },
+  "selftest_poison_243_255_caught_bitslip": 13,
+  "selftest_poison_243_255_caught_branch": 13
+}
