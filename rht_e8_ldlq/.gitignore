@@ -1,0 +1,8 @@
+build/
+*.bin
+*.npy
+*.npz
+*.safetensors
+*.so
+*.o
+__pycache__/

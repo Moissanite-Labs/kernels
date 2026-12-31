@@ -1,0 +1,93 @@
+{
+  "methods": {
+    "e12zero_r64L": {
+      "hashes": {
+        "ids": "9f789c785c1ead1cb888d6989ab4db47946741574fe0b0ce51e08d2acf6a897f",
+        "logits": "abe3eeca572039f95c26943c71a7461acd8d6420ef402e463fcec907cbaa80b7",
+        "raw": "e893f9992b2540e7d1f8455d1cfd8c8cbd58ddbc9bb8d1f614ac1f0795f3e245",
+        "rotated": "34b645f53dd738c7d232983a8562390c4fdab30eb49de0d73b90f001e47e2bfa",
+        "step": "be37fa24b0b78a288356642a9bf73c1e75cb9b797861fbd6911e7176cd40eabc",
+        "ticks": "918f5f5395b4fcfd811028e1d44cd5857e0d2e5cc53389872d0dacd06c081106"
+      },
+      "rescue_and_worker_tiles": [
+        289,
+        2028,
+        612,
+        854,
+        1424,
+        860,
+        646,
+        1404,
+        1137
+      ],
+      "stale_rejected_mask": 254
+    },
+    "e15zero_r64L": {
+      "hashes": {
+        "ids": "d97a83beffd01449aa2860aff39d750c2bd390e3e35bc6a8e416f4cecbb6b691",
+        "logits": "38090030b8bd84173251bff44b2ae44e818d3705b436c5b9e972d5f17c32acf1",
+        "raw": "e196dc844a1fd84ee69f433a153f0beab19d1e2cefda2beeeb091adc9bddf988",
+        "rotated": "1f74a8471517d4a0a61195afedf627e63ab768cb0f9bf7ad38711e6aabc6c9ca",
+        "step": "1256a37939061433f31ab63a1061b9b2f3909c88b2b96e9995a2740708e80660",
+        "ticks": "759a022a7ab308dfef79feab155682c94b9b51b55c534a71f2424d3e682a14d8"
+      },
+      "rescue_and_worker_tiles": [
+        338,
+        2670,
+        625,
+        882,
+        1313,
+        889,
+        884,
+        894,
+        857
+      ],
+      "stale_rejected_mask": 254
+    },
+    "int2ws": {
+      "hashes": {
+        "ids": "810b45e21da9eda1f607a37a0aef4a16e656fd8165a1ae71364c9ca6f7fff875",
+        "logits": "84e086642806d1861001b02e5e3d163f5fb57a69d44300f87ba53c85ff197510",
+        "raw": "270b1c373974f72237c5d64a03850a8c415d1c587a11cecc4dadbf1b27534049",
+        "rotated": "53c38af52937175315d65539324460498bcbb37509a08a939b93aed8ecbb9e62",
+        "step": "39228d3860a4c523c4aa382044b6bbf7ca907d4b26b36c7b2bc2dc2c1ebe8130",
+        "ticks": "5cc2b7da395767b9a1919edc61c4519446cb7432cf0a311a52a8e8011dcffa03"
+      },
+      "rescue_and_worker_tiles": [
+        482,
+        2360,
+        1071,
+        821,
+        1606,
+        736,
+        529,
+        493,
+        1542
+      ],
+      "stale_rejected_mask": 254
+    },
+    "q2k": {
+      "hashes": {
+        "ids": "dd7b54f31ff6114e5e51f85e3ba14ecb5cef936fd5c9e94880398abf03288ad3",
+        "logits": "ea4ea4afd10c43f416408a23a0bf9351f27a997508dcbe5170831cefe1f7f92f",
+        "raw": "f782f90bd50432bf3dfcd49a75b5f3473fc29c033dd08f6caa33ad173cc23da8",
+        "rotated": "01eb0a21e0b4453af7b7ee3a704af0b229795caa60752d8598d1b808e82c6da0",
+        "step": "0f4a1703a46af7fe1edccf35eb23847a6c79122f2d6ae61d84924aaeff73c1a3",
+        "ticks": "9e3a073c6dff74e6b5e7faa09b0ed9acad6a40f35ab9d26ae8b4317be8e99e25"
+      },
+      "rescue_and_worker_tiles": [
+        478,
+        1908,
+        602,
+        1097,
+        1525,
+        973,
+        952,
+        694,
+        1403
+      ],
+      "stale_rejected_mask": 254
+    }
+  },
+  "rss_kib": 208476
+}

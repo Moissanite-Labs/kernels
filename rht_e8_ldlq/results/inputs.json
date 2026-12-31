@@ -1,0 +1,18 @@
+{
+  "commits": {
+    "e8-wishart-codebook": "47b272b63d87559e109b234ce73f3ffd499193dd",
+    "silikernels": "1a1d3e191c1b69f6b83ff1bd76c6044d4152302d",
+    "e8-unrotated-baseline": "a2d01ee5030357a381941025d8f1a0ae82cefb8d"
+  },
+  "npy_sha256": {
+    "cal": "2da41610d7ef274e0f8552407bbe3ff43f9b69539a1ab7d2a737e09c0012c5e5",
+    "eval": "4937d9492636bd4acfd79343539537023a42488b344bd276ece72e761671981b"
+  },
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "rss_kib": 31408,
+  "token_hashes": {
+    "cal": "3ad26b10d6cbc5fd34818a16a10a3be0c6c076e013fb9fc5e7378ead0d06f8ac",
+    "eval": "1d570a1d9282cf0dcdd8729222353ccca7db3cd50389da054d6b780f0870fc97"
+  },
+  "weights": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1"
+}

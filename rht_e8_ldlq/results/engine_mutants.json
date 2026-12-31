@@ -1,0 +1,17 @@
+{
+  "killed": {
+    "a8_rounding": "raw: 155064 mismatches, first (0, 0, 0), -466.78391030430794 vs -464.9263279438019",
+    "butterfly": "raw: 155485 mismatches, first (0, 0, 0), -433.3474278151989 vs -464.9263279438019",
+    "fwht_norm": "raw: 153890 mismatches, first (0, 0, 1536), -69.48613399267197 vs -162.8387039899826",
+    "group_sign": "raw: 153947 mismatches, first (0, 0, 1536), -157.99083417654037 vs -162.8387039899826",
+    "lost_publication": "rejected unowned tile",
+    "lut_corrupt": "raw: 155459 mismatches, first (0, 0, 0), -357.717288851738 vs -464.9263279438019",
+    "sign": "raw: 154901 mismatches, first (0, 0, 0), 464.9263279438019 vs -464.9263279438019",
+    "tile_last_row": "raw: 154455 mismatches, first (0, 0, 63), 0.0 vs 879.0553102865815"
+  },
+  "method": "e12zero_r64L",
+  "rss_kib": 190244,
+  "sha256": "d7b931dfc6509e88462e64adf06afc52240ada177aa452d9947d18d1209c9e8e",
+  "threads": 8,
+  "total": 8
+}

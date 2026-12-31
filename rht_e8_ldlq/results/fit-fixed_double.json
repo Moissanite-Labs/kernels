@@ -1,0 +1,14 @@
+{
+  "fits": {
+    "mix12_d64D": {
+      "sha256": "741e41e20a4cb6821dfae89956a5d9cf0e050a3fcff2e44a4c571af9d21ba87b",
+      "size": 20528640
+    },
+    "mix15_d64D": {
+      "sha256": "6c62cb8275919e42ed977683721725e1bf79bb71f66b4e0439eda7059e629b03",
+      "size": 25505280
+    }
+  },
+  "ridge": 0.0001,
+  "rss_kib": 153688
+}
