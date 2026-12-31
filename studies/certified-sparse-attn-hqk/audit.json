@@ -1,0 +1,13 @@
+{
+  "geometry_bounds": 12042240,
+  "device_bounds": 21000384,
+  "head_outputs": 21864,
+  "violations": 0,
+  "min_ub_slack": 0.00036822259426116943,
+  "min_logz_slack": 0.0004015341539824746,
+  "needle_trials": 1008,
+  "needle_hits": 1008,
+  "null_blocks": 602112,
+  "null_drops": 0,
+  "max_roundoff": 1.9102203399861767e-05
+}

@@ -1,0 +1,27 @@
+{
+  "eps": [
+    0.01,
+    0.005,
+    0.001,
+    0.0001,
+    1e-06
+  ],
+  "tau": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    18
+  ],
+  "fp64_bounds": 12042240,
+  "violations": 0,
+  "qkv_sha256": {
+    "Qwen2.5-0.5B-4096": "e03295890c267e78b0057acd5bfabedcf13656f1499e2679aed8a621beaf8f73",
+    "Qwen2.5-0.5B-8192": "f2e33df9c363a01ec8fa302ec5a419224288907010acdd47715654542c9aeef0",
+    "Qwen2.5-0.5B-16384": "aa7b35b7fab9dc1430073a9e583f8dd549d9ba231feafd6609dfdf5974d1da28",
+    "Qwen2.5-1.5B-4096": "6135dda44439d25b0ad667db99a95db09dd9e4fa0d7c77ba8ebe50bb5229caf0",
+    "Qwen2.5-1.5B-8192": "64eb4de52d1980d8c80ebaf648bea74b4fef0bf1b340c141a146801b1317fc62",
+    "Qwen2.5-1.5B-16384": "4c59aaed56e39f4939429ed5013435c0ab5fe4fb3748a62253354aada6ae45b1"
+  }
+}

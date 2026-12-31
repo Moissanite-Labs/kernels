@@ -1,0 +1,10 @@
+{
+  "quota_first": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  },
+  "four_arm": {
+    "memory_allocated": 0,
+    "POST_EXIT_VRAM_MIB": 2
+  }
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "case": "Qwen2.5-0.5B-16384",
+    "tensor": "Q",
+    "entries": 21504,
+    "changed": 15369,
+    "rel_l2": 0.00642357980793927
+  },
+  {
+    "case": "Qwen2.5-0.5B-16384",
+    "tensor": "K",
+    "entries": 50331648,
+    "changed": 33287650,
+    "rel_l2": 0.0019222275838092766
+  },
+  {
+    "case": "Qwen2.5-0.5B-16384",
+    "tensor": "V",
+    "entries": 50331648,
+    "changed": 41795153,
+    "rel_l2": 0.017306346374751272
+  },
+  {
+    "case": "Qwen2.5-0.5B-4096",
+    "tensor": "Q",
+    "entries": 21504,
+    "changed": 0,
+    "rel_l2": 0.0
+  },
+  {
+    "case": "Qwen2.5-0.5B-4096",
+    "tensor": "K",
+    "entries": 12582912,
+    "changed": 0,
+    "rel_l2": 0.0
+  },
+  {
+    "case": "Qwen2.5-0.5B-4096",
+    "tensor": "V",
+    "entries": 12582912,
+    "changed": 0,
+    "rel_l2": 0.0
+  },
+  {
+    "case": "Qwen2.5-0.5B-8192",
+    "tensor": "Q",
+    "entries": 21504,
+    "changed": 15298,
+    "rel_l2": 0.00505504516564442
+  },
+  {
+    "case": "Qwen2.5-0.5B-8192",
+    "tensor": "K",
+    "entries": 25165824,
+    "changed": 16456982,
+    "rel_l2": 0.0017861643593337407
+  },
+  {
+    "case": "Qwen2.5-0.5B-8192",
+    "tensor": "V",
+    "entries": 25165824,
+    "changed": 20786862,
+    "rel_l2": 0.016017940159891445
+  },
+  {
+    "case": "Qwen2.5-1.5B-16384",
+    "tensor": "Q",
+    "entries": 43008,
+    "changed": 32193,
+    "rel_l2": 0.006945381483727874
+  },
+  {
+    "case": "Qwen2.5-1.5B-16384",
+    "tensor": "K",
+    "entries": 117440512,
+    "changed": 80734593,
+    "rel_l2": 0.0010083920647704532
+  },
+  {
+    "case": "Qwen2.5-1.5B-16384",
+    "tensor": "V",
+    "entries": 117440512,
+    "changed": 96457499,
+    "rel_l2": 0.015409790432127231
+  },
+  {
+    "case": "Qwen2.5-1.5B-4096",
+    "tensor": "Q",
+    "entries": 43008,
+    "changed": 30593,
+    "rel_l2": 0.004841773263647046
+  },
+  {
+    "case": "Qwen2.5-1.5B-4096",
+    "tensor": "K",
+    "entries": 29360128,
+    "changed": 20051867,
+    "rel_l2": 0.0009416506086269492
+  },
+  {
+    "case": "Qwen2.5-1.5B-4096",
+    "tensor": "V",
+    "entries": 29360128,
+    "changed": 23998770,
+    "rel_l2": 0.014482460902754962
+  },
+  {
+    "case": "Qwen2.5-1.5B-8192",
+    "tensor": "Q",
+    "entries": 43008,
+    "changed": 31267,
+    "rel_l2": 0.006185039086432779
+  },
+  {
+    "case": "Qwen2.5-1.5B-8192",
+    "tensor": "K",
+    "entries": 58720256,
+    "changed": 40048761,
+    "rel_l2": 0.0009534596938898375
+  },
+  {
+    "case": "Qwen2.5-1.5B-8192",
+    "tensor": "V",
+    "entries": 58720256,
+    "changed": 48030365,
+    "rel_l2": 0.014554321430660122
+  }
+]
