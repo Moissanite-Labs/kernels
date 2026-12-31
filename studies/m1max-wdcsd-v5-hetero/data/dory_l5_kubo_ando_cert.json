@@ -1,0 +1,108 @@
+{
+  "exported_c_max": 16384,
+  "exported_contexts": [
+    8192,
+    32768,
+    131072,
+    262144,
+    524288
+  ],
+  "geometry": {
+    "Bc": 32,
+    "D": 128,
+    "G": 3,
+    "Hkv": 8,
+    "Hq": 24,
+    "hidden_size": 3072,
+    "rms_norm_eps": 1e-05
+  },
+  "kubo_ando": {
+    "max_cond_L_observed": 2.761403593714806,
+    "max_cond_limit": 16.0,
+    "max_inv_res": 4.55273687902119e-14,
+    "max_pre_fold_dot_err": 2.842170943040401e-14,
+    "max_riccati_res": 1.3230626852543053e-10,
+    "mean_cond_L_observed": 2.391252538378347,
+    "per_kv_head": [
+      {
+        "clamped_cond_L": 2.450797241785847,
+        "inv_res": 4.229791952770157e-14,
+        "kv_head": 0,
+        "pre_fold_max_dot_err": 2.842170943040401e-14,
+        "raw_cond_L": 2.4507972417858475,
+        "riccati_res": 4.594414495878218e-11
+      },
+      {
+        "clamped_cond_L": 2.2557242484497535,
+        "inv_res": 4.428464257903579e-14,
+        "kv_head": 1,
+        "pre_fold_max_dot_err": 4.6629367034256575e-15,
+        "raw_cond_L": 2.2557242484497535,
+        "riccati_res": 1.3230626852543053e-10
+      },
+      {
+        "clamped_cond_L": 2.6285543538067904,
+        "inv_res": 4.55273687902119e-14,
+        "kv_head": 2,
+        "pre_fold_max_dot_err": 5.995204332975845e-15,
+        "raw_cond_L": 2.628554353806791,
+        "riccati_res": 9.8322209743263e-11
+      },
+      {
+        "clamped_cond_L": 2.761403593714806,
+        "inv_res": 4.170522206722681e-14,
+        "kv_head": 3,
+        "pre_fold_max_dot_err": 4.440892098500626e-15,
+        "raw_cond_L": 2.7614035937148054,
+        "riccati_res": 2.1384887674678433e-11
+      },
+      {
+        "clamped_cond_L": 2.6703792437043528,
+        "inv_res": 4.202210103727771e-14,
+        "kv_head": 4,
+        "pre_fold_max_dot_err": 4.107825191113079e-15,
+        "raw_cond_L": 2.6703792437043528,
+        "riccati_res": 5.4205506377499805e-11
+      },
+      {
+        "clamped_cond_L": 1.851573038169423,
+        "inv_res": 4.2919218375390686e-14,
+        "kv_head": 5,
+        "pre_fold_max_dot_err": 3.552713678800501e-15,
+        "raw_cond_L": 1.8515730381694229,
+        "riccati_res": 1.1072748299188951e-10
+      },
+      {
+        "clamped_cond_L": 2.246435945182275,
+        "inv_res": 4.117503055724496e-14,
+        "kv_head": 6,
+        "pre_fold_max_dot_err": 2.4424906541753444e-15,
+        "raw_cond_L": 2.2464359451822755,
+        "riccati_res": 8.100689579414829e-11
+      },
+      {
+        "clamped_cond_L": 2.2651526422135273,
+        "inv_res": 4.2038258562788214e-14,
+        "kv_head": 7,
+        "pre_fold_max_dot_err": 9.325873406851315e-15,
+        "raw_cond_L": 2.2651526422135273,
+        "riccati_res": 8.097396474470337e-11
+      }
+    ]
+  },
+  "layer": 5,
+  "live_8k_screening_check": {
+    "C": 256,
+    "N": 8192,
+    "margin": 20.0,
+    "mode_a_blks": 178.75,
+    "mode_a_p": 0.35270182291666663,
+    "mode_a_pU": 0.6982421875,
+    "mode_b_blks": 177.875,
+    "mode_b_p": 0.34944661458333337,
+    "mode_b_pU": 0.69482421875,
+    "sigma": 33.0
+  },
+  "model_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "snapshot_revision": "d6a003a0790b0bf3b9b03a3b3f9e452b4b50d5be"
+}
