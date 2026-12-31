@@ -1,0 +1,218 @@
+{
+  "compute_cap": "sm_86",
+  "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "kernel_audit": {},
+  "latency_benchmarks": [],
+  "seed": 44,
+  "siliquant_a16_bridge": {},
+  "telemetry": {
+    "elapsed_s": 314.394551243,
+    "energy_j_run": 23773.267112398356,
+    "energy_wh_run": 6.603685308999544,
+    "exit_vram_bytes": 0,
+    "failed_polls": 0,
+    "nvml_avg_power_w": 75.61602775368604,
+    "nvml_samples": 1153,
+    "peak_allocated_bytes": 1090874880,
+    "sampled_peak_mib": 1509.0
+  },
+  "torch_version": "2.15.0+cu132",
+  "training_shootout": {
+    "fashion_mnist": {
+      "even_a16": {
+        "best_val_disc_acc": 0.8606,
+        "discretization_gap": 0.0,
+        "epochs": 120,
+        "mode": "even_a16",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            53,
+            845,
+            2942,
+            0
+          ],
+          "even_a16_frac": 1.0,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            7.0833,
+            29.5667,
+            23.8083,
+            3.5417
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.0,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.8541,
+        "test_soft_acc": 0.8541,
+        "train_seconds": 107.69,
+        "votes_sha256": "7c0ea7bbad88139da1c3d4e64d8ce06d09ef90341096818c3579a38f59c4ca6d"
+      },
+      "fp16_mlp_64_32": {
+        "fp16_weight_bytes": 105300,
+        "hidden": [
+          64,
+          32
+        ],
+        "test_fp16_acc": 0.8795,
+        "train_seconds": 2.14
+      },
+      "raw_tt": {
+        "best_val_disc_acc": 0.8682,
+        "discretization_gap": 0.0003,
+        "epochs": 120,
+        "mode": "raw_tt",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            13,
+            383,
+            1532,
+            1912
+          ],
+          "even_a16_frac": 0.50208,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            7.4,
+            35.2083,
+            17.0,
+            4.3917
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.49792,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.8605,
+        "test_soft_acc": 0.8608,
+        "train_seconds": 80.75,
+        "votes_sha256": "b30cd339b4f17dd17f8d0d8c9a4a48571a6db8ae3a7a3526c08d7b7b6743d1f0"
+      },
+      "wht3": {
+        "best_val_disc_acc": 0.873,
+        "discretization_gap": -0.0024,
+        "epochs": 120,
+        "mode": "wht3",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            3,
+            550,
+            1485,
+            1802
+          ],
+          "even_a16_frac": 0.53073,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            6.2646,
+            40.8062,
+            14.0021,
+            2.9271
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.46927,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.8626,
+        "test_soft_acc": 0.8602,
+        "train_seconds": 90.29,
+        "votes_sha256": "fedde239e2c1dcbd5040f5ff950eda51de9fe4a392c1d0eaa3fe32bb60f72470"
+      }
+    },
+    "synthetic_boolean_mix": {
+      "even_a16": {
+        "best_val_disc_acc": 0.399,
+        "discretization_gap": 0.0,
+        "epochs": 60,
+        "mode": "even_a16",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            238,
+            1135,
+            2467,
+            0
+          ],
+          "even_a16_frac": 1.0,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            9.7208,
+            32.4417,
+            17.2375,
+            4.6
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.0,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.38175,
+        "test_soft_acc": 0.38175,
+        "train_seconds": 12.07,
+        "votes_sha256": "8af63aa6910079733bd4e46eb4b172870ec4e8a95db75be4fb43014b71c0507c"
+      },
+      "fp16_mlp_64_32": {
+        "fp16_weight_bytes": 105300,
+        "hidden": [
+          64,
+          32
+        ],
+        "test_fp16_acc": 0.368,
+        "train_seconds": 0.62
+      },
+      "raw_tt": {
+        "best_val_disc_acc": 0.4125,
+        "discretization_gap": 0.017,
+        "epochs": 60,
+        "mode": "raw_tt",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            163,
+            679,
+            1185,
+            1813
+          ],
+          "even_a16_frac": 0.52786,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            9.7802,
+            36.4781,
+            13.9656,
+            3.776
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.47214,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.38475,
+        "test_soft_acc": 0.40175,
+        "train_seconds": 9.09,
+        "votes_sha256": "35e3e0c95da0bb2ebb509b8bf86f79bb84320b5c4ba26cf40028dbbd74956b17"
+      },
+      "wht3": {
+        "best_val_disc_acc": 0.3965,
+        "discretization_gap": 0.023,
+        "epochs": 60,
+        "mode": "wht3",
+        "seed": 44,
+        "spectrum": {
+          "anf_deg_0_1_2_3": [
+            6,
+            428,
+            1552,
+            1854
+          ],
+          "even_a16_frac": 0.51719,
+          "mean_parseval_by_walsh_order_0_1_2_3": [
+            4.6396,
+            34.8937,
+            19.5938,
+            4.8729
+          ],
+          "mean_parseval_total": 64.0,
+          "odd_cubic_frac": 0.48281,
+          "total_gates": 3840
+        },
+        "test_disc_acc": 0.3785,
+        "test_soft_acc": 0.4015,
+        "train_seconds": 10.13,
+        "votes_sha256": "2941362682a0f3ea905915eb0f9032d587e08241a3621afed4b237f929c2dad7"
+      }
+    }
+  }
+}

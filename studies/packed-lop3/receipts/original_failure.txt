@@ -1,0 +1,1 @@
+VerificationError: fashion_mnist_sha256_train-images-idx3-ubyte.gz
