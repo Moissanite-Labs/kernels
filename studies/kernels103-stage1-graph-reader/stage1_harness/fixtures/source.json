@@ -1,0 +1,30 @@
+{
+  "archive_sha256": "06ab0a709e5d787474ee2f843321debe6d8689ccece6f61094da8e85551da5ee",
+  "backbone": {
+    "files": {
+      "config.json": "34f7801487078de7e434e19162c497e5cc6ff397080e40e8586627cb68a5168a",
+      "model.safetensors": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+      "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+    },
+    "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+  },
+  "files": {
+    "E2E_OUTPUTS.csv": "55c7022fe8d5df8110d6a6e906fc7e9bcf968ea732f64a38b7e151a8dc378626",
+    "LOCK.json": "8b11965fb4168b325881b4d0b57671999ceffdbf3d6b3a1b08c39a15510c56e6",
+    "PREREGISTRATION.json": "4842836f674d33fec3b73ed23c603396b233e21c8f1ef6d6284c23ced77bb5ab",
+    "design47.py": "4ce947b803ccbf4445fb63fc0e5ace2a026781cf3f70bf55979384c847584fc1",
+    "ledger47.cu": "8f2b5742a8676623671bcee8a634e21e7c690f7787940c11117bb945004b3bc8",
+    "raw/smol24017.pt": "c91eef6aa7b14f6ebe2a6c5f76b2120bb12506abc6b5dd827716c4d184c2a706",
+    "raw/smol24043.pt": "4ca8921f26f577dd0729bbc047441e5bc2b86faad5d87cc979a300ec5f368f9f",
+    "raw/smol24089.pt": "964ccdcaf047b9a355cac436e81b163622f6680203cc983bf3890f127639d886",
+    "raw/streams24017.events": "1164a5940e2ff3d21b86d8a05d16af8d5806762152ec0bbc1d2424009902d1d9",
+    "raw/streams24017.json": "c4bdd93cf42919425ab5bd183a49bb0cdd34b0eee42c00571c1713255ae150d9",
+    "raw/streams24043.events": "ce6a2f8a371b6b31fbc971b28145aa00078038d0b21974f9eefe55e7b575653b",
+    "raw/streams24043.json": "c0e90a518183ffd73d320e03c3d4a30184e02673df1bdb86ca924a476def3915",
+    "raw/streams24089.events": "8c884bf67552b2e066b716e09361c86ca4ed9357af8c8096d8b5effc79ccb70a",
+    "raw/streams24089.json": "34866d935206a7364db137dad3bd2e6daa49d4f77762958c827ef38a033a678c",
+    "streams47.py": "82109f6268d28a31ba0ebcec2200141a2809930426541d92ec6cc8018753ea54",
+    "workload47.py": "63d7124d05cd27f2441ad0fb3ba812cf4f1464c6a11b457b3ceea4a5f4561fba"
+  },
+  "source": "kernels #102 independent streams, GATE"
+}

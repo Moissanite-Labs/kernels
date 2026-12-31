@@ -1,0 +1,26 @@
+[
+  {
+    "decisions_changed": 0,
+    "gates": 640,
+    "max_gate_difference": 9.5367431640625e-06,
+    "max_tag_difference": 8.58306884765625e-06,
+    "pointer_clauses": 16,
+    "seed": 24017
+  },
+  {
+    "decisions_changed": 0,
+    "gates": 640,
+    "max_gate_difference": 7.62939453125e-06,
+    "max_tag_difference": 7.62939453125e-06,
+    "pointer_clauses": 16,
+    "seed": 24043
+  },
+  {
+    "decisions_changed": 0,
+    "gates": 640,
+    "max_gate_difference": 5.7220458984375e-06,
+    "max_tag_difference": 9.5367431640625e-06,
+    "pointer_clauses": 16,
+    "seed": 24089
+  }
+]

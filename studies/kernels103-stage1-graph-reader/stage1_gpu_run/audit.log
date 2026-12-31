@@ -1,0 +1,27 @@
+24017-0
+24017-1
+24017-2
+24017-3a
+24017-3b
+24017-A
+24017-B
+24017-pool
+24043-0
+24043-1
+24043-2
+24043-3a
+24043-3b
+24043-A
+24043-B
+24043-pool
+24089-0
+24089-1
+24089-2
+24089-3a
+24089-3b
+24089-A
+24089-B
+24089-pool
+PASS 8064 cases, 96 groups, timing, traces, online metrics, replay, gates and teardown
+PASS 96 rows 768 branch rows 84 replay rows. Gate failures exactly match results.json.
+PASS 1512 fresh paired negative observations

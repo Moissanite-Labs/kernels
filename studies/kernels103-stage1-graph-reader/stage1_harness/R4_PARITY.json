@@ -1,0 +1,72 @@
+{
+  "mutate_stage1_harness.py": [
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-B"
+      ],
+      "sha256": "42e45aec67bf19e75ca326aa6c26ac47dcc4b6e96e2f45713b7c6f9cfb55f882",
+      "stderr_bytes": 0,
+      "stdout": "PASS 52/52 killed, 0 survivors, 0 crashes\n"
+    },
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "sha256": "42e45aec67bf19e75ca326aa6c26ac47dcc4b6e96e2f45713b7c6f9cfb55f882",
+      "stderr_bytes": 0,
+      "stdout": "PASS 52/52 killed, 0 survivors, 0 crashes\n"
+    },
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "sha256": "42e45aec67bf19e75ca326aa6c26ac47dcc4b6e96e2f45713b7c6f9cfb55f882",
+      "stderr_bytes": 0,
+      "stdout": "PASS 52/52 killed, 0 survivors, 0 crashes\n"
+    }
+  ],
+  "verify_stage1_harness.py": [
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-B"
+      ],
+      "sha256": "b0920d19b288e6ec24952464aa8fbf6c2de8e1940d01dc805efce5b6050c36b2",
+      "stderr_bytes": 0,
+      "stdout": "PASS tokenizer hygiene ledger stimuli factorial parity promotion evidence smoke\n"
+    },
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "sha256": "b0920d19b288e6ec24952464aa8fbf6c2de8e1940d01dc805efce5b6050c36b2",
+      "stderr_bytes": 0,
+      "stdout": "PASS tokenizer hygiene ledger stimuli factorial parity promotion evidence smoke\n"
+    },
+    {
+      "exit": 0,
+      "flags": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "sha256": "b0920d19b288e6ec24952464aa8fbf6c2de8e1940d01dc805efce5b6050c36b2",
+      "stderr_bytes": 0,
+      "stdout": "PASS tokenizer hygiene ledger stimuli factorial parity promotion evidence smoke\n"
+    }
+  ]
+}

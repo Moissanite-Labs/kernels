@@ -1,0 +1,35 @@
+Wed Dec 30 21:22:26 UTC 2026
+seed=24017 arm=0
+seed=24017 arm=1
+seed=24017 arm=2
+seed=24017 arm=3a
+seed=24017 arm=3b
+seed=24017 arm=A
+seed=24017 arm=B
+seed=24017 arm=pool
+seed=24043 arm=0
+seed=24043 arm=1
+seed=24043 arm=2
+seed=24043 arm=3a
+seed=24043 arm=3b
+seed=24043 arm=A
+seed=24043 arm=B
+seed=24043 arm=pool
+seed=24089 arm=0
+seed=24089 arm=1
+seed=24089 arm=2
+seed=24089 arm=3a
+seed=24089 arm=3b
+seed=24089 arm=A
+seed=24089 arm=B
+seed=24089 arm=pool
+{"cleanup_bytes":0,"gates":{"1":{"advance":false,"failures":["24017/102/16384/actual","24017/102/16384/policy","24017/102/16384/latency","24017/102/16384/board_efficiency","24017/102/16384/system_efficiency","24017/ood/4096/policy","24017/ood/4096/system_efficiency","24017/ood/8192/policy","24017/ood/8192/latency","24017/ood/8192/system_efficiency","24017/ood/16384/actual","24017/ood/16384/policy","24017/ood/16384/latency","24017/ood/16384/board_efficiency","24017/ood/16384/system_efficiency","24043/102/16384/actual","24043/102/16384/policy","24043/102/16384/latency","24043/102/16384/board_efficiency","24043/102/16384/system_efficiency","24043/ood/4096/policy","24043/ood/4096/latency","24043/ood/4096/board_efficiency","24043/ood/4096/system_efficiency","24043/ood/8192/policy","24043/ood/8192/latency","24043/ood/8192/board_efficiency","24043/ood/8192/system_efficiency","24043/ood/16384/policy","24043/ood/16384/latency","24043/ood/16384/board_efficiency","24043/ood/16384/system_efficiency","24089/102/16384/actual","24089/102/16384/policy","24089/102/16384/latency","24089/102/16384/board_efficiency","24089/102/16384/system_efficiency","24089/ood/4096/actual","24089/ood/4096/policy","24089/ood/4096/latency","24089/ood/4096/board_efficiency","24089/ood/4096/system_efficiency","24089/ood/8192/policy","24089/ood/8192/latency","24089/ood/8192/board_efficiency","24089/ood/8192/system_efficiency","24089/ood/16384/policy","24089/ood/16384/latency","24089/ood/16384/board_efficiency","24089/ood/16384/system_efficiency"]},"2":{"advance":false,"failures":["24017/102/16384/actual","24017/102/16384/policy","24017/102/16384/board_efficiency","24017/102/16384/system_efficiency","24017/ood/4096/policy","24017/ood/4096/system_efficiency","24017/ood/8192/actual","24017/ood/8192/policy","24017/ood/8192/board_efficiency","24017/ood/8192/system_efficiency","24017/ood/16384/actual","24017/ood/16384/policy","24017/ood/16384/board_efficiency","24017/ood/16384/system_efficiency","24043/102/16384/policy","24043/102/16384/board_efficiency","24043/102/16384/system_efficiency","24043/ood/4096/actual","24043/ood/4096/policy","24043/ood/4096/latency","24043/ood/4096/board_efficiency","24043/ood/4096/system_efficiency","24043/ood/8192/actual","24043/ood/8192/policy","24043/ood/8192/latency","24043/ood/8192/board_efficiency","24043/ood/8192/system_efficiency","24043/ood/16384/actual","24043/ood/16384/policy","24043/ood/16384/latency","24043/ood/16384/board_efficiency","24043/ood/16384/system_efficiency","24089/102/16384/actual","24089/102/16384/policy","24089/102/16384/board_efficiency","24089/102/16384/system_efficiency","24089/ood/4096/policy","24089/ood/4096/board_efficiency","24089/ood/4096/system_efficiency","24089/ood/8192/actual","24089/ood/8192/policy","24089/ood/8192/board_efficiency","24089/ood/8192/system_efficiency","24089/ood/16384/policy","24089/ood/16384/board_efficiency","24089/ood/16384/system_efficiency"]},"3a":{"advance":false,"failures":["24017/102/16384/policy","24017/102/16384/latency","24017/102/16384/board_efficiency","24017/102/16384/system_efficiency","24017/ood/4096/actual","24017/ood/4096/policy","24017/ood/4096/latency","24017/ood/4096/board_efficiency","24017/ood/4096/system_efficiency","24017/ood/8192/actual","24017/ood/8192/policy","24017/ood/8192/latency","24017/ood/8192/board_efficiency","24017/ood/8192/system_efficiency","24017/ood/16384/actual","24017/ood/16384/policy","24017/ood/16384/latency","24017/ood/16384/board_efficiency","24017/ood/16384/system_efficiency","24043/102/16384/actual","24043/102/16384/policy","24043/102/16384/latency","24043/102/16384/board_efficiency","24043/102/16384/system_efficiency","24043/ood/4096/policy","24043/ood/4096/latency","24043/ood/4096/board_efficiency","24043/ood/4096/system_efficiency","24043/ood/8192/policy","24043/ood/8192/latency","24043/ood/8192/board_efficiency","24043/ood/8192/system_efficiency","24043/ood/16384/policy","24043/ood/16384/latency","24043/ood/16384/board_efficiency","24043/ood/16384/system_efficiency","24089/102/16384/policy","24089/102/16384/latency","24089/102/16384/board_efficiency","24089/102/16384/system_efficiency","24089/ood/4096/actual","24089/ood/4096/policy","24089/ood/4096/latency","24089/ood/4096/board_efficiency","24089/ood/4096/system_efficiency","24089/ood/8192/policy","24089/ood/8192/latency","24089/ood/8192/board_efficiency","24089/ood/8192/system_efficiency","24089/ood/16384/policy","24089/ood/16384/latency","24089/ood/16384/board_efficiency","24089/ood/16384/system_efficiency"]},"3b":{"advance":false,"failures":["24017/102/16384/actual","24017/102/16384/policy","24017/102/16384/latency","24017/102/16384/board_efficiency","24017/102/16384/system_efficiency","24017/ood/4096/actual","24017/ood/4096/policy","24017/ood/4096/latency","24017/ood/4096/board_efficiency","24017/ood/4096/system_efficiency","24017/ood/4096/feedback","24017/ood/8192/actual","24017/ood/8192/policy","24017/ood/8192/latency","24017/ood/8192/board_efficiency","24017/ood/8192/system_efficiency","24017/ood/8192/feedback","24017/ood/16384/actual","24017/ood/16384/policy","24017/ood/16384/latency","24017/ood/16384/board_efficiency","24017/ood/16384/system_efficiency","24017/ood/16384/feedback","24043/102/16384/actual","24043/102/16384/policy","24043/102/16384/latency","24043/102/16384/board_efficiency","24043/102/16384/system_efficiency","24043/ood/4096/policy","24043/ood/4096/latency","24043/ood/4096/board_efficiency","24043/ood/4096/system_efficiency","24043/ood/4096/feedback","24043/ood/8192/policy","24043/ood/8192/latency","24043/ood/8192/board_efficiency","24043/ood/8192/system_efficiency","24043/ood/8192/feedback","24043/ood/16384/actual","24043/ood/16384/policy","24043/ood/16384/latency","24043/ood/16384/board_efficiency","24043/ood/16384/system_efficiency","24043/ood/16384/feedback","24089/102/16384/actual","24089/102/16384/policy","24089/102/16384/latency","24089/102/16384/board_efficiency","24089/102/16384/system_efficiency","24089/ood/4096/actual","24089/ood/4096/policy","24089/ood/4096/latency","24089/ood/4096/board_efficiency","24089/ood/4096/system_efficiency","24089/ood/4096/feedback","24089/ood/8192/actual","24089/ood/8192/policy","24089/ood/8192/latency","24089/ood/8192/board_efficiency","24089/ood/8192/system_efficiency","24089/ood/8192/feedback","24089/ood/16384/actual","24089/ood/16384/policy","24089/ood/16384/latency","24089/ood/16384/board_efficiency","24089/ood/16384/system_efficiency","24089/ood/16384/feedback"]}}}
+
+real	8m44.667s
+user	8m40.341s
+sys	0m3.668s
+guard exit 0
+Wed Dec 30 21:31:10 UTC 2026
+{"allocated_bytes":0,"reserved_bytes":0}
+2 MiB, 8 %
+Weight files: 0
