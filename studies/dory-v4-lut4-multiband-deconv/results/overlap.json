@@ -1,0 +1,35 @@
+{
+  "test": {
+    "new_windows": 128,
+    "max_shared": [
+      0,
+      0
+    ],
+    "adjacent_ref": [
+      1,
+      0
+    ]
+  },
+  "math": {
+    "new_windows": 128,
+    "max_shared": [
+      0,
+      0
+    ],
+    "adjacent_ref": [
+      0,
+      0
+    ]
+  },
+  "arc": {
+    "new_windows": 128,
+    "max_shared": [
+      0,
+      0
+    ],
+    "adjacent_ref": [
+      0,
+      0
+    ]
+  }
+}

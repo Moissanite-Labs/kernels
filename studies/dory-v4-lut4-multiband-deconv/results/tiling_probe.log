@@ -1,0 +1,7 @@
+loaded v4 MiB 2815 offloaded 0
+post_cleanup_allocated_bytes 0
+original first model.layers.0.mixer.v_proj torch.Size([4, 256, 9216]) 256527 0.0625
+original output False 2784566 6.0
+tile8192 output True 0 0.0
+tile8192+half output True 0 0.0
+post_cleanup_allocated_bytes 0
