@@ -1,0 +1,89 @@
+{
+  "G1": true,
+  "G7": true,
+  "active_energy_J": 7019.86134839042,
+  "arms": {
+    "CONTGATE-128": {
+      "G2_32": false,
+      "G4": false,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "CONTGATE-32": {
+      "G2_32": true,
+      "G4": false,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "FIFO-128": {
+      "G2_32": false,
+      "G4": true,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "FIFO-32": {
+      "G2_32": false,
+      "G4": true,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "SPANCONF-128": {
+      "G2_32": false,
+      "G4": true,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "SPANCONF-32": {
+      "G2_32": true,
+      "G4": true,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    },
+    "TAU-SPANCONF-32": {
+      "G2_32": true,
+      "G4": true,
+      "G6": true,
+      "online_diffs": 0,
+      "paired_wins": 15,
+      "pooled_wins": 5,
+      "positions": 434110464,
+      "serving_bytes": 67104,
+      "serving_diffs": 0
+    }
+  },
+  "continuity": true,
+  "elapsed_s": 1491.946458147,
+  "max_distinct": 113,
+  "reference_diffs": 0,
+  "worker_energy_J": 84630.38858972162
+}
