@@ -38,7 +38,7 @@ The oracle rejects singular and indefinite matrices. With H = diag(1,0), g = (0,
 
 ## Measured LOP3 image-classifier results (separate from the router proof)
 
-The exact kernel audit passes. All 12 kernels compile without register spills or local memory traffic. Bit-exact vote and predicate checks pass at every tested tail size. The fused bridge matches the reference on all 65,536 enumerated low-bit patterns (one bit per nibble, with the other bits held at two constants); this is not exhaustive over all 64-bit inputs. Telemetry checks pass: peak memory stays under the cap on every run and post-exit memory returns to zero.
+The exact kernel audit passes. All 12 kernels compile without register spills or local memory traffic. Bit-exact vote and predicate checks pass at every tested tail size. The fused bridge matches the reference on all 65,536 enumerated low-bit patterns (one bit per nibble, with the other bits held at two constants); this is not exhaustive over all 64-bit inputs. Telemetry checks pass: peak memory stays under the cap on every run and device memory after process exit was 2 MiB in each of the six archived runs, below the 50 MiB gate (the in-process PyTorch allocation at exit was zero).
 
 The pack-charged end-to-end speed gate fails. At batch 65536 the packed path runs at 0.86x the fp16 baseline (95% CI 0.863 to 0.866). At batch 262144 it runs at 0.86x (95% CI 0.862 to 0.869). The old-packer/new-packer speed ratio (pack_base / pack) is 0.96 at batch 65536 and 1.08 at 262144; both fail the 2x packer-speedup gate. At 262144, the new packer alone takes about 2089 us versus 267 us for the kernel, showing that packing dominates the measured path. Repacking on every call erases the kernel-level gain.
 
@@ -60,6 +60,7 @@ python3 -I -B run_seed.py 44 --out-dir "$OUT"
 python3 -I -B run_seed.py vector --out-dir "$OUT"
 python3 -I -B run_seed.py tiled --out-dir "$OUT"
 python3 -I -B run_seed.py width40 --out-dir "$OUT"
+python3 -I -B score.py "$OUT" --write
 python3 -I -B score.py "$OUT"
 ```
 
