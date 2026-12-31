@@ -1,0 +1,4147 @@
+{
+  "requests": [
+    {
+      "state": "Parcel Red has fee 10 and days 1. Parcel Blue has fee 8 and days 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 22 and days 1. Parcel Blue has fee 5 and days 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 10 and days 8. Parcel Blue has fee 24 and days 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 4 and days 5. Parcel Blue has fee 5 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 2 and days 3. Parcel Blue has fee 9 and days 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 8 and days 8. Parcel Blue has fee 14 and days 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 19 and days 4. Parcel Blue has fee 16 and days 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 22 and days 7. Parcel Blue has fee 12 and days 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 8 and days 7. Parcel Blue has fee 16 and days 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 22 and days 2. Parcel Blue has fee 9 and days 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 5 and days 8. Parcel Blue has fee 13 and days 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 10 and days 6. Parcel Blue has fee 11 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 5 and days 6. Parcel Blue has fee 22 and days 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 3 and days 8. Parcel Blue has fee 12 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 12 and days 2. Parcel Blue has fee 3 and days 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 15 and days 8. Parcel Blue has fee 11 and days 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 8 and days 7. Parcel Blue has fee 8 and days 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 10 and days 7. Parcel Blue has fee 8 and days 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 9 and days 4. Parcel Blue has fee 23 and days 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 13 and days 5. Parcel Blue has fee 8 and days 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 4 and days 2. Parcel Blue has fee 7 and days 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 12 and days 6. Parcel Blue has fee 5 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 7 and days 5. Parcel Blue has fee 17 and days 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 7 and days 7. Parcel Blue has fee 18 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 11 and days 8. Parcel Blue has fee 23 and days 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 24 and days 2. Parcel Blue has fee 17 and days 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 4 and days 8. Parcel Blue has fee 14 and days 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 8 and days 4. Parcel Blue has fee 2 and days 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 7 and days 6. Parcel Blue has fee 16 and days 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 19 and days 8. Parcel Blue has fee 7 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 3 and days 4. Parcel Blue has fee 14 and days 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Parcel Red has fee 14 and days 7. Parcel Blue has fee 21 and days 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which parcel should I choose? Minimize the fee plus twice the number of days.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 22 and cost 3. Project Blue has benefit 7 and cost 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 11 and cost 3. Project Blue has benefit 24 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 10 and cost 5. Project Blue has benefit 8 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 9 and cost 3. Project Blue has benefit 17 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 19 and cost 6. Project Blue has benefit 2 and cost 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 16 and cost 6. Project Blue has benefit 22 and cost 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 24 and cost 9. Project Blue has benefit 15 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 24 and cost 5. Project Blue has benefit 21 and cost 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 16 and cost 1. Project Blue has benefit 3 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 5 and cost 5. Project Blue has benefit 22 and cost 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 15 and cost 6. Project Blue has benefit 5 and cost 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 3 and cost 2. Project Blue has benefit 10 and cost 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 22 and cost 9. Project Blue has benefit 13 and cost 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 5 and cost 9. Project Blue has benefit 15 and cost 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 19 and cost 9. Project Blue has benefit 2 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 7 and cost 7. Project Blue has benefit 4 and cost 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 23 and cost 6. Project Blue has benefit 3 and cost 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 12 and cost 7. Project Blue has benefit 19 and cost 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 21 and cost 5. Project Blue has benefit 4 and cost 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 4 and cost 8. Project Blue has benefit 17 and cost 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 9 and cost 4. Project Blue has benefit 2 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 12 and cost 1. Project Blue has benefit 15 and cost 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 17 and cost 7. Project Blue has benefit 13 and cost 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 7 and cost 8. Project Blue has benefit 3 and cost 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 17 and cost 6. Project Blue has benefit 12 and cost 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 3 and cost 1. Project Blue has benefit 14 and cost 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 24 and cost 7. Project Blue has benefit 15 and cost 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 3 and cost 4. Project Blue has benefit 18 and cost 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 19 and cost 2. Project Blue has benefit 9 and cost 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 10 and cost 8. Project Blue has benefit 13 and cost 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 16 and cost 7. Project Blue has benefit 14 and cost 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Project Red has benefit 13 and cost 1. Project Blue has benefit 20 and cost 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which project should I choose? Maximize benefit minus cost.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 8 and monthly rate 1. Contract Blue has months 16 and monthly rate 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 8 and monthly rate 8. Contract Blue has months 4 and monthly rate 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 22 and monthly rate 3. Contract Blue has months 15 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 10 and monthly rate 4. Contract Blue has months 6 and monthly rate 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 5 and monthly rate 7. Contract Blue has months 17 and monthly rate 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 22 and monthly rate 6. Contract Blue has months 8 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 9 and monthly rate 3. Contract Blue has months 15 and monthly rate 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 19 and monthly rate 7. Contract Blue has months 14 and monthly rate 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 10 and monthly rate 1. Contract Blue has months 5 and monthly rate 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 19 and monthly rate 6. Contract Blue has months 7 and monthly rate 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 13 and monthly rate 1. Contract Blue has months 12 and monthly rate 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 11 and monthly rate 6. Contract Blue has months 16 and monthly rate 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 15 and monthly rate 3. Contract Blue has months 14 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 15 and monthly rate 4. Contract Blue has months 7 and monthly rate 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 4 and monthly rate 3. Contract Blue has months 24 and monthly rate 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 3 and monthly rate 9. Contract Blue has months 9 and monthly rate 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 19 and monthly rate 1. Contract Blue has months 19 and monthly rate 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 20 and monthly rate 8. Contract Blue has months 9 and monthly rate 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 5 and monthly rate 7. Contract Blue has months 20 and monthly rate 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 5 and monthly rate 7. Contract Blue has months 10 and monthly rate 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 18 and monthly rate 4. Contract Blue has months 14 and monthly rate 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 15 and monthly rate 9. Contract Blue has months 4 and monthly rate 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 4 and monthly rate 5. Contract Blue has months 11 and monthly rate 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 23 and monthly rate 6. Contract Blue has months 10 and monthly rate 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 14 and monthly rate 3. Contract Blue has months 23 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 23 and monthly rate 6. Contract Blue has months 9 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 2 and monthly rate 6. Contract Blue has months 22 and monthly rate 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 8 and monthly rate 6. Contract Blue has months 6 and monthly rate 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 19 and monthly rate 3. Contract Blue has months 20 and monthly rate 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 11 and monthly rate 3. Contract Blue has months 2 and monthly rate 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 2 and monthly rate 9. Contract Blue has months 20 and monthly rate 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Contract Red has months 15 and monthly rate 8. Contract Blue has months 20 and monthly rate 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which contract should I choose? Minimize the total cost over the term.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 24 and changes 1. Route Blue has minutes 24 and changes 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 15 and changes 7. Route Blue has minutes 24 and changes 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 17 and changes 2. Route Blue has minutes 11 and changes 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 12 and changes 4. Route Blue has minutes 14 and changes 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 9 and changes 5. Route Blue has minutes 14 and changes 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 18 and changes 5. Route Blue has minutes 7 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 11 and changes 3. Route Blue has minutes 7 and changes 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 6 and changes 4. Route Blue has minutes 9 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 6 and changes 8. Route Blue has minutes 10 and changes 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 17 and changes 5. Route Blue has minutes 11 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 12 and changes 2. Route Blue has minutes 20 and changes 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 24 and changes 5. Route Blue has minutes 12 and changes 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 21 and changes 1. Route Blue has minutes 23 and changes 6.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 9 and changes 7. Route Blue has minutes 12 and changes 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 15 and changes 1. Route Blue has minutes 12 and changes 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 3 and changes 8. Route Blue has minutes 23 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 9 and changes 7. Route Blue has minutes 10 and changes 8.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 12 and changes 9. Route Blue has minutes 10 and changes 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 2 and changes 6. Route Blue has minutes 23 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 16 and changes 7. Route Blue has minutes 20 and changes 1.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 18 and changes 1. Route Blue has minutes 21 and changes 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 22 and changes 4. Route Blue has minutes 2 and changes 4.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 23 and changes 4. Route Blue has minutes 8 and changes 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 7 and changes 7. Route Blue has minutes 18 and changes 3.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 9 and changes 6. Route Blue has minutes 21 and changes 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 17 and changes 7. Route Blue has minutes 18 and changes 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 5 and changes 6. Route Blue has minutes 12 and changes 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 4 and changes 5. Route Blue has minutes 8 and changes 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 5 and changes 8. Route Blue has minutes 7 and changes 9.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 7 and changes 9. Route Blue has minutes 23 and changes 2.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 17 and changes 4. Route Blue has minutes 3 and changes 7.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    },
+    {
+      "state": "Route Red has minutes 7 and changes 9. Route Blue has minutes 11 and changes 5.",
+      "questions": {
+        "selection": {
+          "type": "choice",
+          "instructions": "Which route should I choose? Minimize minutes plus five minutes per change.",
+          "criteria": {
+            "red": "Choose Red",
+            "blue": "Choose Blue"
+          }
+        }
+      }
+    }
+  ],
+  "answers": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "scores": {
+    "bf16": [
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.0002611903190957194,
+        0.9997388096809043
+      ],
+      [
+        0.9991704108116409,
+        0.0008295891883591028
+      ],
+      [
+        0.0003053489321118595,
+        0.999694651067888
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.044680870272650205,
+        0.9553191297273498
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.004905405705722035,
+        0.9950945942942779
+      ],
+      [
+        0.9997305208444413,
+        0.00026947915555885544
+      ],
+      [
+        0.0002780309638775155,
+        0.9997219690361224
+      ],
+      [
+        0.9525741268224334,
+        0.04742587317756679
+      ],
+      [
+        0.00028685408238746286,
+        0.9997131459176125
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.03514484640079327,
+        0.9648551535992067
+      ],
+      [
+        0.30735801686526387,
+        0.6926419831347361
+      ],
+      [
+        0.30735801686526387,
+        0.6926419831347361
+      ],
+      [
+        0.9995557816410785,
+        0.0004442183589214343
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9997621779493597,
+        0.00023782205064034188
+      ],
+      [
+        0.9669140216112958,
+        0.033085978388704126
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.28140560742914383,
+        0.7185943925708561
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.33458944125318596,
+        0.665410558746814
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.22270013882530884,
+        0.7772998611746911
+      ],
+      [
+        0.9966233876182606,
+        0.0033766123817395013
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.9997219690361224,
+        0.0002780309638775155
+      ],
+      [
+        0.010328152519305191,
+        0.9896718474806949
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.8354835371034369,
+        0.1645164628965632
+      ],
+      [
+        0.00040448149784208087,
+        0.9995955185021579
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.0018102110262026487,
+        0.9981897889737974
+      ],
+      [
+        0.991422514586288,
+        0.008577485413711986
+      ],
+      [
+        0.0002611903190957194,
+        0.9997388096809043
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.000487857122782266,
+        0.9995121428772178
+      ],
+      [
+        0.9997305208444413,
+        0.00026947915555885544
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.000295957113513077,
+        0.999704042886487
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00028685408238746286,
+        0.9997131459176125
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.9553191297273498,
+        0.044680870272650205
+      ],
+      [
+        0.999480695135505,
+        0.000519304864494927
+      ],
+      [
+        0.00025315637215092633,
+        0.9997468436278489
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9919380084717284,
+        0.008061991528271641
+      ],
+      [
+        0.00032503584523654725,
+        0.9996749641547633
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.7981867777396212,
+        0.20181322226037882
+      ],
+      [
+        0.9770226300899744,
+        0.02297736991002561
+      ],
+      [
+        0.9995271455654797,
+        0.0004728544345203107
+      ],
+      [
+        0.0007554056327295276,
+        0.9992445943672705
+      ],
+      [
+        0.9989350373279441,
+        0.0010649626720559452
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.9995694429186754,
+        0.00043055708132461493
+      ],
+      [
+        0.0027149854690051763,
+        0.9972850145309949
+      ],
+      [
+        0.9241418199787566,
+        0.07585818002124356
+      ],
+      [
+        0.05033063259747688,
+        0.9496693674025232
+      ],
+      [
+        0.9993332976907565,
+        0.0006667023092435894
+      ],
+      [
+        0.0038244836446372104,
+        0.9961755163553627
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.7772998611746911,
+        0.22270013882530884
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.09009299396195182,
+        0.9099070060380482
+      ],
+      [
+        0.7549149868676283,
+        0.24508501313237172
+      ],
+      [
+        0.04208772791561884,
+        0.9579122720843811
+      ],
+      [
+        0.9994966644245472,
+        0.0005033355754528115
+      ],
+      [
+        0.0005357805383473944,
+        0.9994642194616526
+      ],
+      [
+        0.9974490875787134,
+        0.002550912421286719
+      ],
+      [
+        0.01590639171181471,
+        0.9840936082881853
+      ],
+      [
+        0.9991959140643708,
+        0.0008040859356292355
+      ],
+      [
+        0.0009110511944006454,
+        0.9990889488055994
+      ],
+      [
+        0.9808759632491112,
+        0.019124036750888904
+      ],
+      [
+        0.008577485413711986,
+        0.991422514586288
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.002550912421286719,
+        0.9974490875787134
+      ],
+      [
+        0.991422514586288,
+        0.008577485413711986
+      ],
+      [
+        0.007121428745735101,
+        0.9928785712542649
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.4073334000459302,
+        0.5926665999540697
+      ],
+      [
+        0.5926665999540697,
+        0.4073334000459302
+      ],
+      [
+        0.001367025645656356,
+        0.9986329743543437
+      ],
+      [
+        0.9995826842393223,
+        0.0004173157606777201
+      ],
+      [
+        0.00043055708132461493,
+        0.9995694429186754
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.000295957113513077,
+        0.999704042886487
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.0002780309638775155,
+        0.9997219690361224
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.00912563738918052,
+        0.9908743626108194
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.0003053489321118595,
+        0.999694651067888
+      ],
+      [
+        0.9970189672701452,
+        0.0029810327298548972
+      ],
+      [
+        0.01495708659314999,
+        0.98504291340685
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.19193278644723683,
+        0.8080672135527632
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.9919380084717284,
+        0.008061991528271641
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.00025315637215092633,
+        0.9997468436278489
+      ],
+      [
+        0.9965165758069192,
+        0.0034834241930806675
+      ],
+      [
+        0.0009697519677825861,
+        0.9990302480322174
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.00032503584523654725,
+        0.9996749641547633
+      ],
+      [
+        0.37754066879814546,
+        0.6224593312018546
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0008830458477845482,
+        0.9991169541522155
+      ],
+      [
+        0.9525741268224334,
+        0.04742587317756679
+      ],
+      [
+        0.0004173157606777201,
+        0.9995826842393223
+      ]
+    ],
+    "v3": [
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.0002611903190957194,
+        0.9997388096809043
+      ],
+      [
+        0.9980732653366725,
+        0.0019267346633274755
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.007121428745735101,
+        0.9928785712542649
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.005911068856243796,
+        0.9940889311437562
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.0002780309638775155,
+        0.9997219690361224
+      ],
+      [
+        0.7549149868676283,
+        0.24508501313237172
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9997546305194572,
+        0.0002453694805426224
+      ],
+      [
+        0.011687257995694434,
+        0.9883127420043056
+      ],
+      [
+        0.1645164628965632,
+        0.8354835371034369
+      ],
+      [
+        0.5467381519846138,
+        0.45326184801538616
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.9997621779493597,
+        0.00023782205064034188
+      ],
+      [
+        0.9579122720843811,
+        0.04208772791561884
+      ],
+      [
+        0.9997468436278489,
+        0.00025315637215092633
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9997219690361224,
+        0.0002780309638775155
+      ],
+      [
+        0.19193278644723683,
+        0.8080672135527632
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.23370635691404026,
+        0.7662936430859597
+      ],
+      [
+        0.9990600561193372,
+        0.0009399438806628558
+      ],
+      [
+        0.13296424019782924,
+        0.8670357598021706
+      ],
+      [
+        0.991422514586288,
+        0.008577485413711986
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9997621779493597,
+        0.00023782205064034188
+      ],
+      [
+        0.002323162522631283,
+        0.9976768374773688
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.000487857122782266,
+        0.9995121428772178
+      ],
+      [
+        0.6224593312018546,
+        0.37754066879814546
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.002889581017773627,
+        0.9971104189822263
+      ],
+      [
+        0.9399133498259924,
+        0.06008665017400762
+      ],
+      [
+        0.0002453694805426224,
+        0.9997546305194572
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.0005357805383473944,
+        0.9994642194616526
+      ],
+      [
+        0.9997468436278489,
+        0.00025315637215092633
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00043055708132461493,
+        0.9995694429186754
+      ],
+      [
+        0.9997694932780068,
+        0.0002305067219931397
+      ],
+      [
+        0.0004173157606777201,
+        0.9995826842393223
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.000295957113513077,
+        0.999704042886487
+      ],
+      [
+        0.9997546305194572,
+        0.0002453694805426224
+      ],
+      [
+        0.00031503869408133935,
+        0.9996849613059188
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.98504291340685,
+        0.01495708659314999
+      ],
+      [
+        0.99899949559909,
+        0.0010005044009099887
+      ],
+      [
+        0.0002780309638775155,
+        0.9997219690361224
+      ],
+      [
+        0.9993332976907565,
+        0.0006667023092435894
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.9890130573694068,
+        0.010986942630593181
+      ],
+      [
+        0.0003053489321118595,
+        0.999694651067888
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.9648551535992067,
+        0.03514484640079327
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.0006263341581094201,
+        0.9993736658418905
+      ],
+      [
+        0.9990302480322174,
+        0.0009697519677825861
+      ],
+      [
+        0.013222821752305148,
+        0.9867771782476948
+      ],
+      [
+        0.9994296842929216,
+        0.0005703157070783359
+      ],
+      [
+        0.01691491326672651,
+        0.9830850867332734
+      ],
+      [
+        0.6370307944803831,
+        0.3629692055196168
+      ],
+      [
+        0.06008665017400762,
+        0.9399133498259924
+      ],
+      [
+        0.9991440993632549,
+        0.0008559006367452269
+      ],
+      [
+        0.011687257995694434,
+        0.9883127420043056
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.18242552380635632,
+        0.8175744761936437
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.2689414213699951,
+        0.7310585786300049
+      ],
+      [
+        0.18242552380635632,
+        0.8175744761936437
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.999541687099365,
+        0.00045831290063503817
+      ],
+      [
+        0.0005884088185569387,
+        0.9994115911814431
+      ],
+      [
+        0.9284088005554476,
+        0.07159119944455247
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.9991704108116409,
+        0.0008295891883591028
+      ],
+      [
+        0.001455062938532843,
+        0.9985449370614672
+      ],
+      [
+        0.9196425311777929,
+        0.08035746882220708
+      ],
+      [
+        0.03514484640079327,
+        0.9648551535992067
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.00912563738918052,
+        0.9908743626108194
+      ],
+      [
+        0.6076631698328917,
+        0.3923368301671084
+      ],
+      [
+        0.010328152519305191,
+        0.9896718474806949
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.7549149868676283,
+        0.24508501313237172
+      ],
+      [
+        0.08035746882220708,
+        0.9196425311777929
+      ],
+      [
+        0.0012448433020883743,
+        0.9987551566979116
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9997219690361224,
+        0.0002780309638775155
+      ],
+      [
+        0.0002780309638775155,
+        0.9997219690361224
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.010986942630593181,
+        0.9890130573694068
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9830850867332734,
+        0.01691491326672651
+      ],
+      [
+        0.029312230751356316,
+        0.9706877692486436
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9997219690361224,
+        0.0002780309638775155
+      ],
+      [
+        0.20181322226037882,
+        0.7981867777396212
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9953904278206259,
+        0.004609572179374208
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00025315637215092633,
+        0.9997468436278489
+      ],
+      [
+        0.9975273768433653,
+        0.0024726231566347748
+      ],
+      [
+        0.0007554056327295276,
+        0.9992445943672705
+      ],
+      [
+        0.9997305208444413,
+        0.00026947915555885544
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.4378234991142019,
+        0.5621765008857981
+      ],
+      [
+        0.0005357805383473944,
+        0.9994642194616526
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.0012065897122463891,
+        0.9987934102877537
+      ],
+      [
+        0.9688561694652216,
+        0.031143830534778462
+      ],
+      [
+        0.00043055708132461493,
+        0.9995694429186754
+      ]
+    ],
+    "nf": [
+      [
+        0.9992903296008995,
+        0.0007096703991005882
+      ],
+      [
+        0.00028685408238746286,
+        0.9997131459176125
+      ],
+      [
+        0.9993332976907565,
+        0.0006667023092435894
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.2689414213699951,
+        0.7310585786300049
+      ],
+      [
+        0.9993537967092804,
+        0.000646203290719727
+      ],
+      [
+        0.004905405705722035,
+        0.9950945942942779
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9755769099458929,
+        0.024423090054107213
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.11920292202211755,
+        0.8807970779778823
+      ],
+      [
+        0.14804719803168948,
+        0.8519528019683106
+      ],
+      [
+        0.19193278644723683,
+        0.8080672135527632
+      ],
+      [
+        0.9995694429186754,
+        0.00043055708132461493
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.8933094060543487,
+        0.10669059394565118
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.6076631698328917,
+        0.3923368301671084
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.044680870272650205,
+        0.9553191297273498
+      ],
+      [
+        0.999541687099365,
+        0.00045831290063503817
+      ],
+      [
+        0.24508501313237172,
+        0.7549149868676283
+      ],
+      [
+        0.998012225787616,
+        0.001987774212383911
+      ],
+      [
+        0.00035697063503765833,
+        0.9996430293649623
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.07585818002124356,
+        0.9241418199787566
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.0005357805383473944,
+        0.9994642194616526
+      ],
+      [
+        0.9740426428022031,
+        0.02595735719779685
+      ],
+      [
+        0.0004728544345203107,
+        0.9995271455654797
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0062899021368924835,
+        0.9937100978631075
+      ],
+      [
+        0.9928785712542649,
+        0.007121428745735101
+      ],
+      [
+        0.000295957113513077,
+        0.999704042886487
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.0005357805383473944,
+        0.9994642194616526
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.00040448149784208087,
+        0.9995955185021579
+      ],
+      [
+        0.999541687099365,
+        0.00045831290063503817
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9996749641547633,
+        0.00032503584523654725
+      ],
+      [
+        0.00032503584523654725,
+        0.9996749641547633
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.9808759632491112,
+        0.019124036750888904
+      ],
+      [
+        0.9995557816410785,
+        0.0004442183589214343
+      ],
+      [
+        0.0002611903190957194,
+        0.9997388096809043
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.9890130573694068,
+        0.010986942630593181
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.8991213772699436,
+        0.10087862273005653
+      ],
+      [
+        0.9859363729567544,
+        0.014063627043245474
+      ],
+      [
+        0.9995121428772178,
+        0.000487857122782266
+      ],
+      [
+        0.0008559006367452269,
+        0.9991440993632549
+      ],
+      [
+        0.9986749775827868,
+        0.0013250224172131609
+      ],
+      [
+        0.02297736991002561,
+        0.9770226300899744
+      ],
+      [
+        0.9994966644245472,
+        0.0005033355754528115
+      ],
+      [
+        0.007121428745735101,
+        0.9928785712542649
+      ],
+      [
+        0.8872045937171068,
+        0.11279540628289324
+      ],
+      [
+        0.10669059394565118,
+        0.8933094060543487
+      ],
+      [
+        0.9991169541522155,
+        0.0008830458477845482
+      ],
+      [
+        0.020332353342658753,
+        0.9796676466573412
+      ],
+      [
+        0.9995826842393223,
+        0.0004173157606777201
+      ],
+      [
+        0.5156199157230156,
+        0.48438008427698437
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.28140560742914383,
+        0.7185943925708561
+      ],
+      [
+        0.22270013882530884,
+        0.7772998611746911
+      ],
+      [
+        0.007577241267860811,
+        0.9924227587321393
+      ],
+      [
+        0.9994642194616526,
+        0.0005357805383473944
+      ],
+      [
+        0.0006263341581094201,
+        0.9993736658418905
+      ],
+      [
+        0.9740426428022031,
+        0.02595735719779685
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.9987156918798661,
+        0.0012843081201339697
+      ],
+      [
+        0.0011695102650555148,
+        0.9988304897349445
+      ],
+      [
+        0.8596637505099167,
+        0.1403362494900832
+      ],
+      [
+        0.019124036750888904,
+        0.9808759632491112
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.9046505351008906,
+        0.0953494648991095
+      ],
+      [
+        0.04208772791561884,
+        0.9579122720843811
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.7981867777396212,
+        0.20181322226037882
+      ],
+      [
+        0.20181322226037882,
+        0.7981867777396212
+      ],
+      [
+        0.001754614410099487,
+        0.9982453855899006
+      ],
+      [
+        0.9995694429186754,
+        0.00043055708132461493
+      ],
+      [
+        0.0005527786369235996,
+        0.9994472213630764
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.00032503584523654725,
+        0.9996749641547633
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.013222821752305148,
+        0.9867771782476948
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9924227587321393,
+        0.007577241267860811
+      ],
+      [
+        0.01495708659314999,
+        0.98504291340685
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.0004442183589214343,
+        0.9995557816410785
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.24508501313237172,
+        0.7549149868676283
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.9706877692486436,
+        0.029312230751356316
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.00032503584523654725,
+        0.9996749641547633
+      ],
+      [
+        0.9883127420043056,
+        0.011687257995694434
+      ],
+      [
+        0.004070137715896127,
+        0.995929862284104
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.5926665999540697,
+        0.4073334000459302
+      ],
+      [
+        0.0010005044009099887,
+        0.99899949559909
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.0018675659778932805,
+        0.9981324340221067
+      ],
+      [
+        0.8872045937171068,
+        0.11279540628289324
+      ],
+      [
+        0.000646203290719727,
+        0.9993537967092804
+      ]
+    ],
+    "v5": [
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.00034599160317821547,
+        0.9996540083968218
+      ],
+      [
+        0.9983515170581486,
+        0.0016484829418512883
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.05033063259747688,
+        0.9496693674025232
+      ],
+      [
+        0.9995955185021579,
+        0.00040448149784208087
+      ],
+      [
+        0.005554924703691103,
+        0.994445075296309
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.9433475746920261,
+        0.05665242530797383
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.05033063259747688,
+        0.9496693674025232
+      ],
+      [
+        0.19193278644723683,
+        0.8080672135527632
+      ],
+      [
+        0.18242552380635632,
+        0.8175744761936437
+      ],
+      [
+        0.9995121428772178,
+        0.000487857122782266
+      ],
+      [
+        0.0004442183589214343,
+        0.9995557816410785
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.9399133498259924,
+        0.06008665017400762
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.25683199138751883,
+        0.7431680086124811
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.5621765008857981,
+        0.4378234991142019
+      ],
+      [
+        0.999541687099365,
+        0.00045831290063503817
+      ],
+      [
+        0.09009299396195182,
+        0.9099070060380482
+      ],
+      [
+        0.995929862284104,
+        0.004070137715896127
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9997219690361224,
+        0.0002780309638775155
+      ],
+      [
+        0.0062899021368924835,
+        0.9937100978631075
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0005703157070783359,
+        0.9994296842929216
+      ],
+      [
+        0.7185943925708561,
+        0.28140560742914383
+      ],
+      [
+        0.000487857122782266,
+        0.9995121428772178
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0032730649706716308,
+        0.9967269350293284
+      ],
+      [
+        0.9626731126558706,
+        0.037326887344129464
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9996079582107623,
+        0.0003920417892376281
+      ],
+      [
+        0.0006070755804415096,
+        0.9993929244195585
+      ],
+      [
+        0.999704042886487,
+        0.000295957113513077
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9995826842393223,
+        0.0004173157606777201
+      ],
+      [
+        0.00045831290063503817,
+        0.999541687099365
+      ],
+      [
+        0.9997388096809043,
+        0.0002611903190957194
+      ],
+      [
+        0.0004728544345203107,
+        0.9995271455654797
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.0003682979260160596,
+        0.999631702073984
+      ],
+      [
+        0.999631702073984,
+        0.0003682979260160596
+      ],
+      [
+        0.9706877692486436,
+        0.029312230751356316
+      ],
+      [
+        0.9993121488449448,
+        0.000687851155055246
+      ],
+      [
+        0.00033535013046647816,
+        0.9996646498695336
+      ],
+      [
+        0.999480695135505,
+        0.000519304864494927
+      ],
+      [
+        0.00043055708132461493,
+        0.9995694429186754
+      ],
+      [
+        0.9770226300899744,
+        0.02297736991002561
+      ],
+      [
+        0.00040448149784208087,
+        0.9995955185021579
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0004173157606777201,
+        0.9995826842393223
+      ],
+      [
+        0.4378234991142019,
+        0.5621765008857981
+      ],
+      [
+        0.9740426428022031,
+        0.02595735719779685
+      ],
+      [
+        0.9993929244195585,
+        0.0006070755804415096
+      ],
+      [
+        0.0009399438806628558,
+        0.9990600561193372
+      ],
+      [
+        0.9989350373279441,
+        0.0010649626720559452
+      ],
+      [
+        0.01691491326672651,
+        0.9830850867332734
+      ],
+      [
+        0.9992903296008995,
+        0.0007096703991005882
+      ],
+      [
+        0.0675466911396291,
+        0.9324533088603709
+      ],
+      [
+        0.9099070060380482,
+        0.09009299396195182
+      ],
+      [
+        0.1732882059293266,
+        0.8267117940706734
+      ],
+      [
+        0.9991440993632549,
+        0.0008559006367452269
+      ],
+      [
+        0.06371499425196533,
+        0.9362850057480346
+      ],
+      [
+        0.9994642194616526,
+        0.0005357805383473944
+      ],
+      [
+        0.679178699175393,
+        0.32082130082460697
+      ],
+      [
+        0.9996849613059188,
+        0.00031503869408133935
+      ],
+      [
+        0.34864513533394575,
+        0.6513548646660542
+      ],
+      [
+        0.4378234991142019,
+        0.5621765008857981
+      ],
+      [
+        0.024423090054107213,
+        0.9755769099458929
+      ],
+      [
+        0.9993736658418905,
+        0.0006263341581094201
+      ],
+      [
+        0.0009697519677825861,
+        0.9990302480322174
+      ],
+      [
+        0.9740426428022031,
+        0.02595735719779685
+      ],
+      [
+        0.008577485413711986,
+        0.991422514586288
+      ],
+      [
+        0.9987934102877537,
+        0.0012065897122463891
+      ],
+      [
+        0.00263167397488458,
+        0.9973683260251155
+      ],
+      [
+        0.9284088005554476,
+        0.07159119944455247
+      ],
+      [
+        0.14804719803168948,
+        0.8519528019683106
+      ],
+      [
+        0.999541687099365,
+        0.00045831290063503817
+      ],
+      [
+        0.01691491326672651,
+        0.9830850867332734
+      ],
+      [
+        0.8267117940706734,
+        0.1732882059293266
+      ],
+      [
+        0.033085978388704126,
+        0.9669140216112958
+      ],
+      [
+        0.9995694429186754,
+        0.00043055708132461493
+      ],
+      [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      [
+        0.13296424019782924,
+        0.8670357598021706
+      ],
+      [
+        0.0018675659778932805,
+        0.9981324340221067
+      ],
+      [
+        0.9995826842393223,
+        0.0004173157606777201
+      ],
+      [
+        0.000487857122782266,
+        0.9995121428772178
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.0003920417892376281,
+        0.9996079582107623
+      ],
+      [
+        0.999694651067888,
+        0.0003053489321118595
+      ],
+      [
+        0.0003053489321118595,
+        0.999694651067888
+      ],
+      [
+        0.9996646498695336,
+        0.00033535013046647816
+      ],
+      [
+        0.019124036750888904,
+        0.9808759632491112
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9820137900379085,
+        0.017986209962091555
+      ],
+      [
+        0.017986209962091555,
+        0.9820137900379085
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9997131459176125,
+        0.00028685408238746286
+      ],
+      [
+        0.29421497216298875,
+        0.7057850278370112
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.9933071490757153,
+        0.006692850924284856
+      ],
+      [
+        0.00040448149784208087,
+        0.9995955185021579
+      ],
+      [
+        0.999620015485248,
+        0.0003799845147518645
+      ],
+      [
+        0.00028685408238746286,
+        0.9997131459176125
+      ],
+      [
+        0.991422514586288,
+        0.008577485413711986
+      ],
+      [
+        0.001987774212383911,
+        0.998012225787616
+      ],
+      [
+        0.9996540083968218,
+        0.00034599160317821547
+      ],
+      [
+        0.0003799845147518645,
+        0.999620015485248
+      ],
+      [
+        0.679178699175393,
+        0.32082130082460697
+      ],
+      [
+        0.0007554056327295276,
+        0.9992445943672705
+      ],
+      [
+        0.9996430293649623,
+        0.00035697063503765833
+      ],
+      [
+        0.001987774212383911,
+        0.998012225787616
+      ],
+      [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      [
+        0.0004728544345203107,
+        0.9995271455654797
+      ]
+    ]
+  },
+  "selected": "eq3",
+  "evidence": {
+    "bf16": {
+      "shared": [
+        10
+      ],
+      "first_hidden_change": 4.0,
+      "noncausal_layers": 34
+    },
+    "v3": {
+      "shared": [
+        10
+      ],
+      "first_hidden_change": 4.03125,
+      "noncausal_layers": 34
+    },
+    "nf": {
+      "shared": [
+        10
+      ],
+      "first_hidden_change": 3.72314453125,
+      "noncausal_layers": 34
+    },
+    "v5": {
+      "shared": [
+        10
+      ],
+      "first_hidden_change": 4.40625,
+      "noncausal_layers": 34
+    }
+  },
+  "input_sha": [
+    "41ab1d96bf5bf48bbb22fff4cc7f6a4a4564ff9a22f487e33d495e86c7cfbbde",
+    "6c5ff752a9a5800e2c9a37a1fab7b4bdbfe6d1cb2178210c260dfb39bb5bb3b8",
+    "720c04f4e58b275effaa33f7d9487145e9af59092559362512502a1f50a61b3a",
+    "0e115bf3ece4540e036682b67763428091c97e06ed8f76bed8c28723ac2f17da",
+    "dcd9bdf7b7ca410e390de6a36c24cf685240a877dbc5aee1fde19678ede65d42",
+    "af08ee50f66befb8f2d922a4d0a03124066b492c54d5ee689957beea1642e100",
+    "1dfa974757497bd68eb2518762cae8d4c2987220d6cdea2b0fdfb0bd820478c4",
+    "374f6db92def6c2c094204e1987922f24e56e9ebbe04852d3283965cb6704814",
+    "0a526191ce8392caa4763613d1c2703bae1b341181e59d7a2d689b26fcfecab0",
+    "b91cff26dd03bd53379d707656539585aaa2df4ed79b6219abae89cf48a75199",
+    "f73c8f729530942e053c44cb20ad3e594dd66ce882a0e01e77b7c66748cdec73",
+    "45816cc9263d9694c9aab4d8b3cb26ebec673416e1b670ddc645db012b7b7b0c",
+    "99c09614b31ef945697caa39f44e9e31e9a041bceec2400a0d3b9f2376bae760",
+    "0f632ef21b0d1787f632f8a78738f1f2a4a49acd30c9bc1579e46763dada08c5",
+    "008fbf5c6e2264b3d624cff4c038347c317f9d01e2f7a65655ea7c1f76f209ba",
+    "57cea4949d3b3db57d52eccdbc3aedb9fadc581ef7ed67bc18fedf9ce39e791a",
+    "4c6d9ffe7cca27b9609da5cb1148fe35d240f13938006680048af7f307c35f48",
+    "e8142d98db5eb549318636ea7f51a19646febea6a85d35dc1482efa812410601",
+    "2936b4a1ed24d74406032c6ea684e28835a0142cccdd6a63c028b8530af7b92f",
+    "6836221f265c79b12c32ec4bcff22da0963a8c2c9928bd5ba4e910938a9d1cf5",
+    "5332c7d1b5a4978dcd3bcd9d2a09ca72f1d9942bc429e3c58458380a65620630",
+    "7e2a48a6df686f6ecc5736eef26c8857b9886e00f5c63cd2a59df8002b7d1218",
+    "1d1e86b0663263ba6a16d822877b2794d725077d093ff98826df4024951b1029",
+    "8d0a60905079ff755009070685938d3bddb583d9ee3113c5e79f7ab8e0650145",
+    "0ce601bf9a756af114a6d381756d7f936dcd34f3e8b74f54c0cb3e740624c084",
+    "fd98bd4bda961beba451a95c08c7220fe1eb18b0f666d9686aea530e38cae92d",
+    "21b4bec6b055c85dcec1beef6068c7f23caa838c465c5c8a3bc91ed88ec7eb00",
+    "82b82d770e51f35a5a44b0747da4e7ef994c59b83690fc970e2785aa743014c4",
+    "7c7786826995dba82a3be37e684afc1c8ba1f9fb735fb55b0d1dc9ca8d594f96",
+    "f9f975a312043be41c20b95e2dec9ceba2d95a477a8c837de5bbb6f98d637bc5",
+    "82b6cf864380f635ec583c34a63161cc327d53585e11204b5de9e1522904c377",
+    "5e1ab6081f801be09c9b53a91dead5242d47d865d15fd72149bcf1a662528ebd",
+    "cc175ca01f0de6c827cef5091e55265384f3500a534d1a5674627992db968a22",
+    "702be1047416efbdef95ee764b4ce4f4eda784eb54a113d258d39c2b7589ec9d",
+    "b5466ea781489fffb5e46ba3ea83ab1efe5b9482c693d498998d46e46069ab0b",
+    "7fe0aee6acec2b3d55d1d817920bb84d9a8edeba8fde8da15c15de789715b8e1",
+    "e23171d016e6c8ab83ac863b77f3104932872f3c2b4fd4a61b44a6acc61049cd",
+    "fa5b43b81d9ac020eb9344f7f611f5b23fc1d614cb01775338e356631e0485bc",
+    "c2b85c348c30844c8bb6af27c44058d63188eefc26f613ef39fd64eaa16a0227",
+    "31fd7fa6dead154d335353aaa2706fea11497fbeb37a6f4ab662257a44413d4c",
+    "cb30b20b3e78767e59bc8f14d2ef2e58c3ae1e1ba47c88fa1eb502aa36218f1d",
+    "002505029c946cfb41d856a2bf48d5a8b5a41328e09962240ae5d3529d1a9fd8",
+    "185c78a6ecb9fdc1ca19d9f82817b60213ac8f9221b8b35cbef0b1552d74d622",
+    "cac24029cb70a79ba3f1ed7270e3dba3428ff9a97252c0edc208d80b225127ae",
+    "20cbcad59bb906d860adfece0f5debc17a9762bdc9ec5b6cc6f5e6086f03a61a",
+    "4f4d90cc724e9f05bd57496f1620001dccf2fa7f4995f03d47f5689d4a0e1d4d",
+    "845eaeab75e5b5855d2649a291744728b349665ea5d257a4d862fb50cf7d7f95",
+    "beae6a185d41e2769bae4ab67a7481ef9c1c854e42d1052f091156a07d524cfe",
+    "43c5d244cefef078fdd87583937748264fdf759cd1847bef3c53fa2d1d5c697b",
+    "b8ae79797868e1eefd49ae20e0c5d70097e510b5e18e11d580b41b95ad6ae56c",
+    "c146c99b8bc6cac96a5068e8c1509966339eac84eaf9cddf4d1421b38f6faab5",
+    "5af605afcc984f965589ad31c215e532991f84882091d9e4a4cf66dca74d7532",
+    "31ea53585a39948876192bcd861c87e462f9871f62ae6c95044198545a863e4b",
+    "420b4d8060200787203cb5f0d6e310e413a62c83f50673d1708835f82259bb39",
+    "2bf2b1713737fce99f97fa2314eb84a083551dead98c99493682b1441e8fae39",
+    "8a0e915dc5b7d4badd4ab5eedc9d16d75c8b807eaeb524f1d2c9703cf55a5635",
+    "792c699534ec670b4da181ba9cf123481919c2ff28604e677964596268525690",
+    "b0b5775cd280f37c7312275f2f800436ea83d376bf6a6475d5305c12a4581a75",
+    "0c60cdd9afda759adfae315872232549aba2dbc574de7acb14453436f49a0edb",
+    "26ae689ae7ef239d306d097facba8c333f12ba7563b3aedb68d4c61f9bcaf8a9",
+    "e2f0622a0a37fb7ce90d01b82df0561ecfc56e585d46380063454322aaff955b",
+    "115a7125177050981c4dcc1756481b995e2d1de9ee68605be788cd911a7d75ff",
+    "44e504c48a6c548c1f0aa7e520e4c8af27bf968feb72ae1c688dde4032340347",
+    "acb92ac1091fef413fd5fd04897a07384a149c3b3bd7c2c4a9c76a3eaf4401c5",
+    "bbc845ff991fc43bcc20098b3c4acc1600d34349e41c94744c24be3c5ef8a08d",
+    "458f555905231701764b90d3f44dcd451af83a9159676e1412bbf787270d6f08",
+    "ee5122f1224dd1421ad426d80cd8f4af492bc6d85be0bc7406760386487ec805",
+    "8aeae05ce5bcd89d1d0edfb03d96cc062531fc1c34922144de684bfd8636ea38",
+    "b5d63f4f9d6ae178dbd012e8fbbcedaa3b7d16e21ffdaca24c985817ebd6e5b4",
+    "d22545b66768690627b463a0f3f3d810a56f99a62e514554e93f6ddfc8effb0d",
+    "5fb012625b6d1d04dd1ab4047526315a53391d1f6ff0e11f117450726d34b135",
+    "9034a132c0a7ea2d5a73574e660fa1532ecad818fc81a70917c9c23b40b597cc",
+    "72e25ea914846288626a5a6d3aaf94d6028cdc2fd05183d0b9f190ef8dbdaf61",
+    "f491ae3e13c2fb091331d0099c5eb8ae5c963ee3f4c7cd3d252ffd6e120fb801",
+    "34ef804eb3edcfa6a80cab1934f2393ef238265ac9e172668f6184c80362c714",
+    "b4bc51c55258c1bf189c4387609aea2a7a3cda3470dff1173c8431c471ce60b6",
+    "f4e7a5ac397c719be4e33c13bc203ff09303e3c784d7e8c63fd1a633974c3043",
+    "6bdf83f6cf41a31b1e1926909dc090e371af82dae0ba6af3e85ab3f400cf26df",
+    "49553a9f3485555894983514bd6058f363bc74f51afee3fb3c7aa485e4fccc6e",
+    "fba7d1e35402dc2d08edad4f77a62bffe4b383497c22e25fe15975e1d5fe116d",
+    "da8df0d4dec019613058fcfde1b88d67c748880770b1418b27e82c4da38a410f",
+    "1074b89724696e76b71d0bb8e70ef0b6d4df389be027256d1fde84a500f16992",
+    "2ec6cd1d71f6fcb8b4e5ffed029e6476698deca898dfe3fab6c8a20572a39882",
+    "4e1625f955327a6b25fa45e0a89154d4976d4180aef570596c32169863eacaca",
+    "f9056c43bc2f233f3b6dfff8b1f7c38da5ba0e6815f0264422ccc6754e7d896e",
+    "343567668c294d0a66b7eccf2b02cc46ab2880a7ef615b4e882ca78882609b85",
+    "96745aced5a64343b510cdbbe662768a1a915e7bd6170e4c0f4b2c98240cd553",
+    "3ba245741f652efa1b4a9a144040f02fbbf8b375629c13e8d32045fca095a963",
+    "2607856630ac00a8c5db177df3dc3e3bd875758068cdb045283128c597e491e4",
+    "f6c4e8c75bc61ef533a3e3cbda35b3e32d9357a44ca0289769e592de2b95ccf0",
+    "75d773b98bb25bf21450c380407d236ddb9e36cddd2f74a2a13885e85731709a",
+    "e66685e57fd56e1cdb5d728e7a908920f0fbfc6d324ff0930dfee4feff17ad2b",
+    "064a1e36b351450b71f2eafce4da0eb111ef134bab0c33ba0d42bc9fb9736597",
+    "81e585da1265778a289e900a38eb8ebbe63bce4097af8dd912b1dfeac1bcf701",
+    "14978de2be6e2c4d63a15f525446a9049f8b8443a1463ef380736487b8cd71e7",
+    "07bf3a4adb4eae45f16b2102accd643dc5f9e0f5c1f2dd08c4a50e1614a32a33",
+    "ed6ad9545e31362625f8db969ddc935ad4620f844d10826c6e3204da8bab387f",
+    "b73544c792bb270378ca1ebd1a3376d2798d99547ce5d5d5493ca5c02852f696",
+    "92e7d5fe3fd53b7d1c7f765b01adfe1a279f1cda7fea9f21d43c92578017fa66",
+    "a400946bb24dcc3747e64632aada8cbebedcade09c8db9412c8e0674322a2f06",
+    "ff246491f7d9f288618059d7e5397cde208ca7c83c0cc9fdd2563454cb1fc6fd",
+    "dd8c8cf3864d6fd053b2e7239503b05fd6e2b0f33f6aedb976d4f4b5fd24163a",
+    "1dd263d4b1dd2e14fc87c0290e5e076b9ae6ea68ccc1f53daf3539f6da5c1c4b",
+    "b6cf894f935c616f09026047b8ad69302a20e82c6c9ef4054ea5ca013668fcd1",
+    "4d74aa1a428857e6003b44b71188a485b27738f2df8481648be8f5be459a55d7",
+    "53e875ccb71fc89979d85a3577252dffd018cb28ec6733aec54db8a7f5ba3072",
+    "524fa0ec7b6afd09858a028fe754132097ab6dda0a02c3ad56af1370fe915bdc",
+    "faaa0ca40b813d9f5d86071eb77d50ded486998e37e90bf89b36a24fda5c20bb",
+    "e56124afb6db7bf4825dc81dcdb92787543fc0739af4b348288861066990fbbe",
+    "b536514cc4707a9bbd2c04323d096aa578607128635f2cb9b8604f6506261cf9",
+    "1a6af26b26ec72426ace9d4b8d68a59dac39fde1a430fd73dd8f4d9dd858360e",
+    "66719d977522a1305e070f09cb420f3e03415a2bfee5bd17b10498efa7997e6c",
+    "2912791d96ad4095197d81380c0af98dd02a1c3bcb93cc3ccff84ea5ffef9c3e",
+    "0a8091881c986ca4ae5ab4806af3115f20ceaf2fba88b834dd292d9484ba65da",
+    "cf0728d932ddcdc2f9a436baf17818070295de6f2ca485fa1089830f226e1428",
+    "1313a77b52f6cde0e2e66b14c295f38f77f2690cddbe537853ff6d120ab8cd19",
+    "c9e47368adb6af0b7935d8684e986343f7058f8ae9819f08a34f3c348ad1bb3e",
+    "50b723ca3f0a77f132863144bacbffe005208000e9aee355ddcd4bea245d8a2b",
+    "27b13c12ee8feda978733b1a03dfaba3d6c69c1355af4c82a2aedd6548020a8f",
+    "28098b3c62c52f9c7b028a75a617a862fa1271c5a413683dec7f5fdf3492c964",
+    "bc4b970087034911e561b3d6e878ce86bf90a27e2bf8dc3c76a1b965ecdec6de",
+    "6696d725489dd34ace934cd1ec60c556d4dbf0d50bd215fbdda52bb1aa1c8a8c",
+    "eb120918cd008bb042c6092753bf2626b0ace3f3e1b85d4c7e253c3df0970f3d",
+    "2d677027595aca1c6b472f4008470a73aef5839d54797619f67eba3ed8bb88ad",
+    "2893ed3814148fb6dc49a45ca461d90f7f87774bdb8ebe257b86da85947b9f0d",
+    "7c274d53e163ae9c60a04737de42402e4d44ad3da72bc2833152545fd69a3e51",
+    "eac289f1401969a831b3754605e4e3fbcc7b90cadeab984e51116b5d731d3a17",
+    "1fd164e2935a69891b8d4cf76f36f845f55e5e61ecc2a5bd7ed1060c979d7c08"
+  ],
+  "lengths": [
+    152,
+    152,
+    153,
+    151,
+    151,
+    152,
+    153,
+    153,
+    152,
+    152,
+    152,
+    153,
+    152,
+    152,
+    152,
+    153,
+    151,
+    152,
+    152,
+    152,
+    151,
+    152,
+    152,
+    152,
+    153,
+    153,
+    152,
+    151,
+    152,
+    152,
+    152,
+    153,
+    146,
+    147,
+    146,
+    146,
+    146,
+    147,
+    147,
+    147,
+    146,
+    146,
+    146,
+    146,
+    147,
+    146,
+    146,
+    145,
+    146,
+    147,
+    146,
+    146,
+    145,
+    147,
+    147,
+    145,
+    147,
+    146,
+    147,
+    146,
+    146,
+    147,
+    147,
+    147,
+    151,
+    150,
+    152,
+    151,
+    151,
+    151,
+    151,
+    152,
+    151,
+    151,
+    152,
+    152,
+    152,
+    151,
+    151,
+    150,
+    152,
+    151,
+    151,
+    151,
+    152,
+    151,
+    151,
+    152,
+    152,
+    151,
+    151,
+    150,
+    152,
+    151,
+    151,
+    152,
+    150,
+    150,
+    150,
+    150,
+    149,
+    149,
+    149,
+    148,
+    149,
+    150,
+    150,
+    150,
+    150,
+    149,
+    150,
+    149,
+    149,
+    150,
+    149,
+    150,
+    150,
+    149,
+    149,
+    149,
+    149,
+    150,
+    149,
+    148,
+    148,
+    149,
+    149,
+    149
+  ]
+}
