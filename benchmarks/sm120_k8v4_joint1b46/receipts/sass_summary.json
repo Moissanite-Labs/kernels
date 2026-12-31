@@ -1,0 +1,319 @@
+{
+  "arch": "sm_120a",
+  "kernel_count": 34,
+  "total_f2fp": 511,
+  "total_hmma": 24,
+  "total_stl": 0,
+  "total_ldl": 0,
+  "flashdecode_k8v4_fwht_f2fp": 42,
+  "joint1b_tc_hmma": 24,
+  "joint1b_simt_f2fp": 18,
+  "kernels": [
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi2ELb1EEvPKfPvPfPyS4_m",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 51,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi3ELb1EEvPKfPvPfPyS4_m",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 51,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi1ELb1EEvPKfPvPfPyS4_m",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 51,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi1ELb0EEvPKfPvPfPyS4_m",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 3,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi3ELb0EEvPKfPvPfPyS4_m",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 3,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi2ELb0EEvPKfPvPfPyS4_m",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 3,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z17k_quant_kv_vec128ILi0ELb0EEvPKfPvPfPyS4_m",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_gemm_tc_joint1b46ILi128ELi16ELi8ELi1ELi2EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii",
+      "f2fp_count": 28,
+      "hmma_count": 16,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_gemm_tc_joint1b46ILi64ELi8ELi4ELi1ELi3EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii",
+      "f2fp_count": 28,
+      "hmma_count": 8,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z21k_flashdecode_combineILb0ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 21,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z21k_flashdecode_combineILb1ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 21,
+      "shfl_count": 48,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z21k_flashdecode_combineILb0ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 21,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z21k_flashdecode_combineILb1ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i",
+      "f2fp_count": 8,
+      "hmma_count": 0,
+      "mufu_ex2_count": 21,
+      "shfl_count": 48,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi1ELi3ELb1EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 42,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 78,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi1ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 42,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 30,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi3ELi1ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 42,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 30,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi3ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 82,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 30,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi2ELi2ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 82,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 30,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_flashdecode_splitILi0ELi0ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 11,
+      "shfl_count": 30,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z21k_test_codec_and_fwhtPiPfS0_",
+      "f2fp_count": 12,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 153,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z20k_swiglu_f32_to_bf16PKfP13__nv_bfloat16ii",
+      "f2fp_count": 1,
+      "hmma_count": 0,
+      "mufu_ex2_count": 1,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z22k_residual_f32_to_bf16PK13__nv_bfloat16PKfPS_i",
+      "f2fp_count": 1,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z15k_reduce_splitkPKfPfmi",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z24k_gemv_simt_joint1b46_b1PKhS0_PKtS0_PK6__halfS5_PKfPfffii",
+      "f2fp_count": 18,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 5,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z24k_pretransform_x_dual_tcPK13__nv_bfloat16P6__halfS3_Pffffii",
+      "f2fp_count": 4,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 9,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z26k_pretransform_x_dual_simtPK13__nv_bfloat16P6__halfS3_Pfii",
+      "f2fp_count": 4,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 9,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z15k_gemm_fp64_refPKfPK13__nv_bfloat16Pdiii",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z25k_dequant_joint1b46_nvfp4PKhS0_PKtS0_Pfffl",
+      "f2fp_count": 3,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 8,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z19k_pack_joint1b46_tcPKhS0_PKtS0_PhS3_PtS3_ii",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z23k_quant_joint1b46_nvfp4PKfPhS1_PtS1_ffl",
+      "f2fp_count": 25,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 23,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z29k_init_mixed_weights_and_bf16PfP13__nv_bfloat16lm",
+      "f2fp_count": 2,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z15k_inject_needlePKfPfii",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z14k_gen_qkv_distPfS_S_iiim",
+      "f2fp_count": 0,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    },
+    {
+      "symbol": "_Z23k_eval_attn_quality_f64PKfS0_S0_PKvS0_S2_S0_iiiiiPiPdS4_S4_S4_Pf",
+      "f2fp_count": 39,
+      "hmma_count": 0,
+      "mufu_ex2_count": 0,
+      "shfl_count": 0,
+      "stl_count": 0,
+      "ldl_count": 0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+-- SPDX-License-Identifier: Apache-2.0
+import K8V4SoftmaxTubeLaw
+
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_sub
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_value_upper_bound
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_value_lower_bound
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_value_lipschitz_envelope
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_constant_exact
+#print axioms K8V4SoftmaxTubeLaw.weightedSum_scale_weights
+#print axioms K8V4SoftmaxTubeLaw.logit_margin_shift_invariant
+#print axioms K8V4SoftmaxTubeLaw.key_margin_flip_iff
+#print axioms K8V4SoftmaxTubeLaw.wilkinson_tube_margin_preserved
+#print axioms K8V4SoftmaxTubeLaw.k4_cliff_vs_k8_preservation_and_v_linearity_witness
+#print axioms K8V4SoftmaxTubeLaw.split_kv_merge_exact
+#print axioms K8V4SoftmaxTubeLaw.hadamard_entry_sq
+#print axioms K8V4SoftmaxTubeLaw.hadamard_symm
+#print axioms K8V4SoftmaxTubeLaw.hadamard_gram_sylvester
+#print axioms K8V4SoftmaxTubeLaw.hadamard_orthog_d2
+#print axioms K8V4SoftmaxTubeLaw.hadamard_orthog_d4
+#print axioms K8V4SoftmaxTubeLaw.hadamard_orthog_d8
+#print axioms K8V4SoftmaxTubeLaw.hadamard_orthog_d16
+#print axioms K8V4SoftmaxTubeLaw.hadamard_orthog_d128
+#print axioms K8V4SoftmaxTubeLaw.hadamard_involution
+#print axioms K8V4SoftmaxTubeLaw.hadamard_inner_product_preservation
+#print axioms K8V4SoftmaxTubeLaw.hadamard_impulse_uniform_spread
+#print axioms K8V4SoftmaxTubeLaw.k8v4_nibble_pack_unpack_lo
+#print axioms K8V4SoftmaxTubeLaw.k8v4_nibble_pack_unpack_hi
+#print axioms K8V4SoftmaxTubeLaw.k8v4_nibble_unpack_pack_byte
+#print axioms K8V4SoftmaxTubeLaw.e2m1_symmetry_and_nonzero_distinct
+#print axioms K8V4SoftmaxTubeLaw.kv_byte_budget_exact_identities

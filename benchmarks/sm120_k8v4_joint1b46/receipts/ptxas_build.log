@@ -1,0 +1,171 @@
+ptxas info    : 56 bytes gmem
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi2ELb1EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi2ELb1EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 15.052 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi3ELb1EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi3ELb1EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 18.881 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi1ELb1EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi1ELb1EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 0 barriers
+ptxas info    : Compile time = 14.944 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi1ELb0EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi1ELb0EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 8.367 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi3ELb0EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi3ELb0EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 11.820 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi2ELb0EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi2ELb0EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 6.843 ms
+ptxas info    : Compiling entry function '_Z17k_quant_kv_vec128ILi0ELb0EEvPKfPvPfPyS4_m' for 'sm_120a'
+ptxas info    : Function properties for _Z17k_quant_kv_vec128ILi0ELb0EEvPKfPvPfPyS4_m
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, used 0 barriers
+ptxas info    : Compile time = 2.250 ms
+ptxas info    : Compiling entry function '_Z19k_gemm_tc_joint1b46ILi128ELi16ELi8ELi1ELi2EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_gemm_tc_joint1b46ILi128ELi16ELi8ELi1ELi2EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 75 registers, used 1 barriers, 20096 bytes smem
+ptxas info    : Compile time = 32.786 ms
+ptxas info    : Compiling entry function '_Z19k_gemm_tc_joint1b46ILi64ELi8ELi4ELi1ELi3EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_gemm_tc_joint1b46ILi64ELi8ELi4ELi1ELi3EEvPKhS1_PKtS1_PK6__halfS6_PKfPffiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 59 registers, used 1 barriers, 15072 bytes smem
+ptxas info    : Compile time = 29.835 ms
+ptxas info    : Compiling entry function '_Z21k_flashdecode_combineILb0ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_flashdecode_combineILb0ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 40.029 ms
+ptxas info    : Compiling entry function '_Z21k_flashdecode_combineILb1ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_flashdecode_combineILb1ELb0EEvPKfS1_S1_PfP13__nv_bfloat16i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 48.274 ms
+ptxas info    : Compiling entry function '_Z21k_flashdecode_combineILb0ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_flashdecode_combineILb0ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 39.982 ms
+ptxas info    : Compiling entry function '_Z21k_flashdecode_combineILb1ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_flashdecode_combineILb1ELb1EEvPKfS1_S1_PfP13__nv_bfloat16i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 76 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 48.694 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi1ELi3ELb1EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi1ELi3ELb1EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 88 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 50.807 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi1ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi1ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 88 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 43.405 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi3ELi1ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi3ELi1ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 44.804 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi3ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi3ELi3ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 44.367 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi2ELi2ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi2ELi2ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 86 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 41.490 ms
+ptxas info    : Compiling entry function '_Z19k_flashdecode_splitILi0ELi0ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_flashdecode_splitILi0ELi0ELb0EEvPKfPKvS1_S3_S1_PfS4_S4_iii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 95 registers, used 1 barriers, 8320 bytes smem
+ptxas info    : Compile time = 33.217 ms
+ptxas info    : Compiling entry function '_Z21k_test_codec_and_fwhtPiPfS0_' for 'sm_120a'
+ptxas info    : Function properties for _Z21k_test_codec_and_fwhtPiPfS0_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 0 barriers
+ptxas info    : Compile time = 225.647 ms
+ptxas info    : Compiling entry function '_Z20k_swiglu_f32_to_bf16PKfP13__nv_bfloat16ii' for 'sm_120a'
+ptxas info    : Function properties for _Z20k_swiglu_f32_to_bf16PKfP13__nv_bfloat16ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 7.565 ms
+ptxas info    : Compiling entry function '_Z22k_residual_f32_to_bf16PK13__nv_bfloat16PKfPS_i' for 'sm_120a'
+ptxas info    : Function properties for _Z22k_residual_f32_to_bf16PK13__nv_bfloat16PKfPS_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 1.313 ms
+ptxas info    : Compiling entry function '_Z15k_reduce_splitkPKfPfmi' for 'sm_120a'
+ptxas info    : Function properties for _Z15k_reduce_splitkPKfPfmi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 0 barriers
+ptxas info    : Compile time = 7.623 ms
+ptxas info    : Compiling entry function '_Z24k_gemv_simt_joint1b46_b1PKhS0_PKtS0_PK6__halfS5_PKfPfffii' for 'sm_120a'
+ptxas info    : Function properties for _Z24k_gemv_simt_joint1b46_b1PKhS0_PKtS0_PK6__halfS5_PKfPfffii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 8.377 ms
+ptxas info    : Compiling entry function '_Z24k_pretransform_x_dual_tcPK13__nv_bfloat16P6__halfS3_Pffffii' for 'sm_120a'
+ptxas info    : Function properties for _Z24k_pretransform_x_dual_tcPK13__nv_bfloat16P6__halfS3_Pffffii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, used 0 barriers
+ptxas info    : Compile time = 5.290 ms
+ptxas info    : Compiling entry function '_Z26k_pretransform_x_dual_simtPK13__nv_bfloat16P6__halfS3_Pfii' for 'sm_120a'
+ptxas info    : Function properties for _Z26k_pretransform_x_dual_simtPK13__nv_bfloat16P6__halfS3_Pfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 0 barriers
+ptxas info    : Compile time = 5.279 ms
+ptxas info    : Compiling entry function '_Z15k_gemm_fp64_refPKfPK13__nv_bfloat16Pdiii' for 'sm_120a'
+ptxas info    : Function properties for _Z15k_gemm_fp64_refPKfPK13__nv_bfloat16Pdiii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 11.631 ms
+ptxas info    : Compiling entry function '_Z25k_dequant_joint1b46_nvfp4PKhS0_PKtS0_Pfffl' for 'sm_120a'
+ptxas info    : Function properties for _Z25k_dequant_joint1b46_nvfp4PKhS0_PKtS0_Pfffl
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, used 0 barriers
+ptxas info    : Compile time = 4.699 ms
+ptxas info    : Compiling entry function '_Z19k_pack_joint1b46_tcPKhS0_PKtS0_PhS3_PtS3_ii' for 'sm_120a'
+ptxas info    : Function properties for _Z19k_pack_joint1b46_tcPKhS0_PKtS0_PhS3_PtS3_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 34 registers, used 0 barriers
+ptxas info    : Compile time = 7.844 ms
+ptxas info    : Compiling entry function '_Z23k_quant_joint1b46_nvfp4PKfPhS1_PtS1_ffl' for 'sm_120a'
+ptxas info    : Function properties for _Z23k_quant_joint1b46_nvfp4PKfPhS1_PtS1_ffl
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 37 registers, used 0 barriers
+ptxas info    : Compile time = 19.824 ms
+ptxas info    : Compiling entry function '_Z29k_init_mixed_weights_and_bf16PfP13__nv_bfloat16lm' for 'sm_120a'
+ptxas info    : Function properties for _Z29k_init_mixed_weights_and_bf16PfP13__nv_bfloat16lm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 8.316 ms
+ptxas info    : Compiling entry function '_Z15k_inject_needlePKfPfii' for 'sm_120a'
+ptxas info    : Function properties for _Z15k_inject_needlePKfPfii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 1 barriers, 512 bytes smem
+ptxas info    : Compile time = 5.699 ms
+ptxas info    : Compiling entry function '_Z14k_gen_qkv_distPfS_S_iiim' for 'sm_120a'
+ptxas info    : Function properties for _Z14k_gen_qkv_distPfS_S_iiim
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 0 barriers
+ptxas info    : Compile time = 42.722 ms
+ptxas info    : Compiling entry function '_Z23k_eval_attn_quality_f64PKfS0_S0_PKvS0_S2_S0_iiiiiPiPdS4_S4_S4_Pf' for 'sm_120a'
+ptxas info    : Function properties for _Z23k_eval_attn_quality_f64PKfS0_S0_PKvS0_S2_S0_iiiiiPiPdS4_S4_S4_Pf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 7680 bytes smem
+ptxas info    : Compile time = 157.214 ms
