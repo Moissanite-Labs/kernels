@@ -1,0 +1,20 @@
+{
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "sm": 86,
+  "memory": 8277196800,
+  "final_allocated_bytes": 0,
+  "peak_allocated_bytes": 429518848,
+  "start": 154205.964295043,
+  "end": 154779.626279612,
+  "seconds": 573.6619845690147,
+  "samples": 22778,
+  "units": 9562714,
+  "nvml_avg_power_w": 79.65950320515972,
+  "energy_wh_run": 12.693785749570477,
+  "energy_j_per_tok": 0.0047787300444678904,
+  "energy_tok_per_j": 209.2606175060365,
+  "energy_mj_per_vec": 4.77873004446789,
+  "board_peak_mib": 659
+}
