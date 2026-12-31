@@ -1,0 +1,11 @@
+{
+  "stage": "fit",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "seconds": 96.33193589700386,
+  "peak_mib": 4085.6962890625,
+  "cleanup_bytes": 0,
+  "result": {
+    "winner": "S+R",
+    "selection_sha256": "4d8a73faf003ce948083d507f9d5ea63a4b30de12d36861c942758b28c2d9836"
+  }
+}

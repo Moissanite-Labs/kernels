@@ -1,0 +1,18 @@
+test_contrasts (__main__.Fixture.test_contrasts) ... ok
+test_folds (__main__.Fixture.test_folds) ... ok
+test_inputs (__main__.Fixture.test_inputs) ... ok
+test_measurements (__main__.Fixture.test_measurements) ... ok
+test_no_weights (__main__.Fixture.test_no_weights) ... ok
+test_ridge (__main__.Fixture.test_ridge) ... ok
+test_rounded_pair (__main__.Fixture.test_rounded_pair) ... ok
+test_score (__main__.Fixture.test_score) ... ok
+test_structure (__main__.Fixture.test_structure) ... ok
+test_tiny_local_roundtrip (__main__.Fixture.test_tiny_local_roundtrip) ... [transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ok
+test_transform (__main__.Fixture.test_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.559s
+
+OK
+RC=0

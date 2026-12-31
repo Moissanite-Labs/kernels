@@ -1,0 +1,22 @@
+{
+  "wiki": {
+    "rows": 4358,
+    "sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "math": {
+    "rows": 1319,
+    "sha256": "ee7b8da9e381df27b9e3f7758a159ab2bdaa4dbaa910546cbbc47e0cb44e4f59"
+  },
+  "arc": {
+    "rows": 1172,
+    "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+  },
+  "train": {
+    "rows": 36718,
+    "sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7"
+  },
+  "code": {
+    "files": 255,
+    "file_hashes_sha256": "c12d4774179eb58ab7a5133e999033295a4764105d522f3894cd85d3511bbcb9"
+  }
+}

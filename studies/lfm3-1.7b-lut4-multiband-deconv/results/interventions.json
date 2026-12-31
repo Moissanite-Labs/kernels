@@ -1,0 +1,781 @@
+{
+  "total": 22910464,
+  "reflected": 22681347,
+  "norm_changed": {
+    "A": 0,
+    "N_scale": 0,
+    "S": 0,
+    "R": 2027,
+    "S+R": 2048
+  },
+  "packed": 153,
+  "mirror_errors": 0,
+  "bounds_errors": 0,
+  "projections": {
+    "model.layers.0.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194162,
+      "l2_both": 0.25816177615296904
+    },
+    "model.layers.0.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64954,
+      "l2_both": 0.21426924265717037
+    },
+    "model.layers.0.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 242540,
+      "l2_both": 0.247779813009399
+    },
+    "model.layers.0.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 243853,
+      "l2_both": 0.41060543854494186
+    },
+    "model.layers.0.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 242672,
+      "l2_both": 0.25239545449569695
+    },
+    "model.layers.1.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 192662,
+      "l2_both": 0.2429174521335057
+    },
+    "model.layers.1.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64819,
+      "l2_both": 0.1693539165856946
+    },
+    "model.layers.1.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 242222,
+      "l2_both": 0.24443916307026303
+    },
+    "model.layers.1.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 243801,
+      "l2_both": 0.39363924032538594
+    },
+    "model.layers.1.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 242836,
+      "l2_both": 0.2726450658663316
+    },
+    "model.layers.10.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 244049,
+      "l2_both": 0.4318523978433015
+    },
+    "model.layers.10.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242511,
+      "l2_both": 0.26462479473444706
+    },
+    "model.layers.10.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244172,
+      "l2_both": 0.4718837238115812
+    },
+    "model.layers.10.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 503,
+      "l2_both": 0.04417517204718017
+    },
+    "model.layers.10.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16259,
+      "l2_both": 0.0858192271739459
+    },
+    "model.layers.10.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65250,
+      "l2_both": 0.355406510373403
+    },
+    "model.layers.10.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65028,
+      "l2_both": 0.20026722243823986
+    },
+    "model.layers.10.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16275,
+      "l2_both": 0.12495478379439266
+    },
+    "model.layers.11.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194870,
+      "l2_both": 0.3639394351350417
+    },
+    "model.layers.11.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65055,
+      "l2_both": 0.2637789730613972
+    },
+    "model.layers.11.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243998,
+      "l2_both": 0.4180080555002291
+    },
+    "model.layers.11.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242117,
+      "l2_both": 0.23343191719744172
+    },
+    "model.layers.11.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244123,
+      "l2_both": 0.44576982821131644
+    },
+    "model.layers.12.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243909,
+      "l2_both": 0.39966826544208023
+    },
+    "model.layers.12.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242400,
+      "l2_both": 0.26559389090863905
+    },
+    "model.layers.12.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244101,
+      "l2_both": 0.4510635724889419
+    },
+    "model.layers.12.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 505,
+      "l2_both": 0.03916092037111818
+    },
+    "model.layers.12.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16252,
+      "l2_both": 0.08734171428759473
+    },
+    "model.layers.12.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65171,
+      "l2_both": 0.2971527502828149
+    },
+    "model.layers.12.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65045,
+      "l2_both": 0.20296830489465756
+    },
+    "model.layers.12.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16261,
+      "l2_both": 0.12311620854526169
+    },
+    "model.layers.13.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194666,
+      "l2_both": 0.35781403296160447
+    },
+    "model.layers.13.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65054,
+      "l2_both": 0.28129603121693975
+    },
+    "model.layers.13.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243993,
+      "l2_both": 0.3972576046906403
+    },
+    "model.layers.13.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242232,
+      "l2_both": 0.24718170266567854
+    },
+    "model.layers.13.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244039,
+      "l2_both": 0.4443510457597284
+    },
+    "model.layers.14.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243882,
+      "l2_both": 0.4028928151655057
+    },
+    "model.layers.14.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242427,
+      "l2_both": 0.25212614731398747
+    },
+    "model.layers.14.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244161,
+      "l2_both": 0.46333446052196253
+    },
+    "model.layers.14.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 505,
+      "l2_both": 0.053467275887351076
+    },
+    "model.layers.14.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16254,
+      "l2_both": 0.0865838433505941
+    },
+    "model.layers.14.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64951,
+      "l2_both": 0.20176259982314193
+    },
+    "model.layers.14.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65069,
+      "l2_both": 0.2141677294923171
+    },
+    "model.layers.14.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16242,
+      "l2_both": 0.10548664284519513
+    },
+    "model.layers.15.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194975,
+      "l2_both": 0.3631395586908191
+    },
+    "model.layers.15.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65052,
+      "l2_both": 0.24566556755621982
+    },
+    "model.layers.15.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243739,
+      "l2_both": 0.3826426514242589
+    },
+    "model.layers.15.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242174,
+      "l2_both": 0.23746370515941653
+    },
+    "model.layers.15.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244107,
+      "l2_both": 0.4310938456192123
+    },
+    "model.layers.16.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243696,
+      "l2_both": 0.38656035426670576
+    },
+    "model.layers.16.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242061,
+      "l2_both": 0.238496046618639
+    },
+    "model.layers.16.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243910,
+      "l2_both": 0.3959397224115129
+    },
+    "model.layers.16.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 503,
+      "l2_both": 0.038656593443810464
+    },
+    "model.layers.16.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16252,
+      "l2_both": 0.08701524284841188
+    },
+    "model.layers.16.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65143,
+      "l2_both": 0.25681413889571336
+    },
+    "model.layers.16.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65107,
+      "l2_both": 0.24618733899262826
+    },
+    "model.layers.16.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16273,
+      "l2_both": 0.11868083650014769
+    },
+    "model.layers.17.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194930,
+      "l2_both": 0.3341816935499588
+    },
+    "model.layers.17.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65007,
+      "l2_both": 0.25800519967813684
+    },
+    "model.layers.17.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243681,
+      "l2_both": 0.37649152303419536
+    },
+    "model.layers.17.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 241635,
+      "l2_both": 0.23864035266524308
+    },
+    "model.layers.17.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243761,
+      "l2_both": 0.3745776236430306
+    },
+    "model.layers.18.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243819,
+      "l2_both": 0.38773233805317286
+    },
+    "model.layers.18.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 241487,
+      "l2_both": 0.2167856586997949
+    },
+    "model.layers.18.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243734,
+      "l2_both": 0.3777105789945116
+    },
+    "model.layers.18.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 507,
+      "l2_both": 0.03782611645105402
+    },
+    "model.layers.18.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16258,
+      "l2_both": 0.05075394000378763
+    },
+    "model.layers.18.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64901,
+      "l2_both": 0.21290817550334004
+    },
+    "model.layers.18.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65129,
+      "l2_both": 0.2487450104354097
+    },
+    "model.layers.18.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16258,
+      "l2_both": 0.08282746153701859
+    },
+    "model.layers.19.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194657,
+      "l2_both": 0.3289791046796721
+    },
+    "model.layers.19.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64992,
+      "l2_both": 0.23046409763372425
+    },
+    "model.layers.19.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243532,
+      "l2_both": 0.36658571155796527
+    },
+    "model.layers.19.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 241316,
+      "l2_both": 0.2049332762468988
+    },
+    "model.layers.19.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243694,
+      "l2_both": 0.36431329782140925
+    },
+    "model.layers.2.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 242427,
+      "l2_both": 0.28089455147092784
+    },
+    "model.layers.2.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 244024,
+      "l2_both": 0.431194219818289
+    },
+    "model.layers.2.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243357,
+      "l2_both": 0.33388242129195883
+    },
+    "model.layers.2.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 502,
+      "l2_both": 0.025453645185092636
+    },
+    "model.layers.2.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16166,
+      "l2_both": 0.06890176952861764
+    },
+    "model.layers.2.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65136,
+      "l2_both": 0.2832588152750672
+    },
+    "model.layers.2.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64795,
+      "l2_both": 0.14625158457071497
+    },
+    "model.layers.2.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16234,
+      "l2_both": 0.08993172711272839
+    },
+    "model.layers.20.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243629,
+      "l2_both": 0.3636641300878169
+    },
+    "model.layers.20.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 241605,
+      "l2_both": 0.22569556202598098
+    },
+    "model.layers.20.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243674,
+      "l2_both": 0.3531722299340419
+    },
+    "model.layers.20.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 507,
+      "l2_both": 0.0464600836170399
+    },
+    "model.layers.20.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16220,
+      "l2_both": 0.07873307167493132
+    },
+    "model.layers.20.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65090,
+      "l2_both": 0.2759562838672583
+    },
+    "model.layers.20.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65110,
+      "l2_both": 0.24808669075778697
+    },
+    "model.layers.20.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16251,
+      "l2_both": 0.0933210864426444
+    },
+    "model.layers.21.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194769,
+      "l2_both": 0.321937025605694
+    },
+    "model.layers.21.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65045,
+      "l2_both": 0.24515347403941448
+    },
+    "model.layers.21.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243576,
+      "l2_both": 0.3711901645558403
+    },
+    "model.layers.21.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 240944,
+      "l2_both": 0.2577038197447099
+    },
+    "model.layers.21.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243590,
+      "l2_both": 0.3557175159276361
+    },
+    "model.layers.22.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243795,
+      "l2_both": 0.39421175828706156
+    },
+    "model.layers.22.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242072,
+      "l2_both": 0.30946262427772414
+    },
+    "model.layers.22.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243834,
+      "l2_both": 0.3936775062613063
+    },
+    "model.layers.22.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 504,
+      "l2_both": 0.049969577847458736
+    },
+    "model.layers.22.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16262,
+      "l2_both": 0.07558169523213287
+    },
+    "model.layers.22.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65180,
+      "l2_both": 0.3132332665827103
+    },
+    "model.layers.22.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65099,
+      "l2_both": 0.24085951758397584
+    },
+    "model.layers.22.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16264,
+      "l2_both": 0.1181774237759316
+    },
+    "model.layers.23.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194686,
+      "l2_both": 0.3234600091745021
+    },
+    "model.layers.23.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65091,
+      "l2_both": 0.25686235199105717
+    },
+    "model.layers.23.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243894,
+      "l2_both": 0.4168477096371921
+    },
+    "model.layers.23.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 244168,
+      "l2_both": 0.5219910913790217
+    },
+    "model.layers.23.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243894,
+      "l2_both": 0.4048275999375102
+    },
+    "model.layers.3.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194098,
+      "l2_both": 0.29238878838289784
+    },
+    "model.layers.3.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64953,
+      "l2_both": 0.2346974642583805
+    },
+    "model.layers.3.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 242924,
+      "l2_both": 0.2958713575559875
+    },
+    "model.layers.3.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 244093,
+      "l2_both": 0.43905105162997354
+    },
+    "model.layers.3.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243517,
+      "l2_both": 0.33878345951246075
+    },
+    "model.layers.4.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243103,
+      "l2_both": 0.3115049359678116
+    },
+    "model.layers.4.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242156,
+      "l2_both": 0.2261120171648347
+    },
+    "model.layers.4.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243660,
+      "l2_both": 0.3707945645990494
+    },
+    "model.layers.4.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 503,
+      "l2_both": 0.036221305634400285
+    },
+    "model.layers.4.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16173,
+      "l2_both": 0.07150723499440562
+    },
+    "model.layers.4.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65112,
+      "l2_both": 0.264132020643172
+    },
+    "model.layers.4.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64856,
+      "l2_both": 0.1587835634840691
+    },
+    "model.layers.4.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16218,
+      "l2_both": 0.09224294556193323
+    },
+    "model.layers.5.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194190,
+      "l2_both": 0.3179972055234648
+    },
+    "model.layers.5.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65064,
+      "l2_both": 0.2982493965690413
+    },
+    "model.layers.5.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243433,
+      "l2_both": 0.3462241788885685
+    },
+    "model.layers.5.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242113,
+      "l2_both": 0.22892514693238258
+    },
+    "model.layers.5.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243696,
+      "l2_both": 0.3696221651157975
+    },
+    "model.layers.6.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243695,
+      "l2_both": 0.3585365681546553
+    },
+    "model.layers.6.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242374,
+      "l2_both": 0.22679102363832762
+    },
+    "model.layers.6.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243820,
+      "l2_both": 0.39154927354708613
+    },
+    "model.layers.6.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 501,
+      "l2_both": 0.035381417287186114
+    },
+    "model.layers.6.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16228,
+      "l2_both": 0.0789099677991599
+    },
+    "model.layers.6.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65209,
+      "l2_both": 0.319621346935615
+    },
+    "model.layers.6.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 64897,
+      "l2_both": 0.1732687534876173
+    },
+    "model.layers.6.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16258,
+      "l2_both": 0.11287928324413449
+    },
+    "model.layers.7.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194562,
+      "l2_both": 0.3209376281240342
+    },
+    "model.layers.7.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65011,
+      "l2_both": 0.2025732774123234
+    },
+    "model.layers.7.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243596,
+      "l2_both": 0.37275546891592237
+    },
+    "model.layers.7.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242001,
+      "l2_both": 0.22498227436536786
+    },
+    "model.layers.7.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243906,
+      "l2_both": 0.3879431121164776
+    },
+    "model.layers.8.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243905,
+      "l2_both": 0.38479026227901253
+    },
+    "model.layers.8.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242513,
+      "l2_both": 0.26069684317455044
+    },
+    "model.layers.8.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 243984,
+      "l2_both": 0.4213028596464314
+    },
+    "model.layers.8.self_attn.g_proj.scales_f16": {
+      "count": 512,
+      "changed": 504,
+      "l2_both": 0.03485700620282743
+    },
+    "model.layers.8.self_attn.k_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16217,
+      "l2_both": 0.07902140008518048
+    },
+    "model.layers.8.self_attn.o_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65182,
+      "l2_both": 0.3155493405178495
+    },
+    "model.layers.8.self_attn.q_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65005,
+      "l2_both": 0.18685975122169687
+    },
+    "model.layers.8.self_attn.v_proj.scales_f16": {
+      "count": 16384,
+      "changed": 16229,
+      "l2_both": 0.10963460926203067
+    },
+    "model.layers.9.conv.in_proj.scales_f16": {
+      "count": 196608,
+      "changed": 194758,
+      "l2_both": 0.34575000628859603
+    },
+    "model.layers.9.conv.out_proj.scales_f16": {
+      "count": 65536,
+      "changed": 65029,
+      "l2_both": 0.2309109154594567
+    },
+    "model.layers.9.feed_forward.w1.scales_f16": {
+      "count": 245760,
+      "changed": 243909,
+      "l2_both": 0.4044142759012104
+    },
+    "model.layers.9.feed_forward.w2.scales_f16": {
+      "count": 245760,
+      "changed": 242652,
+      "l2_both": 0.2948640734797861
+    },
+    "model.layers.9.feed_forward.w3.scales_f16": {
+      "count": 245760,
+      "changed": 244006,
+      "l2_both": 0.41550930349784787
+    }
+  }
+}
