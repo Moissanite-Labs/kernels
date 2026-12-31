@@ -1,0 +1,15 @@
+{
+  "corruptions_rejected": [
+    "incomplete grid",
+    "2T count",
+    "route replay",
+    "changed evaluation labels",
+    "unbounded observer",
+    "energy replay"
+  ],
+  "graph_tie_rejected": true,
+  "inclusive_ratio_test": true,
+  "receipt": "CPU_SMOKE_ONLY",
+  "replay": true,
+  "sha256": "65dbc0768c1d66f1f18dc327631caba3221e2333956d4ad3c80b6300a91f16e1"
+}
