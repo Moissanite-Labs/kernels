@@ -1,0 +1,571 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1110" viewBox="0 0 1480 1110" role="img" aria-labelledby="title desc">
+<title id="title">ComplexSpinor precast BF16 · Cached decoding and retrieval on RTX 3080 Laptop</title>
+<desc id="desc">Three-seed serving rates and NVML efficiency by batch, plus exact retrieval accuracy and peak allocated GPU memory from two to sixty-four KiB.</desc>
+<rect width="1480" height="1110" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="54.00" y="50.00" fill="#007a68" font-size="17" font-weight="700" text-anchor="start">NL5 precast</text>
+<text x="54.00" y="94.00" fill="#122a40" font-size="35" font-weight="700" text-anchor="start">Cached decoding and continuous retrieval</text>
+<text x="1420.00" y="56.00" fill="#466079" font-size="16" font-weight="500" text-anchor="end">RTX 3080 Laptop  /  SM 86</text>
+<text x="1420.00" y="86.00" fill="#466079" font-size="16" font-weight="400" text-anchor="end">BF16  ·  three paired seeds</text>
+<path d="M54.00 120.00 L1425.00 120.00" fill="none" stroke="#122a40" stroke-width="2" stroke-dasharray="none"/>
+<text x="54.00" y="161.00" fill="#122a40" font-size="23" font-weight="700" text-anchor="start">A    Serving at an 8K prefix</text>
+<path d="M495.00 154.00 L529.00 154.00" fill="none" stroke="#43546b" stroke-width="3" stroke-dasharray="7 5"/>
+<rect x="507.00" y="149.00" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+<text x="538.00" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">A</text>
+<path d="M560.50 154.00 L594.50 154.00" fill="none" stroke="#236cc3" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="577.50" cy="154.00" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+<text x="603.50" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">A precast</text>
+<path d="M694.00 154.00 L728.00 154.00" fill="none" stroke="#947243" stroke-width="3" stroke-dasharray="3 5"/>
+<rect x="706.00" y="149.00" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+<text x="737.00" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">NL5 unfused</text>
+<path d="M844.50 154.00 L878.50 154.00" fill="none" stroke="#9a53ac" stroke-width="3" stroke-dasharray="8 4"/>
+<circle cx="861.50" cy="154.00" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+<text x="887.50" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">NL5 fused</text>
+<path d="M978.00 154.00 L1012.00 154.00" fill="none" stroke="#007a68" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="995.00" cy="154.00" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+<text x="1021.00" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">NL5 precast</text>
+<path d="M1128.50 154.00 L1162.50 154.00" fill="none" stroke="#df5e28" stroke-width="3" stroke-dasharray="2 5"/>
+<circle cx="1145.50" cy="154.00" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+<text x="1171.50" y="159.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">cal2 precast</text>
+<text x="123.00" y="213.00" fill="#122a40" font-size="21" font-weight="700" text-anchor="start">Throughput</text>
+<text x="687.00" y="213.00" fill="#466079" font-size="15" font-weight="400" text-anchor="end">tok/s   ·   log scale</text>
+<path d="M129.00 505.87 L687.00 505.87" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="510.87" fill="#466079" font-size="15" font-weight="400" text-anchor="end">1k</text>
+<path d="M129.00 460.23 L687.00 460.23" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="465.23" fill="#466079" font-size="15" font-weight="400" text-anchor="end">3k</text>
+<path d="M129.00 410.22 L687.00 410.22" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="415.22" fill="#466079" font-size="15" font-weight="400" text-anchor="end">10k</text>
+<path d="M129.00 364.58 L687.00 364.58" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="369.58" fill="#466079" font-size="15" font-weight="400" text-anchor="end">30k</text>
+<path d="M129.00 314.57 L687.00 314.57" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="319.57" fill="#466079" font-size="15" font-weight="400" text-anchor="end">100k</text>
+<path d="M129.00 268.93 L687.00 268.93" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="273.93" fill="#466079" font-size="15" font-weight="400" text-anchor="end">300k</text>
+<path d="M129.00 508.00 L129.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="129.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<path d="M268.50 508.00 L268.50 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="268.50" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<path d="M408.00 508.00 L408.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="408.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">32</text>
+<path d="M547.50 508.00 L547.50 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="547.50" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">64</text>
+<path d="M687.00 508.00 L687.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="687.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">128</text>
+<path d="M129.00 508.00 L687.00 508.00" fill="none" stroke="#8ba1b5" stroke-width="1" stroke-dasharray="none"/>
+<path d="M129.00 464.69 L268.50 423.30" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M268.50 423.30 L408.00 434.94" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M408.00 434.94 L547.50 433.95" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M547.50 433.95 L687.00 431.60" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M129.00 457.33 L268.50 421.06" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M268.50 421.06 L408.00 434.56" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M408.00 434.56 L547.50 433.76" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M547.50 433.76 L687.00 431.47" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M129.00 488.76 L268.50 408.49" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M268.50 408.49 L408.00 356.43" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M408.00 356.43 L547.50 333.58" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M547.50 333.58 L687.00 315.86" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M129.00 449.43 L268.50 371.67" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M268.50 371.67 L408.00 314.16" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M408.00 314.16 L547.50 287.48" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M547.50 287.48 L687.00 266.69" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M129.00 437.47 L268.50 364.44" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M268.50 364.44 L408.00 305.69" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M408.00 305.69 L547.50 278.71" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M547.50 278.71 L687.00 258.35" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M129.00 437.33 L268.50 364.33" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M268.50 364.33 L408.00 305.65" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M408.00 305.65 L547.50 278.41" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M547.50 278.41 L687.00 258.33" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<g><title>A · B = 1 · 2,694.728</title>
+<rect x="124.00" y="459.69" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 8 · 7,299.149</title>
+<rect x="263.50" y="418.30" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 32 · 5,515.136</title>
+<rect x="403.00" y="429.94" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 64 · 5,647.303</title>
+<rect x="542.50" y="428.95" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 128 · 5,976.798</title>
+<rect x="682.00" y="426.60" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A precast · B = 1 · 3,216.844</title>
+<circle cx="129.00" cy="457.33" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 8 · 7,702.193</title>
+<circle cx="268.50" cy="421.06" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 32 · 5,565.625</title>
+<circle cx="408.00" cy="434.56" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 64 · 5,674.287</title>
+<circle cx="547.50" cy="433.76" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 128 · 5,994.986</title>
+<circle cx="687.00" cy="431.47" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>NL5 unfused · B = 1 · 1,509.726</title>
+<rect x="124.00" y="483.76" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 8 · 10,424.919</title>
+<rect x="263.50" y="403.49" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 32 · 36,505.717</title>
+<rect x="403.00" y="351.43" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 64 · 63,270.874</title>
+<rect x="542.50" y="328.58" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 128 · 96,936.153</title>
+<rect x="682.00" y="310.86" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 fused · B = 1 · 3,891.026</title>
+<circle cx="129.00" cy="449.43" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 8 · 25,293.671</title>
+<circle cx="268.50" cy="371.67" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 32 · 100,990.252</title>
+<circle cx="408.00" cy="314.16" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 64 · 191,960.985</title>
+<circle cx="547.50" cy="287.48" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 128 · 316,569.385</title>
+<circle cx="687.00" cy="266.69" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 1 · 5,188.724</title>
+<circle cx="129.00" cy="437.47" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 8 · 30,104.504</title>
+<circle cx="268.50" cy="364.44" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 32 · 123,824.884</title>
+<circle cx="408.00" cy="305.69" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 64 · 237,077.702</title>
+<circle cx="547.50" cy="278.71" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 128 · 386,998.512</title>
+<circle cx="687.00" cy="258.35" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>cal2 precast · B = 1 · 5,206.105</title>
+<circle cx="129.00" cy="437.33" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 8 · 30,184.324</title>
+<circle cx="268.50" cy="364.33" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 32 · 123,925.008</title>
+<circle cx="408.00" cy="305.65" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 64 · 238,794.912</title>
+<circle cx="547.50" cy="278.41" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 128 · 387,170.029</title>
+<circle cx="687.00" cy="258.33" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<text x="831.00" y="213.00" fill="#122a40" font-size="21" font-weight="700" text-anchor="start">Energy efficiency</text>
+<text x="1395.00" y="213.00" fill="#466079" font-size="15" font-weight="400" text-anchor="end">tok/J   ·   log scale</text>
+<path d="M837.00 486.74 L1395.00 486.74" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="491.74" fill="#466079" font-size="15" font-weight="400" text-anchor="end">30</text>
+<path d="M837.00 436.65 L1395.00 436.65" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="441.65" fill="#466079" font-size="15" font-weight="400" text-anchor="end">100</text>
+<path d="M837.00 390.94 L1395.00 390.94" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="395.94" fill="#466079" font-size="15" font-weight="400" text-anchor="end">300</text>
+<path d="M837.00 340.84 L1395.00 340.84" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="345.84" fill="#466079" font-size="15" font-weight="400" text-anchor="end">1k</text>
+<path d="M837.00 295.13 L1395.00 295.13" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="300.13" fill="#466079" font-size="15" font-weight="400" text-anchor="end">3k</text>
+<path d="M837.00 245.03 L1395.00 245.03" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="250.03" fill="#466079" font-size="15" font-weight="400" text-anchor="end">10k</text>
+<path d="M837.00 508.00 L837.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="837.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">1</text>
+<path d="M976.50 508.00 L976.50 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="976.50" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">8</text>
+<path d="M1116.00 508.00 L1116.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1116.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">32</text>
+<path d="M1255.50 508.00 L1255.50 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1255.50" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">64</text>
+<path d="M1395.00 508.00 L1395.00 514.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1395.00" y="534.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">128</text>
+<path d="M837.00 508.00 L1395.00 508.00" fill="none" stroke="#8ba1b5" stroke-width="1" stroke-dasharray="none"/>
+<path d="M837.00 472.89 L976.50 439.41" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M976.50 439.41 L1116.00 451.51" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M1116.00 451.51 L1255.50 451.07" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M1255.50 451.07 L1395.00 448.70" fill="none" stroke="#43546b" stroke-width="3.1" stroke-dasharray="7 5"/>
+<path d="M837.00 466.86 L976.50 437.19" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M976.50 437.19 L1116.00 451.66" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1116.00 451.66 L1255.50 450.88" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1255.50 450.88 L1395.00 448.55" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M837.00 478.39 L976.50 399.95" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M976.50 399.95 L1116.00 354.90" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M1116.00 354.90 L1255.50 338.00" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M1255.50 338.00 L1395.00 326.54" fill="none" stroke="#947243" stroke-width="3.1" stroke-dasharray="3 5"/>
+<path d="M837.00 443.06 L976.50 364.50" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M976.50 364.50 L1116.00 310.60" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M1116.00 310.60 L1255.50 289.05" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M1255.50 289.05 L1395.00 271.70" fill="none" stroke="#9a53ac" stroke-width="3.1" stroke-dasharray="8 4"/>
+<path d="M837.00 429.22 L976.50 355.45" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M976.50 355.45 L1116.00 301.20" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1116.00 301.20 L1255.50 280.54" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1255.50 280.54 L1395.00 264.48" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M837.00 428.95 L976.50 355.14" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M976.50 355.14 L1116.00 301.27" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M1116.00 301.27 L1255.50 280.78" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<path d="M1255.50 280.78 L1395.00 264.81" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="2 5"/>
+<g><title>A · B = 1 · 41.851</title>
+<rect x="832.00" y="467.89" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 8 · 93.582</title>
+<rect x="971.50" y="434.41" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 32 · 69.965</title>
+<rect x="1111.00" y="446.51" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 64 · 70.703</title>
+<rect x="1250.50" y="446.07" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A · B = 128 · 74.848</title>
+<rect x="1390.00" y="443.70" width="10" height="10" fill="white" stroke="#43546b" stroke-width="2.4"/>
+</g>
+<g><title>A precast · B = 1 · 48.381</title>
+<circle cx="837.00" cy="466.86" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 8 · 98.699</title>
+<circle cx="976.50" cy="437.19" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 32 · 69.713</title>
+<circle cx="1116.00" cy="451.66" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 64 · 71.025</title>
+<circle cx="1255.50" cy="450.88" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · B = 128 · 75.132</title>
+<circle cx="1395.00" cy="448.55" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>NL5 unfused · B = 1 · 36.671</title>
+<rect x="832.00" y="473.39" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 8 · 241.592</title>
+<rect x="971.50" y="394.95" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 32 · 713.296</title>
+<rect x="1111.00" y="349.90" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 64 · 1,070.547</title>
+<rect x="1250.50" y="333.00" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 unfused · B = 128 · 1,410.027</title>
+<rect x="1390.00" y="321.54" width="10" height="10" fill="white" stroke="#947243" stroke-width="2.4"/>
+</g>
+<g><title>NL5 fused · B = 1 · 85.717</title>
+<circle cx="837.00" cy="443.06" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 8 · 566.243</title>
+<circle cx="976.50" cy="364.50" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 32 · 2,068.467</title>
+<circle cx="1116.00" cy="310.60" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 64 · 3,471.698</title>
+<circle cx="1255.50" cy="289.05" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 fused · B = 128 · 5,268.083</title>
+<circle cx="1395.00" cy="271.70" r="6.5" fill="white" stroke="#9a53ac" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 1 · 119.537</title>
+<circle cx="837.00" cy="429.22" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 8 · 703.872</title>
+<circle cx="976.50" cy="355.45" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 32 · 2,592.817</title>
+<circle cx="1116.00" cy="301.20" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 64 · 4,259.324</title>
+<circle cx="1255.50" cy="280.54" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · B = 128 · 6,266.456</title>
+<circle cx="1395.00" cy="264.48" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>cal2 precast · B = 1 · 120.331</title>
+<circle cx="837.00" cy="428.95" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 8 · 709.110</title>
+<circle cx="976.50" cy="355.14" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 32 · 2,588.135</title>
+<circle cx="1116.00" cy="301.27" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 64 · 4,235.545</title>
+<circle cx="1255.50" cy="280.78" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · B = 128 · 6,216.023</title>
+<circle cx="1395.00" cy="264.81" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<text x="738.00" y="566.00" fill="#466079" font-size="16" font-weight="400" text-anchor="middle">Batch size   ·   32 greedy steps per replay   ·   pooled active time and energy</text>
+<path d="M54.00 596.00 L1425.00 596.00" fill="none" stroke="#122a40" stroke-width="2" stroke-dasharray="none"/>
+<text x="54.00" y="637.00" fill="#122a40" font-size="23" font-weight="700" text-anchor="start">B    Continuous context</text>
+<text x="425.00" y="637.00" fill="#466079" font-size="16" font-weight="400" text-anchor="start">All arms precast</text>
+<path d="M685.00 630.00 L719.00 630.00" fill="none" stroke="#236cc3" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="702.00" cy="630.00" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+<text x="728.00" y="635.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">A precast</text>
+<path d="M818.50 630.00 L852.50 630.00" fill="none" stroke="#4b578d" stroke-width="3" stroke-dasharray="4 4"/>
+<rect x="827.50" y="622.00" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+<text x="861.50" y="635.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">C precast</text>
+<path d="M952.00 630.00 L986.00 630.00" fill="none" stroke="#007a68" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="969.00" cy="630.00" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+<text x="995.00" y="635.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">NL5 precast</text>
+<path d="M1102.50 630.00 L1136.50 630.00" fill="none" stroke="#df5e28" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="1119.50" cy="630.00" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+<text x="1145.50" y="635.00" fill="#122a40" font-size="15" font-weight="500" text-anchor="start">cal2 precast</text>
+<text x="123.00" y="680.00" fill="#122a40" font-size="21" font-weight="700" text-anchor="start">Exact retrieval</text>
+<text x="687.00" y="680.00" fill="#466079" font-size="15" font-weight="400" text-anchor="end">pooled hits   ·   %</text>
+<rect x="408.0" y="710" width="279.0" height="265" fill="#f0f6fb"/>
+<path d="M408.00 710.00 L408.00 975.00" fill="none" stroke="#9ab1c6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M129.00 967.50 L687.00 967.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="972.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">0</text>
+<path d="M129.00 917.50 L687.00 917.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="922.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">20</text>
+<path d="M129.00 867.50 L687.00 867.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="872.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">40</text>
+<path d="M129.00 817.50 L687.00 817.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="822.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">60</text>
+<path d="M129.00 767.50 L687.00 767.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="772.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">80</text>
+<path d="M129.00 717.50 L687.00 717.50" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="115.00" y="722.50" fill="#466079" font-size="15" font-weight="400" text-anchor="end">100</text>
+<path d="M129.00 975.00 L129.00 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="129.00" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">2K</text>
+<path d="M240.60 975.00 L240.60 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="240.60" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">4K</text>
+<path d="M352.20 975.00 L352.20 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="352.20" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">8K</text>
+<path d="M463.80 975.00 L463.80 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="463.80" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">16K</text>
+<path d="M575.40 975.00 L575.40 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="575.40" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">32K</text>
+<path d="M687.00 975.00 L687.00 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="687.00" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">64K</text>
+<path d="M129.00 975.00 L687.00 975.00" fill="none" stroke="#8ba1b5" stroke-width="1" stroke-dasharray="none"/>
+<path d="M129.00 967.50 L240.60 967.50" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M240.60 967.50 L352.20 967.50" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M463.80 967.50 L575.40 967.50" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M575.40 967.50 L687.00 967.50" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M129.00 967.50 L240.60 967.50" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M240.60 967.50 L352.20 967.50" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M463.80 967.50 L575.40 967.50" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M575.40 967.50 L687.00 967.50" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M129.00 720.30 L240.60 721.15" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M240.60 721.15 L352.20 720.82" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M463.80 729.22 L575.40 734.86" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M575.40 734.86 L687.00 925.62" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M129.00 791.39 L240.60 789.44" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M240.60 789.44 L352.20 797.51" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M463.80 810.82 L575.40 814.94" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M575.40 814.94 L687.00 808.43" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<g><title>C precast · 2K · 0.000</title>
+<rect x="121.00" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 4K · 0.000</title>
+<rect x="232.60" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 8K · 0.000</title>
+<rect x="344.20" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 16K · 0.000</title>
+<rect x="455.80" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 32K · 0.000</title>
+<rect x="567.40" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 64K · 0.000</title>
+<rect x="679.00" y="959.50" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>A precast · 2K · 0.000</title>
+<circle cx="129.00" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 4K · 0.000</title>
+<circle cx="240.60" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 8K · 0.000</title>
+<circle cx="352.20" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 16K · 0.000</title>
+<circle cx="463.80" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 32K · 0.000</title>
+<circle cx="575.40" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 64K · 0.000</title>
+<circle cx="687.00" cy="967.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>NL5 precast · 2K · 98.880</title>
+<circle cx="129.00" cy="720.30" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 4K · 98.542</title>
+<circle cx="240.60" cy="721.15" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 8K · 98.672</title>
+<circle cx="352.20" cy="720.82" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 16K · 95.312</title>
+<circle cx="463.80" cy="729.22" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 32K · 93.056</title>
+<circle cx="575.40" cy="734.86" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 64K · 16.753</title>
+<circle cx="687.00" cy="925.62" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>cal2 precast · 2K · 70.443</title>
+<circle cx="129.00" cy="791.39" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 4K · 71.224</title>
+<circle cx="240.60" cy="789.44" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 8K · 67.995</title>
+<circle cx="352.20" cy="797.51" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 16K · 62.674</title>
+<circle cx="463.80" cy="810.82" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 32K · 61.024</title>
+<circle cx="575.40" cy="814.94" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 64K · 63.628</title>
+<circle cx="687.00" cy="808.43" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<text x="676.00" y="944.62" fill="#007a68" font-size="15" font-weight="700" text-anchor="end">16.75%</text>
+<text x="676.00" y="795.43" fill="#df5e28" font-size="15" font-weight="700" text-anchor="end">63.63%</text>
+<text x="143.00" y="953.00" fill="#466079" font-size="14" font-weight="500" text-anchor="start">A and C · 0 hits at every length</text>
+<text x="831.00" y="680.00" fill="#122a40" font-size="21" font-weight="700" text-anchor="start">Peak allocation</text>
+<text x="1395.00" y="680.00" fill="#466079" font-size="15" font-weight="400" text-anchor="end">B = 1   ·   MiB   ·   log scale</text>
+<rect x="1116.0" y="710" width="279.0" height="265" fill="#f0f6fb"/>
+<path d="M1116.00 710.00 L1116.00 975.00" fill="none" stroke="#9ab1c6" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M837.00 944.73 L1395.00 944.73" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="949.73" fill="#466079" font-size="15" font-weight="400" text-anchor="end">20</text>
+<path d="M837.00 903.65 L1395.00 903.65" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="908.65" fill="#466079" font-size="15" font-weight="400" text-anchor="end">40</text>
+<path d="M837.00 849.35 L1395.00 849.35" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="854.35" fill="#466079" font-size="15" font-weight="400" text-anchor="end">100</text>
+<path d="M837.00 808.27 L1395.00 808.27" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="813.27" fill="#466079" font-size="15" font-weight="400" text-anchor="end">200</text>
+<path d="M837.00 767.19 L1395.00 767.19" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="772.19" fill="#466079" font-size="15" font-weight="400" text-anchor="end">400</text>
+<path d="M837.00 726.12 L1395.00 726.12" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="823.00" y="731.12" fill="#466079" font-size="15" font-weight="400" text-anchor="end">800</text>
+<path d="M837.00 975.00 L837.00 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="837.00" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">2K</text>
+<path d="M948.60 975.00 L948.60 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="948.60" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">4K</text>
+<path d="M1060.20 975.00 L1060.20 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1060.20" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">8K</text>
+<path d="M1171.80 975.00 L1171.80 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1171.80" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">16K</text>
+<path d="M1283.40 975.00 L1283.40 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1283.40" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">32K</text>
+<path d="M1395.00 975.00 L1395.00 981.00" fill="none" stroke="#466079" stroke-width="1" stroke-dasharray="none"/>
+<text x="1395.00" y="1001.00" fill="#466079" font-size="15" font-weight="400" text-anchor="middle">64K</text>
+<path d="M837.00 975.00 L1395.00 975.00" fill="none" stroke="#8ba1b5" stroke-width="1" stroke-dasharray="none"/>
+<path d="M837.00 904.02 L948.60 875.09" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M948.60 875.09 L1060.20 875.09" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M1060.20 875.09 L1171.80 875.09" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M1171.80 875.09 L1283.40 875.09" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M1283.40 875.09 L1395.00 875.09" fill="none" stroke="#4b578d" stroke-width="3.1" stroke-dasharray="4 4"/>
+<path d="M837.00 905.50 L948.60 876.90" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M948.60 876.90 L1060.20 843.21" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1060.20 843.21 L1171.80 805.63" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1171.80 805.63 L1283.40 766.39" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1283.40 766.39 L1395.00 726.25" fill="none" stroke="#236cc3" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M837.00 903.74 L948.60 874.92" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M948.60 874.92 L1060.20 874.92" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1060.20 874.92 L1171.80 874.92" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1171.80 874.92 L1283.40 874.92" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M1283.40 874.92 L1395.00 874.92" fill="none" stroke="#007a68" stroke-width="3.1" stroke-dasharray="none"/>
+<path d="M837.00 903.74 L948.60 874.92" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M948.60 874.92 L1060.20 874.92" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M1060.20 874.92 L1171.80 874.92" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M1171.80 874.92 L1283.40 874.92" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<path d="M1283.40 874.92 L1395.00 874.92" fill="none" stroke="#df5e28" stroke-width="3.1" stroke-dasharray="6 4"/>
+<g><title>C precast · 2K · 39.750</title>
+<rect x="829.00" y="896.02" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 4K · 64.766</title>
+<rect x="940.60" y="867.09" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 8K · 64.766</title>
+<rect x="1052.20" y="867.09" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 16K · 64.766</title>
+<rect x="1163.80" y="867.09" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 32K · 64.766</title>
+<rect x="1275.40" y="867.09" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>C precast · 64K · 64.766</title>
+<rect x="1387.00" y="867.09" width="16" height="16" fill="white" stroke="#4b578d" stroke-width="2.4"/>
+</g>
+<g><title>A precast · 2K · 38.768</title>
+<circle cx="837.00" cy="905.50" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 4K · 62.815</title>
+<circle cx="948.60" cy="876.90" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 8K · 110.909</title>
+<circle cx="1060.20" cy="843.21" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 16K · 209.096</title>
+<circle cx="1171.80" cy="805.63" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 32K · 405.471</title>
+<circle cx="1283.40" cy="766.39" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>A precast · 64K · 798.221</title>
+<circle cx="1395.00" cy="726.25" r="3.9" fill="#236cc3" stroke="white" stroke-width="1"/>
+</g>
+<g><title>NL5 precast · 2K · 39.939</title>
+<circle cx="837.00" cy="903.74" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 4K · 64.955</title>
+<circle cx="948.60" cy="874.92" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 8K · 64.956</title>
+<circle cx="1060.20" cy="874.92" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 16K · 64.956</title>
+<circle cx="1171.80" cy="874.92" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 32K · 64.956</title>
+<circle cx="1283.40" cy="874.92" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>NL5 precast · 64K · 64.956</title>
+<circle cx="1395.00" cy="874.92" r="6.5" fill="white" stroke="#007a68" stroke-width="3"/>
+</g>
+<g><title>cal2 precast · 2K · 39.939</title>
+<circle cx="837.00" cy="903.74" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 4K · 64.955</title>
+<circle cx="948.60" cy="874.92" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 8K · 64.956</title>
+<circle cx="1060.20" cy="874.92" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 16K · 64.956</title>
+<circle cx="1171.80" cy="874.92" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 32K · 64.956</title>
+<circle cx="1283.40" cy="874.92" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<g><title>cal2 precast · 64K · 64.956</title>
+<circle cx="1395.00" cy="874.92" r="3.9" fill="#df5e28" stroke="white" stroke-width="1"/>
+</g>
+<text x="1290.00" y="748.25" fill="#236cc3" font-size="15" font-weight="700" text-anchor="end">A precast · 798.22 MiB</text>
+<text x="1385.00" y="839.92" fill="#007a68" font-size="15" font-weight="700" text-anchor="end">NL5 precast · 64.96 MiB</text>
+<text x="738.00" y="1033.00" fill="#466079" font-size="16" font-weight="400" text-anchor="middle">Prompt bytes   ·   shading marks the six-suite stress set including four hops</text>
+<path d="M54.00 1053.00 L1425.00 1053.00" fill="none" stroke="#d9e2ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="54.00" y="1086.00" fill="#466079" font-size="16" font-weight="400" text-anchor="start">The 2-8K archive has five suites. The 16-64K set uses fresh prompts. No calibration recipe qualified. cal2 is diagnostic.</text>
+<text x="1420.00" y="1086.00" fill="#122a40" font-size="15" font-weight="700" text-anchor="end">Precast   /   64K</text>
+</g></svg>

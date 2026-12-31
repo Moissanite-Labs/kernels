@@ -1,0 +1,249 @@
+{
+  "archive_sha256": "21ff36974fc98b48f4dd40bc29849bc2935d48d8cb90013c4b001a0c653a5bb1",
+  "long_sha256": "416e5f00cb4d2c18c8ea5733557df06933a7ef2e093e3ff2b3fef39dfc796737",
+  "quality": {
+    "cal/2048": {
+      "cells": 0,
+      "combined": 7093,
+      "controls": {
+        "bare/2048/one": false,
+        "bare/2048/overwrite": false,
+        "bare/2048/passive": false,
+        "bare/2048/three": false,
+        "bare/2048/two": false,
+        "bare/4096/one": false,
+        "bare/4096/overwrite": false,
+        "bare/4096/passive": false,
+        "bare/4096/three": false,
+        "bare/4096/two": false,
+        "combined": false,
+        "first/2048/overwrite": false,
+        "first/4096/overwrite": false,
+        "isolated/2048/passive": true,
+        "isolated/2048/three": true,
+        "isolated/2048/two": true,
+        "isolated/4096/passive": true,
+        "isolated/4096/three": true,
+        "isolated/4096/two": true,
+        "matched": false,
+        "nl4": false,
+        "window": false
+      },
+      "cuts": 240,
+      "hit": 5440,
+      "isolated": 4077,
+      "local": 7186,
+      "matched": 6502,
+      "off": 10,
+      "parsed": 98640,
+      "queries": 7680,
+      "total": 7680
+    },
+    "cal/4096": {
+      "cells": 0,
+      "combined": 7139,
+      "controls": {
+        "bare/4096/one": false,
+        "bare/4096/overwrite": false,
+        "bare/4096/passive": false,
+        "bare/4096/three": false,
+        "bare/4096/two": false,
+        "bare/8192/one": false,
+        "bare/8192/overwrite": false,
+        "bare/8192/passive": false,
+        "bare/8192/three": false,
+        "bare/8192/two": false,
+        "combined": false,
+        "first/4096/overwrite": false,
+        "first/8192/overwrite": false,
+        "isolated/4096/passive": true,
+        "isolated/4096/three": true,
+        "isolated/4096/two": true,
+        "isolated/8192/passive": false,
+        "isolated/8192/three": true,
+        "isolated/8192/two": true,
+        "matched": false,
+        "nl4": false,
+        "window": false
+      },
+      "cuts": 240,
+      "hit": 5346,
+      "isolated": 4183,
+      "local": 7179,
+      "matched": 6602,
+      "off": 34,
+      "parsed": 98347,
+      "queries": 7680,
+      "total": 7680
+    },
+    "nl5/2048": {
+      "cells": 10,
+      "combined": 7093,
+      "controls": {
+        "bare/2048/one": true,
+        "bare/2048/overwrite": true,
+        "bare/2048/passive": true,
+        "bare/2048/three": true,
+        "bare/2048/two": true,
+        "bare/4096/one": true,
+        "bare/4096/overwrite": true,
+        "bare/4096/passive": true,
+        "bare/4096/three": true,
+        "bare/4096/two": true,
+        "combined": true,
+        "first/2048/overwrite": true,
+        "first/4096/overwrite": true,
+        "isolated/2048/passive": true,
+        "isolated/2048/three": true,
+        "isolated/2048/two": true,
+        "isolated/4096/passive": true,
+        "isolated/4096/three": true,
+        "isolated/4096/two": true,
+        "matched": true,
+        "nl4": true,
+        "window": true
+      },
+      "cuts": 240,
+      "hit": 7581,
+      "isolated": 4077,
+      "local": 7186,
+      "matched": 6502,
+      "off": 8349,
+      "parsed": 121922,
+      "queries": 7680,
+      "total": 7680
+    },
+    "nl5/4096": {
+      "cells": 10,
+      "combined": 7139,
+      "controls": {
+        "bare/4096/one": true,
+        "bare/4096/overwrite": true,
+        "bare/4096/passive": true,
+        "bare/4096/three": true,
+        "bare/4096/two": true,
+        "bare/8192/one": true,
+        "bare/8192/overwrite": true,
+        "bare/8192/passive": true,
+        "bare/8192/three": true,
+        "bare/8192/two": true,
+        "combined": true,
+        "first/4096/overwrite": true,
+        "first/8192/overwrite": true,
+        "isolated/4096/passive": true,
+        "isolated/4096/three": true,
+        "isolated/4096/two": true,
+        "isolated/8192/passive": true,
+        "isolated/8192/three": true,
+        "isolated/8192/two": true,
+        "matched": true,
+        "nl4": true,
+        "window": true
+      },
+      "cuts": 240,
+      "hit": 7573,
+      "isolated": 4183,
+      "local": 7179,
+      "matched": 6602,
+      "off": 12654,
+      "parsed": 121942,
+      "queries": 7680,
+      "total": 7680
+    }
+  },
+  "selection": false,
+  "serving": {
+    "cal": {
+      "mismatch": {
+        "action": 0,
+        "copy": 0,
+        "cross": 0,
+        "greedy": 0,
+        "initial": 0,
+        "probes": 0,
+        "reference": 0
+      },
+      "wins": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "cp2": {
+      "mismatch": {
+        "action": 0,
+        "copy": 0,
+        "cross": 0,
+        "greedy": 0,
+        "initial": 0,
+        "probes": 0,
+        "reference": 0
+      },
+      "wins": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "fused": {
+      "mismatch": {
+        "action": 0,
+        "copy": 0,
+        "cross": 0,
+        "greedy": 0,
+        "initial": 0,
+        "probes": 0,
+        "reference": 0
+      },
+      "wins": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "np": {
+      "mismatch": {
+        "action": 0,
+        "copy": 0,
+        "cross": 0,
+        "greedy": 0,
+        "initial": 0,
+        "probes": 0,
+        "reference": 0
+      },
+      "wins": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "verdicts": {
+    "cal": {
+      "G1": true,
+      "G2": false,
+      "G2_short": false,
+      "G3": true,
+      "G4": true,
+      "G5": false,
+      "G5_short": false
+    },
+    "nl5": {
+      "G1": true,
+      "G2": true,
+      "G2_short": true,
+      "G3": true,
+      "G4": true,
+      "G5": true,
+      "G5_short": true
+    }
+  }
+}

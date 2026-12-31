@@ -1,0 +1,93 @@
+{
+  "decision": {
+    "files": {
+      "24017": "d12fbcfe98085d799ae1bd5941ae5f7281407f3d75b12083b38cf22d09b0ba51",
+      "24043": "45fbf7f93d1f94ab93cd601d5c435346b9a3e966aa00eaf5403be49e4c698fe5",
+      "24089": "7dc2ae49b32c191cf65af3a34f453397e2947460923f85effc4e26fd844ab19c"
+    },
+    "plan": "82d24569311103d126368043d83bd7e5dd6ab301dc2cf44a9c914858b9bb8b98",
+    "qualified": false,
+    "stats": {
+      "nl5": {
+        "multi": 1037,
+        "passive": 371,
+        "passive4096": 188,
+        "passive8192": 183,
+        "queries": 127,
+        "writes": 1455
+      },
+      "w0d0": {
+        "multi": 1018,
+        "passive": 372,
+        "passive4096": 190,
+        "passive8192": 182,
+        "queries": 47,
+        "writes": 1273
+      },
+      "w0d1": {
+        "multi": 1152,
+        "passive": 384,
+        "passive4096": 192,
+        "passive8192": 192,
+        "queries": 32,
+        "writes": 1066
+      },
+      "w15d0": {
+        "multi": 790,
+        "passive": 339,
+        "passive4096": 168,
+        "passive8192": 171,
+        "queries": 3,
+        "writes": 4
+      },
+      "w15d1": {
+        "multi": 1115,
+        "passive": 383,
+        "passive4096": 192,
+        "passive8192": 191,
+        "queries": 4,
+        "writes": 8
+      },
+      "w35d0": {
+        "multi": 747,
+        "passive": 325,
+        "passive4096": 160,
+        "passive8192": 165,
+        "queries": 2,
+        "writes": 1
+      },
+      "w35d1": {
+        "multi": 1087,
+        "passive": 378,
+        "passive4096": 190,
+        "passive8192": 188,
+        "queries": 4,
+        "writes": 3
+      },
+      "w70d0": {
+        "multi": 677,
+        "passive": 307,
+        "passive4096": 154,
+        "passive8192": 153,
+        "queries": 2,
+        "writes": 0
+      },
+      "w70d1": {
+        "multi": 1035,
+        "passive": 377,
+        "passive4096": 189,
+        "passive8192": 188,
+        "queries": 3,
+        "writes": 1
+      }
+    },
+    "validation": {
+      "V24017.gz": "4560b3c11f354662fb716b035d2770a28d5ddd461c68fa242a066b85b0e42436",
+      "V24043.gz": "07536ad694da02f9786b6da4210eb5e5b6e0ca3a52128b3b2d467411e7a630c8",
+      "V24089.gz": "910584eccb2f3cf795d38357329e59af13616e5e250150ddce37bf6175fd9591"
+    },
+    "winner": "w15d1"
+  },
+  "locked_ns": 1798639465573545024,
+  "sanitization": "Public copy: raw dump path prefixes removed from validation receipt keys. The byte-exact original decision record hashed to 696350f619babc4cc8ac51fbc049ee3724848c85f4034386c643f436b91a0169."
+}
