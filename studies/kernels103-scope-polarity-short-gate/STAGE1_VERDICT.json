@@ -1,0 +1,676 @@
+{
+  "learned_pass": {
+    "Arm1_LocalMLP_Matched": false,
+    "Arm2_LocalScopeTransformer_NoLedgerCond": false,
+    "Arm3a_LocalScopeTransformer_Full": false,
+    "Arm3b_LocalScopeTransformer_WithHsyv": false
+  },
+  "per_seed": {
+    "24017": [
+      {
+        "G": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "correct": 54,
+        "counts": [
+          122,
+          0,
+          0,
+          72,
+          62,
+          0,
+          268,
+          62,
+          266,
+          984,
+          72,
+          71
+        ],
+        "cut": [
+          0.0,
+          0.0
+        ],
+        "hops": [
+          16,
+          12,
+          13,
+          13
+        ],
+        "name": "Arm0_ExistingProbe",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "correct": 25,
+        "counts": [
+          122,
+          156,
+          9,
+          59,
+          51,
+          0,
+          416,
+          60,
+          414,
+          712,
+          59,
+          47
+        ],
+        "cut": [
+          -4.944339156150818,
+          -6.986699819564819
+        ],
+        "hops": [
+          8,
+          5,
+          7,
+          5
+        ],
+        "name": "Arm1_LocalMLP_Matched",
+        "validation": false
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 19,
+        "counts": [
+          98,
+          94,
+          2,
+          72,
+          59,
+          0,
+          342,
+          61,
+          342,
+          850,
+          72,
+          65
+        ],
+        "cut": [
+          -5.414372205734253,
+          -5.067494869232178
+        ],
+        "hops": [
+          7,
+          4,
+          6,
+          2
+        ],
+        "name": "Arm2_LocalScopeTransformer_NoLedgerCond",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 21,
+        "counts": [
+          96,
+          76,
+          4,
+          71,
+          57,
+          0,
+          318,
+          61,
+          318,
+          850,
+          71,
+          60
+        ],
+        "cut": [
+          -3.0707143545150757,
+          -4.327096939086914
+        ],
+        "hops": [
+          8,
+          5,
+          6,
+          2
+        ],
+        "name": "Arm3a_LocalScopeTransformer_Full",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 22,
+        "counts": [
+          97,
+          67,
+          1,
+          67,
+          61,
+          0,
+          300,
+          62,
+          300,
+          871,
+          67,
+          66
+        ],
+        "cut": [
+          1.0099561214447021,
+          -2.8326170444488525
+        ],
+        "hops": [
+          9,
+          5,
+          6,
+          2
+        ],
+        "name": "Arm3b_LocalScopeTransformer_WithHsyv",
+        "validation": true
+      },
+      {
+        "G": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "correct": 72,
+        "counts": [
+          144,
+          0,
+          0,
+          72,
+          62,
+          0,
+          288,
+          62,
+          288,
+          1008,
+          72,
+          72
+        ],
+        "cut": null,
+        "hops": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "name": "Arm4_AnnotatedCeiling",
+        "validation": true
+      }
+    ],
+    "24043": [
+      {
+        "G": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "correct": 53,
+        "counts": [
+          122,
+          0,
+          0,
+          72,
+          69,
+          0,
+          270,
+          69,
+          270,
+          980,
+          72,
+          69
+        ],
+        "cut": [
+          0.0,
+          0.0
+        ],
+        "hops": [
+          15,
+          15,
+          13,
+          10
+        ],
+        "name": "Arm0_ExistingProbe",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "correct": 17,
+        "counts": [
+          105,
+          139,
+          21,
+          51,
+          62,
+          7,
+          347,
+          83,
+          347,
+          707,
+          51,
+          60
+        ],
+        "cut": [
+          -2.5756752490997314,
+          -5.991299040615559
+        ],
+        "hops": [
+          6,
+          6,
+          2,
+          3
+        ],
+        "name": "Arm1_LocalMLP_Matched",
+        "validation": false
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 21,
+        "counts": [
+          100,
+          58,
+          6,
+          68,
+          47,
+          0,
+          310,
+          53,
+          310,
+          788,
+          68,
+          47
+        ],
+        "cut": [
+          0.5488107204437256,
+          -6.744698524475098
+        ],
+        "hops": [
+          7,
+          8,
+          2,
+          4
+        ],
+        "name": "Arm2_LocalScopeTransformer_NoLedgerCond",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 22,
+        "counts": [
+          100,
+          57,
+          6,
+          67,
+          49,
+          0,
+          304,
+          55,
+          304,
+          795,
+          67,
+          48
+        ],
+        "cut": [
+          -0.4032094478607178,
+          -6.341853141784668
+        ],
+        "hops": [
+          8,
+          8,
+          2,
+          4
+        ],
+        "name": "Arm3a_LocalScopeTransformer_Full",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 20,
+        "counts": [
+          94,
+          87,
+          2,
+          72,
+          56,
+          0,
+          342,
+          58,
+          342,
+          783,
+          72,
+          54
+        ],
+        "cut": [
+          -3.6383044719696045,
+          -3.7158108949661255
+        ],
+        "hops": [
+          7,
+          6,
+          2,
+          5
+        ],
+        "name": "Arm3b_LocalScopeTransformer_WithHsyv",
+        "validation": true
+      },
+      {
+        "G": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "correct": 72,
+        "counts": [
+          144,
+          0,
+          0,
+          72,
+          72,
+          0,
+          288,
+          72,
+          288,
+          1008,
+          72,
+          72
+        ],
+        "cut": null,
+        "hops": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "name": "Arm4_AnnotatedCeiling",
+        "validation": true
+      }
+    ],
+    "24089": [
+      {
+        "G": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true
+        ],
+        "correct": 50,
+        "counts": [
+          124,
+          0,
+          0,
+          72,
+          71,
+          0,
+          268,
+          71,
+          268,
+          986,
+          72,
+          71
+        ],
+        "cut": [
+          0.0,
+          0.0
+        ],
+        "hops": [
+          16,
+          15,
+          9,
+          10
+        ],
+        "name": "Arm0_ExistingProbe",
+        "validation": true
+      },
+      {
+        "G": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        "correct": 18,
+        "counts": [
+          101,
+          123,
+          12,
+          62,
+          49,
+          0,
+          385,
+          61,
+          383,
+          727,
+          62,
+          48
+        ],
+        "cut": [
+          -1.0664951801300049,
+          -7.689802289009094
+        ],
+        "hops": [
+          9,
+          6,
+          0,
+          3
+        ],
+        "name": "Arm1_LocalMLP_Matched",
+        "validation": false
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 23,
+        "counts": [
+          102,
+          88,
+          7,
+          72,
+          60,
+          0,
+          346,
+          67,
+          346,
+          834,
+          72,
+          60
+        ],
+        "cut": [
+          -4.7654054164886475,
+          -4.283892974257469
+        ],
+        "hops": [
+          11,
+          9,
+          0,
+          3
+        ],
+        "name": "Arm2_LocalScopeTransformer_NoLedgerCond",
+        "validation": false
+      },
+      {
+        "G": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          true
+        ],
+        "correct": 18,
+        "counts": [
+          100,
+          97,
+          11,
+          72,
+          67,
+          0,
+          345,
+          78,
+          345,
+          831,
+          72,
+          62
+        ],
+        "cut": [
+          -4.939292788505554,
+          -3.941210150718689
+        ],
+        "hops": [
+          9,
+          7,
+          0,
+          2
+        ],
+        "name": "Arm3a_LocalScopeTransformer_Full",
+        "validation": false
+      },
+      {
+        "G": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "correct": 19,
+        "counts": [
+          122,
+          156,
+          5,
+          72,
+          44,
+          0,
+          474,
+          49,
+          472,
+          762,
+          72,
+          44
+        ],
+        "cut": [
+          -6.521354794502258,
+          -10.791216135025024
+        ],
+        "hops": [
+          7,
+          7,
+          0,
+          5
+        ],
+        "name": "Arm3b_LocalScopeTransformer_WithHsyv",
+        "validation": false
+      },
+      {
+        "G": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "correct": 72,
+        "counts": [
+          144,
+          0,
+          0,
+          72,
+          72,
+          0,
+          288,
+          72,
+          288,
+          1008,
+          72,
+          72
+        ],
+        "cut": null,
+        "hops": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "name": "Arm4_AnnotatedCeiling",
+        "validation": true
+      }
+    ]
+  },
+  "primary": "Arm3a_LocalScopeTransformer_Full",
+  "stage2_authorized": false,
+  "verdict": "SHORT_GATE_INFEASIBLE"
+}

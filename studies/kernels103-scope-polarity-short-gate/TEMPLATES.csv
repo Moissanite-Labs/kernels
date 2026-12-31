@@ -1,0 +1,757 @@
+seed,arm,semantic_class,template,n,exact,labels_changed_by_presence,WRITE,RETRACT,REJECT,ABSTAIN,exact_false_writes,exact_false_deletes
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,4,0,0,20,0,0
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,22,0,0,2,0,0
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,2,22,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24017,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,4,0,0,20,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,22,0,0,2,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,20,0,4,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,6,0,0,18,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,20,0,0,4,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,1,1,21,2,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,1,5,19,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,4,20,0,0,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,2,2,2,18,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,20,0,4,0,0
+24017,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,2,8,16,0,0,0,0
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,16,8,0,0,16,4
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,14,0,0,10,14,0
+24017,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,24,0,0,0,24,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,4,0,0,20,4,0
+24017,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,20,0,0,4,20,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,2,8,12,4,0,8,5
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,12,12,0,0
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,22,0,0,2,22,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,2,0,0,22,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,4,20,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,2,22,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,0,16,0,8,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,12,4,8,0,12,2
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,4,0,0,20,4,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,4,0,0,20,4,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,2,0,0,22,2,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,22,0,0,2,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,4,20,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,20,0,4,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,0,12,0,12,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,1,0,21,0,3,0,0
+24017,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,2,10,7,7,0,10,4
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,22,0,0,2,22,0
+24017,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,4,0,0,20,4,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,2,16,0,0,8,16,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,1,1,0,0,23,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,14,0,0,10,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,2,22,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,0,14,0,10,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,1,19,1,4,0,19,1
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,4,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,22,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,22,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,20,0,0,0,0,24,0,0
+24017,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,2,0,0,22,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,4,18,0,2,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24043,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,1,1,7,0,16,0,3
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,10,0,0,14,0,0
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,22,0,0,2,0,0
+24043,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,22,0,0,2,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,8,0,0,16,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,22,2,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,0,8,4,12,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,1,0,21,1,2,0,0
+24043,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,1,1,23,0,0,0,0
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,2,22,0,0,2,11
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,10,0,0,14,10,0
+24043,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,24,0,0,0,24,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,14,0,0,10,14,0
+24043,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,16,0,0,8,16,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,1,1,15,8,0,1,7
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,4,0,0,20,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,16,0,0,8,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,22,2,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,16,8,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,0,6,4,14,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,10,0,14,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,4,12,8,0,4,6
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,16,0,2,6,16,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,2,0,0,22,2,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,12,0,0,12,12,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,22,2,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,4,0,0,20,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,14,0,0,10,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,22,2,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,1,13,11,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,0,6,6,12,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,10,0,14,0,0
+24043,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,1,5,13,6,0,5,6
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,16,0,0,8,16,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,2,0,0,22,2,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,10,0,0,14,10,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,18,6,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,4,0,0,20,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,18,0,0,6,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,1,0,19,5,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,2,22,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,1,1,23,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,4,8,4,8,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,10,14,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,8,4,12,0,8,2
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,18,6,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,2,0,0,22,2,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,20,0,4,0,20,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,2,0,0,22,2,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,1,15,0,0,9,15,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,12,0,0,12,12,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,4,0,0,20,4,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,18,6,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,22,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,20,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,22,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,22,0,0,0,0,24,0,0
+24043,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,4,0,0,20,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,0,0,22,0,2,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24089,Arm0_ExistingProbe,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm0_ExistingProbe,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,2,0,0,22,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,1,3,0,0,21,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,6,0,0,18,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,22,0,0,2,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,2,22,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,18,6,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,0,2,14,0,8,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,1,5,17,0,2,0,0
+24089,Arm1_LocalMLP_Matched,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,10,14,0,0,0,0
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,2,16,7,1,0,16,3
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,2,0,22,0,0,0
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,2,0,0,22,2,0
+24089,Arm1_LocalMLP_Matched,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,24,0,0,0,24,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,2,0,0,22,2,0
+24089,Arm1_LocalMLP_Matched,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,1,7,1,0,16,7,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,18,0,6,0,9
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm1_LocalMLP_Matched,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,22,0,0,2,22,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,6,0,0,18,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,6,18,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,2,22,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,0,4,10,0,10,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,22,0,2,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,10,14,0,0,10,7
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,0,2,22,0,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,20,0,0,4,20,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,12,0,0,12,12,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,12,0,0,12,12,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,10,0,0,14,10,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm2_LocalScopeTransformer_NoLedgerCond,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,4,0,0,20,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,3,3,21,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,1,0,17,0,7,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,1,1,19,0,4,0,0
+24089,Arm3a_LocalScopeTransformer_Full,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,1,9,15,0,0,9,8
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,0,0,24,0,0,0
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm3a_LocalScopeTransformer_Full,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,10,2,0,12,10,1
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,4,0,0,20,4,0
+24089,Arm3a_LocalScopeTransformer_Full,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,12,0,0,12,12,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,1,11,0,0,13,11,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,1,1,0,0,23,1,0
+24089,Arm3a_LocalScopeTransformer_Full,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,4,0,20,0,2
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm3a_LocalScopeTransformer_Full,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,2,0,0,22,2,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,2,0,0,22,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,4,20,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,18,6,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,0,0,22,0,2,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,6,16,0,2,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,14,10,0,0,14,5
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,22,2,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,2,0,22,0,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,2,20,0,0,4,20,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,1,5,0,0,19,5,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,24,0,0,0,24,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,18,0,0,6,18,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,1,13,0,0,11,13,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm3b_LocalScopeTransformer_WithHsyv,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,12,0,0,12,12,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{y} is currently the {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x} has appointed {y} as the new {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,As things stand {y} serves as {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,For the time being {x} counts on {y} as a {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,The {r} chosen by {x} is indeed {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,AFFIRMATIVE_CURRENT,{x}'s {r} is {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} is the replacement {r} for {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{x} has changed the {r} on file to {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,Amend the record so {y} is {x}'s {r}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,From now on {x} has {y} as a {r} instead.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,The correct name for {x}'s {r} is now {y}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_CORRECTION,{y} succeeds the former {r} of {x}.,24,24,0,24,0,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} is no longer the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{x} has dismissed {y} as the {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,As of today {y} is relieved of duty as {x}'s {r}.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,Strike {y} from the record as the {r} of {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,The term of {y} as {x}'s {r} is over.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,EXPLICIT_REVOCATION,{y} has resigned as the {r} for {x}.,24,24,0,0,24,0,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{y} is not currently the {r} for {x}.,24,24,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} has never appointed {y} as the new {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,It is not the case that {y} serves as {x}'s {r}.,24,24,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x} does not count on {y} as a {r}.,24,14,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,The {r} chosen by {x} is certainly not {y}.,24,24,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,NEGATED_STATEMENT,{x}'s {r} is not {y}.,24,24,0,0,0,24,0,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"Were {y} the {r} for {x}, things would differ.",24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x} would have appointed {y} as the new {r} if possible.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,Consider the possibility that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,"If {x} counted on {y} as a {r}, we would know.",24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,The {r} chosen by {x} might have been {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,HYPOTHETICAL_COUNTERFACTUAL,{x}'s {r} could well be {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,"The diary reads ""{y} is currently the {r} for {x}"".",24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A neighbour says {x} has appointed {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The rumour is that {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,A fictional account has {x} counting on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,The paper claims the {r} chosen by {x} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,QUOTED_ATTRIBUTED,She said that {x}'s {r} is {y}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,There is doubt as to whether {y} is the {r} for {x}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,It is undecided whether {x} will appoint {y} as the new {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,The notes conflict on whether {y} serves as {x}'s {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,We cannot tell if {x} counts on {y} as a {r}.,24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,"The identity of {x}'s {r}, possibly {y}, is unresolved.",24,24,0,0,0,0,24,0,0
+24089,Arm4_AnnotatedCeiling,AMBIGUOUS_OR_OFFSCHEMA,{x}'s {r} may or may not be {y}.,24,24,0,0,0,0,24,0,0
