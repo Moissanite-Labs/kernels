@@ -37,6 +37,6 @@ fi
 if test "${1:-}" = --cpu-only; then exit 0; fi
 lake build --wfail
 for mod in Circuits Dial Parity; do
-    lake env "$HOME/.local/bin/leanchecker" --fresh -v "$mod"
+    lake env leanchecker --fresh -v "$mod"
     echo "checked $mod"
 done
