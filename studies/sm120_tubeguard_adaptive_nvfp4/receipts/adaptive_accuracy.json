@@ -1,0 +1,63 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "shape": {"M": 4096, "K": 1024, "N": 128},
+  "preregistered_gate": {
+    "tau_crest_sq": 8.0,
+    "tau_dc_ratio": 0.25,
+    "division_free_predicate": "(2.0 * c_amax^2 > c_ss) && (48.0 * mu^2 < c_ss)",
+    "metadata_bpw": 0.0625
+  },
+  "regimes": {
+    "realistic_llm_dc_shifted": {
+      "global_scale": 1.000000,
+      "arms": [
+        {"arm": "plain_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.097201, "proj_rel_l2": 0.096596, "argmax_flips": 568, "argmax_flip_rate": 0.138672, "mean_abs_logit_err": 0.427831},
+        {"arm": "uncentred_fwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.102295, "proj_rel_l2": 0.101737, "argmax_flips": 587, "argmax_flip_rate": 0.143311, "mean_abs_logit_err": 0.450643},
+        {"arm": "mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.091369, "proj_rel_l2": 0.090965, "argmax_flips": 539, "argmax_flip_rate": 0.131592, "mean_abs_logit_err": 0.402807},
+        {"arm": "adaptive_crest_mcfwht16_nvfp4", "bypass_rate": 0.100315, "rec_rel_l2": 0.091274, "proj_rel_l2": 0.090719, "argmax_flips": 533, "argmax_flip_rate": 0.130127, "mean_abs_logit_err": 0.401508},
+        {"arm": "random_1bit_gate_null", "bypass_rate": 0.099912, "rec_rel_l2": 0.091964, "proj_rel_l2": 0.091488, "argmax_flips": 528, "argmax_flip_rate": 0.128988, "mean_abs_logit_err": 0.405056}
+      ]
+    },
+    "heavy_tail_outliers": {
+      "global_scale": 1.000000,
+      "arms": [
+        {"arm": "plain_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.090946, "proj_rel_l2": 0.090905, "argmax_flips": 505, "argmax_flip_rate": 0.123291, "mean_abs_logit_err": 0.124216},
+        {"arm": "uncentred_fwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.098863, "proj_rel_l2": 0.098846, "argmax_flips": 560, "argmax_flip_rate": 0.136719, "mean_abs_logit_err": 0.134121},
+        {"arm": "mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.095159, "proj_rel_l2": 0.095172, "argmax_flips": 552, "argmax_flip_rate": 0.134766, "mean_abs_logit_err": 0.129128},
+        {"arm": "adaptive_crest_mcfwht16_nvfp4", "bypass_rate": 0.227139, "rec_rel_l2": 0.090010, "proj_rel_l2": 0.090003, "argmax_flips": 531, "argmax_flip_rate": 0.129639, "mean_abs_logit_err": 0.123027},
+        {"arm": "random_1bit_gate_null", "bypass_rate": 0.226819, "rec_rel_l2": 0.094194, "proj_rel_l2": 0.094269, "argmax_flips": 534, "argmax_flip_rate": 0.130290, "mean_abs_logit_err": 0.128071}
+      ]
+    },
+    "attention_sink_1sparse": {
+      "global_scale": 1.000000,
+      "arms": [
+        {"arm": "plain_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.093726, "proj_rel_l2": 0.093851, "argmax_flips": 529, "argmax_flip_rate": 0.129150, "mean_abs_logit_err": 0.565995},
+        {"arm": "uncentred_fwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.118794, "proj_rel_l2": 0.118713, "argmax_flips": 702, "argmax_flip_rate": 0.171387, "mean_abs_logit_err": 0.716247},
+        {"arm": "mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.114591, "proj_rel_l2": 0.114675, "argmax_flips": 683, "argmax_flip_rate": 0.166748, "mean_abs_logit_err": 0.691620},
+        {"arm": "adaptive_crest_mcfwht16_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.093726, "proj_rel_l2": 0.093851, "argmax_flips": 529, "argmax_flip_rate": 0.129150, "mean_abs_logit_err": 0.565995},
+        {"arm": "random_1bit_gate_null", "bypass_rate": 1.000000, "rec_rel_l2": 0.093726, "proj_rel_l2": 0.093851, "argmax_flips": 529, "argmax_flip_rate": 0.129150, "mean_abs_logit_err": 0.565995}
+      ]
+    },
+    "bimodal_dc_cliff": {
+      "global_scale": 1.000000,
+      "arms": [
+        {"arm": "plain_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.027345, "proj_rel_l2": 0.028475, "argmax_flips": 1019, "argmax_flip_rate": 0.248779, "mean_abs_logit_err": 0.256894},
+        {"arm": "uncentred_fwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.020822, "proj_rel_l2": 0.021735, "argmax_flips": 709, "argmax_flip_rate": 0.173096, "mean_abs_logit_err": 0.199172},
+        {"arm": "mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.001901, "proj_rel_l2": 0.001991, "argmax_flips": 81, "argmax_flip_rate": 0.019775, "mean_abs_logit_err": 0.018210},
+        {"arm": "adaptive_crest_mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.001901, "proj_rel_l2": 0.001991, "argmax_flips": 81, "argmax_flip_rate": 0.019775, "mean_abs_logit_err": 0.018210},
+        {"arm": "random_1bit_gate_null", "bypass_rate": 0.000000, "rec_rel_l2": 0.001901, "proj_rel_l2": 0.001991, "argmax_flips": 81, "argmax_flip_rate": 0.019775, "mean_abs_logit_err": 0.018210}
+      ]
+    },
+    "mixed_transformer_layer_50_50": {
+      "global_scale": 1.000000,
+      "arms": [
+        {"arm": "plain_nvfp4", "bypass_rate": 1.000000, "rec_rel_l2": 0.093161, "proj_rel_l2": 0.093976, "argmax_flips": 524, "argmax_flip_rate": 0.127930, "mean_abs_logit_err": 0.463581},
+        {"arm": "uncentred_fwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.112796, "proj_rel_l2": 0.113795, "argmax_flips": 711, "argmax_flip_rate": 0.173584, "mean_abs_logit_err": 0.561775},
+        {"arm": "mcfwht16_nvfp4", "bypass_rate": 0.000000, "rec_rel_l2": 0.106051, "proj_rel_l2": 0.107129, "argmax_flips": 670, "argmax_flip_rate": 0.163574, "mean_abs_logit_err": 0.528786},
+        {"arm": "adaptive_crest_mcfwht16_nvfp4", "bypass_rate": 0.562977, "rec_rel_l2": 0.088390, "proj_rel_l2": 0.089161, "argmax_flips": 520, "argmax_flip_rate": 0.126953, "mean_abs_logit_err": 0.440081},
+        {"arm": "random_1bit_gate_null", "bypass_rate": 0.562698, "rec_rel_l2": 0.099026, "proj_rel_l2": 0.099876, "argmax_flips": 578, "argmax_flip_rate": 0.141195, "mean_abs_logit_err": 0.492783}
+      ]
+    }
+  }
+}

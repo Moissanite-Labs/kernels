@@ -1,0 +1,16 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "fp4_codec_pairs_checked": 65536,
+  "fp4_codec_mismatches": 0,
+  "fp8_codec_values_checked": 65536,
+  "fp8_codec_mismatches": 0,
+  "adaptive_blocks_checked": 2048,
+  "adaptive_bypass_count": 1152,
+  "adaptive_bypass_mismatches": 0,
+  "adaptive_scale_mismatches": 0,
+  "adaptive_q_value_mismatches": 0,
+  "adaptive_max_dequant_abs_err": 0.00000000,
+  "edge_gates_ok": true,
+  "verify_pass": true
+}

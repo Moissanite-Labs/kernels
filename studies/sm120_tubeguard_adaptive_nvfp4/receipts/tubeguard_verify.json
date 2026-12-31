@@ -1,0 +1,11 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "verify_by_dtype": [
+    {"dtype": "fp16", "total_rows": 64, "fused_mismatches": 0, "unfused_mismatches": 0, "splitv_mismatches": 0, "argmax_mismatches": 0, "odd_v_mismatches": 0, "escalated_rows": 39, "nan_rows_escalated": 4, "nan_rows_total": 4},
+    {"dtype": "bf16", "total_rows": 64, "fused_mismatches": 0, "unfused_mismatches": 0, "splitv_mismatches": 0, "argmax_mismatches": 0, "odd_v_mismatches": 0, "escalated_rows": 39, "nan_rows_escalated": 4, "nan_rows_total": 4},
+    {"dtype": "fp32", "total_rows": 64, "fused_mismatches": 0, "unfused_mismatches": 0, "splitv_mismatches": 0, "argmax_mismatches": 0, "odd_v_mismatches": 0, "escalated_rows": 39, "nan_rows_escalated": 4, "nan_rows_total": 4}
+  ],
+  "total_mismatches": 0,
+  "bit_exact_pass": true
+}

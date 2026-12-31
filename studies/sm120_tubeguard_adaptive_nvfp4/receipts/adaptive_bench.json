@@ -1,0 +1,15 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "shape": {"M": 8192, "K": 4096, "n_blocks": 2097152},
+  "benchmarks": [
+    {"phase": "ad_plain", "kernel": "plain_nvfp4", "regime": "mixed_transformer_layer_50_50", "iters": 10749, "total_ms": 2197.6160, "ms_per_call": 0.2044, "bytes_moved": 153092096, "eff_gbps": 748.8055, "overhead_vs_plain_pct": 0.0000},
+    {"phase": "ad_unc_fwht16", "kernel": "uncentred_fwht16_nvfp4", "regime": "mixed_transformer_layer_50_50", "iters": 10740, "total_ms": 2198.3540, "ms_per_call": 0.2047, "bytes_moved": 153092096, "eff_gbps": 747.9274, "overhead_vs_plain_pct": 0.1174},
+    {"phase": "ad_mcfwht16", "kernel": "mcfwht16_nvfp4", "regime": "mixed_transformer_layer_50_50", "iters": 10176, "total_ms": 2199.1467, "ms_per_call": 0.2161, "bytes_moved": 161480704, "eff_gbps": 747.2115, "overhead_vs_plain_pct": 5.7045},
+    {"phase": "ad_crest_mixed50", "kernel": "adaptive_crest_mcfwht16_nvfp4", "regime": "mixed_transformer_layer_50_50", "iters": 10144, "total_ms": 2199.3542, "ms_per_call": 0.2168, "bytes_moved": 161742848, "eff_gbps": 746.0005, "overhead_vs_plain_pct": 6.0479},
+    {"phase": "ad_rand_null", "kernel": "random_1bit_gate_null", "regime": "mixed_transformer_layer_50_50", "iters": 10149, "total_ms": 2199.0300, "ms_per_call": 0.2167, "bytes_moved": 161742848, "eff_gbps": 746.4783, "overhead_vs_plain_pct": 5.9801},
+    {"phase": "ad_crest_dequant", "kernel": "adaptive_crest_dequant", "regime": "mixed_transformer_layer_50_50", "iters": 9761, "total_ms": 2198.8965, "ms_per_call": 0.2253, "bytes_moved": 161742848, "eff_gbps": 717.9837, "overhead_vs_plain_pct": 10.1861},
+    {"phase": "ad_crest_llm", "kernel": "adaptive_crest_mcfwht16_nvfp4", "regime": "realistic_llm_dc_shifted", "iters": 10155, "total_ms": 2201.7454, "ms_per_call": 0.2168, "bytes_moved": 161742848, "eff_gbps": 745.9984, "overhead_vs_plain_pct": 6.0482},
+    {"phase": "ad_crest_sink100", "kernel": "adaptive_crest_mcfwht16_nvfp4", "regime": "attention_sink_1sparse", "iters": 10155, "total_ms": 2199.3794, "ms_per_call": 0.2166, "bytes_moved": 161742848, "eff_gbps": 746.8010, "overhead_vs_plain_pct": 5.9343}
+  ]
+}

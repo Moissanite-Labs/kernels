@@ -1,0 +1,12 @@
+{
+  "device_name": "NVIDIA RTX PRO 4500 Blackwell Server Edition",
+  "compute_capability": "12.0",
+  "nvml_instant_power_w": 155.306,
+  "w5_block_l2sq_naive": 0.23437500,
+  "w5_block_l2sq_fwht_uncentered": 0.04687500,
+  "w5_block_l2sq_fwht_meancentered": 0.00012207,
+  "w5_mc_gain_over_unc": 384.000,
+  "bench_16384x4096_ms": {"naive": 0.4926, "fwht_unc": 0.5447, "mc_fwht": 0.6387},
+  "bench_16384x4096_gbps": {"naive": 621.57, "fwht_unc": 562.06, "mc_fwht": 492.51},
+  "mc_fwht_overhead_pct_vs_naive": 29.663
+}
