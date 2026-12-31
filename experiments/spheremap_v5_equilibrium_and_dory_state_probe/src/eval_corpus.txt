@@ -1,0 +1,248 @@
+A field guide to the river recorder
+
+During the spring survey we placed a pressure sensor in the stilling well near the bridge. The well is connected to the river by a pipe below the lowest expected water level. Small surface waves lose much of their energy as they pass through the pipe. A slow rise in the river reaches the well almost unchanged. The distinction matters when we turn a series of pressure readings into a record of the flood.
+
+The instrument measures absolute pressure. At the surface, the atmosphere presses on the water, and the reading at depth includes this contribution. A second instrument in a ventilated box records air pressure. We subtract the two readings and divide the difference by the product of water density and gravitational acceleration. To express the result as an elevation we add the surveyed height of the submerged sensor above the reference mark. A staff gauge on the bridge provides an independent check.
+
+All three observations have a time attached. A clock which runs fast by one second a day can displace a sharp peak by a minute after two months in the field. This error is easy to overlook because the clocks agree when the instruments leave the workshop. On retrieval we compare each clock with the same reference before changing a battery or setting the time. The correction assumes a steady drift between visits. If a reset appears in the log, we split the interval at the reset and examine each part separately.
+
+A silt deposit can obstruct the inlet. When this happens the water in the well still follows the broad outline of the flood, but the observed peak arrives late and its height is reduced. Compare the rising and falling limbs of the hydrograph with observations at a nearby station. A delay that grows with each storm gives the field crew a reason to inspect the pipe. An abrupt step that persists in dry weather usually calls for a new survey of the mounting bracket.
+
+The recorder writes a block of samples to flash storage once a minute. A block begins with a sequence number and the time of the first sample. Each following record gives the elapsed time in milliseconds, the pressure in pascals and the temperature in hundredths of a degree. We store the raw counts alongside the converted readings so that a revised calibration can be applied later. The last word of a complete block records its length. An interrupted write leaves a partial block which the reader can set aside without guessing how many values were lost.
+
+When we first installed the station, a battery test in the workshop suggested that the instrument would run for six months. The winter deployment lasted just over four. The battery voltage fell during the brief period when the radio transmitted its daily report. A voltmeter connected between transmissions missed the drop. We added a small circuit to sample the supply during transmission and kept the minimum voltage in each daily report. The minimum proved to be a much earlier warning than the average.
+
+A useful annual record has gaps. During a repair the crew lifts the sensor out of the well and places it on the bridge. The resulting series of atmospheric readings can look like a sudden fall in water level. We mark the start and end of the repair in a separate table. The public series carries a missing value through the repair interval, and the archive retains the actual measurements with a flag. This lets a later investigator distinguish a dry channel from an instrument on a workbench.
+
+To estimate discharge we measured velocity at several depths along a cross section. At each vertical we multiplied the mean velocity by the area represented by that vertical. Adding these contributions gave a volume per unit time. We repeated the survey at a range of stages and fitted a curve relating stage to discharge. At high water the river spread over a gravel bar. The cross section changed abruptly, and a single power law fitted to the lower stages underestimated the measured flow.
+
+A large flood moved the gravel downstream and left a deeper channel near the left bank. The old curve now assigned a different discharge to the same measured stage. We retained both curves and recorded the interval over which each could be used. The transition is uncertain because the survey party could only return after the water had fallen. A shaded band on the annual plot shows the range of plausible discharges during those days. The uncertainty in the date of the change dominates the small error in our pressure calibration.
+
+Before releasing a monthly table we compare the number of scheduled samples with the number of distinct time stamps. A duplicate has a different meaning from a missing observation. A retransmission may contain an exact copy of the first block, or it may contain a corrected value. The receiver keeps both messages and associates them with a single observation. The release record states which version was used. A reader can reconstruct the table without access to the radio link.
+
+Notes on sums, projections and approximation
+
+Let x_1, ..., x_n be real numbers. We seek a constant a that makes the sum of squared deviations as small as possible. Write m for the arithmetic mean. Substituting x_i - a = (x_i - m) + (m - a) and expanding gives
+    sum_i (x_i - a)^2 = sum_i (x_i - m)^2 + n (m - a)^2.
+The cross term vanishes because the deviations from the mean sum to zero. For n positive the second term has a unique minimum at a = m. If the observations carry positive weights, the same argument works with the weighted mean. In that case the coefficient of the final square is the sum of the weights.
+
+There is a geometric way to see this calculation. Put the observations into a vector x and let e be the vector whose entries are all one. The nearest point to x on the line spanned by e is m e. The difference x - m e has inner product zero with e. More generally, for a matrix U with orthonormal columns, the vector U U^T x lies in the column space and the residual is orthogonal to every column. The identity U^T U = I proves both statements directly. Squaring the lengths and adding shows that the length of the projection cannot exceed the length of the original vector.
+
+For a concrete example take x = (1, 2, 6) and e = (1, 1, 1). The mean is 3. The residual is (-2, -1, 3), with squared length 14. The projection has squared length 27, and their sum is 41. If we use the constant 4 instead, the squared error grows by 3. Try replacing the squared distances by absolute distances. Moving the proposed centre a small distance to the right increases the contribution from each observation on the left and decreases the contribution from each observation on the right. At a median the two counts balance, allowing for any observations at the centre itself.
+
+Now suppose that we wish to approximate a continuous function f on the interval [0, 1] by a straight line. Use the integral of the squared error as the loss. The residual must be orthogonal to the two functions 1 and t. Writing the line as a + b t gives
+    a + b/2 = integral_0^1 f(t) dt,
+    a/2 + b/3 = integral_0^1 t f(t) dt.
+For f(t) = t^2 the right sides are 1/3 and 1/4. Subtracting half of the first equation from the second yields b/12 = 1/12. It follows that b = 1 and a = -1/6. The fitted line is below the curve at both ends and above the curve near the middle. Its signed error integrates to zero.
+
+The midpoint rule offers a different approximation. Divide [0, 1] into n equal intervals of width h and replace f on each interval by its value at the midpoint. When f has a continuous second derivative bounded in magnitude by M, the error on one interval has magnitude at most M h^3 / 24. To obtain the bound, expand about the midpoint. The integral of the linear term vanishes by symmetry. The remainder is bounded by M times half the squared distance to the midpoint. Integration from -h/2 to h/2 gives the stated coefficient. Summing over the n intervals bounds the total error by M / (24 n^2).
+
+For f(t) = t^2 the midpoint rule underestimates the integral. Its error is exactly 1 / (12 n^2), so doubling n reduces the error by a factor of four. If A_n denotes the approximation with n intervals, the combination (4 A_{2n} - A_n) / 3 cancels the leading error term. For a quadratic this gives the exact integral in real arithmetic. For a smooth function with a longer error expansion, the next term usually remains. Roundoff becomes visible when the difference between successive approximations is comparable to the accuracy of the arithmetic.
+
+Consider a final counting problem. A path on a rectangular grid moves one unit north or one unit east at each step. To reach (p, q) from the origin it must contain p eastward steps and q northward steps. Choosing the positions of the eastward steps gives (p + q)! / (p! q!) paths. Partition these paths by the direction of the last step. The two parts have sizes equal to the counts at (p - 1, q) and (p, q - 1). This recurrence also follows by adding the corresponding fractions over a common denominator. On either axis the count is one. If a square is blocked, assign zero to its count and use the same recurrence elsewhere.
+
+A streaming reader in Python
+
+The following functions read a sequence of observations, collect consecutive measurements in a time window and report the mean and sample variance. A window includes its left boundary. Keeping the right boundary open ensures that a measurement recorded at noon belongs to exactly one window. Empty windows are omitted. Each record contains an integer time and a finite real measurement.
+
+from collections import deque
+from dataclasses import dataclass
+from math import isfinite, sqrt
+from typing import Iterable, Iterator
+
+@dataclass
+class Moments:
+    count: int = 0
+    mean: float = 0.0
+    square_sum: float = 0.0
+
+    def add(self, value: float) -> None:
+        if not isfinite(value):
+            raise ValueError("finite measurement required")
+        self.count += 1
+        delta = value - self.mean
+        self.mean += delta / self.count
+        self.square_sum += delta * (value - self.mean)
+
+    def deviation(self) -> float | None:
+        if self.count < 2:
+            return None
+        return sqrt(max(0.0, self.square_sum / (self.count - 1)))
+
+    def merge(self, other: "Moments") -> "Moments":
+        n = self.count + other.count
+        if n == 0:
+            return Moments()
+        delta = other.mean - self.mean
+        correction = delta * delta * self.count * other.count / n
+        return Moments(
+            n,
+            self.mean + delta * other.count / n,
+            self.square_sum + other.square_sum + correction,
+        )
+
+def readings(lines: Iterable[str]) -> Iterator[tuple[int, float]]:
+    last = None
+    for number, line in enumerate(lines, start=1):
+        text = line.partition("#")[0].strip()
+        if not text:
+            continue
+        fields = text.split(",")
+        if len(fields) != 2:
+            raise ValueError(f"bad row at line {number}")
+        time = int(fields[0])
+        value = float(fields[1])
+        if last is not None and time < last:
+            raise ValueError(f"time went backwards at line {number}")
+        last = time
+        yield time, value
+
+def windows(rows: Iterable[tuple[int, float]], width: int):
+    if width <= 0:
+        raise ValueError("window width must be positive")
+    start = None
+    group = Moments()
+    for time, value in rows:
+        left = time // width * width
+        if left != start:
+            if start is not None:
+                yield start, group
+            start = left
+            group = Moments()
+        group.add(value)
+    if start is not None:
+        yield start, group
+
+def moving_average(values: Iterable[float], width: int):
+    if width < 1:
+        raise ValueError("expected at least one sample")
+    recent = deque()
+    total = 0.0
+    for value in values:
+        recent.append(value)
+        total += value
+        if len(recent) > width:
+            total -= recent.popleft()
+        if len(recent) == width:
+            yield total / width
+
+The two averaging procedures answer different questions. A moving average of ten readings covers ten minutes only when the sampling interval is constant at one minute. During a gap it reaches back into the previous interval. A time window always spans the specified duration even when the number of readings changes. A mean over irregular samples may give too much weight to a period of rapid sampling. If the instrument records extra readings during storms, this effect can be substantial.
+
+def integral(rows: Iterable[tuple[int, float]], max_gap: int):
+    previous = None
+    area = 0.0
+    duration = 0
+    for time, value in rows:
+        if previous is not None:
+            t, v = previous
+            gap = time - t
+            if gap < 0:
+                raise ValueError("unordered observations")
+            if 0 < gap <= max_gap:
+                area += gap * (v + value) / 2
+                duration += gap
+        previous = time, value
+    return area, duration
+
+This last function treats the signal as linear between successive observations. It returns the duration as well as the estimated area. Dividing the area by the duration gives a time average over the covered intervals. If the duration is zero the caller must decide how to display the missing result. Recording a zero average would introduce a fictitious observation into the next stage of the analysis.
+
+Intervals and ordered data in C++
+
+A collection of closed intervals can be stored in a vector. Sorting the intervals by their lower endpoints makes it possible to merge overlaps in a single pass. After processing the first k entries, the result contains disjoint intervals in increasing order. Only the final interval can overlap the next entry. The proof follows from the order of the lower endpoints. An earlier interval ends before the last one begins, and the new entry begins at least as far to the right as the last one.
+
+#include <algorithm>
+#include <cmath>
+#include <cstddef>
+#include <optional>
+#include <stdexcept>
+#include <utility>
+#include <vector>
+
+struct Interval {
+    double low;
+    double high;
+};
+
+std::vector<Interval> combine(std::vector<Interval> input) {
+    for (const auto& part : input) {
+        if (!std::isfinite(part.low) || !std::isfinite(part.high)
+            || part.high < part.low) {
+            throw std::invalid_argument("invalid endpoints");
+        }
+    }
+    std::sort(input.begin(), input.end(),
+        [](const Interval& a, const Interval& b) {
+            return a.low < b.low;
+        });
+    std::vector<Interval> result;
+    result.reserve(input.size());
+    for (const auto& part : input) {
+        if (result.empty() || result.back().high < part.low) {
+            result.push_back(part);
+        } else {
+            result.back().high = std::max(result.back().high, part.high);
+        }
+    }
+    return result;
+}
+
+bool contains(const std::vector<Interval>& parts, double value) {
+    if (!std::isfinite(value)) return false;
+    auto it = std::upper_bound(parts.begin(), parts.end(), value,
+        [](double x, const Interval& section) {
+            return x < section.low;
+        });
+    if (it == parts.begin()) return false;
+    --it;
+    return value <= it->high;
+}
+
+The search finds the first interval whose lower endpoint exceeds the query. If this is the beginning of the vector, every interval starts too far to the right. Otherwise the preceding interval is the only possible match. The last comparison includes the upper endpoint. A query that falls exactly on a shared endpoint works because the merge procedure has already joined the two pieces.
+
+struct Sample {
+    double time;
+    double value;
+};
+
+std::optional<double> interpolate(const std::vector<Sample>& samples,
+                                  double time, double limit) {
+    if (!std::isfinite(time) || !(limit >= 0.0)) {
+        return std::nullopt;
+    }
+    auto next = std::lower_bound(samples.begin(), samples.end(), time,
+        [](const Sample& s, double t) {
+            return s.time < t;
+        });
+    if (next == samples.end()) return std::nullopt;
+    if (next->time == time) return next->value;
+    if (next == samples.begin()) return std::nullopt;
+    const auto& first = *(next - 1);
+    const double span = next->time - first.time;
+    if (span > limit || span <= 0.0) return std::nullopt;
+    const double fraction = (time - first.time) / span;
+    return std::lerp(first.value, next->value, fraction);
+}
+
+The interpolation routine expects a sequence of finite samples with strictly increasing times. Exact matches need only a single sample. Between measurements the caller can restrict how far apart the two samples may be. This parameter has units of time. The function returns an empty optional before the first sample, after the last sample and inside a gap longer than the limit.
+
+std::vector<double> prefix_areas(const std::vector<Sample>& data) {
+    std::vector<double> sums(data.size(), 0.0);
+    for (std::size_t i = 1; i < data.size(); ++i) {
+        const auto& left = data[i - 1];
+        const auto& right = data[i];
+        double width = right.time - left.time;
+        if (!(width > 0.0)) {
+            throw std::invalid_argument("repeated or reversed time");
+        }
+        sums[i] = sums[i - 1] + width * (left.value + right.value) / 2;
+    }
+    return sums;
+}
+
+A prefix table gives the accumulated area up to each sample. For indices i and j with i less than j, subtracting sums[i] from sums[j] gives the area between their times. This makes a large number of queries inexpensive. The subtraction can lose accuracy when two large totals differ by a small amount. One remedy stores separate totals for blocks of samples and sums the short pieces at the ends of a query directly. A useful test compares the answers with direct summation on a short record containing both positive and negative values.
+
+For a test of the search routine, begin with the intervals [1, 3], [2, 4], [7, 8] and [8, 9]. The merged vector contains [1, 4] and [7, 9]. A query at 4 succeeds, a query at 5 fails, and a query at 8 succeeds. Reversing the order of the input must leave these answers unchanged. An interval with equal endpoints adds a single point to the set. If that point lies inside an existing interval, the union is unchanged.
+
+The test for interpolation begins with the three samples (0, 2), (1, 4) and (4, 10). At time 0.5 the interpolated value is 3. At time 2 the answer depends on the allowed gap. With a limit of two seconds the routine returns an empty result. With a limit of three seconds it returns 6. At time 4 the exact sample is available even when the limit is zero. These boundary cases catch an accidental change from a strict inequality to an inclusive one.
+
+Finally, the prefix table for the same samples contains the values 0, 3 and 24. The difference between the last two entries is 21, which is the product of a duration of three seconds and a mean value of seven. Testing the result with a constant added to each measurement provides a second check. If the constant is c, the area must increase by c times the duration of the interval.
