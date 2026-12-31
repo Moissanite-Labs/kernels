@@ -1,5 +1,7 @@
 # Silikernels
 
+**[E8-12 and E8-15 fused CPU GEMV](docs/E8_GGUF_BLOCK_SPEC.md)** · C11 scalar, AVX2, AVX-512 and VNNI with sparse overrides, a GGUF storage profile and Lean verification. [Warm and cold results](receipts/e8/results.md) include the missed 5% equal-byte target. Run `make verify-e8` on the benchmark host.
+
 **Bare-metal zero-spill Ampere `sm_86` PTX/SASS and Intel `AVX-512` (VBMI / VNNI / VPOPCNTDQ) kernel rewrites for `A_16` Extended Hamming `[16, 11, 4]` lattice quantization, Block-H4 Walsh–Hadamard fusion, and full-model LLM inference.**
 
 Developed within **Moissanite Labs** alongside [Moissanite-Labs/siliquant](https://github.com/Moissanite-Labs/siliquant) and [Foundation-0/aletheia](https://github.com/Foundation-0/aletheia). Every kernel below that cites a `ptxas`/SASS receipt has **zero register spills (`0 B` stack frame, `0 B` spill stores/loads, `0` SASS `LDL`/`STL`)** on NVIDIA Ampere `sm_86` (`RTX 3080 Laptop GPU`, `GA104M`, `256-bit` GDDR6, `356.68 GB/s` STREAM Triad) and Intel `i9-11900H` (`8C/16T` Tiger Lake-H `AVX-512`); all `50/50` HoloSphere `sm_86` kernels (`27/27` SU(2) + `23/23` `S116`/`S117`/`V3`) compile with `0 B` stack frame and `0 B` spills under `nvcc 13.4`. The HoloSphere GPU runs also carry Ring-0 `mlos` Zone-B provenance receipts.

@@ -1,0 +1,10 @@
+Lean version 4.36.0
+lake build E8Gemv RC=0
+leanchecker --fresh E8Gemv RC=0
+E8Gemv.Arithmetic: 40 theorems + 0 equations
+E8Gemv.Packing: 12 theorems + 6 equations
+E8Gemv.Shuffle: 12 theorems + 2 equations
+E8Gemv.Dot: 12 theorems + 1 equations
+E8Gemv.Sparse: 6 theorems + 4 equations
+E8Gemv: 6 theorems + 0 equations
+88 theorems, [] axioms, 34 Prop binders, 0 unused

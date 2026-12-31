@@ -6,3 +6,6 @@ name = "ProximityBarrierSilicon"
 
 [[lean_lib]]
 name = "SixHundredCellPacketLUT"
+
+[[lean_lib]]
+name = "E8Gemv"
