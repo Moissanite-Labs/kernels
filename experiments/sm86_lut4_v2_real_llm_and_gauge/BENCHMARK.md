@@ -1,4 +1,4 @@
-# Packed projections and cached decoding
+# Archive of packed projections and cached decoding measurements
 
 **Evidence status:** archived measurements, with offline numerical replay only. Checkpoint identities/revisions, exact host and toolchain details, build instructions, and the original device runner and meter were not retained in this package. These gaps prevent a fresh device replay; no independent GPU reproduction is claimed.
 
@@ -23,7 +23,7 @@ The difference between A and B is under half a percent on this aggregate. The wi
 | linear | hot | 103.424–343.232 | 277.024–361.905 | 79.207–79.863 | 7.939–27.548 | 0.862–1.000 | 1.000–1.000 |  | 0 |
 | linear | flush | 103.424–344.064 | 322.687–346.598 | 79.219–79.867 | 22.865–41.817 | 0.996–1.000 | 0.978–1.000 |  | 0 |
 
-For design B at B1, 2/5 hot shapes and 4/5 flush shapes reached 220 GB/s and 0/5 reached 280. Speed reached 2.2× on 2/5 and 3× on 0/5. At B4, 2/5 reached 1.15×.
+For design B at B1, 2/5 hot shapes and 4/5 flush shapes reached 220 GB/s and 0/5 reached 280. Hot speed reached 2.2× on 2/5 and 3× on 0/5. At B4, 2/5 reached 1.15×.
 
 Each range spans five shapes. First loss means the smallest measured batch at which the method tied or lost to the faster dense API. A later win can occur. The shape order is 4096 × 4096, 4096 × 11008, 11008 × 4096, 4096 × 14336 and 14336 × 4096, in output by input order.
 

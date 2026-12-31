@@ -82,7 +82,63 @@ def sweep():
         score=statistics.geometric_mean(r['ratio'] for r in rows if r['method']==design and r['b'] in (1,2,4,8,16))
         close(selection['ratios'][design],score)
     check(selection['best']==max(selection['ratios'],key=selection['ratios'].get),'selection')
+    recorded_projection(rows)
     return rows
+
+def published_rows(section):
+    """Read the displayed rows from the archived report, preserving precision."""
+    report=(R.parent/'BENCHMARK.md').read_text()
+    block=report.split('## '+section+'\n',1)[1].split('\n## ',1)[0]
+    lines=[line for line in block.splitlines() if line.startswith('|')]
+    return [tuple(cell.strip() for cell in line.strip('|').split('|')) for line in lines[2:]]
+
+
+def recorded_projection(rows):
+    expected=published_rows('Projection grid')
+    actual=[]
+    for method in ('A','B','v1','scalar','gemm','linear'):
+        for cache in ('hot','flush'):
+            group=[r for r in rows if r['method']==method and r['cache']==cache]
+            def span(b,key):
+                values=[r[key] for r in group if r['b']==b]
+                return f'{min(values):.3f}–{max(values):.3f}'
+            dense=method in ('gemm','linear')
+            cross='/'.join(str(min([r['b'] for r in group if
+                (r['n'],r['k'])==shape and r['ratio']<=1] or [17])) for shape in SHAPES)
+            wins=sum(r['ratio']>1 for r in group if r['b'] in (1,2,4,8,16))
+            actual.append((method,cache,span(1,'us'),span(1,'gb_s'),
+                           span(1,'nvml_avg_power_w'),span(1,'energy_mj_per_vec'),
+                           span(1,'ratio'),span(4,'ratio'),'' if dense else cross,str(wins)))
+    check(actual==expected,'published projection table')
+
+
+def recorded_generation(name,rows,teacher):
+    label={'fp16':'FP16','adaptive':'LUT A','adaptive_B':'LUT v2',
+           'nf4':'NF4 A','nf4_B':'NF4','uniform':'Uniform'}[name]
+    expected=[r for r in published_rows('Greedy generation') if r[0]==label]
+    actual=[]
+    for r,t in zip(rows,teacher):
+        profile=r.get('profile_ms_step')
+        share='' if r['mode']=='graph' or not profile else f"{100*profile['proj']/sum(profile.values()):.1f}"
+        actual.append((label,r['mode'],str(r['b']),str(r['p']),
+                       f"{r['wall_tps']:.2f}",f"{r['event_tps']:.2f}",
+                       f"{r['energy_mj_per_vec']:.2f}",f"{r['energy_tok_per_j']:.3f}",
+                       f"{r['wall_tps']/t['wall_tps']:.3f}",
+                       f"{r['energy_tok_per_j']/t['energy_tok_per_j']:.3f}",share))
+    check(actual==expected,name+' published generation table')
+
+
+def recorded_clock(g,clock):
+    actual=[]
+    for name in ('oracle','calibrated','residual','entropy'):
+        m=clock['metrics'][name]
+        a,b=m['calibration'],m['heldout']
+        actual.append((name,str(a['flips']),str(b['flips']),str(b['skipped']),
+                       f"{b['saved_pct']:.6f}"))
+    check(actual==published_rows('Exit tests'),'published exit table')
+    check((f"{g['pr']:.3f}",g['r99'],f"{g['centered_pr']:.3f}",g['centered_r99'])
+          ==('2.776',894,'20.216',1120),'published spectrum summary')
+
 
 def recorded_quality(name, q):
     # Compare the published table, rounded to its displayed precision.
@@ -149,6 +205,7 @@ def decoder():
             print(name,b,p,r['mode'],round(r['wall_tps'],3),round(r['energy_tok_per_j'],4),
                   round(r['wall_tps']/t['wall_tps'],4),round(r['energy_tok_per_j']/t['energy_tok_per_j'],4))
         check(len(seen)==4,'prompt grid')
+        recorded_generation(name,rows,teacher)
 
 def audit():
     rows=read('blueprint.json')['matrices']
@@ -203,6 +260,7 @@ def states():
     n=g['centered_r99']
     check(sum(centered[:n-1])<.99*sum(centered)<=sum(centered[:n]),'centred energy rank')
     check(max(r.get('probe_residual',0) for r in g['rows'])<1.e-8,'paired fit')
+    recorded_clock(g,read('clock.json'))
     print('ranks',g['pr'],g['r99'])
     for t,n in [('self',0),('raw',0),('shared',0),('shuffle',0)]+[('fit',n) for n in (16,32,64,128,256,512,1024,1536)]:
         rows=[r for r in g['rows'] if r['method']==t and r['n']==n]
