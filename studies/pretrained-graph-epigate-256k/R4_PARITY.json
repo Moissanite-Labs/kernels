@@ -1,0 +1,80 @@
+{
+  "cuda_visible_devices": "",
+  "env": {
+    "LC_ALL": "C",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "python": "3.14.8",
+  "scripts": {
+    "mutate_study.py": [
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-B"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "mutations | 352 killed | 0 survivors | 100%\n",
+        "stdout_sha256": "9cc454980584eefd02df5979726837f30501f93109bd8a9ee622acbde5da218b"
+      },
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-O",
+          "-B"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "mutations | 352 killed | 0 survivors | 100%\n",
+        "stdout_sha256": "9cc454980584eefd02df5979726837f30501f93109bd8a9ee622acbde5da218b"
+      },
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-B",
+          "-W",
+          "error"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "mutations | 352 killed | 0 survivors | 100%\n",
+        "stdout_sha256": "9cc454980584eefd02df5979726837f30501f93109bd8a9ee622acbde5da218b"
+      }
+    ],
+    "verify_study.py": [
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-B"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "study verified | seals and splits intact | 2 models | 9216 shared | 1440 streams | 240 cuts | 0 discrete differences\n",
+        "stdout_sha256": "490f80ad80497411d824f5cbd58bd88a2deedcd9a9571f77922788d02ecbb65c"
+      },
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-O",
+          "-B"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "study verified | seals and splits intact | 2 models | 9216 shared | 1440 streams | 240 cuts | 0 discrete differences\n",
+        "stdout_sha256": "490f80ad80497411d824f5cbd58bd88a2deedcd9a9571f77922788d02ecbb65c"
+      },
+      {
+        "exit": 0,
+        "flags": [
+          "-I",
+          "-B",
+          "-W",
+          "error"
+        ],
+        "stderr_bytes": 0,
+        "stdout": "study verified | seals and splits intact | 2 models | 9216 shared | 1440 streams | 240 cuts | 0 discrete differences\n",
+        "stdout_sha256": "490f80ad80497411d824f5cbd58bd88a2deedcd9a9571f77922788d02ecbb65c"
+      }
+    ]
+  }
+}

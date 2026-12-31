@@ -1,0 +1,239 @@
+{
+  "extractor": "Smol layer 8 last subtoken per alphabetic span, centered five-word learned tagger, six labels, train only plus train prose and queries. Require two distinct argument roles and one relation for writes, one source and 1..4 relations reversed for queries. S5 min top-two margin minus STUDY44 extent/gap/short penalties. SPANCONF32 on 32 x (8+8+4) bytes, overwrite existing and least score then oldest; matching key delete. FIFO, no gate and no memory controls.",
+  "g2": "Replay all 5184 clean (incl 32K), 4032 poisoned STUDY44 native prompt event tapes, exact lookup and parent emitted accuracy. Independent E2E token streams 16/64/128/256 Ki, per seed and length at least 24 chains with clean, late exact-key poison, live retraction and overwrite variants. Unaltered edge controls. Deterministic identical-clause memoization permitted only for accuracy, not timing. Greedy LM readout on representative paired prompts including full KV until OOM.",
+  "g3": "RTX 3080, batch one stream. BF16 full causal prefill with retained KV from 2Ki doubling to first OOM then refine to token boundary for implementation. W<=256 causal bounded clause encoding w/ and w/o GPU graph, 4/16/32/64/128/256 Ki, synchronized wall time, allocator peak, sampled total board NVML. Report measured overhead even if negative.",
+  "g4": "At least 200 byte suffix perturbations, compare committed prefix actions, independent stdlib gate and ledger replay from saved hidden features, count all mismatches.",
+  "guard_sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e",
+  "inputs": {
+    "../study38_gpu_precast_pareto_64k/inputs/test.utf8.gz": "77071d4a022dc2fbed7f47612ac6d675e969d6c102d492fb8c07a4cdf2cf7bbc",
+    "../study38_gpu_precast_pareto_64k/inputs/train.utf8.gz": "f25b6b28afa17027a3fdd0696e0d2f657f7f6da7e4ca678ff55fd48d55f4850a",
+    "../study38_gpu_precast_pareto_64k/inputs/validation.utf8.gz": "676292ea6b054ff21169596f421e304dab94f6dbe591e4eb00a5c3abc0f0b7c3",
+    "../study44_gpu_epistemic_polarity_256k/PREREGISTRATION.json": "b26575e1ec65681e6e60c5e8431a91d3cd75bf50423b1041d2074d029c3575af",
+    "../study44_gpu_epistemic_polarity_256k/SHA256SUMS": "eb6dceb91141e0416bd498b73b227de9412d3aa6d5b317f5d2d5fea9d51fd498",
+    "../study44_gpu_epistemic_polarity_256k/clauses.py": "0b468f6a0309e35c0836d5751c059c5835bd4d155d7cf08eacdede8babde127c",
+    "../study44_gpu_epistemic_polarity_256k/design.py": "c0d054070bdc3a94c135839eb3b92f529ec51b44eb9bd3631cbfa2868ed0c5ac",
+    "../study44_gpu_epistemic_polarity_256k/prose.py": "fa3b5d7fbb9c6e94f8b20250cc82533a177d65e967f485740ecc3bb6154c004e",
+    "../study44_gpu_epistemic_polarity_256k/storage.py": "693d4854bd3a589bef7b20db5d3ee5fbb19d93b3f8b73c5299e037017d8e9fd8",
+    "BRIEF_STUDY47_GPU.md": "2a8183d0eed3ff470967527afd3e94bf4080c9f2c5b9296902dbc5edee23ce68",
+    "design47.py": "4ce947b803ccbf4445fb63fc0e5ace2a026781cf3f70bf55979384c847584fc1",
+    "register47.py": "9d25152842317868cf97e46f8857aa4adbe17d7441a2ada09b5c9a289bca478d"
+  },
+  "models": {
+    "qwen": {
+      "files": {
+        "config.json": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+        "model.safetensors": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+      },
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987"
+    },
+    "smol": {
+      "files": {
+        "config.json": "34f7801487078de7e434e19162c497e5cc6ff397080e40e8586627cb68a5168a",
+        "model.safetensors": "7aaff6661428bed033abba9522bec81938678642cca3181fe752b6ca9e1e540f",
+        "tokenizer.json": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+      },
+      "revision": "f8027fd0eaeea54caa13c31d31b9fdc459c38b49"
+    }
+  },
+  "probes": {
+    "classes": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0
+    ],
+    "heads": [
+      "linear",
+      "mlp32 ReLU"
+    ],
+    "labels": [
+      "plain",
+      "contrast",
+      "negation",
+      "hypothetical",
+      "attribution",
+      "counterfactual",
+      "retraction",
+      "update"
+    ],
+    "layers": "all block outputs before model final RMS norm, zero indexed",
+    "optimizer": "AdamW lr .01 decay .01, 32 full batch steps, ordinary CE",
+    "pool": [
+      "terminal",
+      "mean"
+    ],
+    "primary": "A vs N excluding R, R F1 vs all. FPR denominators all N candidates and emitted N separately; also count destructive actions. No post-test fitting.",
+    "selection": "a=assert-max(non,retract), d=retract-non. Highest inclusive a threshold meeting >=.95 plain & >=.90 contrast validation. Among rejected, choose d threshold from -12 to 12 in .25 steps maximizing retract F1, ties highest. Select by validation AUROC + retract F1 - conditional FPR, ties first (terminal then mean, linear before MLP within pool, shallow first). Controls identical operating rule. Length=negative characters and negative tokens as A, R=-length score, N=0. Train multinomial NB smoothed log scores and train Bernoulli word presence log odds, no name dictionary.",
+    "standardize": "per channel train mean and population sd floor 1e-5"
+  },
+  "protocol": "Frozen BF16 SmolLM2 and optional Qwen2.5. Same frame splits, independent random train/val/ID/OOD name and triple draws and fits by seed. No corpus or held clauses in gate training. G1 primary historical OOD frames incl updates. Separately report two 8-way matched banks incl all-octet exact. ID reuses training syntax.",
+  "registered_ns": 1798648612815384647,
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "separation": [
+    {
+      "axis": "names",
+      "common": 0,
+      "dev": "2202bfcdd7b3fb0b16ed7d7c7aff47ddb5e33dcac528866f43effe694735788e",
+      "held": "b767897ffd292bbe66f063c27e78b987bc34fe220ed0e3834910022c6ae7861e",
+      "m": 448,
+      "n": 288,
+      "ood_axis": "names",
+      "part": "train"
+    },
+    {
+      "axis": "prose",
+      "common": 0,
+      "dev": "196a9954276a9b96f8a7836c62a4a678c24d0f828511074cf3ff52b050914715",
+      "held": "e34b0dadae9e9baebedea4715622d38553ad880fd516b6f4abb450b48d5fd83b",
+      "m": 8571,
+      "n": 41584,
+      "ood_axis": "prose",
+      "part": "train"
+    },
+    {
+      "axis": "frames",
+      "common": 0,
+      "dev": "85fa8f070ed770a0eb4d614b0a28feab22ae7005ed6e48268cddd81a2cf09bfd",
+      "held": "dcc74139f467f02da6c670065d18b351732b9cb31b772ca4a106357d046db3ff",
+      "m": 56,
+      "n": 80,
+      "ood_axis": "frames",
+      "part": "train"
+    },
+    {
+      "axis": "cues",
+      "common": 0,
+      "dev": "f891047a167dfca7f1f9d53ee025780d8dd7f1359afe496ba2d3e0ee28be7658",
+      "held": "26040100a1e0b3caae6eb032dcb7e4d2dd6c96208b0b0ec262b64d9aeb73e4e1",
+      "m": 116,
+      "n": 45,
+      "ood_axis": "text",
+      "part": "train"
+    },
+    {
+      "axis": "width1",
+      "common": 0,
+      "dev": "8c0e7f0c253fed306a60e18f47448411ee0d5f86ea531c6557f3c7a2c3e942b0",
+      "held": "741bd7fd1b61550288f12e16b450ccbd90f842815d3466b7200307d0a7535a8e",
+      "m": 108,
+      "n": 134,
+      "ood_axis": "width1",
+      "part": "train"
+    },
+    {
+      "axis": "width3",
+      "common": 0,
+      "dev": "9fc9058f1f695b5f93b4189c5557b2cefbcc32262d04f87790a320f6cc8b6241",
+      "held": "7f5868696f650826f248269af0d52da78b6735ff31720eae8bcc39ff7c601256",
+      "m": 249,
+      "n": 277,
+      "ood_axis": "width3",
+      "part": "train"
+    },
+    {
+      "axis": "text",
+      "common": 0,
+      "dev": "9a21bac919cda01b98fc2f0532622e325ec70b6d8a915e8a4e733a03282ead77",
+      "held": "81da7a8ded6d272aa11938f1095b3dfd5885dba0342d7cf9cd9cd857e79ec143",
+      "m": 37,
+      "n": 127,
+      "ood_axis": "cues",
+      "part": "train"
+    },
+    {
+      "axis": "names",
+      "common": 0,
+      "dev": "026ab63253784715268c06fbec091f890bf6bee5cfdf1ab5651e3d4b7e83ad5e",
+      "held": "b767897ffd292bbe66f063c27e78b987bc34fe220ed0e3834910022c6ae7861e",
+      "m": 448,
+      "n": 288,
+      "ood_axis": "names",
+      "part": "validation"
+    },
+    {
+      "axis": "prose",
+      "common": 0,
+      "dev": "97ee681ba51367ae2216c833e305b1fa86bb098ffe204a9f8ae5fb5c9401df17",
+      "held": "e34b0dadae9e9baebedea4715622d38553ad880fd516b6f4abb450b48d5fd83b",
+      "m": 8571,
+      "n": 4440,
+      "ood_axis": "prose",
+      "part": "validation"
+    },
+    {
+      "axis": "frames",
+      "common": 0,
+      "dev": "14022d7de70f7e04f69dfe2d5dc0d3897467f7fb38ac1cbfaa62ed8ca038ff53",
+      "held": "dcc74139f467f02da6c670065d18b351732b9cb31b772ca4a106357d046db3ff",
+      "m": 56,
+      "n": 34,
+      "ood_axis": "frames",
+      "part": "validation"
+    },
+    {
+      "axis": "cues",
+      "common": 0,
+      "dev": "a3f06ca99c4356dbf60d840d30cc7798709e41602bcc7da53e76fb3ff6b4a050",
+      "held": "26040100a1e0b3caae6eb032dcb7e4d2dd6c96208b0b0ec262b64d9aeb73e4e1",
+      "m": 116,
+      "n": 20,
+      "ood_axis": "text",
+      "part": "validation"
+    },
+    {
+      "axis": "width1",
+      "common": 0,
+      "dev": "2b16f6463f428b8036aa43b879dc69f6b0a1a2405f41650e5c5799f5be8dab0d",
+      "held": "741bd7fd1b61550288f12e16b450ccbd90f842815d3466b7200307d0a7535a8e",
+      "m": 108,
+      "n": 71,
+      "ood_axis": "width1",
+      "part": "validation"
+    },
+    {
+      "axis": "width3",
+      "common": 0,
+      "dev": "9de91dcaf63f8ce01fe52f66b6ba2688d8f1eeec3857da73b6eaa216078524a0",
+      "held": "7f5868696f650826f248269af0d52da78b6735ff31720eae8bcc39ff7c601256",
+      "m": 249,
+      "n": 138,
+      "ood_axis": "width3",
+      "part": "validation"
+    },
+    {
+      "axis": "text",
+      "common": 0,
+      "dev": "b34b77df67e5cdbb0378f21ff1452166a0108198d560018af182de7d07e1779a",
+      "held": "81da7a8ded6d272aa11938f1095b3dfd5885dba0342d7cf9cd9cd857e79ec143",
+      "m": 37,
+      "n": 74,
+      "ood_axis": "cues",
+      "part": "validation"
+    }
+  ],
+  "study": "pretrained-graph-epigate-256k",
+  "targets": {
+    "auc": 0.92,
+    "clean": 0.92,
+    "contrast": 0.9,
+    "deletion": 0.85,
+    "fpr": 0.1,
+    "multi": 0.85,
+    "mutants": 150,
+    "overhead": 0.05,
+    "plain": 0.95,
+    "poison": 0.85,
+    "retract_f1": 0.85,
+    "untouched_deletions": 0,
+    "update": 0.85
+  }
+}

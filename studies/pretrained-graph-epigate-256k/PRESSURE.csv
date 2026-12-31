@@ -1,0 +1,4 @@
+policy,streams,steps,rejections,writes,deletes,reads,diffs
+FIFO,32,16384,0,14502,0,1882,0
+SPAN,32,16384,816,13686,0,1882,0
+GATE,32,16384,194,10292,1741,1882,0

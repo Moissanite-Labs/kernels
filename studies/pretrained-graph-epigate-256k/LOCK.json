@@ -1,0 +1,230 @@
+{
+  "artifacts": {
+    "raw/qwen24017.lens.json": "fb7f67fb6e9ccaca9efc19c0800118fa3d23858f9a0a04d9da845ee6ad5b81e0",
+    "raw/qwen24017.pt": "c1f2d736faab99f9bf7c860bc034ea7a8b0a70284f559b72fbc4ad094c771e54",
+    "raw/qwen24017.val": "cb2474b7be4dc7132d8154a5a1b900558fc05c96a7ec5ff385045f57a80c7f1d",
+    "raw/qwen24043.lens.json": "abc9dac6a2d423082f2f1c1125b39f7eee08ddcd9a769d6ba06135f60b7fcf14",
+    "raw/qwen24043.pt": "406d76e15c7cb0bca305b3c3bc02cf62c15aa969924fe108b5a1f3bc9ba93bc4",
+    "raw/qwen24043.val": "25b7bb5adc167f28f02d7cffb6681c8bf69a1e0bc0d2b805684245e202a826a2",
+    "raw/qwen24089.lens.json": "bbc8b9b0f61dd5db57136f5b9c65c0e3b50e566a721de478ba6e6ea751cdf80e",
+    "raw/qwen24089.pt": "512f8339cf5fe3acc793e09442aa101aaf9a86dd7e864c2f3194ce69d7d30334",
+    "raw/qwen24089.val": "bb1ac60c4f27a08a23a2a2dd0ff465e85975332f966cb2ffb1dec402706c8a46",
+    "raw/smol24017.lens.json": "6bd0d30120666f5a6b397c528ce77da4d414366bacebb4812dac80055d360bf7",
+    "raw/smol24017.pt": "c91eef6aa7b14f6ebe2a6c5f76b2120bb12506abc6b5dd827716c4d184c2a706",
+    "raw/smol24017.val": "1b3c39d56c2dcbda4c144d2b07d5bc06ffe29bc12e77d60d3ee0789cb10bccf5",
+    "raw/smol24043.lens.json": "a986539c6a73d904cdbbe43fb600f54dc102d77f4edd3e17c8c56facee8011aa",
+    "raw/smol24043.pt": "4ca8921f26f577dd0729bbc047441e5bc2b86faad5d87cc979a300ec5f368f9f",
+    "raw/smol24043.val": "1d87139d6f1dc020a353ffd1fbb1f59b04c8584e0d68a4ee68a16dfe62a177ed",
+    "raw/smol24089.lens.json": "a2ece1bbb7ee3fc6d634e000ae5466bd2207c2da4bdb68f1acd80e4f8a013c64",
+    "raw/smol24089.pt": "964ccdcaf047b9a355cac436e81b163622f6680203cc983bf3890f127639d886",
+    "raw/smol24089.val": "5da2bbc9da75c7dd2af85b1b92a6d4144282cc44da38f634703fde11e72e7e57"
+  },
+  "choices": {
+    "qwen24017": {
+      "a": 1.5483208298683167,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.847179375173697,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": 3.75,
+      "head": "terminal_linear",
+      "layer": 8,
+      "score": 1.94838088464971,
+      "variant": 0
+    },
+    "qwen24043": {
+      "a": -0.2617497444152832,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.846970369288618,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": 5.5,
+      "head": "terminal_linear",
+      "layer": 16,
+      "score": 1.8827083333333334,
+      "variant": 0
+    },
+    "qwen24089": {
+      "a": 0.5280189514160156,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.8474259679716205,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": 3.5,
+      "head": "terminal_linear",
+      "layer": 16,
+      "score": 1.9125457223752678,
+      "variant": 0
+    },
+    "smol24017": {
+      "a": 0.5268838405609131,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.847179375173697,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": 9.5,
+      "head": "terminal_linear",
+      "layer": 23,
+      "score": 1.9898205298140466,
+      "variant": 0
+    },
+    "smol24043": {
+      "a": 0.6959033012390137,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.846970369288618,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": 12.0,
+      "head": "terminal_mlp",
+      "layer": 23,
+      "score": 1.9907517408937863,
+      "variant": 1
+    },
+    "smol24089": {
+      "a": 7.78076034784317,
+      "controls": {
+        "chars": {
+          "a": -112,
+          "d": 12.0
+        },
+        "keywords": {
+          "a": -4.8474259679716205,
+          "d": 10.25
+        },
+        "tokens": {
+          "a": -30,
+          "d": 12.0
+        },
+        "unigram": {
+          "a": -4.342607541859973,
+          "d": 8.25
+        }
+      },
+      "d": -0.5,
+      "head": "mean_mlp",
+      "layer": 15,
+      "score": 1.9916545186715642,
+      "variant": 3
+    }
+  },
+  "hyperparameters": {
+    "classes": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0
+    ],
+    "heads": [
+      "linear",
+      "mlp32 ReLU"
+    ],
+    "labels": [
+      "plain",
+      "contrast",
+      "negation",
+      "hypothetical",
+      "attribution",
+      "counterfactual",
+      "retraction",
+      "update"
+    ],
+    "layers": "all block outputs before model final RMS norm, zero indexed",
+    "optimizer": "AdamW lr .01 decay .01, 32 full batch steps, ordinary CE",
+    "pool": [
+      "terminal",
+      "mean"
+    ],
+    "primary": "A vs N excluding R, R F1 vs all. FPR denominators all N candidates and emitted N separately; also count destructive actions. No post-test fitting.",
+    "selection": "a=assert-max(non,retract), d=retract-non. Highest inclusive a threshold meeting >=.95 plain & >=.90 contrast validation. Among rejected, choose d threshold from -12 to 12 in .25 steps maximizing retract F1, ties highest. Select by validation AUROC + retract F1 - conditional FPR, ties first (terminal then mean, linear before MLP within pool, shallow first). Controls identical operating rule. Length=negative characters and negative tokens as A, R=-length score, N=0. Train multinomial NB smoothed log scores and train Bernoulli word presence log odds, no name dictionary.",
+    "standardize": "per channel train mean and population sd floor 1e-5"
+  },
+  "locked_ns": 1798648745280696096,
+  "models": [
+    "smol",
+    "qwen"
+  ],
+  "pointer": {
+    "batch": 192,
+    "context": 5,
+    "epochs": 10,
+    "hidden": 64,
+    "layer": 8,
+    "optimizer": "AdamW lr=.003 defaults",
+    "projection": 64
+  },
+  "preregistration": "ca3a52f5bfcf26d51064e8fadb356208c5a784c7175833556c3630f4a8d35ce7"
+}

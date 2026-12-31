@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="994" viewBox="0 0 1400 994" role="img" aria-labelledby="title desc">
+<title id="title">Frozen SmolLM2 and a 32-slot graph through 256K</title>
+<desc id="desc">Layer-wise AUROC, historical shared extraction, independent learned extraction, and CUDA peak memory. Length units differ by experiment.</desc>
+<rect width="1400" height="994" fill="#f4f7f9"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="42.00" y="38.00" fill="#007e78" font-size="15" font-weight="700" text-anchor="start">GRAPH EPISTEMIC GATE   /   FROZEN TRANSFORMERS     •     RTX 3080 LAPTOP     •     THREE SEEDS</text>
+<text x="40.00" y="83.00" fill="#122b40" font-size="38" font-weight="700" text-anchor="start">Can a frozen language model protect graph memory?</text>
+<text x="42.00" y="117.00" fill="#456277" font-size="19" font-weight="400" text-anchor="start">SmolLM2-360M   |   32 slots, 640 bytes per sequence   |   ASSERT, NON_ASSERT and RETRACT</text>
+<rect x="36" y="142" width="656" height="378" fill="white" rx="12" stroke="#dae3eb"/>
+<text x="56.00" y="175.00" fill="#007e78" font-size="20" font-weight="700" text-anchor="start">A</text>
+<text x="88.00" y="175.00" fill="#122b40" font-size="20" font-weight="700" text-anchor="start">Where polarity separates</text>
+<text x="56.00" y="201.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">OOD AUROC by block, averaged over seeds and pooling methods</text>
+<path d="M106.00 445.00 L656.00 445.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="450.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0.50</text>
+<path d="M106.00 407.00 L656.00 407.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="412.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0.60</text>
+<path d="M106.00 369.00 L656.00 369.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="374.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0.70</text>
+<path d="M106.00 331.00 L656.00 331.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="336.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0.80</text>
+<path d="M106.00 293.00 L656.00 293.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="298.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0.90</text>
+<path d="M106.00 255.00 L656.00 255.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="260.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">1.00</text>
+<text x="106.00" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<text x="176.97" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<text x="247.94" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<text x="318.90" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<text x="389.87" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">16</text>
+<text x="460.84" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">20</text>
+<text x="531.81" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">24</text>
+<text x="602.77" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">28</text>
+<text x="656.00" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">31</text>
+<path d="M56.00 227.00 L79.00 227.00" stroke="#355cc2" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="85.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Linear</text>
+<path d="M176.00 227.00 L199.00 227.00" stroke="#007e78" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="205.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">MLP</text>
+<path d="M286.00 227.00 L309.00 227.00" stroke="#a16a0d" stroke-width="3" stroke-dasharray="5 4" fill="none"/>
+<text x="315.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Target 0.92</text>
+<path d="M454.00 227.00 L477.00 227.00" stroke="#bf4e30" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="483.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Locked heads</text>
+<path d="M106.00 285.40 L656.00 285.40" stroke="#a16a0d" stroke-width="1.6" stroke-dasharray="5 4" fill="none"/>
+<path d="M106.00 357.54 L123.74 339.63 L141.48 336.60 L159.23 326.03 L176.97 291.13 L194.71 284.89 L212.45 275.52 L230.19 277.64 L247.94 275.32 L265.68 277.74 L283.42 279.39 L301.16 276.76 L318.90 274.22 L336.65 275.60 L354.39 267.50 L372.13 268.61 L389.87 267.92 L407.61 265.05 L425.35 264.43 L443.10 265.87 L460.84 265.91 L478.58 272.28 L496.32 269.69 L514.06 271.38 L531.81 269.53 L549.55 270.56 L567.29 271.69 L585.03 271.13 L602.77 271.70 L620.52 271.53 L638.26 275.02 L656.00 274.95" fill="none" stroke-linejoin="round" stroke="#355cc2" stroke-width="2.9" stroke-dasharray="none"/>
+<path d="M106.00 345.72 L123.74 341.35 L141.48 332.08 L159.23 312.07 L176.97 288.21 L194.71 284.50 L212.45 278.19 L230.19 276.32 L247.94 270.97 L265.68 272.48 L283.42 271.68 L301.16 273.60 L318.90 275.77 L336.65 272.66 L354.39 263.90 L372.13 263.31 L389.87 262.70 L407.61 261.71 L425.35 262.34 L443.10 262.32 L460.84 262.71 L478.58 267.62 L496.32 265.54 L514.06 266.84 L531.81 268.44 L549.55 269.98 L567.29 269.95 L585.03 269.58 L602.77 270.61 L620.52 269.37 L638.26 273.97 L656.00 274.18" fill="none" stroke-linejoin="round" stroke="#007e78" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="514.06" cy="267.11" r="5" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="514.06" cy="274.34" r="5" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="372.13" cy="257.74" r="5" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<text x="56.00" y="501.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">Block index 0–31. Red dots show the three validation choices.</text>
+<rect x="708" y="142" width="656" height="378" fill="white" rx="12" stroke="#dae3eb"/>
+<text x="728.00" y="175.00" fill="#007e78" font-size="20" font-weight="700" text-anchor="start">B</text>
+<text x="760.00" y="175.00" fill="#122b40" font-size="20" font-weight="700" text-anchor="start">Shared historical extractor</text>
+<text x="728.00" y="201.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">All-task lookup accuracy by stream length in bytes</text>
+<path d="M778.00 445.00 L1328.00 445.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="450.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0%</text>
+<path d="M778.00 397.50 L1328.00 397.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="402.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">25%</text>
+<path d="M778.00 350.00 L1328.00 350.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="355.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">50%</text>
+<path d="M778.00 302.50 L1328.00 302.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="307.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">75%</text>
+<path d="M778.00 255.00 L1328.00 255.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="260.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">100%</text>
+<text x="778.00" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">16K</text>
+<text x="961.33" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">64K</text>
+<text x="1144.67" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">128K</text>
+<text x="1328.00" y="467.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">256K</text>
+<path d="M728.00 227.00 L751.00 227.00" stroke="#355cc2" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="757.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Gate, clean</text>
+<path d="M884.00 227.00 L907.00 227.00" stroke="#007e78" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+<text x="913.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Gate, poison</text>
+<path d="M1040.00 227.00 L1063.00 227.00" stroke="#bf4e30" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="1069.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Old gate, poison</text>
+<path d="M1196.00 227.00 L1219.00 227.00" stroke="#798999" stroke-width="3" stroke-dasharray="3 4" fill="none"/>
+<text x="1225.00" y="232.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">FIFO, clean</text>
+<path d="M778.00 263.91 L961.33 413.17 L1144.67 431.48 L1328.00 433.78" fill="none" stroke-linejoin="round" stroke="#798999" stroke-width="2.9" stroke-dasharray="3 4"/>
+<circle cx="778.00" cy="263.91" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="961.33" cy="413.17" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1144.67" cy="431.48" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="433.78" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<path d="M778.00 395.69 L961.33 394.04 L1144.67 395.36 L1328.00 391.89" fill="none" stroke-linejoin="round" stroke="#bf4e30" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="778.00" cy="395.69" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="961.33" cy="394.04" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1144.67" cy="395.36" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="391.89" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<path d="M778.00 266.88 L961.33 267.37 L1144.67 266.55 L1328.00 268.52" fill="none" stroke-linejoin="round" stroke="#355cc2" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="778.00" cy="266.88" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="961.33" cy="267.37" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1144.67" cy="266.55" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="268.52" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<path d="M778.00 267.86 L961.33 268.03 L1144.67 269.02 L1328.00 269.18" fill="none" stroke-linejoin="round" stroke="#007e78" stroke-width="2.9" stroke-dasharray="6 4"/>
+<circle cx="778.00" cy="267.86" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="961.33" cy="268.03" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1144.67" cy="269.02" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="269.18" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<text x="728.00" y="501.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">Fixed operands and margins. Same 4,032 attacked byte prompts.</text>
+<rect x="36" y="537" width="656" height="378" fill="white" rx="12" stroke="#dae3eb"/>
+<text x="56.00" y="570.00" fill="#007e78" font-size="20" font-weight="700" text-anchor="start">C</text>
+<text x="88.00" y="570.00" fill="#122b40" font-size="20" font-weight="700" text-anchor="start">Learned SmolLM2 extractor</text>
+<text x="56.00" y="596.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">All-task lookup accuracy by stream length in tokens</text>
+<path d="M106.00 840.00 L656.00 840.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="845.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0%</text>
+<path d="M106.00 792.50 L656.00 792.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="797.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">25%</text>
+<path d="M106.00 745.00 L656.00 745.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="750.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">50%</text>
+<path d="M106.00 697.50 L656.00 697.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="702.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">75%</text>
+<path d="M106.00 650.00 L656.00 650.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="95.00" y="655.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">100%</text>
+<text x="106.00" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">16K</text>
+<text x="289.33" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">64K</text>
+<text x="472.67" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">128K</text>
+<text x="656.00" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">256K</text>
+<path d="M56.00 622.00 L79.00 622.00" stroke="#355cc2" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="85.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Gate, clean</text>
+<path d="M212.00 622.00 L235.00 622.00" stroke="#007e78" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+<text x="241.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Gate, poison</text>
+<path d="M368.00 622.00 L391.00 622.00" stroke="#bf4e30" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="397.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Span, poison</text>
+<path d="M524.00 622.00 L547.00 622.00" stroke="#798999" stroke-width="3" stroke-dasharray="3 4" fill="none"/>
+<text x="553.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">FIFO, clean</text>
+<path d="M106.00 776.67 L289.33 808.33 L472.67 781.94 L656.00 800.42" fill="none" stroke-linejoin="round" stroke="#798999" stroke-width="2.9" stroke-dasharray="3 4"/>
+<circle cx="106.00" cy="776.67" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="289.33" cy="808.33" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="472.67" cy="781.94" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="656.00" cy="800.42" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<path d="M106.00 840.00 L289.33 840.00 L472.67 840.00 L656.00 840.00" fill="none" stroke-linejoin="round" stroke="#bf4e30" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="106.00" cy="840.00" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="289.33" cy="840.00" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="472.67" cy="840.00" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="656.00" cy="840.00" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<path d="M106.00 776.67 L289.33 810.97 L472.67 781.94 L656.00 800.42" fill="none" stroke-linejoin="round" stroke="#355cc2" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="106.00" cy="776.67" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="289.33" cy="810.97" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="472.67" cy="781.94" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="656.00" cy="800.42" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<path d="M106.00 776.67 L289.33 810.97 L472.67 781.94 L656.00 800.42" fill="none" stroke-linejoin="round" stroke="#007e78" stroke-width="2.9" stroke-dasharray="6 4"/>
+<circle cx="106.00" cy="776.67" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="289.33" cy="810.97" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="472.67" cy="781.94" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="656.00" cy="800.42" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<text x="56.00" y="896.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">Gate, clean and gate, poison coincide at all four lengths.</text>
+<rect x="708" y="537" width="656" height="378" fill="white" rx="12" stroke="#dae3eb"/>
+<text x="728.00" y="570.00" fill="#007e78" font-size="20" font-weight="700" text-anchor="start">D</text>
+<text x="760.00" y="570.00" fill="#122b40" font-size="20" font-weight="700" text-anchor="start">Peak CUDA allocation</text>
+<text x="728.00" y="596.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">MiB by input tokens, logarithmic horizontal scale</text>
+<path d="M778.00 840.00 L1328.00 840.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="845.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">0</text>
+<path d="M778.00 792.50 L1328.00 792.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="797.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">2048</text>
+<path d="M778.00 745.00 L1328.00 745.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="750.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">4096</text>
+<path d="M778.00 697.50 L1328.00 697.50" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="702.50" fill="#456277" font-size="13" font-weight="400" text-anchor="end">6144</text>
+<path d="M778.00 650.00 L1328.00 650.00" stroke="#dfe7ee" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="767.00" y="655.00" fill="#456277" font-size="13" font-weight="400" text-anchor="end">8192</text>
+<text x="778.00" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">2K</text>
+<text x="856.57" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">4K</text>
+<text x="935.14" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">8K</text>
+<text x="1013.71" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">16K</text>
+<text x="1092.29" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">32K</text>
+<text x="1170.86" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">64K</text>
+<text x="1249.43" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">128K</text>
+<text x="1328.00" y="862.00" fill="#456277" font-size="13" font-weight="400" text-anchor="middle">256K</text>
+<path d="M728.00 622.00 L751.00 622.00" stroke="#bf4e30" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="757.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Full KV</text>
+<path d="M873.00 622.00 L896.00 622.00" stroke="#798999" stroke-width="3" stroke-dasharray="3 4" fill="none"/>
+<text x="902.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Rolling</text>
+<path d="M1012.00 622.00 L1035.00 622.00" stroke="#355cc2" stroke-width="3" stroke-dasharray="none" fill="none"/>
+<text x="1041.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Local</text>
+<path d="M1143.00 622.00 L1166.00 622.00" stroke="#007e78" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+<text x="1172.00" y="627.00" fill="#122b40" font-size="13" font-weight="600" text-anchor="start">Local + graph</text>
+<path d="M778.00 821.08 L856.57 818.17 L935.14 812.35 L1013.71 800.70 L1092.29 777.41 L1170.86 730.83" fill="none" stroke-linejoin="round" stroke="#bf4e30" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="778.00" cy="821.08" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="856.57" cy="818.17" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="935.14" cy="812.35" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1013.71" cy="800.70" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1092.29" cy="777.41" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1170.86" cy="730.83" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<path d="M856.57 819.95 L1013.71 815.07 L1092.29 814.94 L1170.86 814.94 L1249.43 814.94 L1328.00 814.94" fill="none" stroke-linejoin="round" stroke="#798999" stroke-width="2.9" stroke-dasharray="3 4"/>
+<circle cx="856.57" cy="819.95" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1013.71" cy="815.07" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1092.29" cy="814.94" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1170.86" cy="814.94" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1249.43" cy="814.94" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="814.94" r="4" fill="#798999" stroke="white" stroke-width="1.1"/>
+<path d="M856.57 821.97 L1013.71 820.99 L1092.29 820.99 L1170.86 820.99 L1249.43 820.99 L1328.00 820.99" fill="none" stroke-linejoin="round" stroke="#355cc2" stroke-width="2.9" stroke-dasharray="none"/>
+<circle cx="856.57" cy="821.97" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1013.71" cy="820.99" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1092.29" cy="820.99" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1170.86" cy="820.99" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1249.43" cy="820.99" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="820.99" r="4" fill="#355cc2" stroke="white" stroke-width="1.1"/>
+<path d="M856.57 821.86 L1013.71 820.87 L1092.29 820.87 L1170.86 820.87 L1249.43 820.87 L1328.00 820.87" fill="none" stroke-linejoin="round" stroke="#007e78" stroke-width="2.9" stroke-dasharray="6 4"/>
+<circle cx="856.57" cy="821.86" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1013.71" cy="820.87" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1092.29" cy="820.87" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1170.86" cy="820.87" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1249.43" cy="820.87" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<circle cx="1328.00" cy="820.87" r="4" fill="#007e78" stroke="white" stroke-width="1.1"/>
+<path d="M1170.86 730.83 L1231.84 664.44" fill="none" stroke-linejoin="round" stroke="#bf4e30" stroke-width="2.9" stroke-dasharray="4 4"/>
+<circle cx="1170.86" cy="730.83" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<circle cx="1231.84" cy="664.44" r="4" fill="#bf4e30" stroke="white" stroke-width="1.1"/>
+<path d="M1231.84 840.00 L1231.84 650.00" stroke="#bf4e30" stroke-width="1.2" stroke-dasharray="4 5" fill="none"/>
+<text x="1221.84" y="671.98" fill="#bf4e30" font-size="14" font-weight="700" text-anchor="end">OOM at 112,237</text>
+<text x="728.00" y="896.00" fill="#456277" font-size="14" font-weight="400" text-anchor="start">Batch one. Graph and local-only peaks may overlap.</text>
+<text x="42.00" y="961.00" fill="#122b40" font-size="16" font-weight="400" text-anchor="start">K = 1,024. The two retrieval panels use different tasks and length units. No threshold was selected on OOD data.</text>
+</g></svg>
