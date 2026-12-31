@@ -1,0 +1,2545 @@
+{
+  "plan_sha256": "02bf9bafddb985951817c54a9e5a24d8629b726337ac8c8486ef86fb38042ddf",
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": false,
+    "G4": true,
+    "G5": false,
+    "G6": false
+  },
+  "complex_max_rel": {
+    "forward": 6.126894335263221e-07,
+    "dV": 6.309603973839786e-07,
+    "dW": 8.705678126116629e-07,
+    "ring": 1.037393995514443e-06
+  },
+  "kernels": {
+    "complex": {
+      "count": 100,
+      "max_registers": 70,
+      "max_shared": 0,
+      "max_spills": 0
+    },
+    "real": {
+      "count": 100,
+      "max_registers": 38,
+      "max_shared": 0,
+      "max_spills": 0
+    }
+  },
+  "T_star": {
+    "C": {
+      "train": null,
+      "decode": null,
+      "systems": null,
+      "systems_wiki": null,
+      "train_ms_step": 2048,
+      "train_peak_mib": null,
+      "train_energy_tok_per_j": 2048,
+      "decode_ms_tok": null,
+      "decode_cache_bytes": 1024,
+      "decode_energy_tok_per_j": null,
+      "test_nll": 1024,
+      "all_with_recall_phase_primary": null
+    },
+    "R": {
+      "train": null,
+      "decode": null,
+      "systems": null,
+      "systems_wiki": null,
+      "train_ms_step": 1024,
+      "train_peak_mib": null,
+      "train_energy_tok_per_j": 1024,
+      "decode_ms_tok": null,
+      "decode_cache_bytes": 1024,
+      "decode_energy_tok_per_j": null,
+      "test_nll": 1024,
+      "all_with_recall_phase_primary": null
+    },
+    "H": {
+      "train": null,
+      "decode": null,
+      "systems": null,
+      "systems_wiki": null,
+      "train_ms_step": 2048,
+      "train_peak_mib": null,
+      "train_energy_tok_per_j": 2048,
+      "decode_ms_tok": null,
+      "decode_cache_bytes": 1024,
+      "decode_energy_tok_per_j": null,
+      "test_nll": 1024,
+      "all_with_recall_phase_primary": null
+    },
+    "CH": {
+      "train": null,
+      "decode": null,
+      "systems": null,
+      "systems_wiki": null,
+      "train_ms_step": 2048,
+      "train_peak_mib": null,
+      "train_energy_tok_per_j": 2048,
+      "decode_ms_tok": null,
+      "decode_cache_bytes": 1024,
+      "decode_energy_tok_per_j": null,
+      "test_nll": 1024,
+      "all_with_recall_phase_primary": null
+    }
+  },
+  "wiki_vs_A": {
+    "C": true,
+    "R": true,
+    "H": true
+  },
+  "synthetic": {
+    "A": {
+      "phase": false,
+      "needle": false,
+      "phase_above_A": false,
+      "far_above_C": false,
+      "joint": false
+    },
+    "C": {
+      "phase": false,
+      "needle": false,
+      "phase_above_A": true,
+      "far_above_C": false,
+      "joint": false
+    },
+    "R": {
+      "phase": false,
+      "needle": false,
+      "phase_above_A": false,
+      "far_above_C": false,
+      "joint": false
+    },
+    "H": {
+      "phase": false,
+      "needle": false,
+      "phase_above_A": true,
+      "far_above_C": false,
+      "joint": false
+    }
+  },
+  "C_vs_R": {
+    "test_nll": false,
+    "greedy_exact": true
+  },
+  "paired": {
+    "C-A": {
+      "1024": {
+        "train_ms_step": {
+          "deltas": [
+            1.9139295312500018,
+            1.934706039062501,
+            1.9593202499999975
+          ],
+          "mean": 1.9359852734375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            207.49609375,
+            207.49609375,
+            207.49609375
+          ],
+          "mean": 207.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -1315.4712553692225,
+            -871.5284070795487,
+            -790.5610824088753
+          ],
+          "mean": -992.5202482858822,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.3058952402447086,
+            0.45385150006325903,
+            -0.1153547409970237
+          ],
+          "mean": 0.21479733310364799,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -4277248,
+            -4277248,
+            -4277248
+          ],
+          "mean": -4277248.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -3.129411370268235,
+            -2.908998895693319,
+            0.7867195810015524
+          ],
+          "mean": -1.750563561653334,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.2548285089433193,
+            -0.321571784093976,
+            -0.24663118459284306
+          ],
+          "mean": -0.2743438258767128,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            183,
+            213,
+            256
+          ],
+          "mean": 217.33333333333334,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -15,
+            -19,
+            -21
+          ],
+          "mean": -18.333333333333332,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -10,
+            -14,
+            -10
+          ],
+          "mean": -11.333333333333334,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -11,
+            -6,
+            -3
+          ],
+          "mean": -6.666666666666667,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        }
+      },
+      "2048": {
+        "train_ms_step": {
+          "deltas": [
+            -0.3329705625000017,
+            -0.2939715234375022,
+            -0.2975662968750008
+          ],
+          "mean": -0.3081694609375016,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            207.49609375,
+            207.49609375,
+            207.49609375
+          ],
+          "mean": 207.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            497.66003736206676,
+            109.77228143614138,
+            87.47994978807674
+          ],
+          "mean": 231.63742286209495,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.34460963593750016,
+            0.2481992831075175,
+            0.2717498992261904
+          ],
+          "mean": 0.2881862727570694,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -8471552,
+            -8471552,
+            -8471552
+          ],
+          "mean": -8471552.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            7.415725257194941,
+            -1.6220897159335728,
+            -1.8066629577621072
+          ],
+          "mean": 1.3289908611664203,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.2775510046631098,
+            -0.34398028627038,
+            -0.3180952426046133
+          ],
+          "mean": -0.31320884451270103,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            183,
+            213,
+            256
+          ],
+          "mean": 217.33333333333334,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -31,
+            -40,
+            -18
+          ],
+          "mean": -29.666666666666668,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -19,
+            -15,
+            -16
+          ],
+          "mean": -16.666666666666668,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -11,
+            -15,
+            -8
+          ],
+          "mean": -11.333333333333334,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        }
+      },
+      "4096": {
+        "train_ms_step": {
+          "deltas": [
+            -4.593002429687498,
+            -4.6376435234375,
+            -4.623126765624999
+          ],
+          "mean": -4.617924239583332,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            207.49609375,
+            207.49609375,
+            207.49609375
+          ],
+          "mean": 207.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            1331.9164496908606,
+            1325.8464098529012,
+            1285.3932180642123
+          ],
+          "mean": 1314.385359202658,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.1306448370949076,
+            0.2832709986772486,
+            0.11146275569358188
+          ],
+          "mean": 0.17512619715524602,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -16860160,
+            -16860160,
+            -16860160
+          ],
+          "mean": -16860160.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            0.8338056650120844,
+            -2.0623852413751624,
+            -0.73762993489321
+          ],
+          "mean": -0.6554031704187627,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.34007328003644943,
+            -0.3412957414984703,
+            -0.352871460840106
+          ],
+          "mean": -0.3447468274583419,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            183,
+            213,
+            256
+          ],
+          "mean": 217.33333333333334,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -34,
+            -45,
+            -43
+          ],
+          "mean": -40.666666666666664,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -8,
+            -1,
+            -4
+          ],
+          "mean": -4.333333333333333,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            3,
+            1,
+            -3
+          ],
+          "mean": 0.3333333333333333,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        }
+      },
+      "8192": {
+        "train_ms_step": {
+          "deltas": [
+            -12.846230476562496,
+            -12.897431117187498,
+            -12.9679438671875
+          ],
+          "mean": -12.903868486979164,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            207.49609375,
+            207.49609375,
+            207.49609375
+          ],
+          "mean": 207.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            2725.9976518009976,
+            2563.678489514084,
+            2700.306334182497
+          ],
+          "mean": 2663.327491832526,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.2672945052309783,
+            0.31590120812500033,
+            0.20190506501358674
+          ],
+          "mean": 0.2617002594565218,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -33637376,
+            -33637376,
+            -33637376
+          ],
+          "mean": -33637376.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            1.0948947817268841,
+            -1.9084368026823544,
+            -1.0994236593010456
+          ],
+          "mean": -0.6376552267521719,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.40136703103780746,
+            -0.4301899094134569,
+            -0.3586977031081915
+          ],
+          "mean": -0.396751547853152,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -39,
+            -29,
+            -43
+          ],
+          "mean": -37.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -1,
+            0,
+            0
+          ],
+          "mean": -0.3333333333333333,
+          "wins": 0,
+          "ties": 2,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -2,
+            1,
+            -1
+          ],
+          "mean": -0.6666666666666666,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        }
+      }
+    },
+    "R-A": {
+      "1024": {
+        "train_ms_step": {
+          "deltas": [
+            -1.2840933359375022,
+            -1.2683433593750024,
+            -1.278769734375004
+          ],
+          "mean": -1.2770688098958363,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            143.49609375,
+            143.49609375,
+            143.49609375
+          ],
+          "mean": 143.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            122.8718131627902,
+            703.9545746963313,
+            712.6701045410764
+          ],
+          "mean": 513.1654974667326,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.07785554310185172,
+            0.420037593813259,
+            -0.3296166963541669
+          ],
+          "mean": 0.05609214685364794,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -4277248,
+            -4277248,
+            -4277248
+          ],
+          "mean": -4277248.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -1.0228371325745478,
+            -2.956067707654153,
+            2.2270892195974223
+          ],
+          "mean": -0.5839385402104261,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.2539100795984268,
+            -0.3193154949694872,
+            -0.2333794478327036
+          ],
+          "mean": -0.2688683408002059,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            96,
+            128,
+            170
+          ],
+          "mean": 131.33333333333334,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -15,
+            -19,
+            -22
+          ],
+          "mean": -18.666666666666668,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -10,
+            -13,
+            -10
+          ],
+          "mean": -11.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -12,
+            -6,
+            -5
+          ],
+          "mean": -7.666666666666667,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        }
+      },
+      "2048": {
+        "train_ms_step": {
+          "deltas": [
+            -3.5192655624999993,
+            -3.2788497812500026,
+            -3.5453085234375017
+          ],
+          "mean": -3.447807955729168,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            143.49609375,
+            143.49609375,
+            143.49609375
+          ],
+          "mean": 143.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            2393.846331925244,
+            1425.9822005237838,
+            1656.0073901980286
+          ],
+          "mean": 1825.2786408823522,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            -0.04589228846153848,
+            -0.014575093750000212,
+            -0.00041412375000016155
+          ],
+          "mean": -0.02029383532051295,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -8471552,
+            -8471552,
+            -8471552
+          ],
+          "mean": -8471552.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            4.028215179662448,
+            0.5149227215950649,
+            0.05799870408351815
+          ],
+          "mean": 1.5337122017803437,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "test_nll": {
+          "deltas": [
+            -0.27914359606802464,
+            -0.3414527829736471,
+            -0.3271433487534523
+          ],
+          "mean": -0.31591324259837467,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            64,
+            0,
+            160
+          ],
+          "mean": 74.66666666666667,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        },
+        "near": {
+          "deltas": [
+            -31,
+            -41,
+            -21
+          ],
+          "mean": -31.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -20,
+            -14,
+            -15
+          ],
+          "mean": -16.333333333333332,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -11,
+            -15,
+            -10
+          ],
+          "mean": -12.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        }
+      },
+      "4096": {
+        "train_ms_step": {
+          "deltas": [
+            -7.85622296875,
+            -7.892909195312498,
+            -7.881933601562501
+          ],
+          "mean": -7.8770219218749995,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            143.49609375,
+            143.49609375,
+            143.49609375
+          ],
+          "mean": 143.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            3389.8818193594243,
+            2872.6009705954175,
+            2856.9555678684055
+          ],
+          "mean": 3039.812785941083,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.136485761574074,
+            0.02510578147257836,
+            0.09810392682453406
+          ],
+          "mean": 0.08656515662372881,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -16860160,
+            -16860160,
+            -16860160
+          ],
+          "mean": -16860160.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            2.329985063262214,
+            0.15839096015563392,
+            -0.7837274289054736
+          ],
+          "mean": 0.5682161981707914,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "test_nll": {
+          "deltas": [
+            -0.33055660501122475,
+            -0.3233527857810259,
+            -0.3490033056586981
+          ],
+          "mean": -0.33430423215031624,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            0,
+            0,
+            128
+          ],
+          "mean": 42.666666666666664,
+          "wins": 1,
+          "ties": 2,
+          "p_one_sided": 0.5
+        },
+        "near": {
+          "deltas": [
+            -34,
+            -45,
+            -44
+          ],
+          "mean": -41.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -8,
+            -3,
+            -2
+          ],
+          "mean": -4.333333333333333,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            2,
+            1,
+            -4
+          ],
+          "mean": -0.3333333333333333,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        }
+      },
+      "8192": {
+        "train_ms_step": {
+          "deltas": [
+            -16.17972459375,
+            -16.230496609375,
+            -16.3157541796875
+          ],
+          "mean": -16.24199179427083,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            143.49609375,
+            143.49609375,
+            143.49609375
+          ],
+          "mean": 143.49609375,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            4861.809560994856,
+            4313.17479102363,
+            4360.275042433648
+          ],
+          "mean": 4511.753131484044,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.05674545380434792,
+            0.12107008407608699,
+            -0.013335134510869873
+          ],
+          "mean": 0.05482680112318835,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -33637376,
+            -33637376,
+            -33637376
+          ],
+          "mean": -33637376.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            2.8646589359954717,
+            -0.5831718698006068,
+            0.5245697296663003
+          ],
+          "mean": 0.9353522652870551,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "test_nll": {
+          "deltas": [
+            -0.3916756249964237,
+            -0.4170271810144186,
+            -0.35323316603899
+          ],
+          "mean": -0.38731199068327743,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -38,
+            -29,
+            -45
+          ],
+          "mean": -37.333333333333336,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            -1,
+            -1,
+            -2
+          ],
+          "mean": -1.3333333333333333,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -2,
+            1,
+            -1
+          ],
+          "mean": -0.6666666666666666,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        }
+      }
+    },
+    "H-A": {
+      "1024": {
+        "train_ms_step": {
+          "deltas": [
+            1.3571160468749994,
+            1.3775224687499978,
+            1.3755802187500024
+          ],
+          "mean": 1.3700729114583332,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            157.623046875,
+            157.623046875,
+            157.623046875
+          ],
+          "mean": 157.623046875,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -1258.2562594330393,
+            -526.2721977376787,
+            -556.3898331094815
+          ],
+          "mean": -780.3060967600665,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.37457694247685147,
+            0.28130837482829674,
+            0.37722374960937466
+          ],
+          "mean": 0.3443696889715076,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -3818752,
+            -3818752,
+            -3818752
+          ],
+          "mean": -3818752.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -3.386077580939622,
+            -1.962718426095364,
+            -1.554008281366535
+          ],
+          "mean": -2.300934762800507,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "test_nll": {
+          "deltas": [
+            -0.2466893047094345,
+            -0.3201646413654089,
+            -0.23772458545863628
+          ],
+          "mean": -0.2681928438444932,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            246,
+            218,
+            250
+          ],
+          "mean": 238.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            5,
+            -6,
+            16
+          ],
+          "mean": 5.0,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "middle": {
+          "deltas": [
+            -6,
+            -8,
+            -2
+          ],
+          "mean": -5.333333333333333,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -7,
+            -6,
+            1
+          ],
+          "mean": -4.0,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        }
+      },
+      "2048": {
+        "train_ms_step": {
+          "deltas": [
+            -0.7054220390625012,
+            -0.6951155624999998,
+            -0.6966518203124998
+          ],
+          "mean": -0.6990631406250003,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            157.623046875,
+            157.623046875,
+            157.623046875
+          ],
+          "mean": 157.623046875,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            338.9899768706382,
+            240.92627381341572,
+            271.75943252124944
+          ],
+          "mean": 283.8918944017678,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.2831326071428575,
+            0.25128458566433576,
+            0.25681904059523797
+          ],
+          "mean": 0.26374541113414374,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -7750912,
+            -7750912,
+            -7750912
+          ],
+          "mean": -7750912.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -1.4308220443274315,
+            -1.683496729355726,
+            -1.8946864195964839
+          ],
+          "mean": -1.6696683977598805,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "test_nll": {
+          "deltas": [
+            -0.28887427039444447,
+            -0.3427153378725052,
+            -0.31038693338632584
+          ],
+          "mean": -0.31399218055109185,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            245,
+            218,
+            241
+          ],
+          "mean": 234.66666666666666,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            2,
+            -31,
+            9
+          ],
+          "mean": -6.666666666666667,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "middle": {
+          "deltas": [
+            -21,
+            -17,
+            -10
+          ],
+          "mean": -16.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            -2,
+            -14,
+            -1
+          ],
+          "mean": -5.666666666666667,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        }
+      },
+      "4096": {
+        "train_ms_step": {
+          "deltas": [
+            -4.213783773437502,
+            -4.705576289062499,
+            -4.6828646171875015
+          ],
+          "mean": -4.5340748932291675,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            157.623046875,
+            157.623046875,
+            157.623046875
+          ],
+          "mean": 157.623046875,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            1567.2375895810937,
+            1380.9503591395169,
+            1454.5687879137167
+          ],
+          "mean": 1467.5855788781091,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.4523751546661794,
+            0.12513040697337963,
+            0.1762836027173913
+          ],
+          "mean": 0.2512630547856501,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -15615232,
+            -15615232,
+            -15615232
+          ],
+          "mean": -15615232.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            3.6893057597584757,
+            -0.9072074486049964,
+            -1.1861445899150418
+          ],
+          "mean": 0.5319845737461458,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.3345424123108387,
+            -0.326759934425354,
+            -0.3468485716730356
+          ],
+          "mean": -0.33605030613640946,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            243,
+            218,
+            239
+          ],
+          "mean": 233.33333333333334,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            3,
+            -29,
+            -5
+          ],
+          "mean": -10.333333333333334,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "middle": {
+          "deltas": [
+            7,
+            4,
+            6
+          ],
+          "mean": 5.666666666666667,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "far": {
+          "deltas": [
+            6,
+            8,
+            4
+          ],
+          "mean": 6.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        }
+      },
+      "8192": {
+        "train_ms_step": {
+          "deltas": [
+            -12.200743023437497,
+            -12.208918820312498,
+            -12.305200343750002
+          ],
+          "mean": -12.238287395833332,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            157.623046875,
+            157.623046875,
+            157.623046875
+          ],
+          "mean": 157.623046875,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            2718.715170889616,
+            2471.099032202052,
+            2485.775941790808
+          ],
+          "mean": 2558.5300482941584,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.31646398335597836,
+            0.4907805001388892,
+            0.4828723037084399
+          ],
+          "mean": 0.43003892906776914,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            -31343872,
+            -31343872,
+            -31343872
+          ],
+          "mean": -31343872.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            6.147723357006862,
+            -2.672465254589671,
+            -2.132767467525892
+          ],
+          "mean": 0.4474968782970998,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.39964450895786285,
+            -0.41847866773605347,
+            -0.344096165150404
+          ],
+          "mean": -0.3874064472814401,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -9,
+            -21,
+            -14
+          ],
+          "mean": -14.666666666666666,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "middle": {
+          "deltas": [
+            14,
+            5,
+            4
+          ],
+          "mean": 7.666666666666667,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "far": {
+          "deltas": [
+            5,
+            2,
+            4
+          ],
+          "mean": 3.6666666666666665,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        }
+      }
+    },
+    "C-R": {
+      "1024": {
+        "train_ms_step": {
+          "deltas": [
+            3.198022867187504,
+            3.2030493984375035,
+            3.2380899843750015
+          ],
+          "mean": 3.2130540833333363,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "mean": 64.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -1438.3430685320127,
+            -1575.48298177588,
+            -1503.2311869499517
+          ],
+          "mean": -1505.6857457526148,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.22803969714285688,
+            0.033813906250000025,
+            0.2142619553571432
+          ],
+          "mean": 0.15870518625000005,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "wins": 0,
+          "ties": 3,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -2.106574237693687,
+            0.04706881196083401,
+            -1.44036963859587
+          ],
+          "mean": -1.1666250214429077,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.0009184293448925018,
+            -0.0022562891244888306,
+            -0.013251736760139465
+          ],
+          "mean": -0.005475485076506932,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            87,
+            85,
+            86
+          ],
+          "mean": 86.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            0,
+            0,
+            1
+          ],
+          "mean": 0.3333333333333333,
+          "wins": 1,
+          "ties": 2,
+          "p_one_sided": 0.5
+        },
+        "middle": {
+          "deltas": [
+            0,
+            -1,
+            0
+          ],
+          "mean": -0.3333333333333333,
+          "wins": 0,
+          "ties": 2,
+          "p_one_sided": 1.0
+        },
+        "far": {
+          "deltas": [
+            1,
+            0,
+            2
+          ],
+          "mean": 1.0,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        }
+      },
+      "2048": {
+        "train_ms_step": {
+          "deltas": [
+            3.1862949999999977,
+            2.9848782578125004,
+            3.247742226562501
+          ],
+          "mean": 3.1396384947916665,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "mean": 64.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -1896.1862945631774,
+            -1316.2099190876424,
+            -1568.5274404099519
+          ],
+          "mean": -1593.6412180202572,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.39050192439903864,
+            0.2627743768575177,
+            0.2721640229761906
+          ],
+          "mean": 0.3084801080775823,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "wins": 0,
+          "ties": 3,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            3.387510077532493,
+            -2.1370124375286377,
+            -1.8646616618456253
+          ],
+          "mean": -0.2047213406139233,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            0.001592591404914856,
+            -0.0025275032967329025,
+            0.009048106148838997
+          ],
+          "mean": 0.0027043980856736503,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "greedy_exact": {
+          "deltas": [
+            119,
+            213,
+            96
+          ],
+          "mean": 142.66666666666666,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            0,
+            1,
+            3
+          ],
+          "mean": 1.3333333333333333,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        },
+        "middle": {
+          "deltas": [
+            1,
+            -1,
+            -1
+          ],
+          "mean": -0.3333333333333333,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "far": {
+          "deltas": [
+            0,
+            0,
+            2
+          ],
+          "mean": 0.6666666666666666,
+          "wins": 1,
+          "ties": 2,
+          "p_one_sided": 0.5
+        }
+      },
+      "4096": {
+        "train_ms_step": {
+          "deltas": [
+            3.2632205390625018,
+            3.255265671874998,
+            3.258806835937502
+          ],
+          "mean": 3.2590976822916673,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "mean": 64.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -2057.9653696685637,
+            -1546.7545607425163,
+            -1571.5623498041932
+          ],
+          "mean": -1725.4274267384244,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            -0.005840924479166398,
+            0.2581652172046702,
+            0.013358828869047823
+          ],
+          "mean": 0.08856104053151721,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "wins": 0,
+          "ties": 3,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -1.4961793982501295,
+            -2.2207762015307964,
+            0.046097494012263596
+          ],
+          "mean": -1.223619368589554,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            -0.009516675025224686,
+            -0.01794295571744442,
+            -0.0038681551814079285
+          ],
+          "mean": -0.010442595308025679,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "greedy_exact": {
+          "deltas": [
+            183,
+            213,
+            128
+          ],
+          "mean": 174.66666666666666,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            0,
+            0,
+            1
+          ],
+          "mean": 0.3333333333333333,
+          "wins": 1,
+          "ties": 2,
+          "p_one_sided": 0.5
+        },
+        "middle": {
+          "deltas": [
+            0,
+            2,
+            -2
+          ],
+          "mean": 0.0,
+          "wins": 1,
+          "ties": 1,
+          "p_one_sided": 0.75
+        },
+        "far": {
+          "deltas": [
+            1,
+            0,
+            1
+          ],
+          "mean": 0.6666666666666666,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        }
+      },
+      "8192": {
+        "train_ms_step": {
+          "deltas": [
+            3.3334941171875023,
+            3.333065492187501,
+            3.3478103124999983
+          ],
+          "mean": 3.338123307291667,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            64.0,
+            64.0,
+            64.0
+          ],
+          "mean": 64.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -2135.811909193859,
+            -1749.4963015095454,
+            -1659.9687082511518
+          ],
+          "mean": -1848.4256396515186,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.21054905142663038,
+            0.19483112404891334,
+            0.2152401995244566
+          ],
+          "mean": 0.20687345833333345,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "wins": 0,
+          "ties": 3,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -1.7697641542685876,
+            -1.3252649328817476,
+            -1.623993388967346
+          ],
+          "mean": -1.573007492039227,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "test_nll": {
+          "deltas": [
+            -0.009691406041383743,
+            -0.013162728399038315,
+            -0.005464537069201469
+          ],
+          "mean": -0.00943955716987451,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "near": {
+          "deltas": [
+            -1,
+            0,
+            2
+          ],
+          "mean": 0.3333333333333333,
+          "wins": 1,
+          "ties": 1,
+          "p_one_sided": 0.75
+        },
+        "middle": {
+          "deltas": [
+            0,
+            1,
+            2
+          ],
+          "mean": 1.0,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        },
+        "far": {
+          "deltas": [
+            0,
+            0,
+            0
+          ],
+          "mean": 0.0,
+          "wins": 0,
+          "ties": 3,
+          "p_one_sided": 1.0
+        }
+      }
+    },
+    "H-C": {
+      "1024": {
+        "train_ms_step": {
+          "deltas": [
+            -0.5568134843750023,
+            -0.5571835703125032,
+            -0.5837400312499952
+          ],
+          "mean": -0.565912361979167,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            -49.873046875,
+            -49.873046875,
+            -49.873046875
+          ],
+          "mean": -49.873046875,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            57.214995936183186,
+            345.2562093418701,
+            234.17124929939382
+          ],
+          "mean": 212.2141515258157,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.06868170223214287,
+            -0.1725431252349623,
+            0.49257849060639836
+          ],
+          "mean": 0.12957235586785965,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            458496,
+            458496,
+            458496
+          ],
+          "mean": 458496.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -0.25666621067138706,
+            0.946280469597955,
+            -2.3407278623680874
+          ],
+          "mean": -0.5503712011471732,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            0.008139204233884811,
+            0.0014071427285671234,
+            0.008906599134206772
+          ],
+          "mean": 0.006150982032219569,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "greedy_exact": {
+          "deltas": [
+            63,
+            5,
+            -6
+          ],
+          "mean": 20.666666666666668,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "near": {
+          "deltas": [
+            20,
+            13,
+            37
+          ],
+          "mean": 23.333333333333332,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "middle": {
+          "deltas": [
+            4,
+            6,
+            8
+          ],
+          "mean": 6.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "far": {
+          "deltas": [
+            4,
+            0,
+            4
+          ],
+          "mean": 2.6666666666666665,
+          "wins": 2,
+          "ties": 1,
+          "p_one_sided": 0.25
+        }
+      },
+      "2048": {
+        "train_ms_step": {
+          "deltas": [
+            -0.37245147656249955,
+            -0.4011440390624976,
+            -0.39908552343749903
+          ],
+          "mean": -0.3908936796874987,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_peak_mib": {
+          "deltas": [
+            -49.873046875,
+            -49.873046875,
+            -49.873046875
+          ],
+          "mean": -49.873046875,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -158.67006049142856,
+            131.15399237727434,
+            184.2794827331727
+          ],
+          "mean": 52.25447153967283,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            -0.061477028794642674,
+            0.00308530255681827,
+            -0.014930858630952448
+          ],
+          "mean": -0.02444086162292562,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            720640,
+            720640,
+            720640
+          ],
+          "mean": 720640.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            -8.846547301522373,
+            -0.061407013422153156,
+            -0.0880234618343767
+          ],
+          "mean": -2.998659258926301,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "test_nll": {
+          "deltas": [
+            -0.011323265731334686,
+            0.0012649483978748322,
+            0.007708309218287468
+          ],
+          "mean": -0.0007833360383907954,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "greedy_exact": {
+          "deltas": [
+            62,
+            5,
+            -15
+          ],
+          "mean": 17.333333333333332,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "near": {
+          "deltas": [
+            33,
+            9,
+            27
+          ],
+          "mean": 23.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "middle": {
+          "deltas": [
+            -2,
+            -2,
+            6
+          ],
+          "mean": 0.6666666666666666,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "far": {
+          "deltas": [
+            9,
+            1,
+            7
+          ],
+          "mean": 5.666666666666667,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        }
+      },
+      "4096": {
+        "train_ms_step": {
+          "deltas": [
+            0.3792186562499964,
+            -0.06793276562499884,
+            -0.05973785156250244
+          ],
+          "mean": 0.08384934635416504,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "train_peak_mib": {
+          "deltas": [
+            -49.873046875,
+            -49.873046875,
+            -49.873046875
+          ],
+          "mean": -49.873046875,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            235.3211398902331,
+            55.103949286615716,
+            169.17556984950443
+          ],
+          "mean": 153.20021967545108,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.3217303175712718,
+            -0.15814059170386896,
+            0.06482084702380941
+          ],
+          "mean": 0.07613685763040408,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            1244928,
+            1244928,
+            1244928
+          ],
+          "mean": 1244928.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            2.8555000947463913,
+            1.155177792770166,
+            -0.44851465502183174
+          ],
+          "mean": 1.1873877441649086,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "test_nll": {
+          "deltas": [
+            0.005530867725610733,
+            0.014535807073116302,
+            0.006022889167070389
+          ],
+          "mean": 0.008696521321932474,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "greedy_exact": {
+          "deltas": [
+            60,
+            5,
+            -17
+          ],
+          "mean": 16.0,
+          "wins": 2,
+          "ties": 0,
+          "p_one_sided": 0.5
+        },
+        "near": {
+          "deltas": [
+            37,
+            16,
+            38
+          ],
+          "mean": 30.333333333333332,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "middle": {
+          "deltas": [
+            15,
+            5,
+            10
+          ],
+          "mean": 10.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "far": {
+          "deltas": [
+            3,
+            7,
+            7
+          ],
+          "mean": 5.666666666666667,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        }
+      },
+      "8192": {
+        "train_ms_step": {
+          "deltas": [
+            0.6454874531249999,
+            0.6885122968750004,
+            0.6627435234374985
+          ],
+          "mean": 0.665581091145833,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "train_peak_mib": {
+          "deltas": [
+            -49.873046875,
+            -49.873046875,
+            -49.873046875
+          ],
+          "mean": -49.873046875,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "train_energy_tok_per_j": {
+          "deltas": [
+            -7.282480911381754,
+            -92.57945731203199,
+            -214.53039239168902
+          ],
+          "mean": -104.79744353836759,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_ms_tok": {
+          "deltas": [
+            0.049169478125000055,
+            0.17487929201388885,
+            0.2809672386948532
+          ],
+          "mean": 0.16833866961124735,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_cache_bytes": {
+          "deltas": [
+            2293504,
+            2293504,
+            2293504
+          ],
+          "mean": 2293504.0,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "decode_energy_tok_per_j": {
+          "deltas": [
+            5.052828575279978,
+            -0.7640284519073166,
+            -1.0333438082248465
+          ],
+          "mean": 1.0851521050492716,
+          "wins": 1,
+          "ties": 0,
+          "p_one_sided": 0.875
+        },
+        "test_nll": {
+          "deltas": [
+            0.0017225220799446106,
+            0.01171124167740345,
+            0.014601537957787514
+          ],
+          "mean": 0.009345100571711859,
+          "wins": 0,
+          "ties": 0,
+          "p_one_sided": 1.0
+        },
+        "near": {
+          "deltas": [
+            30,
+            8,
+            29
+          ],
+          "mean": 22.333333333333332,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "middle": {
+          "deltas": [
+            15,
+            5,
+            4
+          ],
+          "mean": 8.0,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        },
+        "far": {
+          "deltas": [
+            7,
+            1,
+            5
+          ],
+          "mean": 4.333333333333333,
+          "wins": 3,
+          "ties": 0,
+          "p_one_sided": 0.125
+        }
+      }
+    }
+  }
+}

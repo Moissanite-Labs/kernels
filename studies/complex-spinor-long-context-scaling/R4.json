@@ -1,0 +1,23 @@
+{
+  "identical": true,
+  "runs": [
+    {
+      "name": "isolated",
+      "flags": "-I -B",
+      "bytes": 885,
+      "sha256": "6f1dc70d61f3ce581cab101da22ef5db2aa284a050860111e908285ac7508631"
+    },
+    {
+      "name": "optimized",
+      "flags": "-I -O -B",
+      "bytes": 885,
+      "sha256": "6f1dc70d61f3ce581cab101da22ef5db2aa284a050860111e908285ac7508631"
+    },
+    {
+      "name": "warnings",
+      "flags": "-I -B -W error",
+      "bytes": 885,
+      "sha256": "6f1dc70d61f3ce581cab101da22ef5db2aa284a050860111e908285ac7508631"
+    }
+  ]
+}
