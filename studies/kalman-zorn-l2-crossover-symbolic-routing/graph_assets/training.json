@@ -1,0 +1,64 @@
+{
+  "length": 192,
+  "models": {
+    "Control_RoPE_Transformer": {
+      "history": {
+        "batch": 14,
+        "stages": [
+          {
+            "batch": 14,
+            "first_loss_nats": 6.035478115081787,
+            "last_loss_nats": 1.6573759317398071,
+            "length": 192,
+            "max_grad_norm": 5.467285633087158,
+            "steps": 100,
+            "tokens": 268800
+          }
+        ],
+        "steps": 100,
+        "tokens": 268800
+      },
+      "params": 139584,
+      "sha256": "449d0bb598c6d1e3b35b89d762a906919510f961d5c68823ce585164ef73b673"
+    },
+    "Kalman_CSp1_Adjoint": {
+      "history": {
+        "batch": 14,
+        "stages": [
+          {
+            "batch": 14,
+            "first_loss_nats": 4.9714484214782715,
+            "last_loss_nats": 1.6547802686691284,
+            "length": 192,
+            "max_grad_norm": 5.89567232131958,
+            "steps": 100,
+            "tokens": 268800
+          }
+        ],
+        "steps": 100,
+        "tokens": 268800
+      },
+      "params": 139680,
+      "sha256": "55f1054819fa05906622007db38ce39cc2bbec679c94c4273cc363df739d01ff"
+    },
+    "trigger": {
+      "history": {
+        "arguments": 11200,
+        "correct_arguments": 11200,
+        "correct_triggers": 4200,
+        "last_bce": 0.0008062233682721853,
+        "last_ce": 0.00038366811349987984,
+        "rank": 16,
+        "seed": 45019,
+        "steps": 300,
+        "triggers": 4200
+      },
+      "params": 2149,
+      "sha256": "2d26fc7db8af184e7e3f3ba447cd3ff7d510fd9c30541479434b9fa02aa758b4"
+    }
+  },
+  "positives": 1400,
+  "seed": 45001,
+  "shuffled_sha256": "b07fa0f8123af72ec731905ad6fc1af2a070bcdd01422a994475093144e14bf2",
+  "torch": "2.15.0+cu132"
+}
