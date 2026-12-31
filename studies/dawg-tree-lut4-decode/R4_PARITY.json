@@ -1,0 +1,45 @@
+{
+  "parity": true,
+  "runs": {
+    "verify_dawg_prep.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "23cf11df74e33cc00e36923f6bf781b2566cd319ed13bba3aeae1cbcdd976e2e"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "23cf11df74e33cc00e36923f6bf781b2566cd319ed13bba3aeae1cbcdd976e2e"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "23cf11df74e33cc00e36923f6bf781b2566cd319ed13bba3aeae1cbcdd976e2e"
+      }
+    ],
+    "mutate_dawg_prep.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      }
+    ]
+  }
+}

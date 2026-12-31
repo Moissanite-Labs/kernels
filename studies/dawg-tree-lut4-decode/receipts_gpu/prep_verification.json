@@ -1,0 +1,70 @@
+{
+  "asserts": 0,
+  "draft": {
+    "branched": 112,
+    "cases": 1235
+  },
+  "dry": {
+    "arms": [
+      "base",
+      "pld8",
+      "tree8",
+      "tree12",
+      "tree16"
+    ],
+    "dry_run": true,
+    "plan_sha256": "e10833706617ac4f908cd67721978a7f5f9d03ff98e07e604386df0cb548c0cb",
+    "prompt_tokens": 6374,
+    "runs": 120,
+    "tasks": 24
+  },
+  "hybrid": {
+    "cuda_libraries": false,
+    "mismatches": 0,
+    "noncontiguous": 26,
+    "rows": 32,
+    "simulation": {
+      "blocks": 1840,
+      "controllers": 72
+    },
+    "slots_per_row": 142,
+    "torch": "2.15.0+cpu",
+    "widths": [
+      8,
+      12,
+      16
+    ]
+  },
+  "nvcc": {
+    "entries": 13,
+    "rc": 0,
+    "spills": 0,
+    "warnings": 0
+  },
+  "python_files": 19,
+  "replay": {
+    "arm_steps": 10933,
+    "cases": 24,
+    "tokens": 4542
+  },
+  "rollout": {
+    "full_depth": 203,
+    "greedy": 800,
+    "root_misses": 356,
+    "side_paths": 141,
+    "stochastic": 800,
+    "ties": 400
+  },
+  "sam": {
+    "links": 10928,
+    "prefixes": 1226,
+    "sequences": 103,
+    "substrings": 41603
+  },
+  "tile": {
+    "fp32_values": 64,
+    "mismatches": 0,
+    "source": "model.layers.0.mixer.k_proj",
+    "weights": 12288
+  }
+}

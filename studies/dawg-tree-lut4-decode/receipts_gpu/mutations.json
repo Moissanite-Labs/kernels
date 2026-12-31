@@ -1,0 +1,384 @@
+{
+  "killed": 147,
+  "rate": 1.0,
+  "rejections": {
+    "GDP 0": "GDP equivalence",
+    "GDP 1": "GDP equivalence",
+    "GDP 2": "GDP equivalence",
+    "NaN": "sample number",
+    "alter boundary": "task speedup",
+    "bad capture": "capture time",
+    "bad clock": "profile clock",
+    "bad phase": "phase label/time",
+    "base cache": "cache parity",
+    "base emitted": "target walk",
+    "base extra EOS": "parity claims",
+    "base greedy": "target walk",
+    "base output flip": "greedy token or length difference pld8",
+    "base power": "nvml_avg_power_w",
+    "base truncated": "parity claims",
+    "checksum": "manifest digest DAWG_TREE_GPU_REPORT.md",
+    "driver after_mib": "board teardown",
+    "driver baseline_mib": "board teardown",
+    "driver compute_pids": "board teardown",
+    "driver delta_mib": "board teardown",
+    "driver pass_teardown": "board teardown",
+    "duplicate": "manifest coverage",
+    "energy energy_j_per_tok": "energy_j_per_tok",
+    "energy energy_tok_per_j": "energy_tok_per_j",
+    "energy energy_wh_run": "energy_wh_run",
+    "energy gpu_temp_c": "gpu_temp_c",
+    "energy max_sample_gap_s": "max_sample_gap_s",
+    "energy measured_hz": "measured_hz",
+    "energy nvml_avg_power_w": "nvml_avg_power_w",
+    "energy sample_count": "sample_count",
+    "energy scope": "power scope",
+    "energy target_hz": "power scope",
+    "energy unknown_bits": "power scope",
+    "excess usage": "sample range",
+    "formula integrate (pl + pl)": {
+      "actual": [
+        0.5559999999999999,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "ae3844b56641b26a77737d9b837551e7d5f6fa33680bc95bf78414a2c55a30a0"
+    },
+    "formula integrate (pl + pr)": {
+      "actual": [
+        1.225,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "1de330b7d95d6fa9a2d6389e1d23aa4f2c756b2ac5bf08459f29a6faa767efb6"
+    },
+    "formula integrate (pr + pr)": {
+      "actual": [
+        0.669,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "bce31bbacd6e571931d89d25ab911fc093d891cfcc27f33a5bfaff872211db93"
+    },
+    "formula integrate len(inside)": {
+      "actual": [
+        0.6125,
+        250.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "59513e6e82d9ae275f9f3c7aa06a08edaefd0015770aeadbdebad8c8c3d3e749"
+    },
+    "formula integrate math.fsum(terms)*1000": {
+      "actual": [
+        612.5,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "72883bf461555d2ea91415d709387f02d5f7d0943b4efca704a140d3a5dcc246"
+    },
+    "formula integrate x": {
+      "actual": [
+        0.6345000000000001,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "273cd8db3bca67fdaf847f8633f6c2c6f6133ba2f88e4e9e09638d2ac39b58d8"
+    },
+    "formula integrate y": {
+      "actual": [
+        0.728,
+        200.0
+      ],
+      "expected": [
+        0.6125,
+        200
+      ],
+      "sha256": "6c99ef5c992e23bb6344ddb289d64a22ece107551a7e7e25a3577e0f5c75e83f"
+    },
+    "formula pool j_tok=n / j": {
+      "actual": [
+        3.5,
+        0.7,
+        0.7,
+        5.0,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "6f3ba870634d0eb2b2343377485d7d2c252db222242ebf70af57ee4b54717f2c"
+    },
+    "formula pool mean_hits=total[\"hits\"] / n": {
+      "actual": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5.0,
+        0.002777777777777778,
+        0.5714285714285714,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "e36652d7acf5eb064bcd1bb2546a26d6a9cf34ec897203cdead498b090e26398"
+    },
+    "formula pool mean_out=n / total[\"hits\"]": {
+      "actual": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5.0,
+        0.002777777777777778,
+        1.3333333333333333,
+        1.75
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "456d48b22ff7c5862ee4f202f5f3a0d5ef66eccaf71f7105cdc4fee7d85e6c08"
+    },
+    "formula pool tok_j=j / n": {
+      "actual": [
+        3.5,
+        1.4285714285714286,
+        1.4285714285714286,
+        5.0,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "c50774e786405024d6fcb0ecd1c0888a8d4d2e2043b01b7530eef33716051603"
+    },
+    "formula pool tok_s=sum(r[\"tokens\"]/r[\"seconds\"] for r in rows)/len(rows)": {
+      "actual": [
+        3.0,
+        1.4285714285714286,
+        0.7,
+        5.0,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "e9f2a757181aa7844493fdde4d7e47122eef2169f19222431068fe8d8618ef2a"
+    },
+    "formula pool tok_s=total[\"steps\"] / t": {
+      "actual": [
+        1.5,
+        1.4285714285714286,
+        0.7,
+        5.0,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "df23375bf6314ec16442dd27ad1ad5557bd6f4b8f25cee34662bfd4d0daa9fca"
+    },
+    "formula pool watts=t / j": {
+      "actual": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        0.2,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "2e9da6755056c3dde38cdf0975c7eb7df3d4c78afa280ad0231400af3ba8be0c"
+    },
+    "formula pool wh=j / 360": {
+      "actual": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5.0,
+        0.027777777777777776,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "expected": [
+        3.5,
+        1.4285714285714286,
+        0.7,
+        5,
+        0.002777777777777778,
+        1.3333333333333333,
+        2.3333333333333335
+      ],
+      "sha256": "ea80ccdf6270a3d3f2656bbdfdecfe84f0047a205cb80657c306e1b0ce74ae81"
+    },
+    "invalid mask": "unknown throttle",
+    "kernel byte_diff": "packed kernel parity",
+    "kernel shapes": "packed kernel parity",
+    "kernel widths": "packed kernel parity",
+    "low Hz": "NVML frequency",
+    "missing trial": "phase sample count",
+    "name": "task identity",
+    "negative watts": "sample range",
+    "no bracket": "bracket",
+    "no capture": "graph count",
+    "omitted": "manifest omissions",
+    "order": "task order",
+    "over VRAM": "allocator peak",
+    "pld4 cache": "cache parity",
+    "pld4 drop proposal": "bypass decision",
+    "pld4 emitted": "target walk",
+    "pld4 extra EOS": "greedy token or length difference pld4",
+    "pld4 greedy": "target walk",
+    "pld4 nonfinite sentinel": "invalid token",
+    "pld4 output flip": "greedy token or length difference pld4",
+    "pld4 power": "nvml_avg_power_w",
+    "pld4 proposed ID": "linear proposal",
+    "pld4 short predictions": "verification width",
+    "pld4 truncated": "greedy token or length difference pld4",
+    "pld4 wrong bonus": "target walk",
+    "pld8 cache": "cache parity",
+    "pld8 drop proposal": "bypass decision",
+    "pld8 emitted": "target walk",
+    "pld8 extra EOS": "greedy token or length difference pld8",
+    "pld8 greedy": "target walk",
+    "pld8 nonfinite sentinel": "invalid token",
+    "pld8 output flip": "greedy token or length difference pld8",
+    "pld8 power": "nvml_avg_power_w",
+    "pld8 proposed ID": "linear proposal",
+    "pld8 short predictions": "verification width",
+    "pld8 truncated": "greedy token or length difference pld8",
+    "pld8 wrong bonus": "target walk",
+    "prompt_tokens": "task identity",
+    "regime": "task identity",
+    "repeat time": "step clock",
+    "reported accepted": "reported acceptance",
+    "reported blocks": "reported acceptance",
+    "reported branched": "tree accounting",
+    "reported bypass_rate": "bypass rate",
+    "reported compared": "parity claims",
+    "reported latency_ratio": "task latency",
+    "reported mismatches": "parity claims",
+    "reported snapshot_bytes": "tree accounting",
+    "reported speedup": "task speedup",
+    "reported steps": "reported counts",
+    "reported tok_s": "throughput",
+    "reported tokens": "reported counts",
+    "tree12 cache": "cache parity",
+    "tree12 drop proposal": "bypass decision",
+    "tree12 emitted": "target walk",
+    "tree12 extra EOS": "greedy token or length difference tree12",
+    "tree12 gather": "accepted branch",
+    "tree12 greedy": "target walk",
+    "tree12 nonfinite sentinel": "invalid token",
+    "tree12 output flip": "greedy token or length difference tree12",
+    "tree12 parent": "tree proposal",
+    "tree12 power": "nvml_avg_power_w",
+    "tree12 root": "tree proposal",
+    "tree12 short predictions": "verification width",
+    "tree12 truncated": "greedy token or length difference tree12",
+    "tree16 cache": "cache parity",
+    "tree16 drop proposal": "bypass decision",
+    "tree16 emitted": "target walk",
+    "tree16 extra EOS": "greedy token or length difference tree16",
+    "tree16 gather": "accepted branch",
+    "tree16 greedy": "target walk",
+    "tree16 nonfinite sentinel": "invalid token",
+    "tree16 output flip": "greedy token or length difference tree16",
+    "tree16 parent": "tree proposal",
+    "tree16 power": "nvml_avg_power_w",
+    "tree16 root": "tree proposal",
+    "tree16 short predictions": "verification width",
+    "tree16 truncated": "greedy token or length difference tree16",
+    "tree8 cache": "cache parity",
+    "tree8 drop proposal": "bypass decision",
+    "tree8 emitted": "target walk",
+    "tree8 extra EOS": "greedy token or length difference tree8",
+    "tree8 gather": "accepted branch",
+    "tree8 greedy": "target walk",
+    "tree8 nonfinite sentinel": "invalid token",
+    "tree8 output flip": "greedy token or length difference tree8",
+    "tree8 parent": "tree proposal",
+    "tree8 power": "nvml_avg_power_w",
+    "tree8 root": "tree proposal",
+    "tree8 short predictions": "verification width",
+    "tree8 truncated": "greedy token or length difference tree8",
+    "tree8 wrong bonus": "target walk",
+    "unordered": "monotonic NVML",
+    "wall gap": "NVML gap or coverage",
+    "worker allocated_after": "torch teardown",
+    "worker plan_sha256": "GPU or plan",
+    "worker reserved_after": "torch teardown",
+    "wrong time unit": "task speedup"
+  },
+  "survivors": 0
+}

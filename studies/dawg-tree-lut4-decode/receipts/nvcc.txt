@@ -1,0 +1,72 @@
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Tue_Sep_01_08:45:21_PDT_2026
+Cuda compilation tools, release 13.4, V13.4.92
+Build cuda_13.4.r13.4/compiler.38855100_0
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj16EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj16EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 28.746 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj16EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj16EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 1 barriers, 2336 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 126.604 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj12EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj12EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 19.925 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj12EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj12EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 128 registers, used 1 barriers, 2080 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 84.879 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj8EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj8EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 13.995 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj8EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj8EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 1824 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 49.846 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj4EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj4EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 12.512 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj4EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj4EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 1568 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 25.226 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj2EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj2EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 8.693 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj2EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj2EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1440 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 14.860 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj1EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd7tree_i8ILj1EEEvPK13__nv_bfloat16PK5char4PK6__halfPS1_mm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers, 400 bytes cmem[0]
+ptxas info    : Compile time = 9.386 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj1EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd9tree_tileILj1EEEvPK6float2PK5uint4PK6__halfS9_P13__nv_bfloat16jj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 1 barriers, 1376 bytes smem, 400 bytes cmem[0]
+ptxas info    : Compile time = 10.708 ms
+ptxas info    : Compiling entry function '_ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd8rotate64EPK13__nv_bfloat16PK6__halfP6float2j' for 'sm_86'
+ptxas info    : Function properties for _ZN50_GLOBAL__N__558af6ab_17_tree_lut4_gemm_cu_0ae9c5fd8rotate64EPK13__nv_bfloat16PK6__halfP6float2j
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers, 380 bytes cmem[0]
+ptxas info    : Compile time = 3.509 ms
+compile sm_86 RC=0

@@ -1,0 +1,61 @@
+{
+  "initial": {
+    "uuid": "GPU-8ae33ddf-2b1b-bcb2-72bf-6be79e78a7d7",
+    "baseline_mib": 2,
+    "after_mib": 2,
+    "delta_mib": 0,
+    "compute_pids": "",
+    "pass_teardown": true,
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "allocated_after": 0,
+    "reserved_after": 0,
+    "guard_used_mib": 2.0,
+    "available_gib": 13.77557373046875,
+    "directory": "gpu_runs/1798677251285852707",
+    "cold_pass": false
+  },
+  "optimized": {
+    "uuid": "GPU-8ae33ddf-2b1b-bcb2-72bf-6be79e78a7d7",
+    "baseline_mib": 2,
+    "after_mib": 2,
+    "delta_mib": 0,
+    "compute_pids": "",
+    "pass_teardown": true,
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "allocated_after": 0,
+    "reserved_after": 0,
+    "guard_used_mib": 2.0,
+    "available_gib": 13.821025848388672,
+    "directory": "gpu_runs/1798678889310408808",
+    "cold_pass": false
+  },
+  "profile": {
+    "uuid": "GPU-8ae33ddf-2b1b-bcb2-72bf-6be79e78a7d7",
+    "baseline_mib": 2,
+    "after_mib": 2,
+    "delta_mib": 0,
+    "compute_pids": "",
+    "pass_teardown": true,
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "allocated_after": 0,
+    "reserved_after": 0,
+    "guard_used_mib": 2.0,
+    "available_gib": 13.815719604492188,
+    "directory": "gpu_runs/1798678818613114992"
+  },
+  "profile_opt": {
+    "uuid": "GPU-8ae33ddf-2b1b-bcb2-72bf-6be79e78a7d7",
+    "baseline_mib": 2,
+    "after_mib": 2,
+    "delta_mib": 0,
+    "compute_pids": "",
+    "pass_teardown": true,
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+    "allocated_after": 0,
+    "reserved_after": 0,
+    "guard_used_mib": 2.0,
+    "available_gib": 13.86343765258789,
+    "directory": "gpu_runs/1798678858429926592"
+  },
+  "checkpoint_sha256": "56d8fee78a570a02758e66d3978837b986f4b8322e0fc94b54b28ec5b1fb0ef1"
+}
