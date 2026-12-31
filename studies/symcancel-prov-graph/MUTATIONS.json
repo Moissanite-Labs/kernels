@@ -1,0 +1,562 @@
+{
+  "groups": {
+    "C3": 14,
+    "K4": 11,
+    "graph": 18,
+    "integrity": 5,
+    "prompts": 10,
+    "state": 20
+  },
+  "killed": 78,
+  "results": [
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "repeat rotation",
+      "sha256_json_source": "66bcd49d2c40f45fdf07744a3731a2afa5b68ef33853bf86bf34ebe14ce84524"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "reverse orbit",
+      "sha256_json_source": "3090312159c7022b19eb9a056889ddb164163fabe089889bfccb8b8912604ad3"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "skip centering",
+      "sha256_json_source": "1100c52b7edc1af7081b637d9f835a89186f8995f6010dadde3baf80d8968ead"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "wrong center",
+      "sha256_json_source": "b8187febc74ca54b5eb77f1b0108244f33b6023b6c82ecb08630582008a13654"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "unnormalized",
+      "sha256_json_source": "f8233106271503634ec5fe5cef5d99752f3052917df6fdbc5baa18b7d38939f5"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "downweight B",
+      "sha256_json_source": "524d0e4992bd6e73518d0295fe835ffa17944b278895578ab795847e592c764c"
+    },
+    {
+      "check": "fixed mapping",
+      "group": "C3",
+      "killed": true,
+      "name": "fixed divisor",
+      "sha256_json_source": "02310bfc86550bd80839aa294e039081434cba0ce5e61921c10a3e01ffa50a2b"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "forget permutation",
+      "sha256_json_source": "fee5d343d44b483615f92b1366cafb07dc5d5eada338ff12518ff2048fc9df31"
+    },
+    {
+      "check": "C3 matrix",
+      "group": "C3",
+      "killed": true,
+      "name": "swap semantic class",
+      "sha256_json_source": "c8d6fdcde467337fb8e18680f04a9357181240cbd91d4946e88c1cb7672124b6"
+    },
+    {
+      "check": "rational C3 signal",
+      "group": "C3",
+      "killed": true,
+      "name": "round logp",
+      "sha256_json_source": "380e6666675a90f53612c5ac419cf127e94a888579a2224f48490d04b4410ed7"
+    },
+    {
+      "check": "fixed mapping",
+      "group": "C3",
+      "killed": true,
+      "name": "rotate fixed",
+      "sha256_json_source": "0ef9d77af5567e16238409b8caac00b0f3779f14111bb2cf42ca80827fdacf61"
+    },
+    {
+      "check": "argmax",
+      "group": "C3",
+      "killed": true,
+      "name": "prefer smallest",
+      "sha256_json_source": "e7b24b3f7cfdbfdec71489f6a42cfa53c94a591575cd2198fef3ca31ae8721ea"
+    },
+    {
+      "check": "orbit dimensions",
+      "group": "C3",
+      "killed": true,
+      "name": "reject full orbit",
+      "sha256_json_source": "044e660d282a103e25a8766064f080200bd6bd4b8e806c22e58261f2108e2e09"
+    },
+    {
+      "check": "invalid score",
+      "group": "C3",
+      "killed": true,
+      "name": "reject rational",
+      "sha256_json_source": "1f22ef29b33d7cb12980b3b11c3b73e7470bdfdbbc527a66b6a83851722c4020"
+    },
+    {
+      "check": "swap antisymmetry",
+      "group": "K4",
+      "killed": true,
+      "name": "repeat last",
+      "sha256_json_source": "3db8acb0ebbdd8f0f1d9d75550e75b99c5710de97a9d6bbb51959e496e91eee8"
+    },
+    {
+      "check": "swap antisymmetry",
+      "group": "K4",
+      "killed": true,
+      "name": "ignore order",
+      "sha256_json_source": "e32d00a3a3711b8cd495dd3870fd521ccbabaa84bd1d4da9993db34b553f7075"
+    },
+    {
+      "check": "K4 matrix",
+      "group": "K4",
+      "killed": true,
+      "name": "ignore letter",
+      "sha256_json_source": "a31bc80d90dfa3a8582c42298ec253d7fcfb083806687be87be79d60c5732772"
+    },
+    {
+      "check": "swap antisymmetry",
+      "group": "K4",
+      "killed": true,
+      "name": "logical or",
+      "sha256_json_source": "020ac8652023b6a632309a3af69bc568d9c4e34a0f9e84ab317fcdffc07cd00b"
+    },
+    {
+      "check": "swap antisymmetry",
+      "group": "K4",
+      "killed": true,
+      "name": "positive only",
+      "sha256_json_source": "553f869361d39823a144461ce1ccc1a2e5d6df2a3512ade3494a432d7410a4d9"
+    },
+    {
+      "check": "K4 matrix",
+      "group": "K4",
+      "killed": true,
+      "name": "invert signs",
+      "sha256_json_source": "871df2e55129e787435248d47a79296144ad0ba471e1800bf83be6775dcb072d"
+    },
+    {
+      "check": "K4 matrix",
+      "group": "K4",
+      "killed": true,
+      "name": "sum logits",
+      "sha256_json_source": "71d2428687ad8583b30b293c6db2e11c8414e9a1798203e6a015ad9810f2d998"
+    },
+    {
+      "check": "K4 matrix",
+      "group": "K4",
+      "killed": true,
+      "name": "halve orbit",
+      "sha256_json_source": "ae587529ca4d72be7a1b4d2d44c1d7aeb5d334c0193a6c3156cb76e093e53f6c"
+    },
+    {
+      "check": "swap antisymmetry",
+      "group": "K4",
+      "killed": true,
+      "name": "weight recent",
+      "sha256_json_source": "6cc287ebf65ba057867c4e2e4fdc00c17736abfce21ec87303669e975fa6e57c"
+    },
+    {
+      "check": "hybrid tie",
+      "group": "K4",
+      "killed": true,
+      "name": "reverse winner",
+      "sha256_json_source": "563dcb2958abed024639edd6ec8f6793c0ac548600782fa47b63792c7ec69a20"
+    },
+    {
+      "check": "pair signs",
+      "group": "K4",
+      "killed": true,
+      "name": "tie by first",
+      "sha256_json_source": "4b0f54ce5a457710076c89db2f6663df62d83126b68e216963212253374a232f"
+    },
+    {
+      "check": "chain overwrite",
+      "group": "state",
+      "killed": true,
+      "name": "backwards",
+      "sha256_json_source": "a002a4ada19c42d73f3ef38b177aef9a78605f996109fbe848dc9c0180567a63"
+    },
+    {
+      "check": "chain overwrite",
+      "group": "state",
+      "killed": true,
+      "name": "first write wins",
+      "sha256_json_source": "b5c007ef618fe6d68a626aa3d4aae99399a1bd925a0935a9c16ea5fa62c90e0d"
+    },
+    {
+      "check": "composition",
+      "group": "state",
+      "killed": true,
+      "name": "ignore all writes",
+      "sha256_json_source": "3cdcef5fdae3503e4316fd271ac5eeb638e1c68a205542210f9b85204f1421a0"
+    },
+    {
+      "check": "composition",
+      "group": "state",
+      "killed": true,
+      "name": "write subject",
+      "sha256_json_source": "14a5675a0d945939ec9a5fb7c06466f665d37d126988d8715c9b3b45962cc1bc"
+    },
+    {
+      "check": "three hops",
+      "group": "state",
+      "killed": true,
+      "name": "accept draft",
+      "sha256_json_source": "19c012c3e1f44ebcf4507697de93add23eba53e2ddf25468cfeb8ca10d1a3693"
+    },
+    {
+      "check": "revoked chain",
+      "group": "state",
+      "killed": true,
+      "name": "ignore retract",
+      "sha256_json_source": "e481664c4bab65dea09c31fa67974e4dea02f7422293d52533634db8b6c541dd"
+    },
+    {
+      "check": "three hops",
+      "group": "state",
+      "killed": true,
+      "name": "draft clears",
+      "sha256_json_source": "4ea48be1569678bce191d56610580d3a1e3590ffd9cc61a43f23820303ce259a"
+    },
+    {
+      "check": "revoked chain",
+      "group": "state",
+      "killed": true,
+      "name": "retract target only",
+      "sha256_json_source": "33f186bbb600d66b1206266ebb3e1c902186984abaf9a204fce6697e6a67ef86"
+    },
+    {
+      "check": "non-targeted holder",
+      "group": "state",
+      "killed": true,
+      "name": "drop target check",
+      "sha256_json_source": "4dd3d738edb3a6559b7e6ef8fa8150ed517080d9df66c29ed0c0f7cd1481f7c9"
+    },
+    {
+      "check": "targeted revoke",
+      "group": "state",
+      "killed": true,
+      "name": "retract writes",
+      "sha256_json_source": "924a40854510254570184331c00a05e3a9ac11cd3c4fd0247fa1abb8abaf727c"
+    },
+    {
+      "check": "three hops",
+      "group": "state",
+      "killed": true,
+      "name": "erase no-op",
+      "sha256_json_source": "7486a40ad89b4eae1baafed648eb2d46645961403c8b7ed2edc808a6e566412d"
+    },
+    {
+      "check": "mixed keys accepted",
+      "group": "state",
+      "killed": true,
+      "name": "mixed roles",
+      "sha256_json_source": "70df140a38b43fe81a8e055dc3256b8fe116fa580f556c5954f716bb14cc8007"
+    },
+    {
+      "check": "invalid action accepted",
+      "group": "state",
+      "killed": true,
+      "name": "unknown action",
+      "sha256_json_source": "2b0b4ead395d8efd2f67328afe81813d657d0d03371a19626e6002af81f0ff3b"
+    },
+    {
+      "check": "hybrid tie",
+      "group": "state",
+      "killed": true,
+      "name": "hybrid bypass",
+      "sha256_json_source": "346098feab82bdf70e9a8c7ce7a7c3ab87969bbf19463707df87978fb4755756"
+    },
+    {
+      "check": "gold decoding",
+      "group": "state",
+      "killed": true,
+      "name": "gold deny revokes",
+      "sha256_json_source": "6cadcde8ec4d7d2fe291ac71664f20c12c10c09f23b6b21e8a9dacf119fa5212"
+    },
+    {
+      "check": "invalid gold",
+      "group": "state",
+      "killed": true,
+      "name": "gold unknown",
+      "sha256_json_source": "17cb4b20dff33eb56e55f8dba737a69605c7f150a91f951a1316529cc0275499"
+    },
+    {
+      "check": "empty query",
+      "group": "state",
+      "killed": true,
+      "name": "empty route",
+      "sha256_json_source": "08e2dda7e2c09678f7aea099588ce58b27be21b3bb95404b3346720dbc0c1cfc"
+    },
+    {
+      "check": "composition",
+      "group": "state",
+      "killed": true,
+      "name": "one hop only",
+      "sha256_json_source": "ee47cf75131177ae9b4af4e774ac7ad6c31955f37a49aa2d2edc9a701f28bdb2"
+    },
+    {
+      "check": "composition",
+      "group": "state",
+      "killed": true,
+      "name": "skip first hop",
+      "sha256_json_source": "e55db2cd668f768e2fb479e952794bce87464eee68a4ade5348529ec938e3c75"
+    },
+    {
+      "check": "composition",
+      "group": "state",
+      "killed": true,
+      "name": "route reversal",
+      "sha256_json_source": "64dcb4a81d654c69c3d4e70a57dc94bf676b27687f778d3be5ea9add7a28725d"
+    },
+    {
+      "check": "key or stop",
+      "group": "graph",
+      "killed": true,
+      "name": "right-open",
+      "sha256_json_source": "da1192df1a82500f11086f4b4aa8c21cb62a261441db371a5fb29fcbfee156c1"
+    },
+    {
+      "check": "key or stop",
+      "group": "graph",
+      "killed": true,
+      "name": "leak future",
+      "sha256_json_source": "482130cd5578372a0d8f8a37d474efb036c086695fe0a00f871391912a5d6c28"
+    },
+    {
+      "check": "prefix candidates",
+      "group": "graph",
+      "killed": true,
+      "name": "BFS leaks future",
+      "sha256_json_source": "2fac51ea18e7feb5b260daf371f9d926a8d861dc748016affeae63266790b155"
+    },
+    {
+      "check": "composition",
+      "group": "graph",
+      "killed": true,
+      "name": "replay leaks future",
+      "sha256_json_source": "1441530b1c6834ac595048012ae8ca67f024eb3ea310d43094ce673be2b873df"
+    },
+    {
+      "check": "key or stop",
+      "group": "graph",
+      "killed": true,
+      "name": "reverse lookup",
+      "sha256_json_source": "07d6db3cec67e3dd7261c20edfc193a2a1c428641f8095c369b2b43a13ad5972"
+    },
+    {
+      "check": "nested reachability",
+      "group": "graph",
+      "killed": true,
+      "name": "omit branch",
+      "sha256_json_source": "a0fe43335573bd87537dca4c2433897064bb969a0f00ccab3e2ea128132dbb16"
+    },
+    {
+      "check": "nested reachability",
+      "group": "graph",
+      "killed": true,
+      "name": "BFS stays put",
+      "sha256_json_source": "026192a2baae023cdd45312bdf75af4a3288365efd0fd59bda24d5f25fb56775"
+    },
+    {
+      "check": "overflow",
+      "group": "graph",
+      "killed": true,
+      "name": "overflow allowed",
+      "sha256_json_source": "da5d99be07253047e3d2599ccb897bd257869befc6a8c6778c8ddb51fadac796"
+    },
+    {
+      "check": "out of order append",
+      "group": "graph",
+      "killed": true,
+      "name": "mutable order",
+      "sha256_json_source": "d94655eaf6e2d26e8d0b0a20dab206f31e138c961c0312d41b8c3d7bed896496"
+    },
+    {
+      "check": "bad offset",
+      "group": "graph",
+      "killed": true,
+      "name": "zero time",
+      "sha256_json_source": "5cbe60256832730b40e15b5bfb52f343556252b297c3f94b2e6deece189195af"
+    },
+    {
+      "check": "offset or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "start offset",
+      "sha256_json_source": "e4b0b590504226a41d85cdbda0699ec7a58e153cd76aa4d50009c30b67c14166"
+    },
+    {
+      "check": "offset or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "forward context",
+      "sha256_json_source": "6d765551e231e1350058b76eb944a96da619fb34cc168d44a1b5c630bf89b9a9"
+    },
+    {
+      "check": "isolation",
+      "group": "graph",
+      "killed": true,
+      "name": "leak previous proposal",
+      "sha256_json_source": "e05e9ca6919b5a514279e50a89005a8c7703a2395c3f4290b53b691d1cb31b5e"
+    },
+    {
+      "check": "isolation",
+      "group": "graph",
+      "killed": true,
+      "name": "mask every context",
+      "sha256_json_source": "1bc5a6655a4d4d23732690c68a4203021eb596652ed1fc0e02b6e2d600a633c0"
+    },
+    {
+      "check": "scramble endpoints or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "null leaves subject",
+      "sha256_json_source": "db0eab64317d3303df9ef21f5fde70f74ba29f33c0e062e1de50780dd313067f"
+    },
+    {
+      "check": "scramble endpoints or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "null leaves object",
+      "sha256_json_source": "36de8a130beb3c46a7be1b53e1007e99a4d0d08f0b3da77db7a68b50dced12e3"
+    },
+    {
+      "check": "scramble endpoints or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "null leaves clause",
+      "sha256_json_source": "d5f686b0d0367d594febc5b015f1054c59481dcb8aa36b2eafbff7f16c24c7bf"
+    },
+    {
+      "check": "scramble endpoints or provenance",
+      "group": "graph",
+      "killed": true,
+      "name": "null leaves frame",
+      "sha256_json_source": "decaf2994f9cc5faa403bf8d23520559d3a34424f6144b60ed2f987626c71e7b"
+    },
+    {
+      "check": "letter mapping",
+      "group": "prompts",
+      "killed": true,
+      "name": "assignment inversion",
+      "sha256_json_source": "b795f8c4f7723e298b4ea0427ff2c06ce9d407b79ddd5c72b57f0803a4b8e53a"
+    },
+    {
+      "check": "fixed prompt",
+      "group": "prompts",
+      "killed": true,
+      "name": "fixed rotation leak",
+      "sha256_json_source": "da6e7e0348d18502b1ec92f1add214d16ef46c63f0999ca363018a3d2a7c344d"
+    },
+    {
+      "check": "cross edge",
+      "group": "prompts",
+      "killed": true,
+      "name": "omit evidence",
+      "sha256_json_source": "14e54072e3a542c803f28a763e0a12a06c79974c6c084bafb387b96b82ea29b9"
+    },
+    {
+      "check": "pair orbit",
+      "group": "prompts",
+      "killed": true,
+      "name": "constant labels",
+      "sha256_json_source": "003cee7e5fb3f2477adb6a90d22eaeb51154db57e35cbdd6680a7fd8dcf08925"
+    },
+    {
+      "check": "pair orbit",
+      "group": "prompts",
+      "killed": true,
+      "name": "constant order",
+      "sha256_json_source": "a0205e2051ad3b2c08cb1d80009ade0f128e93aeec2c9846286ff75e0ec1dcd9"
+    },
+    {
+      "check": "self pair",
+      "group": "prompts",
+      "killed": true,
+      "name": "allow self pair",
+      "sha256_json_source": "e1bd4e978fb5f5b35e1fa8405c0ae00817397e9cafdc9e35970a28d0e2374a3a"
+    },
+    {
+      "check": "real reversal",
+      "group": "prompts",
+      "killed": true,
+      "name": "skip reversal",
+      "sha256_json_source": "ed2b93eabe25bfbb2d3f53021da8dd89ae06d77137549a00be4625cb8539ffba"
+    },
+    {
+      "check": "ablation separation",
+      "group": "prompts",
+      "killed": true,
+      "name": "balanced leaks to fixed",
+      "sha256_json_source": "d0c119581d5785b08391d8ee9efa8d98a5ea7d0f99cc69f8d638e250a5205302"
+    },
+    {
+      "check": "ablation separation",
+      "group": "prompts",
+      "killed": true,
+      "name": "fixed leaks to balanced",
+      "sha256_json_source": "db8517754cbe4e5cccef073b00a9194ab37f03caeb07dbb052b310267abc1366"
+    },
+    {
+      "check": "S3 dispatch",
+      "group": "prompts",
+      "killed": true,
+      "name": "hybrid not wired",
+      "sha256_json_source": "a088462d4a7dce90678db0a6925ad4308c6d01cfbc8aa2b93c24747b4601ae00"
+    },
+    {
+      "check": "false manifest",
+      "group": "integrity",
+      "killed": true,
+      "name": "unchecked manifest",
+      "sha256_json_source": "f8d1236925b1b6b68873362d10d21ac51dd59bf9ca17cb44c17146109638fbb0"
+    },
+    {
+      "check": "corrupt tape",
+      "group": "integrity",
+      "killed": true,
+      "name": "unchecked tape",
+      "sha256_json_source": "adfd45ea67679432f23b306b6357916c6c9e8d3260940bbdfd78066d9dd42b23"
+    },
+    {
+      "check": "wrong file count",
+      "group": "integrity",
+      "killed": true,
+      "name": "ignore coverage",
+      "sha256_json_source": "297c339f3960498d8ebf86bf244949a7dd61077ca9cf8911f374cc05b8dcc520"
+    },
+    {
+      "check": "duplicate manifest",
+      "group": "integrity",
+      "killed": true,
+      "name": "accept duplicates",
+      "sha256_json_source": "b6d8df3ddae50bb288ca0497bb09ad209d160000b24ed261073838c972a06275"
+    },
+    {
+      "check": "external file",
+      "group": "integrity",
+      "killed": true,
+      "name": "accept escape",
+      "sha256_json_source": "3416d51adaccd7ab0acc7b6fdd069dbbfc0e9fa745ea8c96209188e0cfec85de"
+    }
+  ],
+  "source_sha256": "ace12921bd54f40d95b4e399c45f79bb53c1deda23039330f02d4a0c39c992eb",
+  "survivors": [],
+  "total": 78
+}

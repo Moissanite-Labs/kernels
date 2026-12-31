@@ -1,0 +1,266 @@
+{
+  "algebra": {
+    "C3_bias_columns": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "C3_matrix_entries": 27,
+    "K4_bias_columns": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "K4_matrix_entries": 8,
+    "field": "Q",
+    "rational_signal_trials": 41,
+    "residual": "0"
+  },
+  "cuda_visible_devices": "",
+  "extra_weight_bytes": 0,
+  "oracle": {
+    "annotated_disagreements": 0,
+    "archive_sha256": "5a863d840264ea3782ee2984da0eb5c78cb3edb60859dc5172d2ac1e63cc7a90",
+    "files": 43,
+    "groups": {
+      "DOC-FRAME-72": {
+        "candidates": 288,
+        "correct": 72,
+        "n": 72,
+        "parsed": 72,
+        "scrambled": 0,
+        "suppressed": 0
+      },
+      "OOD-131072": {
+        "candidates": 179,
+        "correct": 71,
+        "n": 72,
+        "parsed": 71,
+        "scrambled": 0,
+        "suppressed": 0
+      },
+      "OOD-16384": {
+        "candidates": 179,
+        "correct": 71,
+        "n": 72,
+        "parsed": 71,
+        "scrambled": 0,
+        "suppressed": 0
+      },
+      "OOD-262144": {
+        "candidates": 170,
+        "correct": 68,
+        "n": 72,
+        "parsed": 68,
+        "scrambled": 1,
+        "suppressed": 0
+      },
+      "OOD-524288": {
+        "candidates": 175,
+        "correct": 70,
+        "n": 72,
+        "parsed": 70,
+        "scrambled": 0,
+        "suppressed": 0
+      },
+      "OOD-58": {
+        "candidates": 876,
+        "correct": 350,
+        "n": 360,
+        "parsed": 350,
+        "scrambled": 1,
+        "suppressed": 0
+      },
+      "OOD-65536": {
+        "candidates": 173,
+        "correct": 70,
+        "n": 72,
+        "parsed": 70,
+        "scrambled": 0,
+        "suppressed": 0
+      },
+      "T1": {
+        "candidates": 1183,
+        "correct": 216,
+        "n": 216,
+        "parsed": 216,
+        "scrambled": 0,
+        "suppressed": 499
+      },
+      "T1-T3": {
+        "candidates": 3421,
+        "correct": 639,
+        "n": 648,
+        "parsed": 647,
+        "scrambled": 1,
+        "suppressed": 1393
+      },
+      "T2": {
+        "candidates": 1115,
+        "correct": 209,
+        "n": 216,
+        "parsed": 215,
+        "scrambled": 0,
+        "suppressed": 446
+      },
+      "T3": {
+        "candidates": 1123,
+        "correct": 214,
+        "n": 216,
+        "parsed": 216,
+        "scrambled": 1,
+        "suppressed": 448
+      },
+      "edit_stress": {
+        "candidates": 1553,
+        "correct": 213,
+        "n": 216,
+        "parsed": 216,
+        "scrambled": 0,
+        "suppressed": 796
+      }
+    },
+    "misses": [
+      {
+        "answer": "NONE",
+        "key": "OOD-58/16384/24043/16",
+        "query_ok": 0,
+        "target": "Macarit"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/65536/24089/3",
+        "query_ok": 0,
+        "target": "Hemotad"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/65536/24089/6",
+        "query_ok": 0,
+        "target": "Lanekug"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/131072/24017/4",
+        "query_ok": 0,
+        "target": "Jaji"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/262144/24017/4",
+        "query_ok": 0,
+        "target": "Tobi"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/262144/24089/3",
+        "query_ok": 0,
+        "target": "Hemotad"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/262144/24089/18",
+        "query_ok": 0,
+        "target": "Foguk"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/262144/24089/21",
+        "query_ok": 0,
+        "target": "Vumetoj"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/524288/24043/16",
+        "query_ok": 0,
+        "target": "Rulon"
+      },
+      {
+        "answer": "NONE",
+        "key": "OOD-58/524288/24089/11",
+        "query_ok": 0,
+        "target": "Sudefe"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/8192/24017/35",
+        "query_ok": 1,
+        "target": "Sijenof"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/8192/24043/36",
+        "query_ok": 0,
+        "target": "Ciwecok"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/16384/24043/54",
+        "query_ok": 1,
+        "target": "Remewob"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/16384/24043/63",
+        "query_ok": 1,
+        "target": "Fapovat"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/16384/24043/67",
+        "query_ok": 1,
+        "target": "Dicokan"
+      },
+      {
+        "answer": "NONE",
+        "key": "T2/4096/24089/2",
+        "query_ok": 1,
+        "target": "Pojumuj"
+      },
+      {
+        "answer": "the",
+        "key": "T2/16384/24089/57",
+        "query_ok": 1,
+        "target": "Calopag"
+      },
+      {
+        "answer": "Wologib",
+        "key": "T3/4096/24089/21",
+        "query_ok": 1,
+        "target": "Pakiwuf"
+      },
+      {
+        "answer": "friend",
+        "key": "T3/8192/24089/41",
+        "query_ok": 1,
+        "target": "Gozuwim"
+      }
+    ],
+    "prefix_drift": 0,
+    "prefix_sha": "b62d5dfee0c9cbe97cfebd83f7c9974a4a111fbc5b95dc5e2ea9818aa9c97fa7",
+    "preregistration70": "f0d4a013b7974e4767247ba05d1b60f5b500e8bf67c390c2ddadbdcf75144caf",
+    "row_sha": "39f966c1570d1fc2ce4d63529c18c7fca0116645984fa1f565a12b7738627644",
+    "rows": 1080
+  },
+  "state": {
+    "exhaustive_prefixes": 405,
+    "masks": true,
+    "null_rejected": true,
+    "tie_exercised": true
+  },
+  "status": "PASS",
+  "torch_imported": false
+}

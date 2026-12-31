@@ -1,0 +1,32 @@
+{
+  "512k_original": {
+    "compute_s": 8.419,
+    "energy_j_per_tok": 1.777e-05,
+    "energy_wh": 0.186332,
+    "joules": 670.7953,
+    "mean_latency_ms": 116.93,
+    "mean_power_w": 79.6711,
+    "spans": 72,
+    "tokens": 37748736,
+    "tokens_per_joule": 56274.6
+  },
+  "all_spans": {
+    "count": 2377,
+    "energy_j_per_tok": 0.0001251582,
+    "energy_wh": 5.639127,
+    "tokens_per_joule": 7989.89,
+    "total_joules": 20300.8583,
+    "total_tokens": 162201601
+  },
+  "board_only": true,
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "disclaimer": "Board-only NVML power includes all board activity, not GPU-chip-only.",
+  "full_run": {
+    "duration_s": 271.884,
+    "energy_wh": 5.794156,
+    "mean_power_w": 76.9621,
+    "samples": 51618,
+    "total_joules": 20858.9613
+  },
+  "poll_ms": 5
+}
