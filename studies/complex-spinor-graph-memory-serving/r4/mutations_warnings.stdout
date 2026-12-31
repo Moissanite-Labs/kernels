@@ -1,0 +1,1 @@
+{"families": {"corpus": 2, "csv": 399, "gate_decision": 41, "graph_replay": 18, "hash": 4, "plan": 8, "pooled": 18, "prefix": 3, "report": 3, "seals": 2, "source": 48, "verdict": 91, "wiki_replay": 9, "worker": 2}, "killed": 648, "survivors": 0}

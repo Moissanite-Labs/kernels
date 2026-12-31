@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="466" viewBox="0 0 1200 466" role="img" aria-labelledby="title desc">
+<title id="title">RTX 3080 Laptop GPU at 8192 bytes</title>
+<desc id="desc">Throughput, board energy efficiency and peak allocations for A, C and C plus graph memory over six batch sizes.</desc>
+<rect width="1200" height="466" fill="#f9faf8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#183041">
+<text x="32" y="40" text-anchor="start" font-size="23" font-weight="650">CUDA graph decode at 8,192 bytes</text>
+<path d="M824 33L852 33" stroke="#ab461e" stroke-width="4"/>
+<text x="861" y="38" text-anchor="start" font-size="16" font-weight="650">A</text>
+<path d="M934 33L962 33" stroke="#136396" stroke-width="4"/>
+<text x="971" y="38" text-anchor="start" font-size="16" font-weight="650">C</text>
+<path d="M1044 33L1072 33" stroke="#078465" stroke-width="4"/>
+<text x="1081" y="38" text-anchor="start" font-size="16" font-weight="650">C+G</text>
+<text x="34" y="91" text-anchor="start" font-size="18" font-weight="650">Throughput</text>
+<text x="362" y="91" text-anchor="end" font-size="14" font-weight="400">tokens/s</text>
+<text x="73" y="354.0" text-anchor="end" font-size="13" font-weight="400">1k</text>
+<path d="M82 349.0L362 349.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="73" y="279.0" text-anchor="end" font-size="13" font-weight="400">10k</text>
+<path d="M82 274.0L362 274.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="73" y="204.0" text-anchor="end" font-size="13" font-weight="400">100k</text>
+<path d="M82 199.0L362 199.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="73" y="129.0" text-anchor="end" font-size="13" font-weight="400">1M</text>
+<path d="M82 124.0L362 124.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="82" y="375" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="138" y="375" text-anchor="middle" font-size="14" font-weight="400">8</text>
+<text x="194" y="375" text-anchor="middle" font-size="14" font-weight="400">16</text>
+<text x="250" y="375" text-anchor="middle" font-size="14" font-weight="400">32</text>
+<text x="306" y="375" text-anchor="middle" font-size="14" font-weight="400">64</text>
+<text x="362" y="375" text-anchor="middle" font-size="14" font-weight="400">128</text>
+<polyline points="82,311.5 138,282.74 194,278.17 250,293.01 306,292.47 362,290.99" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,312.71 138,282.88 194,278.14 250,292.9 306,292.29 362,290.87" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,311.39 138,282.73 194,278.02 250,292.87 306,292.34 362,290.86" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,311.86 138,282.78 194,278.11 250,292.93 306,292.37 362,290.9" fill="none" stroke="#ab461e" stroke-width="3" opacity="1"/>
+<circle cx="82" cy="311.86" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="138" cy="282.78" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="194" cy="278.11" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="250" cy="292.93" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="306" cy="292.37" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="362" cy="290.9" r="4" fill="#ab461e" stroke="white"/>
+<polyline points="82,293.97 138,238.1 194,215.24 250,192.54 306,169.87 362,153.08" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,298.87 138,239.1 194,215.47 250,191.0 306,169.99 362,152.43" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,295.7 138,237.88 194,213.76 250,190.41 306,168.97 362,151.79" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,296.12 138,238.36 194,214.81 250,191.31 306,169.61 362,152.43" fill="none" stroke="#136396" stroke-width="3" opacity="1"/>
+<circle cx="82" cy="296.12" r="4" fill="#136396" stroke="white"/>
+<circle cx="138" cy="238.36" r="4" fill="#136396" stroke="white"/>
+<circle cx="194" cy="214.81" r="4" fill="#136396" stroke="white"/>
+<circle cx="250" cy="191.31" r="4" fill="#136396" stroke="white"/>
+<circle cx="306" cy="169.61" r="4" fill="#136396" stroke="white"/>
+<circle cx="362" cy="152.43" r="4" fill="#136396" stroke="white"/>
+<polyline points="82,310.03 138,250.71 194,227.94 250,204.81 306,183.58 362,165.4" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,310.71 138,251.2 194,229.22 250,205.66 306,184.23 362,165.37" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,311.4 138,250.61 194,227.11 250,204.3 306,182.55 362,163.84" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="82,310.71 138,250.84 194,228.08 250,204.92 306,183.44 362,164.87" fill="none" stroke="#078465" stroke-width="3" opacity="1"/>
+<circle cx="82" cy="310.71" r="4" fill="#078465" stroke="white"/>
+<circle cx="138" cy="250.84" r="4" fill="#078465" stroke="white"/>
+<circle cx="194" cy="228.08" r="4" fill="#078465" stroke="white"/>
+<circle cx="250" cy="204.92" r="4" fill="#078465" stroke="white"/>
+<circle cx="306" cy="183.44" r="4" fill="#078465" stroke="white"/>
+<circle cx="362" cy="164.87" r="4" fill="#078465" stroke="white"/>
+<text x="426" y="91" text-anchor="start" font-size="18" font-weight="650">Board efficiency</text>
+<text x="754" y="91" text-anchor="end" font-size="14" font-weight="400">tokens/J</text>
+<text x="465" y="354.0" text-anchor="end" font-size="13" font-weight="400">10</text>
+<path d="M474 349.0L754 349.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="465" y="279.0" text-anchor="end" font-size="13" font-weight="400">100</text>
+<path d="M474 274.0L754 274.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="465" y="204.0" text-anchor="end" font-size="13" font-weight="400">1k</text>
+<path d="M474 199.0L754 199.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="465" y="129.0" text-anchor="end" font-size="13" font-weight="400">10k</text>
+<path d="M474 124.0L754 124.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="474" y="375" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="530" y="375" text-anchor="middle" font-size="14" font-weight="400">8</text>
+<text x="586" y="375" text-anchor="middle" font-size="14" font-weight="400">16</text>
+<text x="642" y="375" text-anchor="middle" font-size="14" font-weight="400">32</text>
+<text x="698" y="375" text-anchor="middle" font-size="14" font-weight="400">64</text>
+<text x="754" y="375" text-anchor="middle" font-size="14" font-weight="400">128</text>
+<polyline points="474,274.95 530,261.85 586,259.07 642,281.1 698,283.06 754,283.47" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,282.92 530,259.46 586,257.91 642,280.44 698,283.21 754,282.54" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,285.27 530,261.84 586,261.46 642,282.03 698,284.93 754,283.6" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,281.33 530,261.07 586,259.52 642,281.2 698,283.74 754,283.21" fill="none" stroke="#ab461e" stroke-width="3" opacity="1"/>
+<circle cx="474" cy="281.33" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="530" cy="261.07" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="586" cy="259.52" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="642" cy="281.2" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="698" cy="283.74" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="754" cy="283.21" r="4" fill="#ab461e" stroke="white"/>
+<polyline points="474,266.65 530,209.63 586,189.33 642,168.12 698,150.27 754,138.76" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,252.6 530,213.76 586,186.86 642,163.95 698,150.52 754,139.16" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,267.59 530,220.36 586,184.93 642,175.01 698,155.08 754,139.42" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,263.31 530,214.91 586,187.06 642,169.42 698,152.06 754,139.12" fill="none" stroke="#136396" stroke-width="3" opacity="1"/>
+<circle cx="474" cy="263.31" r="4" fill="#136396" stroke="white"/>
+<circle cx="530" cy="214.91" r="4" fill="#136396" stroke="white"/>
+<circle cx="586" cy="187.06" r="4" fill="#136396" stroke="white"/>
+<circle cx="642" cy="169.42" r="4" fill="#136396" stroke="white"/>
+<circle cx="698" cy="152.06" r="4" fill="#136396" stroke="white"/>
+<circle cx="754" cy="139.12" r="4" fill="#136396" stroke="white"/>
+<polyline points="474,278.01 530,218.03 586,200.65 642,176.85 698,151.48 754,125.96" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,272.29 530,220.15 586,193.35 642,170.48 698,149.52 754,129.95" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,267.85 530,221.06 586,199.56 642,186.34 698,162.31 754,145.73" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="474,273.05 530,219.78 586,198.07 642,178.68 698,155.05 754,135.22" fill="none" stroke="#078465" stroke-width="3" opacity="1"/>
+<circle cx="474" cy="273.05" r="4" fill="#078465" stroke="white"/>
+<circle cx="530" cy="219.78" r="4" fill="#078465" stroke="white"/>
+<circle cx="586" cy="198.07" r="4" fill="#078465" stroke="white"/>
+<circle cx="642" cy="178.68" r="4" fill="#078465" stroke="white"/>
+<circle cx="698" cy="155.05" r="4" fill="#078465" stroke="white"/>
+<circle cx="754" cy="135.22" r="4" fill="#078465" stroke="white"/>
+<text x="818" y="91" text-anchor="start" font-size="18" font-weight="650">Peak allocation</text>
+<text x="1146" y="91" text-anchor="end" font-size="14" font-weight="400">MiB</text>
+<text x="857" y="354.0" text-anchor="end" font-size="13" font-weight="400">10</text>
+<path d="M866 349.0L1146 349.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="857" y="279.0" text-anchor="end" font-size="13" font-weight="400">100</text>
+<path d="M866 274.0L1146 274.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="857" y="204.0" text-anchor="end" font-size="13" font-weight="400">1k</text>
+<path d="M866 199.0L1146 199.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="857" y="129.0" text-anchor="end" font-size="13" font-weight="400">10k</text>
+<path d="M866 124.0L1146 124.0" stroke="#ccd7da" stroke-width="1"/>
+<text x="866" y="375" text-anchor="middle" font-size="14" font-weight="400">1</text>
+<text x="922" y="375" text-anchor="middle" font-size="14" font-weight="400">8</text>
+<text x="978" y="375" text-anchor="middle" font-size="14" font-weight="400">16</text>
+<text x="1034" y="375" text-anchor="middle" font-size="14" font-weight="400">32</text>
+<text x="1090" y="375" text-anchor="middle" font-size="14" font-weight="400">64</text>
+<text x="1146" y="375" text-anchor="middle" font-size="14" font-weight="400">128</text>
+<polyline points="866,297.98 922,241.26 978,219.63 1034,197.54 1090,175.21 1146,152.76" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,297.98 922,241.26 978,219.63 1034,197.54 1090,175.21 1146,152.76" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,297.98 922,241.26 978,219.63 1034,197.54 1090,175.21 1146,152.76" fill="none" stroke="#ab461e" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,297.98 922,241.26 978,219.63 1034,197.54 1090,175.21 1146,152.76" fill="none" stroke="#ab461e" stroke-width="3" opacity="1"/>
+<circle cx="866" cy="297.98" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="922" cy="241.26" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="978" cy="219.63" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="1034" cy="197.54" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="1090" cy="175.21" r="4" fill="#ab461e" stroke="white"/>
+<circle cx="1146" cy="152.76" r="4" fill="#ab461e" stroke="white"/>
+<polyline points="866,333.98 922,331.86 978,329.59 1034,325.49 1090,318.56 1146,307.99" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,333.98 922,331.86 978,329.59 1034,325.49 1090,318.56 1146,307.99" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,333.98 922,331.86 978,329.59 1034,325.49 1090,318.56 1146,307.99" fill="none" stroke="#136396" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,333.98 922,331.86 978,329.59 1034,325.49 1090,318.56 1146,307.99" fill="none" stroke="#136396" stroke-width="3" opacity="1"/>
+<circle cx="866" cy="333.98" r="4" fill="#136396" stroke="white"/>
+<circle cx="922" cy="331.86" r="4" fill="#136396" stroke="white"/>
+<circle cx="978" cy="329.59" r="4" fill="#136396" stroke="white"/>
+<circle cx="1034" cy="325.49" r="4" fill="#136396" stroke="white"/>
+<circle cx="1090" cy="318.56" r="4" fill="#136396" stroke="white"/>
+<circle cx="1146" cy="307.99" r="4" fill="#136396" stroke="white"/>
+<polyline points="866,321.86 922,320.38 978,318.77 1034,315.77 1090,310.48 1146,301.93" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,321.86 922,320.38 978,318.77 1034,315.77 1090,310.48 1146,301.93" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,321.86 922,320.38 978,318.77 1034,315.77 1090,310.48 1146,301.93" fill="none" stroke="#078465" stroke-width="1.2" opacity="0.32"/>
+<polyline points="866,321.86 922,320.38 978,318.77 1034,315.77 1090,310.48 1146,301.93" fill="none" stroke="#078465" stroke-width="3" opacity="1"/>
+<circle cx="866" cy="321.86" r="4" fill="#078465" stroke="white"/>
+<circle cx="922" cy="320.38" r="4" fill="#078465" stroke="white"/>
+<circle cx="978" cy="318.77" r="4" fill="#078465" stroke="white"/>
+<circle cx="1034" cy="315.77" r="4" fill="#078465" stroke="white"/>
+<circle cx="1090" cy="310.48" r="4" fill="#078465" stroke="white"/>
+<circle cx="1146" cy="301.93" r="4" fill="#078465" stroke="white"/>
+<text x="32" y="421" text-anchor="start" font-size="15" font-weight="400">Batch size B  ·  Equal spacing between measured batches, logarithmic vertical scales.</text>
+<text x="32" y="446" text-anchor="start" font-size="15" font-weight="400">Bold lines show pooled rates or the largest peak. Thin lines show individual seeds.</text>
+</g></svg>

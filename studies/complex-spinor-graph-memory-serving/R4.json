@@ -1,0 +1,49 @@
+{
+  "identical": true,
+  "scripts": {
+    "mutations.py": {
+      "runs": [
+        {
+          "bytes": 246,
+          "flags": "-I -B",
+          "name": "isolated",
+          "sha256": "dfd4f7d63546aa0ef49f2cc6cf3cc0fd97ea92cfd11d9386d1bcf571a46486fb"
+        },
+        {
+          "bytes": 246,
+          "flags": "-I -O -B",
+          "name": "optimized",
+          "sha256": "dfd4f7d63546aa0ef49f2cc6cf3cc0fd97ea92cfd11d9386d1bcf571a46486fb"
+        },
+        {
+          "bytes": 246,
+          "flags": "-I -B -W error",
+          "name": "warnings",
+          "sha256": "dfd4f7d63546aa0ef49f2cc6cf3cc0fd97ea92cfd11d9386d1bcf571a46486fb"
+        }
+      ]
+    },
+    "verify_audit.py": {
+      "runs": [
+        {
+          "bytes": 580,
+          "flags": "-I -B",
+          "name": "isolated",
+          "sha256": "ef76a2999c21c6416ba17064d500b376ea06eb869e13dda8a6418366c5232715"
+        },
+        {
+          "bytes": 580,
+          "flags": "-I -O -B",
+          "name": "optimized",
+          "sha256": "ef76a2999c21c6416ba17064d500b376ea06eb869e13dda8a6418366c5232715"
+        },
+        {
+          "bytes": 580,
+          "flags": "-I -B -W error",
+          "name": "warnings",
+          "sha256": "ef76a2999c21c6416ba17064d500b376ea06eb869e13dda8a6418366c5232715"
+        }
+      ]
+    }
+  }
+}
