@@ -1,0 +1,121 @@
+{
+  "architectures": {
+    "2T": {
+      "Control_DiagLinearSSM": 139712,
+      "Control_OpenLoop_CSp1": 139872,
+      "Control_RoPE_Transformer": 139712,
+      "Kalman_CSp1_Adjoint": 139712,
+      "Kalman_CSp1_Hybrid": 139712
+    },
+    "LM": {
+      "Ablation_No_Kalman_Beta": 139680,
+      "Control_DiagLinearSSM": 139584,
+      "Control_OpenLoop_CSp1": 139744,
+      "Control_RoPE_Transformer": 139584,
+      "Kalman_CSp1_Adjoint": 139680,
+      "Kalman_CSp1_Hybrid": 139680
+    },
+    "S4": {
+      "Ablation_No_Adjoint": 139712,
+      "Control_DiagLinearSSM": 139712,
+      "Control_OpenLoop_CSp1": 139872,
+      "Control_RoPE_Transformer": 139712,
+      "Kalman_CSp1_Adjoint": 139712,
+      "Kalman_CSp1_Hybrid": 139712
+    }
+  },
+  "bare_assertions": 0,
+  "baseline_sha256": {
+    "LM": "66dd4bafab821ba103113a71e46957649081552d6c0936241362ad5b046720f2",
+    "S4": "c1267dc50838d24a54d6246e61f419f61106424f157896a4d1e1231c18207498"
+  },
+  "exact": {
+    "groups": {
+      "S4_pairs": 576,
+      "binary_octahedral": {
+        "rotations": 24,
+        "signed_lifts": 48
+      },
+      "binary_tetrahedral": {
+        "rotations": 12,
+        "signed_lifts": 24
+      },
+      "tetra_pairs": 576
+    },
+    "known_rotation_only": {
+      "2T": {
+        "1024": {
+          "correct": 576,
+          "examples": 576,
+          "null_correct": 24
+        },
+        "256": {
+          "correct": 576,
+          "examples": 576,
+          "null_correct": 24
+        }
+      },
+      "S4": {
+        "1024": {
+          "correct": 576,
+          "examples": 576,
+          "null_correct": 24
+        },
+        "256": {
+          "correct": 576,
+          "examples": 576,
+          "null_correct": 24
+        }
+      }
+    },
+    "rejected": {
+      "causal_peek": true,
+      "matrix": true,
+      "order": true,
+      "sign": true
+    },
+    "riccati": {
+      "exact_prefixes": 576,
+      "initial_variances": 3,
+      "triples": 64
+    }
+  },
+  "model_leak": {
+    "Ablation_No_Kalman_Beta": 0.0,
+    "Control_DiagLinearSSM": 0.0,
+    "Control_OpenLoop_CSp1": 0.0,
+    "Control_RoPE_Transformer": 0.0,
+    "Kalman_CSp1_Adjoint": 0.0,
+    "Kalman_CSp1_Hybrid": 0.0
+  },
+  "parity": {
+    "lengths": [
+      1,
+      4,
+      31,
+      128,
+      131,
+      257
+    ],
+    "maxima": {
+      "analytic64": 1.7763568394002505e-15,
+      "autograd64": 2.0521778720805628e-15,
+      "forward32": 1.5779879732891189e-06,
+      "forward64": 1.7763568394002505e-15,
+      "gradient32": 8.558239716904836e-07,
+      "leak": 0.0,
+      "riccati": 3.3306690738754696e-16
+    }
+  },
+  "result": "PASS",
+  "sign": {
+    "basis_directions": 4,
+    "max_error": 0.0,
+    "signed_lifts": 72
+  },
+  "stability": {
+    "length": 8193,
+    "max_fp64_error": 3.3306690738754696e-16,
+    "min_fp32_entry": 4.549864174654972e-13
+  }
+}
