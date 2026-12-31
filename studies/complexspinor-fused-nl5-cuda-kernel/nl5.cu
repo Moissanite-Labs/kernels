@@ -1,0 +1,217 @@
+// One block per sequence, one thread per hidden coordinate. All persistent
+// state is owned by that block. No shared atomics, host decisions, or scratch
+// allocations. BF16 reads use the exact FP32 high-half representation.
+#include <cuda_runtime.h>
+using I = long long;
+constexpr int W=24, D=256, CAP=32;
+enum {Words=0, Len=24, Start=48, Keys=72, Values=104, Ptr=136,
+      Pending=137, Count=138, InWord=139, Clock=140, M=141};
+enum {Project=0, Local=6144, LocalB=10944, Refine=10984, RefineB=18984,
+      Pointer=19024, PointerB=19264, Event=19270, EventB=19558,
+      Action=19590, ActionB=19686};
+__device__ float silu(float x) {return x/(1.f+expf(-x));}
+__device__ float sum_warp(float x) {
+    #pragma unroll
+    for(int d=16;d;d>>=1) x+=__shfl_down_sync(0xffffffff,x,d);
+    return x;
+}
+template<int N>
+__device__ float dot(const float* x, const float* w, int lane) {
+    float acc=0;
+    #pragma unroll
+    for(int i=0;i<N;i+=32)
+        if(i+lane<N) acc=fmaf(x[i+lane],w[i+lane],acc);
+    return sum_warp(acc);
+}
+__device__ int best(const float *a,int n) {
+    int k=0;
+    for(int j=1;j<n;++j) if(a[j]>a[k]) k=j;
+    return k;
+}
+struct Shared {
+    float z[28*24], local[28*40], refined[24*40], logits[24*6];
+    float features[9], event[32], act[3];
+    int first,n,ns,no,nr,rels[24],invalid;
+    I src,dst;
+};
+// The order of relation tags in the sentence is reversed at read time.
+__device__ void classify(Shared& s,I* m,int ch) {
+    int tags[24],a=-1,b=-1,ne=0;
+    for(int i=0;i<s.n;++i) {
+        int k=tags[i]=best(s.logits+i*6,6);
+        if(k==1||k==2) {if(!ne) a=i; else b=i; ++ne;}
+    }
+    if(ne==2) {
+        float u=s.logits[a*6+1]-s.logits[a*6+2];
+        float v=s.logits[b*6+1]-s.logits[b*6+2];
+        tags[a]=u>v?1:u<v?2:0;
+        tags[b]=v>u?1:v<u?2:0;
+    }
+    s.invalid=s.nr=0;
+    for(int j=0;j<5;++j) s.features[j]=0;
+    for(int i=0;i<s.n;++i) {
+        int k=tags[i],slot=(s.first+i)%24;
+        if(k) ++s.features[k-1];
+        if(k==1||k==2) {
+            if(m[Len+slot]>7) s.invalid=1;
+            if(k==1) s.src=m[Words+slot]; else s.dst=m[Words+slot];
+        }
+        if(k>=3) s.rels[s.nr++]=k-3;
+    }
+    s.ns=(int)s.features[0]; s.no=(int)s.features[1];
+    s.features[5]=ch==46; s.features[6]=ch==33;
+    s.features[7]=ch==63; s.features[8]=ch==10;
+}
+__device__ int commit(Shared& s,I* m,int limit) {
+    if(s.invalid||s.ns!=1) return 0;
+    int op=best(s.act,3);
+    if(op==1 && s.no==1 && s.nr==1) {
+        I key=s.src*4+s.rels[0];
+        int idx=-1;
+        for(int i=0;i<CAP;++i) if(m[Keys+i]==key) idx=i;
+        if(idx<0) {idx=m[Ptr]; m[Ptr]=(idx+1)%CAP;}
+        m[Keys+idx]=key;
+        m[Values+idx]=s.dst;
+        return 1;
+    }
+    if(op==2 && !s.no && s.nr>=1 && s.nr<=limit) {
+        I node=s.src;
+        for(int j=s.nr-1;j>=0 && node;--j) {
+            I key=node*4+s.rels[j];
+            node=0;
+            for(int i=0;i<CAP;++i) if(m[Keys+i]==key) node=m[Values+i];
+        }
+        if(node) m[Pending]=node;
+        return 2;
+    }
+    return 0;
+}
+__device__ int router(Shared& s, I* m,const float* pools,const float* p,int ch,int limit) {
+    int d=threadIdx.x,warp=d/32,lane=d%32;
+    // Two real zero-context words on each side of each layer.
+    if(d<48) s.z[d]=s.z[(s.n+2)*24+d]=0;
+    if(d<80) s.local[d]=s.local[(s.n+2)*40+d]=0;
+    for(int k=warp;k<s.n*24;k+=8) {
+        const float* word=pools+((s.first+k/24)%24)*D;
+        float y=dot<256>(word,p+Project+k%24*D,lane);
+        if(!lane) s.z[48+k]=y;
+    }
+    __syncthreads();
+    for(int i=warp;i<s.n;i+=8) {
+        float* z=s.z+48+i*24;
+        float v=lane<24?z[lane]:0;
+        float sum=sum_warp(v*v);
+        float norm=fmaxf(sqrtf(__shfl_sync(0xffffffff,sum,0)),1e-12f);
+        if(lane<24) z[lane]=v/norm;
+    }
+    __syncthreads();
+    for(int k=warp;k<s.n*40;k+=8) {
+        int i=k/40,j=k%40;
+        float y=dot<120>(s.z+i*24,p+Local+j*120,lane);
+        // Match the zero-vector mask even for an exactly zero projection.
+        bool live=__any_sync(0xffffffff,lane<24 && s.z[(i+2)*24+lane]!=0.f);
+        if(!lane) s.local[80+k]=live?silu(y+p[LocalB+j]):0;
+    }
+    __syncthreads();
+    for(int k=warp;k<s.n*40;k+=8) {
+        int i=k/40,j=k%40;
+        const float* h=s.local+i*40;
+        float y=0;
+        #pragma unroll
+        for(int q=0;q<200;q+=32) {
+            int u=q+lane;
+            if(u<200) y=fmaf(h[u]-h[80+u%40],p[Refine+j*200+u],y);
+        }
+        y=sum_warp(y);
+        if(!lane) s.refined[k]=h[80+j]+silu(y+p[RefineB+j]);
+    }
+    __syncthreads();
+    for(int k=warp;k<s.n*6;k+=8) {
+        float y=dot<40>(s.refined+k/6*40,p+Pointer+k%6*40,lane);
+        if(!lane) s.logits[k]=y+p[PointerB+k%6];
+    }
+    __syncthreads();
+    if(!d) classify(s,m,ch);
+    __syncthreads();
+    if(d<32) {
+        float y=p[EventB+d];
+        for(int i=0;i<9;++i) y=fmaf(s.features[i],p[Event+d*9+i],y);
+        s.event[d]=silu(y);
+    }
+    __syncthreads();
+    if(warp<3) {
+        float y=dot<32>(s.event,p+Action+warp*32,lane);
+        if(!lane) s.act[warp]=y+p[ActionB+warp];
+    }
+    __syncthreads();
+    return !d?commit(s,m,limit):0;
+}
+__global__ void nl5_step(const I* ids,int stride,const float* h,const void* scores,
+                        int bf16,const float* params,float* state,I* meta,
+                        float* out,I* copy,I* action,int limit) {
+    __shared__ Shared s;
+    __shared__ int slot,letter,byte;
+    int b=blockIdx.x,d=threadIdx.x,k=b*D+d;
+    float* hist=state+b*(7+W)*D;
+    float* pools=hist+7*D;
+    I* m=meta+b*M;
+    int ch=ids[b*stride];
+    bool term=ch==46||ch==33||ch==63||ch==10;
+    bool alpha=(ch|32)>=97 && (ch|32)<=122;
+    I t=m[Clock];
+    // Circular history always excludes the current byte until the mean is read.
+    float x=h[k],sum=0;
+    int oldest=t%7;
+    #pragma unroll
+    for(int j=0;j<7;++j) sum+=hist[((oldest+j)%7)*D+d];
+    hist[oldest*D+d]=x;
+    __syncthreads();
+    if(!d) {
+        m[Clock]=t+1;
+        int n=m[Count];
+        letter=8;
+        if(alpha) {
+            if(!m[InWord]) {
+                slot=n%W; m[Count]=++n;
+                m[Words+slot]=0; m[Len+slot]=0; m[Start+slot]=t;
+            } else if(n) slot=(n-1)%W;
+            if(n) {
+                letter=m[Len+slot];
+                if(letter<7) m[Words+slot]|=I(ch)<<(8*letter);
+                if(letter<8) m[Len+slot]=letter+1;
+            }
+        }
+        m[InWord]=alpha;
+        if(term) {
+            int first=n>W?n-W:0;
+            while(first<n && t-m[Start+first%W]>=96) ++first;
+            s.first=first; s.n=n-first;
+            m[Count]=0;
+        }
+    }
+    __syncthreads();
+    if(letter<7) {
+        float z=x-(sum+x)*.125f;
+        float* dst=pools+slot*D+d;
+        *dst=letter?*dst+z:3.f*z;
+    }
+    int op=0;
+    if(term && s.n) op=router(s,m,pools,params,ch,limit);
+    if(!d) {
+        I v=m[Pending];
+        byte=copy[b]=v&255;
+        m[Pending]=v>>8;
+        action[b]=op;
+    }
+    __syncthreads();
+    float base=bf16?__uint_as_float(unsigned(((const unsigned short*)scores)[k])<<16)
+                   :((const float*)scores)[k];
+    out[k]=byte?(d==byte?32.f:0.f):base;
+}
+
+extern "C" int launch(void* stream,int b,const I* x,int stride,const float* h,
+                      const void* scores,int bf16,const float* p,float* state,I* meta,
+                      float* out,I* copy,I* action,int limit) {
+    nl5_step<<<b,256,0,(cudaStream_t)stream>>>(x,stride,h,scores,bf16,p,state,meta,out,copy,action,limit);
+    return (int)cudaGetLastError();
+}

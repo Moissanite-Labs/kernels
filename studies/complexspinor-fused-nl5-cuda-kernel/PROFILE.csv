@@ -1,0 +1,13 @@
+b,arm,term,operations,mean_device_ns,mean_router_ns
+1,C,False,143,348857.375,
+1,C,True,143,348724.875,
+1,unfused,False,437,944512.375,
+1,unfused,True,437,944274.125,
+1,fused,False,144,353768.25,4868
+1,fused,True,144,450531.5,101846
+128,C,False,167,398849.125,
+128,C,True,167,402866.25,
+128,unfused,False,459,1357849.5,
+128,unfused,True,459,1386219.125,
+128,fused,False,168,406300.375,7344.125
+128,fused,True,168,562784.5,159230.75

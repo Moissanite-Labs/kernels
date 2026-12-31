@@ -1,0 +1,470 @@
+{
+  "device": "one NVIDIA GeForce RTX 3080 Laptop GPU, 8 GiB",
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "banks": [
+    [
+      1,
+      2
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "wiki_steps": 128,
+  "tokens_per_step": 8192,
+  "parquet_sha256": {
+    "train": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+    "validation": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+    "test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "inherited": {
+    "kernel_scan.py": "d5c003263e612144be67d56d7ecabe118935737482f00f23743921545088694f",
+    "stimuli.py": "32209f029f5076a5367a79ce9643521ae6a91773793a8e10cde671d839a8e30e",
+    "models.py": "df16dfed833641de3b1d908df0ee3cf5fce5db17d48edd8efc2cb1d19f7940c6",
+    "training.py": "6c4003a115d072c66b416278550665920c3d29547503912679062de0db3d71a4",
+    "test_words.py": "6d75ced585c85dc63b1f2c8af1b9f5078cb22063b4d2ae820152d7d81c999a8a",
+    "PRETEST.txt": "62d9d4c90d01278ef44438f6f75324dbccfab8ac2b2a5303b30595d00344c154",
+    "memory.py": "abff48760bd26e197b7a5bd075ef5d055e2b81ef871bbdb1842602432d4c5ad4",
+    "register.py": "90b925318c3578cbf53ee822c58dfa99a9f2a457e4b624f17d392fb8d771b6c1",
+    "router.py": "00cd76ec6c9a9a8830614b96e5ff22778f7a5bfdaee68f63c516efc4acb6d962",
+    "joint.py": "52da128fdac8e03051b52c3453988fd367b50702740f1354175d40c44f48a7f2",
+    "inference.py": "0423c5a0ac2680875c5ea987d9d93e42aca5d1a68a9d0fb705c973214e81a6e9",
+    "guard.sh": "51ac7426f3d2038dfa59b080c9891b9f20ddfcdb4024dac0798a1c41218f9ad9",
+    "queue.sh": "8ee71f301b4b3f27067588be017acc963db0ff7e2659cf3ac40fc1df7cc74c90",
+    "test_router.py": "404db80c99449a691909c85df95978ca28cb0b45ef948b6c2c20df240e5d038d",
+    "run_benchmark.py": "d681f4950d24af381b12f3389faf08342de793e3abb91297e161be3666cdd7bf",
+    "retrieval.py": "74a6423b4a0cd80dd0b463459982366aa138f15bd730885e780e5a1234ee6f9b",
+    "evaluate.py": "2c9573ddd54312505560ac30b0d151a180a5a5064fd6418d0ac49e08e366aa8f",
+    "online.py": "f9899015a3f080c2d0dac72f5839d2c2ebc5ec457e3316575eea2e190f102c99",
+    "decode.py": "b25f08d4c0289c31af5f8e112580f04974ff2e5b02bf6b4ac60cc2197d331a57",
+    "precision.py": "4432a06527e88ef98cdff440b41bdf46c9fcdeb5b58e5f5768770d96d7fd1e71",
+    "lengths.py": "4eb51797873c79f36a22dfdc1933d3ae38b7b10a059eb120e11229138272aa60",
+    "prose.py": "9f829d1a5aa88cd12440901409eb09f8648efde76eb3fbb37f18870277577410",
+    "diagnose.py": "43073dcf3de714cab2d7ca9a2d3c7bd9ed09d771dd4d2130aff13adc1f4b952a",
+    "diagnostic.sh": "c3ca307a83e492b5a3d4b8c718c8164169f3730400af2d5a1c6453f7966a33bd",
+    "devset.py": "277ca2fd55a5984852b32c1d5b42c7a7855a99b4d6d08ed0f717dd4e2a89ac3e",
+    "develop.py": "f09775212e4dba2ed471185ab0865191db1deec297f97701e45898855919f41c",
+    "DEVELOPMENT.md": "a679e65f1326a186bb5be89f663764aae20f3a82b57b38a1285b8d9b7ff3d28a",
+    "DEVELOPMENT.sha256": "b7cfbaa93e929aa207371f5852a99801687b62915ac413cb6b2549b7acfb60bd",
+    "reference/prior_window_router_differences.csv": "6931acebe002634102b34585df740d56d8c0b425fad8c697fd3c0b56a3fc24c7"
+  },
+  "expected_corpus": {
+    "corpus": {
+      "test": "430983e5a711fbc4c6576edffecacf47ff23d58f62f3923d2386d798e0a794c9",
+      "train": "2e07fe932e1b0d9384b9bb821c9ad5567cdb89b62399b8f55415b0d82c6a15a7",
+      "validation": "93abc2e0cd803097893a176fd0de13e75c77a1414c5e64af7bbcf705068938c5"
+    },
+    "sizes": {
+      "test": 1290546,
+      "train": 10938611,
+      "validation": 1146708
+    },
+    "windows": {
+      "8192/24017": {
+        "test": "6a8de35fee3eea0c4d8c33fe72c3d2c14ad22b21288e85dadaafea3b429a12f5",
+        "train": "f1f55b31460bfa3a8164c99a096f514d240175c9054fc1b927e8d9420cac4fe1",
+        "validation": "5f03ac0e2855bb8a80c7fb9f0ff21187220a592dddb2b8cfeecdf9cae299aa34"
+      },
+      "8192/24043": {
+        "test": "e22fa720dae2adfa16fc7b762193663c5be001dcca847a807c51dd691bec5bd5",
+        "train": "bdcbac80cbcb54369709c307efa5d449d347c3bbb9455c68b9dde0b8a5ce5d5e",
+        "validation": "f1f4e17998c7cb9a01756341cbc459c1d7c2f34d1e9ed1e6aea64bcd9d0205a0"
+      },
+      "8192/24089": {
+        "test": "9d1c051edb0ff855bd43a4559e18af330642f1a74bc6b396df4256fdacb59d05",
+        "train": "87a6e2a9836bc05a53e3b6d4484e2e28ddb14f73baabb546c7a75148f52cf4b9",
+        "validation": "6593753c85672fb4baff83fd55b4416fec2d691acdda71d0dd4bb6c36f816676"
+      }
+    }
+  },
+  "batches": [
+    1,
+    8,
+    32,
+    64,
+    128
+  ],
+  "distances": [
+    [
+      4096,
+      4000
+    ],
+    [
+      8192,
+      8000
+    ],
+    [
+      2048,
+      1952
+    ]
+  ],
+  "study": "complexspinor-multiscale-eq-router",
+  "params": {
+    "A": 2240256,
+    "C": 2240256,
+    "C-selckpt": 2240256
+  },
+  "guard_sha256": "0fc9fe18215819c22d9bdee85d2cb41c8628240a45fdd2be99fc9a7dd712d85e",
+  "data_program_sha256": "9f829d1a5aa88cd12440901409eb09f8648efde76eb3fbb37f18870277577410",
+  "architecture": [
+    "All tasks use untied 256 byte input embedding and affine 256 byte output. Four width-256 pre-LN residual blocks with biased 256 to 768 QKV, mixer, 256 to 256 output, second pre-LN and biased SiLU 256 to 512 to 256. Final LN. No dropout or extra task parameters. 4*(8*256^2+11*256)+2*256^2+3*256.",
+    "A uses four causal Flash SDPA heads of width 64 with base-10000 adjacent-pair RoPE in every block. C uses adjacent complex pairs, multiplier .999 sigmoid(1+k_even) exp(i*pi*tanh(k_odd)). R uses independent real channels, .999 sigmoid(1+k). Recurrence z[t]=w[t]*z[t-d]+v[t], zero past, output SiLU(q)*z[t]. Delays by channel half in banks order. One Triton scan per layer and direction. Complex products compensated via TwoSum and explicit FMA, FP fusion disabled in complex scan. Incremental FP32 ring for each bank.",
+    "BF16 autocast FP32 masters, Flash only, no TF32, fused AdamW lr .002 wd .01, default moments and epsilon, global clip 1, CE FP32, Torch CPU init reset to seed. No dropout."
+  ],
+  "wiki": "Separate fit per T and seed. Offline WikiText-2 raw v1 parquet, UTF-8 of newline join of nonblank original rows per split. As in an earlier study, Python Random(1000*seed+T), randrange(len(split)-T) offsets of T+1 bytes for 128*8192/T training windows, then 32 validation and 64 test windows. Mean next-byte CE nats per byte over full windows, same resident data within each pair. Include 8192 as extension.",
+  "train": "Discard 6 warm-up updates on separate fresh weights. Synchronize around all 128 Wiki updates including forward, backward, clipping, optimizer and host dispatch. Peak live allocated CUDA bytes after reset before first measured step through synchronization, including resident rows and optimizer. Record OOM per affected cell without imputation or budget reduction.",
+  "selective": "Independent random.Random(seed).sample([A,C,C-selckpt],3) order per seed. Reentrant RNG-free rematerialization of scan branch from pre-norm through QKV, complex recurrence and output projection only. Save normal FFN activations. Require identical loss vectors and parameter SHA256 for parity. Training-only comparison. Never evaluate these W fits for G2-G5.",
+  "memory": "32 slots per sequence. Exact packed ASCII keys with relation, FIFO on insertion, overwrite existing key in place. Last completed write. Fixed 32 logit for copied byte and 0 elsewhere. Copy sequentially with dense feedback, dense logits otherwise. Evaluate on 64 test Wiki windows per seed including all graph overrides and raw C, no task switch.",
+  "cores": {
+    "A24017": {
+      "final": "41648e3c838199796a4f1a60d816eecbeec35ed6846af8b4f46be51b390fb214",
+      "params": 2240256,
+      "original": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc",
+      "file": "a6641f6b0072d182621cbb3f8e9e388fe2cd6dc5a955b9cd860c16e79d0567dc"
+    },
+    "C24017": {
+      "final": "e7d6996298cbc6c9d28077580adcfe6b034d34be2bf0f2425e19fe71880fadf6",
+      "params": 2240256,
+      "original": "895992d6cdaf809dad6eeec3dc2b10885dc44a066a89f79ed2e59dac40430ba2",
+      "file": "cdbd09d3e1e610266988b7b108de751cd00a9883dc49db4541da2a93f32a3f79"
+    },
+    "A24043": {
+      "final": "3181084ec0615c46b482f60fb6e8c0014964fccb736339a9f1aa76d8e8ab5e92",
+      "params": 2240256,
+      "original": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8",
+      "file": "5de63759cbc02e4c3d2bf1f32a7f170741c9290dcbdc5ac1f39ee9e8039a25c8"
+    },
+    "C24043": {
+      "final": "27a671cac21e0725887fa17ad45cb2d5cca7141a5aeead2cd169be0e65a82db8",
+      "params": 2240256,
+      "original": "b9f3f032e5fd224d33a7cad26d8cdf27c0d023379c86bc823cd367e6d266e83a",
+      "file": "16ce8044787540bca1ca910058150c4f81ef1ad767c2437890a891617630805e"
+    },
+    "A24089": {
+      "final": "ac41f0421be18c5ed3c13225151446ec3acb5c0be4683c7f6d278e4f0a2ecbbe",
+      "params": 2240256,
+      "original": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8",
+      "file": "b1db7fce915933c0ee83c672144db095503a71ed6619216e05c0cc10e56e14a8"
+    },
+    "C24089": {
+      "final": "87e97e6316c7ebae1d740ba6c683c365754810718de68023fa53acf84d2da7f0",
+      "params": 2240256,
+      "original": "00d5e470182851a05b433504ea048bfd44f583da2982bb606a5cf117becc907f",
+      "file": "a79b1dc7271e74180bc66c92e6045f721211bfce94042f5eeb53dbf88bc33e7a"
+    }
+  },
+  "joint": "Six identical final read-only FP32 core arrays verified against both prior archives. No optimizer on these arrays. Fresh independent W fits only for G1.",
+  "nl": {
+    "vocabulary": [
+      [
+        "Anika",
+        "Berta",
+        "Becca",
+        "Callie",
+        "Corin",
+        "Camila",
+        "Daria",
+        "Daphne",
+        "Daren",
+        "Elyse",
+        "Enzo",
+        "Franny",
+        "Gilly",
+        "Ginny",
+        "Hedy",
+        "Ilona",
+        "Ilya",
+        "Josie",
+        "Jolie",
+        "Jasmin",
+        "Keira",
+        "Kora",
+        "Liana",
+        "Leila",
+        "Lucca",
+        "Maren",
+        "Milo",
+        "Naomi",
+        "Nisha",
+        "Niamh",
+        "Oona",
+        "Orin",
+        "Rahul",
+        "Rayna",
+        "Remy",
+        "Rowena",
+        "Selena",
+        "Sloane",
+        "Sylvie",
+        "Trina",
+        "Ulla",
+        "Vivi",
+        "Willa",
+        "Xena",
+        "Yara",
+        "Yuna",
+        "Zara",
+        "Zoya"
+      ],
+      [
+        "Aiden",
+        "Anya",
+        "Ayla",
+        "Adela",
+        "Alina",
+        "Ashlyn",
+        "Bria",
+        "Briony",
+        "Briar",
+        "Bonny",
+        "Chloe",
+        "Chaz",
+        "Cleo",
+        "Cara",
+        "Cassie",
+        "Dora",
+        "Elsa",
+        "Eileen",
+        "Elise",
+        "Elora",
+        "Enid",
+        "Fleur",
+        "Frida",
+        "Gail",
+        "Hallie",
+        "Hailey",
+        "Ines",
+        "Jada",
+        "Joanie",
+        "Kayla",
+        "Kiara",
+        "Kyla",
+        "Lola",
+        "Lexi",
+        "Mila",
+        "Maisie",
+        "Maeve",
+        "Margo",
+        "Nell",
+        "Noelle",
+        "Opal",
+        "Orla",
+        "Renee",
+        "Rina",
+        "Samir",
+        "Silas",
+        "Sadie",
+        "Talia"
+      ]
+    ],
+    "writes": [
+      [
+        "{x} has {y} as a {r}.",
+        "{x} considers {y} a {r}.",
+        "The {r} of {x} is {y}.",
+        "For {x}, {y} now acts as a {r}.",
+        "For {x}, {y} serves as a trusted {r}.",
+        "{x} now counts {y} as a close {r}.",
+        "The {r} assigned to {x} is {y}.",
+        "{x} counts {y} as a {r}.",
+        "The {r} chosen by {x} is {y}.",
+        "{x} picked {y} as a trusted {r}.",
+        "For {x}, {y} is a {r}.",
+        "{x} now sees {y} as a {r}."
+      ],
+      [
+        "For {x}, {y} now serves as a {r}.",
+        "The new {r} assigned to {x} is {y}.",
+        "{x} now counts {y} as a trusted {r}."
+      ]
+    ],
+    "reverse": [
+      [
+        "{y} was chosen as a {r} by {x}.",
+        "{y} was selected by {x} as a {r}.",
+        "{y} was picked as a trusted {r} by {x}.",
+        "{y} is the {r} of {x}.",
+        "{y} is a {r} for {x}.",
+        "As a {r}, {y} works for {x}.",
+        "As a {r}, {y} was selected by {x}.",
+        "{y} now serves as a {r} for {x}.",
+        "{y} is the {r} named by {x}.",
+        "{y} was named by {x} as a {r}.",
+        "As a {r}, {y} now acts on behalf of {x}.",
+        "{y} acts as a {r} for {x}."
+      ],
+      [
+        "{y} was selected as a trusted {r} by {x}.",
+        "As a {r}, {y} was chosen by {x}.",
+        "{y} is the new {r} picked by {x}.",
+        "{y} now works as a {r} for {x}."
+      ]
+    ],
+    "questions": [
+      [
+        "Who is the {r} of {x}?",
+        "Can you name the {r} of {x}?",
+        "Who serves as the {r} of {x}?",
+        "What is the name of the {r} of {x}?",
+        "Do you know the {r} of {x}?",
+        "Please tell me the {r} of {x}?"
+      ],
+      [
+        "Could you tell me who serves as the {r} of {x}?",
+        "Do you know the name of the {r} of {x}?"
+      ]
+    ],
+    "suites": [
+      "one",
+      "two",
+      "three",
+      "overwrite",
+      "passive"
+    ],
+    "relations": [
+      "mentor",
+      "friend",
+      "partner"
+    ],
+    "pairs_per_seed": 128,
+    "corpus_sha256": "21ff36974fc98b48f4dd40bc29849bc2935d48d8cb90013c4b001a0c653a5bb1",
+    "layout": "48 fresh router training names and 48 original held-out names, all absent as ASCII words case-insensitively in Wiki train. Sixteen edges, same-source foil, Wiki test filler. As in an earlier study the first required commit (stale on overwrite) precedes query by d. Other edges shuffled. Passive pairs alternate 1 reversed hop and 2 hops with one or both reversed. Subject owns the relation, object holds the role. Only the decisive destination changes as an equal-length whole word.",
+    "score": "Seven greedy bytes with feedback, exact over target length as in an earlier study. Also report whole copied spans, both-correct pairs, stale and full parses. Shuffle occupied values with fixed points allowed using seed*1000000 + T*100 + suite_index*1000 + row + boundary_index. First-write, shuffle and all feature/context fits on identical cases.",
+    "causality": "First 8 prompts in each seed/cell. Append a suffix. Change every byte strictly after cut (query, initial commit, interior, query repeated twice). Compare all FP32 logits up through cut for dense and patched C with SHA256 and max absolute difference."
+  },
+  "router": {
+    "modes": [
+      "nl5",
+      "nl4",
+      "window",
+      "matched",
+      "isolated",
+      "combined",
+      "bare",
+      "local"
+    ],
+    "counts": {
+      "nl5": 19689,
+      "nl4": 22825,
+      "window": 16729,
+      "matched": 19689,
+      "isolated": 19689,
+      "combined": 19689,
+      "bare": 19689,
+      "local": 19689
+    },
+    "formulas": {
+      "nl5": "256*24+121*40+201*40+41*6+10*32+33*3",
+      "nl4": "256*24+121*128+129*6+419",
+      "window": "256*24+48+73*128+129*6+419"
+    },
+    "features": "Last 24 whole ASCII words in final 96 bytes including punctuation (. ! ? LF), after previous boundary. Pool first seven letters with weights 3,1,1,1,1,1,1. Equilibrium = final normalized core state minus causal inclusive 8 byte mean with zero past. Only bare and combined controls see centered static embeddings. Combined splits projection into 12 bare and 12 equilibrium channels, then joint normalization. Zero new core bytes. No entity or relation lists, template regexes, or labels available to inference.",
+    "architecture": "Shared biasless 256 to 24 L2 projection. Two centered five-tap word convolutions. SiLU(120 to 40) with padding positions zeroed, then residual SiLU(200 to 40) using differences against the center, linear 40 to 6 tags. Mask second neighbors for local RF5, further mask first layer to RF3 (matched) and RF1 (isolated). Compare NL4 and original window. Classes other, subject, object and three relations. For two entities the larger subject minus object score gets subject. Reject ties. One subject required. 9 to 32 to 3 SiLU event MLP on five tag counts and one-hot punctuation selects none, write, query. Reject invalid arity or operands longer than seven. Reverse nested relation order at query for 1 to 3 hops.",
+    "fit": "Eight separate last-iterate FP32 fits, same 4096 original examples per seed each with 4 clauses, 1024 updates of 128 clauses with replacement. C frozen. Seed+9000 initialization and seed+301 device draws. AdamW betas .9/.999 eps 1e-8, .01 decay including projection. Cosine from .006 to .0003 inclusive. Independent .10 inverted dropout of each whole neighbor per slot and example during training only. Legacy window reproduces constant .003 and no dropout. Word CE excluding padding + action CE on true counts and punctuation + .25 times batch mean write-masked softplus of negative true subject-object logit margin gap. All fits precede held-out runs. Each router <=25000 and <1.15 percent of C. Primary <=24000.",
+    "family": "contrast"
+  },
+  "phase": "For each seed, all 256 mod-32 start and odd stride pairs. Autoregress from first two bytes through index 4096. Early stop if every row wrong. No alphabetic operand on any still-exact trajectory.",
+  "decode": "Joint A,C,C+G-NL5 in left rotation by seed index plus batch index. Interleave actual 8192 test prompts across all five suites. Prefill through 8191 outside timing. 32 greedy cached steps including query byte, full on-device routing and graph updates. Require eager, warm and measured replay agreement. Reset outside timing. At least 1 s of synchronized active replay per arm. Peak live allocation from capture through measurement, OOM is a nonwin. Report per-seed paired incremental latency versus C and pooled rates by sums. Check actions and copied bytes on 16 x 160 steps per seed. Verify all measured 32-step augmented streams against bulk clause inference on the same prefixes with generated feedback, including predicted events, patches and greedy bytes. Compare initial copy span to retrieval. No oracle routing or reset inside timing. Disable BF16 reduced-precision reductions and tile 128x1 cached QKV into two 64-row maps in every arm for serving. TF32 already off. Track raw online/bulk max logit deltas outside timing.",
+  "telemetry": "Guard workers sequentially, log GPU idle before and after, require torch allocated bytes zero. NVML device power samples (~5ms poll plus measured endpoints), trapezoid on monotonic ns, no idle subtraction. Report whole-worker and active span energy separately. Use integer ns and twice mW*ns areas for exact verdicts. Require >=10 GiB MemAvailable, pre and post GPU <50 MiB, live GPU memory <6.5 GiB. Worker outputs persisted before resource cleanup.",
+  "gates": {
+    "G1": "All three seeds strictly lower ns/step and allocated peak bytes and higher tokens/J for selective vs A. Equal 128 losses and final FP32 parameter SHA256 vs C on every seed.",
+    "G2": "Each of ten pooled cells nl5 >=692/768, >=576 more hits than each of A and C, scrambled <=76/768. All 240 cuts exact for dense and augmented C (zero max absolute difference and equal SHA256 through cut). Require both dense baselines at zero. Preserve historical grid and show the 2048/4096 grid separately under identical criteria.",
+    "G3": "Every seed 64x8192 augmented Wiki NLL < A and absolute delta from C <=0.005 nats/byte. Zero false override bytes in 1572864 positions. At 4096 exact mod-32 trajectories 768/768 augmented and 0/768 A.",
+    "G4": "All 12 seed x batch 8,32,64,128 comparisons strictly higher tok/s and tok/J and lower peak bytes than A, and zero online vs bulk mismatches including B=1. B=1 performance descriptive. Also require no cross-batch greedy, copy or action differences on shared NL5 prompts.",
+    "G5": "NL5 minus isolated >=77 hits in each two, three and passive cell. Strictly beat bare in all ten cells and combined overall. Equal or better than original three-word equilibrium window overall OR strictly better pooled across four two and three cells. Report matched radius one separately. At each overwrite length first correct <=115 and stale >=653 out of 768. Also require strict overall gains over NL4 and matched RF3. Report RF5 masking separately.",
+    "G6": "Pure stdlib zero binary float audit. At least 2000 targeted semantic and integrity mutations all killed. Both tools byte identical under -I -B, -I -O -B and -I -B -W error. Include SHA256SUMS and SERVING_NL5.svg."
+  },
+  "audit": "No selecting or rerunning completed measurements. Record failures, allow implementation fixes without changing design. Exclude only SHA256SUMS itself and the incoming brief and live log from project seals. The audit checks internal consistency, not independent proof of execution. Preregister after diagnostics and disjoint development, before W, J, E, N or D. No tuning after final test.",
+  "reference_sha256": "f5731a3faf76d1871388756d58543a52f7f41c99081a07d9cbee7aec28b77001",
+  "train_order": {
+    "24017": [
+      "C-selckpt",
+      "A",
+      "C"
+    ],
+    "24043": [
+      "A",
+      "C",
+      "C-selckpt"
+    ],
+    "24089": [
+      "C",
+      "A",
+      "C-selckpt"
+    ]
+  },
+  "prior_sha256": "d9908db4025340380d6cc7d6673b337b51688bae71b37d49dc458796a059f273",
+  "training_pins": {
+    "24017": {
+      "corpus": "93241a23830ce64b935c7f907eb5795ea70c7f7fed54a3e282b2338be54191fe",
+      "draws": "dd09efbba2b091e3cb38be9682adbdb8f04b2ff2238415556fe5883d637c5e1a",
+      "window": "f4b5a0a8e067947608c0d46973ffef3b7d6bc6d25bd8fc6dfa81b155f2f4595e",
+      "nl4": "c564267571ed376065a2f3c60f5da6c86138ee23245ce983f0948e808227e8e4"
+    },
+    "24043": {
+      "corpus": "5492a8c484fbb3efa80b860c0822a7ce61ce840ce03afa76975ec553109ab8aa",
+      "draws": "851ddad84bce48f9ce680dc85b51676b0eaf824c3efa60604002741eeb46120a",
+      "window": "3ea76a9f065e38a9b8e81e59fe62a5d4cc2074a2688812da3e62ddc946416e16",
+      "nl4": "8672280f4a94fdd5d01bfb9b91fef24e9ad4baca9acbfdc9791eed921fbefa0f"
+    },
+    "24089": {
+      "corpus": "c06855506910c5d68a461c5bccad6a9a47d86597784eca1af7a74ab29c7ee1e0",
+      "draws": "4dfa451e5ae5feea902e696f9ef5a578c51b6b6581d411a3b85321940109f84a",
+      "window": "0a53d8d1401cd3cd7ec25132ba6accb6eb7667b9560a41916a8897dfe2950028",
+      "nl4": "8084a54542755d7ef308f672405bda222876cb69865930fc1a8dec19e6797938"
+    }
+  },
+  "primary": [
+    4096,
+    8192
+  ],
+  "additional_grid": [
+    2048,
+    4096
+  ],
+  "short_sha256": "0c56f94f034a8c0fe7e0b8c85b950a896f2603bd7db6c49d8624ee89089951d8",
+  "development": {
+    "dil": [
+      1287,
+      7970
+    ],
+    "conv": [
+      1156,
+      7812
+    ],
+    "unit": [
+      1239,
+      7999
+    ],
+    "contrast": [
+      1341,
+      8117
+    ]
+  },
+  "diagnostic_inputs": {
+    "diag/baseline.json": "e7dad3d6832660be11b4f5fae1fab2df8fba2ba95942ad89395885752c27faae",
+    "diag/dev.json": "1fb9932bc2c029c5ff689c238e163743ecdf9fb09db962275a578533488498a3",
+    "diag/fp32_down.json": "0ce2703cbf7d0a9c31268bc9807b3b92cbb3aaced688eac7a68facfe0dc178eb",
+    "diag/fp32_head.json": "3ab7097382814a7de65c215a0139d71e070475aa6238d3af144cc4236e847f80",
+    "diag/fp32_mix.json": "6019121b39819bb158ab484f946ca2c8dbec334be86c31e889bdd365de9eb4f7",
+    "diag/no_reduction.json": "62e5bebd8386ca034e9c63826f8b43cfed6a70edb6d13669b85ffc9bd4cb4e11",
+    "diag/no_splitk.json": "22efe304e1c9d89f422db2b5b694db07e6c9eaa46c20eeb900cceb2d9c413b85",
+    "diag/split_down.json": "894fc658d54e3592e8530b0c472da50d57504f1ce81b6aa668181d9ca2fa761a",
+    "diag/split_down_qkv.json": "f971ca3a1ec9753f675acbbe937970c083d8b0f48b921d9f23d9f33aea2d81bc",
+    "diag/split_qkv_no_reduction.json": "03666a718071342ca0edafd7fc4b3da6d26fdfe44f5a077d47cff7fb6a3237ea",
+    "diag/workspace.json": "d171f667d5aed224b3391149af8a009f77b440f555d20ad643dad17ed40ddbea"
+  }
+}

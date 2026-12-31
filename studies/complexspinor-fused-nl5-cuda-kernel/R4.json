@@ -1,0 +1,72 @@
+{
+  "mutate_fused_nl5_cuda_kernel": [
+    {
+      "bytes": 964,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-B"
+      ],
+      "sha256": "7d73d0abc450ae5f73f9de14673a04795301799c171322e9e8b7777dfd3d4cad",
+      "stderr_bytes": 0
+    },
+    {
+      "bytes": 964,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "sha256": "7d73d0abc450ae5f73f9de14673a04795301799c171322e9e8b7777dfd3d4cad",
+      "stderr_bytes": 0
+    },
+    {
+      "bytes": 964,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "sha256": "7d73d0abc450ae5f73f9de14673a04795301799c171322e9e8b7777dfd3d4cad",
+      "stderr_bytes": 0
+    }
+  ],
+  "verify_fused_nl5_cuda_kernel": [
+    {
+      "bytes": 57,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-B"
+      ],
+      "sha256": "61b04fe8de77585865971d937442c7b33bd5af461901b173dad51663f2ab70f2",
+      "stderr_bytes": 0
+    },
+    {
+      "bytes": 57,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-O",
+        "-B"
+      ],
+      "sha256": "61b04fe8de77585865971d937442c7b33bd5af461901b173dad51663f2ab70f2",
+      "stderr_bytes": 0
+    },
+    {
+      "bytes": 57,
+      "exit_code": 0,
+      "flags": [
+        "-I",
+        "-B",
+        "-W",
+        "error"
+      ],
+      "sha256": "61b04fe8de77585865971d937442c7b33bd5af461901b173dad51663f2ab70f2",
+      "stderr_bytes": 0
+    }
+  ]
+}
