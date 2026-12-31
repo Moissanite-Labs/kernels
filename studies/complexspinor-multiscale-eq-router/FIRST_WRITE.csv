@@ -1,0 +1,10 @@
+seed,T,distance,suite,returned_stale,query,initial_write,other
+24017,4096,4000,overwrite,256,0,0,0
+24017,8192,8000,overwrite,256,0,0,0
+24017,2048,1952,overwrite,256,0,0,0
+24043,4096,4000,overwrite,250,0,6,0
+24043,8192,8000,overwrite,256,0,0,0
+24043,2048,1952,overwrite,254,0,2,0
+24089,4096,4000,overwrite,256,0,0,0
+24089,8192,8000,overwrite,256,0,0,0
+24089,2048,1952,overwrite,256,0,0,0

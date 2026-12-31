@@ -1,0 +1,8 @@
+order,template,total,nl4_correct,nl4_swaps,window_correct,window_swaps,matched_correct,matched_swaps,isolated_correct,isolated_swaps,combined_correct,combined_swaps,bare_correct,bare_swaps,local_correct,local_swaps,correct,reversed_roles,absent,none,invalid_write,wrong_action,other_error
+active,"For {x}, {y} now serves as a {r}.",54830,53223,0,52131,0,49540,0,38267,359,52335,0,48730,0,53127,0,54431,0,399,132,267,0,0
+active,The new {r} assigned to {x} is {y}.,54988,52502,0,49442,0,46123,0,40042,509,51639,0,45916,0,52251,0,54453,0,535,4,531,0,0
+active,{x} now counts {y} as a trusted {r}.,54966,53150,0,54342,0,52880,2,47487,126,53688,0,49116,0,53737,0,54814,0,138,12,126,0,14
+reversed,"As a {r}, {y} was chosen by {x}.",4946,4888,0,4946,0,4867,0,4197,8,4762,0,4520,0,4900,0,4910,0,36,0,36,0,0
+reversed,{y} is the new {r} picked by {x}.,4894,4785,0,4769,0,4135,0,2963,453,4430,0,3383,0,3838,0,4744,0,150,0,150,0,0
+reversed,{y} now works as a {r} for {x}.,4834,4437,0,4807,0,4538,0,3726,131,4203,0,3785,0,4660,26,4711,26,97,0,97,0,0
+reversed,{y} was selected as a trusted {r} by {x}.,4862,4818,0,4830,0,4731,0,3997,354,4680,0,4284,0,4826,0,4862,0,0,,,,0

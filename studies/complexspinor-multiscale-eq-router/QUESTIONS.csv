@@ -1,0 +1,1009 @@
+seed,T,distance,suite,arm,template,result,count
+24017,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,108
+24017,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,12
+24017,4096,4000,one,bare,Do you know the name of the {r} of {x}?,exact,132
+24017,4096,4000,one,bare,Do you know the name of the {r} of {x}?,no action,4
+24017,4096,4000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,one,combined,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,84
+24017,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,36
+24017,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,exact,108
+24017,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,26
+24017,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,4096,4000,one,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,one,local,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,116
+24017,4096,4000,one,matched,Could you tell me who serves as the {r} of {x}?,extra entity,4
+24017,4096,4000,one,matched,Do you know the name of the {r} of {x}?,exact,134
+24017,4096,4000,one,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,4096,4000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,one,nl4,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,one,nl5,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,one,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,one,window,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,140
+24017,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,4
+24017,4096,4000,two,bare,Do you know the name of the {r} of {x}?,exact,98
+24017,4096,4000,two,bare,Do you know the name of the {r} of {x}?,no action,14
+24017,4096,4000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,144
+24017,4096,4000,two,combined,Do you know the name of the {r} of {x}?,exact,112
+24017,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,98
+24017,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,42
+24017,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,wrong commit,2
+24017,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,exact,92
+24017,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,12
+24017,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,no action,8
+24017,4096,4000,two,local,Could you tell me who serves as the {r} of {x}?,exact,144
+24017,4096,4000,two,local,Do you know the name of the {r} of {x}?,exact,112
+24017,4096,4000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,138
+24017,4096,4000,two,matched,Could you tell me who serves as the {r} of {x}?,no action,6
+24017,4096,4000,two,matched,Do you know the name of the {r} of {x}?,exact,108
+24017,4096,4000,two,matched,Do you know the name of the {r} of {x}?,no action,4
+24017,4096,4000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,144
+24017,4096,4000,two,nl4,Do you know the name of the {r} of {x}?,exact,112
+24017,4096,4000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,144
+24017,4096,4000,two,nl5,Do you know the name of the {r} of {x}?,exact,112
+24017,4096,4000,two,window,Could you tell me who serves as the {r} of {x}?,exact,144
+24017,4096,4000,two,window,Do you know the name of the {r} of {x}?,exact,112
+24017,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,100
+24017,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,10
+24017,4096,4000,three,bare,Do you know the name of the {r} of {x}?,exact,138
+24017,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no action,2
+24017,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no entity,4
+24017,4096,4000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,4096,4000,three,combined,Do you know the name of the {r} of {x}?,exact,144
+24017,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,82
+24017,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,28
+24017,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,object only,2
+24017,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,exact,120
+24017,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,extra entity,24
+24017,4096,4000,three,local,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,4096,4000,three,local,Do you know the name of the {r} of {x}?,exact,144
+24017,4096,4000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,4096,4000,three,matched,Could you tell me who serves as the {r} of {x}?,extra entity,2
+24017,4096,4000,three,matched,Do you know the name of the {r} of {x}?,exact,142
+24017,4096,4000,three,matched,Do you know the name of the {r} of {x}?,no entity,2
+24017,4096,4000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,4096,4000,three,nl4,Do you know the name of the {r} of {x}?,exact,144
+24017,4096,4000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,4096,4000,three,nl5,Do you know the name of the {r} of {x}?,exact,144
+24017,4096,4000,three,window,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,4096,4000,three,window,Do you know the name of the {r} of {x}?,exact,144
+24017,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24017,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24017,4096,4000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,132
+24017,4096,4000,overwrite,bare,Do you know the name of the {r} of {x}?,no action,4
+24017,4096,4000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,88
+24017,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,32
+24017,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,126
+24017,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24017,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,4096,4000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,local,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,134
+24017,4096,4000,overwrite,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,4096,4000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,4096,4000,overwrite,window,Do you know the name of the {r} of {x}?,exact,136
+24017,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,134
+24017,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,12
+24017,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,exact,102
+24017,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,no action,8
+24017,4096,4000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,combined,Do you know the name of the {r} of {x}?,exact,110
+24017,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,108
+24017,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,38
+24017,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,exact,104
+24017,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,6
+24017,4096,4000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,local,Do you know the name of the {r} of {x}?,exact,110
+24017,4096,4000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,matched,Do you know the name of the {r} of {x}?,exact,110
+24017,4096,4000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,nl4,Do you know the name of the {r} of {x}?,exact,110
+24017,4096,4000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,nl5,Do you know the name of the {r} of {x}?,exact,110
+24017,4096,4000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,4096,4000,passive,window,Do you know the name of the {r} of {x}?,exact,110
+24017,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24017,8192,8000,one,bare,Do you know the name of the {r} of {x}?,exact,128
+24017,8192,8000,one,bare,Do you know the name of the {r} of {x}?,no action,10
+24017,8192,8000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,combined,Do you know the name of the {r} of {x}?,exact,138
+24017,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,86
+24017,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,32
+24017,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,exact,118
+24017,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,18
+24017,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,one,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,local,Do you know the name of the {r} of {x}?,exact,138
+24017,8192,8000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,matched,Do you know the name of the {r} of {x}?,exact,136
+24017,8192,8000,one,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,nl4,Do you know the name of the {r} of {x}?,exact,138
+24017,8192,8000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,nl5,Do you know the name of the {r} of {x}?,exact,138
+24017,8192,8000,one,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,8192,8000,one,window,Do you know the name of the {r} of {x}?,exact,138
+24017,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,8192,8000,two,bare,Do you know the name of the {r} of {x}?,exact,106
+24017,8192,8000,two,bare,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,combined,Do you know the name of the {r} of {x}?,exact,108
+24017,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,100
+24017,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,46
+24017,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,exact,86
+24017,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,20
+24017,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,two,local,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,local,Do you know the name of the {r} of {x}?,exact,108
+24017,8192,8000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,matched,Do you know the name of the {r} of {x}?,exact,106
+24017,8192,8000,two,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,nl4,Do you know the name of the {r} of {x}?,exact,108
+24017,8192,8000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,nl5,Do you know the name of the {r} of {x}?,exact,108
+24017,8192,8000,two,window,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,8192,8000,two,window,Do you know the name of the {r} of {x}?,exact,108
+24017,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,102
+24017,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,6
+24017,8192,8000,three,bare,Do you know the name of the {r} of {x}?,exact,124
+24017,8192,8000,three,bare,Do you know the name of the {r} of {x}?,no action,12
+24017,8192,8000,three,bare,Do you know the name of the {r} of {x}?,no entity,10
+24017,8192,8000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,8192,8000,three,combined,Do you know the name of the {r} of {x}?,exact,146
+24017,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,86
+24017,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,24
+24017,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,exact,130
+24017,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,extra entity,14
+24017,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,no entity,2
+24017,8192,8000,three,local,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,8192,8000,three,local,Do you know the name of the {r} of {x}?,exact,146
+24017,8192,8000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,108
+24017,8192,8000,three,matched,Could you tell me who serves as the {r} of {x}?,extra entity,2
+24017,8192,8000,three,matched,Do you know the name of the {r} of {x}?,exact,142
+24017,8192,8000,three,matched,Do you know the name of the {r} of {x}?,no entity,4
+24017,8192,8000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,8192,8000,three,nl4,Do you know the name of the {r} of {x}?,exact,146
+24017,8192,8000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,8192,8000,three,nl5,Do you know the name of the {r} of {x}?,exact,146
+24017,8192,8000,three,window,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,8192,8000,three,window,Do you know the name of the {r} of {x}?,exact,146
+24017,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24017,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,10
+24017,8192,8000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,bare,Do you know the name of the {r} of {x}?,no action,8
+24017,8192,8000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,132
+24017,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,88
+24017,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,36
+24017,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,116
+24017,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,14
+24017,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,local,Do you know the name of the {r} of {x}?,exact,132
+24017,8192,8000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,130
+24017,8192,8000,overwrite,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,8192,8000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,132
+24017,8192,8000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,132
+24017,8192,8000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,124
+24017,8192,8000,overwrite,window,Do you know the name of the {r} of {x}?,exact,132
+24017,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,128
+24017,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,exact,118
+24017,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,no action,8
+24017,8192,8000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,combined,Do you know the name of the {r} of {x}?,exact,126
+24017,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,100
+24017,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,30
+24017,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,exact,102
+24017,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,24
+24017,8192,8000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,local,Do you know the name of the {r} of {x}?,exact,126
+24017,8192,8000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,matched,Do you know the name of the {r} of {x}?,exact,126
+24017,8192,8000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,nl4,Do you know the name of the {r} of {x}?,exact,126
+24017,8192,8000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,nl5,Do you know the name of the {r} of {x}?,exact,126
+24017,8192,8000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,130
+24017,8192,8000,passive,window,Do you know the name of the {r} of {x}?,exact,126
+24017,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24017,2048,1952,one,bare,Do you know the name of the {r} of {x}?,exact,130
+24017,2048,1952,one,bare,Do you know the name of the {r} of {x}?,no action,6
+24017,2048,1952,one,combined,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,combined,Do you know the name of the {r} of {x}?,exact,136
+24017,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,96
+24017,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,24
+24017,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,exact,120
+24017,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,extra entity,14
+24017,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,one,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,local,Do you know the name of the {r} of {x}?,exact,136
+24017,2048,1952,one,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,matched,Do you know the name of the {r} of {x}?,exact,134
+24017,2048,1952,one,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,nl4,Do you know the name of the {r} of {x}?,exact,136
+24017,2048,1952,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,nl5,Do you know the name of the {r} of {x}?,exact,136
+24017,2048,1952,one,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24017,2048,1952,one,window,Do you know the name of the {r} of {x}?,exact,136
+24017,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,exact,140
+24017,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,2048,1952,two,bare,Do you know the name of the {r} of {x}?,exact,110
+24017,2048,1952,two,bare,Do you know the name of the {r} of {x}?,no action,4
+24017,2048,1952,two,combined,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,two,combined,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,30
+24017,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,exact,92
+24017,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,extra entity,20
+24017,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,two,local,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,two,local,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,two,matched,Could you tell me who serves as the {r} of {x}?,exact,140
+24017,2048,1952,two,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,2048,1952,two,matched,Do you know the name of the {r} of {x}?,exact,112
+24017,2048,1952,two,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,two,nl4,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,two,nl5,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,two,window,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,two,window,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,exact,142
+24017,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24017,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,4
+24017,2048,1952,three,bare,Do you know the name of the {r} of {x}?,exact,102
+24017,2048,1952,three,bare,Do you know the name of the {r} of {x}?,no entity,6
+24017,2048,1952,three,combined,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,2048,1952,three,combined,Do you know the name of the {r} of {x}?,exact,108
+24017,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,28
+24017,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,object only,2
+24017,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,exact,84
+24017,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,extra entity,24
+24017,2048,1952,three,local,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,2048,1952,three,local,Do you know the name of the {r} of {x}?,exact,108
+24017,2048,1952,three,matched,Could you tell me who serves as the {r} of {x}?,exact,146
+24017,2048,1952,three,matched,Could you tell me who serves as the {r} of {x}?,no entity,2
+24017,2048,1952,three,matched,Do you know the name of the {r} of {x}?,exact,106
+24017,2048,1952,three,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,2048,1952,three,nl4,Do you know the name of the {r} of {x}?,exact,108
+24017,2048,1952,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,2048,1952,three,nl5,Do you know the name of the {r} of {x}?,exact,108
+24017,2048,1952,three,window,Could you tell me who serves as the {r} of {x}?,exact,148
+24017,2048,1952,three,window,Do you know the name of the {r} of {x}?,exact,108
+24017,2048,1952,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,110
+24017,2048,1952,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24017,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,exact,132
+24017,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,no action,6
+24017,2048,1952,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,combined,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,86
+24017,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,32
+24017,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,106
+24017,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,30
+24017,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,local,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,matched,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24017,2048,1952,overwrite,window,Do you know the name of the {r} of {x}?,exact,138
+24017,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,106
+24017,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24017,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,exact,132
+24017,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,no action,12
+24017,2048,1952,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,combined,Do you know the name of the {r} of {x}?,exact,144
+24017,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,82
+24017,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,30
+24017,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,exact,114
+24017,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,28
+24017,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,passive,local,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,local,Do you know the name of the {r} of {x}?,exact,144
+24017,2048,1952,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,matched,Do you know the name of the {r} of {x}?,exact,142
+24017,2048,1952,passive,matched,Do you know the name of the {r} of {x}?,no action,2
+24017,2048,1952,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,nl4,Do you know the name of the {r} of {x}?,exact,144
+24017,2048,1952,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,nl5,Do you know the name of the {r} of {x}?,exact,144
+24017,2048,1952,passive,window,Could you tell me who serves as the {r} of {x}?,exact,112
+24017,2048,1952,passive,window,Do you know the name of the {r} of {x}?,exact,144
+24043,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,10
+24043,4096,4000,one,bare,Do you know the name of the {r} of {x}?,exact,102
+24043,4096,4000,one,bare,Do you know the name of the {r} of {x}?,no action,10
+24043,4096,4000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,4096,4000,one,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,one,combined,Do you know the name of the {r} of {x}?,exact,110
+24043,4096,4000,one,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,86
+24043,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,54
+24043,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,exact,96
+24043,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,14
+24043,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,one,local,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,4096,4000,one,local,Do you know the name of the {r} of {x}?,exact,112
+24043,4096,4000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,4096,4000,one,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,one,matched,Do you know the name of the {r} of {x}?,exact,112
+24043,4096,4000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,4096,4000,one,nl4,Do you know the name of the {r} of {x}?,exact,112
+24043,4096,4000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,4096,4000,one,nl5,Do you know the name of the {r} of {x}?,exact,112
+24043,4096,4000,one,window,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,4096,4000,one,window,Do you know the name of the {r} of {x}?,exact,112
+24043,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,94
+24043,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24043,4096,4000,two,bare,Do you know the name of the {r} of {x}?,exact,150
+24043,4096,4000,two,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,4096,4000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,98
+24043,4096,4000,two,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,two,combined,Do you know the name of the {r} of {x}?,exact,154
+24043,4096,4000,two,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,48
+24043,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,50
+24043,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,exact,148
+24043,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,4096,4000,two,local,Could you tell me who serves as the {r} of {x}?,exact,100
+24043,4096,4000,two,local,Do you know the name of the {r} of {x}?,exact,156
+24043,4096,4000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,100
+24043,4096,4000,two,matched,Do you know the name of the {r} of {x}?,exact,154
+24043,4096,4000,two,matched,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,100
+24043,4096,4000,two,nl4,Do you know the name of the {r} of {x}?,exact,156
+24043,4096,4000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,100
+24043,4096,4000,two,nl5,Do you know the name of the {r} of {x}?,exact,156
+24043,4096,4000,two,window,Could you tell me who serves as the {r} of {x}?,exact,100
+24043,4096,4000,two,window,Do you know the name of the {r} of {x}?,exact,156
+24043,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,108
+24043,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24043,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,4096,4000,three,bare,Do you know the name of the {r} of {x}?,exact,124
+24043,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no entity,8
+24043,4096,4000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,116
+24043,4096,4000,three,combined,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,4096,4000,three,combined,Do you know the name of the {r} of {x}?,exact,134
+24043,4096,4000,three,combined,Do you know the name of the {r} of {x}?,no entity,4
+24043,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,68
+24043,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,46
+24043,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,object only,4
+24043,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,exact,124
+24043,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,object only,6
+24043,4096,4000,three,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,4096,4000,three,local,Do you know the name of the {r} of {x}?,exact,138
+24043,4096,4000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,116
+24043,4096,4000,three,matched,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,4096,4000,three,matched,Do you know the name of the {r} of {x}?,exact,138
+24043,4096,4000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,4096,4000,three,nl4,Do you know the name of the {r} of {x}?,exact,138
+24043,4096,4000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,4096,4000,three,nl5,Do you know the name of the {r} of {x}?,exact,138
+24043,4096,4000,three,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,4096,4000,three,window,Do you know the name of the {r} of {x}?,exact,138
+24043,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,112
+24043,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,12
+24043,4096,4000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,128
+24043,4096,4000,overwrite,bare,Do you know the name of the {r} of {x}?,no action,4
+24043,4096,4000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,4096,4000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,130
+24043,4096,4000,overwrite,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,76
+24043,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,44
+24043,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,124
+24043,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,4096,4000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,124
+24043,4096,4000,overwrite,local,Do you know the name of the {r} of {x}?,exact,132
+24043,4096,4000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,4096,4000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,130
+24043,4096,4000,overwrite,matched,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,124
+24043,4096,4000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,132
+24043,4096,4000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,124
+24043,4096,4000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,132
+24043,4096,4000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,124
+24043,4096,4000,overwrite,window,Do you know the name of the {r} of {x}?,exact,132
+24043,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,110
+24043,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,10
+24043,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,exact,130
+24043,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,4096,4000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,4096,4000,passive,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,4096,4000,passive,combined,Do you know the name of the {r} of {x}?,exact,134
+24043,4096,4000,passive,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,68
+24043,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,52
+24043,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,exact,116
+24043,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,16
+24043,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,no action,2
+24043,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,write action,2
+24043,4096,4000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,4096,4000,passive,local,Do you know the name of the {r} of {x}?,exact,136
+24043,4096,4000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,4096,4000,passive,matched,Do you know the name of the {r} of {x}?,exact,136
+24043,4096,4000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,4096,4000,passive,nl4,Do you know the name of the {r} of {x}?,exact,136
+24043,4096,4000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,4096,4000,passive,nl5,Do you know the name of the {r} of {x}?,exact,136
+24043,4096,4000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,4096,4000,passive,window,Do you know the name of the {r} of {x}?,exact,136
+24043,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,12
+24043,8192,8000,one,bare,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,one,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,8192,8000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,one,combined,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,8192,8000,one,combined,Do you know the name of the {r} of {x}?,exact,124
+24043,8192,8000,one,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,88
+24043,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,40
+24043,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,exact,114
+24043,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,10
+24043,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24043,8192,8000,one,local,Could you tell me who serves as the {r} of {x}?,exact,130
+24043,8192,8000,one,local,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,128
+24043,8192,8000,one,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,one,matched,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,130
+24043,8192,8000,one,nl4,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,130
+24043,8192,8000,one,nl5,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,one,window,Could you tell me who serves as the {r} of {x}?,exact,130
+24043,8192,8000,one,window,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,124
+24043,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,12
+24043,8192,8000,two,bare,Do you know the name of the {r} of {x}?,exact,116
+24043,8192,8000,two,bare,Do you know the name of the {r} of {x}?,no action,4
+24043,8192,8000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,132
+24043,8192,8000,two,combined,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,8192,8000,two,combined,Do you know the name of the {r} of {x}?,exact,116
+24043,8192,8000,two,combined,Do you know the name of the {r} of {x}?,no action,4
+24043,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,94
+24043,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,40
+24043,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,exact,112
+24043,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,8192,8000,two,local,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,two,local,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,132
+24043,8192,8000,two,matched,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,8192,8000,two,matched,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,two,nl4,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,two,nl5,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,two,window,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,two,window,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24043,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,no action,10
+24043,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,8192,8000,three,bare,Do you know the name of the {r} of {x}?,exact,122
+24043,8192,8000,three,bare,Do you know the name of the {r} of {x}?,no action,2
+24043,8192,8000,three,bare,Do you know the name of the {r} of {x}?,no entity,6
+24043,8192,8000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,combined,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,78
+24043,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,46
+24043,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,object only,2
+24043,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,exact,126
+24043,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24043,8192,8000,three,local,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,local,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,matched,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,nl4,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,nl5,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,three,window,Could you tell me who serves as the {r} of {x}?,exact,126
+24043,8192,8000,three,window,Do you know the name of the {r} of {x}?,exact,130
+24043,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,116
+24043,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,20
+24043,8192,8000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,132
+24043,8192,8000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,8192,8000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,86
+24043,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,48
+24043,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,110
+24043,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,10
+24043,8192,8000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,overwrite,local,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,8192,8000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,overwrite,window,Do you know the name of the {r} of {x}?,exact,120
+24043,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24043,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,exact,108
+24043,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,8192,8000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,138
+24043,8192,8000,passive,combined,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,8192,8000,passive,combined,Do you know the name of the {r} of {x}?,exact,112
+24043,8192,8000,passive,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,76
+24043,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,64
+24043,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,exact,102
+24043,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,12
+24043,8192,8000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,8192,8000,passive,local,Do you know the name of the {r} of {x}?,exact,114
+24043,8192,8000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,8192,8000,passive,matched,Do you know the name of the {r} of {x}?,exact,114
+24043,8192,8000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,8192,8000,passive,nl4,Do you know the name of the {r} of {x}?,exact,114
+24043,8192,8000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,8192,8000,passive,nl5,Do you know the name of the {r} of {x}?,exact,114
+24043,8192,8000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,142
+24043,8192,8000,passive,window,Do you know the name of the {r} of {x}?,exact,114
+24043,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,exact,136
+24043,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24043,2048,1952,one,bare,Do you know the name of the {r} of {x}?,exact,102
+24043,2048,1952,one,bare,Do you know the name of the {r} of {x}?,no action,10
+24043,2048,1952,one,combined,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,combined,Do you know the name of the {r} of {x}?,exact,110
+24043,2048,1952,one,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,78
+24043,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,64
+24043,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,exact,100
+24043,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,extra entity,6
+24043,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,no action,6
+24043,2048,1952,one,local,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,local,Do you know the name of the {r} of {x}?,exact,112
+24043,2048,1952,one,matched,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,matched,Do you know the name of the {r} of {x}?,exact,112
+24043,2048,1952,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,nl4,Do you know the name of the {r} of {x}?,exact,112
+24043,2048,1952,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,nl5,Do you know the name of the {r} of {x}?,exact,112
+24043,2048,1952,one,window,Could you tell me who serves as the {r} of {x}?,exact,144
+24043,2048,1952,one,window,Do you know the name of the {r} of {x}?,exact,112
+24043,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,exact,90
+24043,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,no action,20
+24043,2048,1952,two,bare,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,two,bare,Do you know the name of the {r} of {x}?,no action,12
+24043,2048,1952,two,combined,Could you tell me who serves as the {r} of {x}?,exact,102
+24043,2048,1952,two,combined,Could you tell me who serves as the {r} of {x}?,no action,8
+24043,2048,1952,two,combined,Do you know the name of the {r} of {x}?,exact,144
+24043,2048,1952,two,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,78
+24043,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,28
+24043,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,exact,136
+24043,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24043,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,no action,6
+24043,2048,1952,two,local,Could you tell me who serves as the {r} of {x}?,exact,110
+24043,2048,1952,two,local,Do you know the name of the {r} of {x}?,exact,146
+24043,2048,1952,two,matched,Could you tell me who serves as the {r} of {x}?,exact,108
+24043,2048,1952,two,matched,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,two,matched,Do you know the name of the {r} of {x}?,exact,142
+24043,2048,1952,two,matched,Do you know the name of the {r} of {x}?,no action,4
+24043,2048,1952,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,110
+24043,2048,1952,two,nl4,Do you know the name of the {r} of {x}?,exact,146
+24043,2048,1952,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,110
+24043,2048,1952,two,nl5,Do you know the name of the {r} of {x}?,exact,146
+24043,2048,1952,two,window,Could you tell me who serves as the {r} of {x}?,exact,110
+24043,2048,1952,two,window,Do you know the name of the {r} of {x}?,exact,146
+24043,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,exact,128
+24043,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,4
+24043,2048,1952,three,bare,Do you know the name of the {r} of {x}?,exact,116
+24043,2048,1952,three,bare,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,three,bare,Do you know the name of the {r} of {x}?,no entity,4
+24043,2048,1952,three,combined,Could you tell me who serves as the {r} of {x}?,exact,130
+24043,2048,1952,three,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,three,combined,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,2048,1952,three,combined,Do you know the name of the {r} of {x}?,exact,120
+24043,2048,1952,three,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,72
+24043,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,62
+24043,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,exact,110
+24043,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,extra entity,10
+24043,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,object only,2
+24043,2048,1952,three,local,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,2048,1952,three,local,Do you know the name of the {r} of {x}?,exact,122
+24043,2048,1952,three,matched,Could you tell me who serves as the {r} of {x}?,exact,132
+24043,2048,1952,three,matched,Could you tell me who serves as the {r} of {x}?,no entity,2
+24043,2048,1952,three,matched,Do you know the name of the {r} of {x}?,exact,122
+24043,2048,1952,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,2048,1952,three,nl4,Do you know the name of the {r} of {x}?,exact,122
+24043,2048,1952,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,2048,1952,three,nl5,Do you know the name of the {r} of {x}?,exact,122
+24043,2048,1952,three,window,Could you tell me who serves as the {r} of {x}?,exact,134
+24043,2048,1952,three,window,Do you know the name of the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,108
+24043,2048,1952,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,14
+24043,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,exact,128
+24043,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,no action,6
+24043,2048,1952,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,2048,1952,overwrite,combined,Could you tell me who serves as the {r} of {x}?,no action,4
+24043,2048,1952,overwrite,combined,Do you know the name of the {r} of {x}?,exact,130
+24043,2048,1952,overwrite,combined,Do you know the name of the {r} of {x}?,no action,4
+24043,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,74
+24043,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,46
+24043,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,126
+24043,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,2048,1952,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,local,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,matched,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,122
+24043,2048,1952,overwrite,window,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,112
+24043,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24043,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,exact,128
+24043,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,no action,8
+24043,2048,1952,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24043,2048,1952,passive,combined,Could you tell me who serves as the {r} of {x}?,no action,2
+24043,2048,1952,passive,combined,Do you know the name of the {r} of {x}?,exact,134
+24043,2048,1952,passive,combined,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,78
+24043,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,42
+24043,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,exact,126
+24043,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24043,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,no action,2
+24043,2048,1952,passive,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,2048,1952,passive,local,Do you know the name of the {r} of {x}?,exact,136
+24043,2048,1952,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,2048,1952,passive,matched,Do you know the name of the {r} of {x}?,exact,136
+24043,2048,1952,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,2048,1952,passive,nl4,Do you know the name of the {r} of {x}?,exact,136
+24043,2048,1952,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,2048,1952,passive,nl5,Do you know the name of the {r} of {x}?,exact,136
+24043,2048,1952,passive,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24043,2048,1952,passive,window,Do you know the name of the {r} of {x}?,exact,136
+24089,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,4096,4000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,4096,4000,one,bare,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,one,bare,Do you know the name of the {r} of {x}?,no action,8
+24089,4096,4000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,combined,Do you know the name of the {r} of {x}?,exact,136
+24089,4096,4000,one,combined,Do you know the name of the {r} of {x}?,no action,2
+24089,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,102
+24089,4096,4000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,16
+24089,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,exact,132
+24089,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24089,4096,4000,one,isolated,Do you know the name of the {r} of {x}?,no action,2
+24089,4096,4000,one,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,local,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,matched,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,nl4,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,nl5,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,one,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,one,window,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,4096,4000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,4
+24089,4096,4000,two,bare,Do you know the name of the {r} of {x}?,exact,136
+24089,4096,4000,two,bare,Do you know the name of the {r} of {x}?,no action,6
+24089,4096,4000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,combined,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,100
+24089,4096,4000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,14
+24089,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,exact,134
+24089,4096,4000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24089,4096,4000,two,local,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,local,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,matched,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,nl4,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,nl5,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,two,window,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,two,window,Do you know the name of the {r} of {x}?,exact,142
+24089,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,134
+24089,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,4096,4000,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,6
+24089,4096,4000,three,bare,Do you know the name of the {r} of {x}?,exact,108
+24089,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no action,2
+24089,4096,4000,three,bare,Do you know the name of the {r} of {x}?,no entity,4
+24089,4096,4000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,combined,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,4096,4000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,26
+24089,4096,4000,three,isolated,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,local,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,local,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,matched,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,nl4,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,nl5,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,three,window,Could you tell me who serves as the {r} of {x}?,exact,142
+24089,4096,4000,three,window,Do you know the name of the {r} of {x}?,exact,114
+24089,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,4096,4000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,4
+24089,4096,4000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,98
+24089,4096,4000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,20
+24089,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,134
+24089,4096,4000,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24089,4096,4000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,local,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,4096,4000,overwrite,window,Do you know the name of the {r} of {x}?,exact,138
+24089,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,4096,4000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24089,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,exact,126
+24089,4096,4000,passive,bare,Do you know the name of the {r} of {x}?,no action,4
+24089,4096,4000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,combined,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,4096,4000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,32
+24089,4096,4000,passive,isolated,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,local,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,matched,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,nl4,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,nl5,Do you know the name of the {r} of {x}?,exact,130
+24089,4096,4000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,126
+24089,4096,4000,passive,window,Do you know the name of the {r} of {x}?,exact,130
+24089,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,8192,8000,one,bare,Could you tell me who serves as the {r} of {x}?,no action,4
+24089,8192,8000,one,bare,Do you know the name of the {r} of {x}?,exact,124
+24089,8192,8000,one,bare,Do you know the name of the {r} of {x}?,no action,4
+24089,8192,8000,one,combined,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,combined,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,100
+24089,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,26
+24089,8192,8000,one,isolated,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,exact,124
+24089,8192,8000,one,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24089,8192,8000,one,local,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,local,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,one,matched,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,matched,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,nl4,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,nl5,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,one,window,Could you tell me who serves as the {r} of {x}?,exact,128
+24089,8192,8000,one,window,Do you know the name of the {r} of {x}?,exact,128
+24089,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,exact,108
+24089,8192,8000,two,bare,Could you tell me who serves as the {r} of {x}?,no action,8
+24089,8192,8000,two,bare,Do you know the name of the {r} of {x}?,exact,130
+24089,8192,8000,two,bare,Do you know the name of the {r} of {x}?,no action,10
+24089,8192,8000,two,combined,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,combined,Do you know the name of the {r} of {x}?,exact,138
+24089,8192,8000,two,combined,Do you know the name of the {r} of {x}?,no action,2
+24089,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,90
+24089,8192,8000,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,26
+24089,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,extra entity,2
+24089,8192,8000,two,isolated,Do you know the name of the {r} of {x}?,no action,2
+24089,8192,8000,two,local,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,local,Do you know the name of the {r} of {x}?,exact,140
+24089,8192,8000,two,matched,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,matched,Do you know the name of the {r} of {x}?,exact,140
+24089,8192,8000,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,nl4,Do you know the name of the {r} of {x}?,exact,140
+24089,8192,8000,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,nl5,Do you know the name of the {r} of {x}?,exact,140
+24089,8192,8000,two,window,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,8192,8000,two,window,Do you know the name of the {r} of {x}?,exact,140
+24089,8192,8000,three,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,bare,Do you know the name of the {r} of {x}?,exact,134
+24089,8192,8000,three,bare,Do you know the name of the {r} of {x}?,no entity,8
+24089,8192,8000,three,combined,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,combined,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,20
+24089,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,exact,138
+24089,8192,8000,three,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24089,8192,8000,three,local,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,local,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,three,matched,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,matched,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,nl4,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,nl5,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,three,window,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,three,window,Do you know the name of the {r} of {x}?,exact,142
+24089,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,8192,8000,overwrite,bare,Could you tell me who serves as the {r} of {x}?,no action,6
+24089,8192,8000,overwrite,bare,Do you know the name of the {r} of {x}?,exact,134
+24089,8192,8000,overwrite,bare,Do you know the name of the {r} of {x}?,no action,2
+24089,8192,8000,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,combined,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,102
+24089,8192,8000,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,18
+24089,8192,8000,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,local,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,matched,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,8192,8000,overwrite,window,Do you know the name of the {r} of {x}?,exact,136
+24089,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,84
+24089,8192,8000,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,10
+24089,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,exact,158
+24089,8192,8000,passive,bare,Do you know the name of the {r} of {x}?,no action,4
+24089,8192,8000,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,combined,Do you know the name of the {r} of {x}?,exact,162
+24089,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,74
+24089,8192,8000,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,20
+24089,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,exact,158
+24089,8192,8000,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,4
+24089,8192,8000,passive,local,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,local,Do you know the name of the {r} of {x}?,exact,162
+24089,8192,8000,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,matched,Do you know the name of the {r} of {x}?,exact,162
+24089,8192,8000,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,nl4,Do you know the name of the {r} of {x}?,exact,162
+24089,8192,8000,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,nl5,Do you know the name of the {r} of {x}?,exact,162
+24089,8192,8000,passive,window,Could you tell me who serves as the {r} of {x}?,exact,94
+24089,8192,8000,passive,window,Do you know the name of the {r} of {x}?,exact,162
+24089,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,exact,134
+24089,2048,1952,one,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,2048,1952,one,bare,Do you know the name of the {r} of {x}?,exact,114
+24089,2048,1952,one,bare,Do you know the name of the {r} of {x}?,no action,6
+24089,2048,1952,one,combined,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,combined,Do you know the name of the {r} of {x}?,exact,118
+24089,2048,1952,one,combined,Do you know the name of the {r} of {x}?,no action,2
+24089,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,one,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,26
+24089,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,exact,118
+24089,2048,1952,one,isolated,Do you know the name of the {r} of {x}?,extra entity,2
+24089,2048,1952,one,local,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,local,Do you know the name of the {r} of {x}?,exact,120
+24089,2048,1952,one,matched,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,matched,Do you know the name of the {r} of {x}?,exact,120
+24089,2048,1952,one,nl4,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,nl4,Do you know the name of the {r} of {x}?,exact,120
+24089,2048,1952,one,nl5,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,nl5,Do you know the name of the {r} of {x}?,exact,120
+24089,2048,1952,one,window,Could you tell me who serves as the {r} of {x}?,exact,136
+24089,2048,1952,one,window,Do you know the name of the {r} of {x}?,exact,120
+24089,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,2048,1952,two,bare,Could you tell me who serves as the {r} of {x}?,no action,4
+24089,2048,1952,two,bare,Do you know the name of the {r} of {x}?,exact,126
+24089,2048,1952,two,bare,Do you know the name of the {r} of {x}?,no action,10
+24089,2048,1952,two,combined,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,combined,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,exact,90
+24089,2048,1952,two,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,30
+24089,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,exact,128
+24089,2048,1952,two,isolated,Do you know the name of the {r} of {x}?,extra entity,8
+24089,2048,1952,two,local,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,local,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,two,matched,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,matched,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,two,nl4,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,nl4,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,two,nl5,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,nl5,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,two,window,Could you tell me who serves as the {r} of {x}?,exact,120
+24089,2048,1952,two,window,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,exact,114
+24089,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,2048,1952,three,bare,Could you tell me who serves as the {r} of {x}?,no entity,8
+24089,2048,1952,three,bare,Do you know the name of the {r} of {x}?,exact,130
+24089,2048,1952,three,bare,Do you know the name of the {r} of {x}?,no entity,2
+24089,2048,1952,three,combined,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,combined,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,exact,106
+24089,2048,1952,three,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,18
+24089,2048,1952,three,isolated,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,local,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,local,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,matched,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,matched,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,nl4,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,nl4,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,nl5,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,nl5,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,three,window,Could you tell me who serves as the {r} of {x}?,exact,124
+24089,2048,1952,three,window,Do you know the name of the {r} of {x}?,exact,132
+24089,2048,1952,overwrite,bare,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,exact,140
+24089,2048,1952,overwrite,bare,Do you know the name of the {r} of {x}?,no action,6
+24089,2048,1952,overwrite,combined,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,combined,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,exact,96
+24089,2048,1952,overwrite,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,14
+24089,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,exact,140
+24089,2048,1952,overwrite,isolated,Do you know the name of the {r} of {x}?,extra entity,6
+24089,2048,1952,overwrite,local,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,local,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,overwrite,matched,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,matched,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,overwrite,nl4,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,nl4,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,overwrite,nl5,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,nl5,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,overwrite,window,Could you tell me who serves as the {r} of {x}?,exact,110
+24089,2048,1952,overwrite,window,Do you know the name of the {r} of {x}?,exact,146
+24089,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,exact,116
+24089,2048,1952,passive,bare,Could you tell me who serves as the {r} of {x}?,no action,2
+24089,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,exact,126
+24089,2048,1952,passive,bare,Do you know the name of the {r} of {x}?,no action,12
+24089,2048,1952,passive,combined,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,combined,Do you know the name of the {r} of {x}?,exact,136
+24089,2048,1952,passive,combined,Do you know the name of the {r} of {x}?,no action,2
+24089,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,exact,108
+24089,2048,1952,passive,isolated,Could you tell me who serves as the {r} of {x}?,extra entity,10
+24089,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,exact,124
+24089,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,extra entity,10
+24089,2048,1952,passive,isolated,Do you know the name of the {r} of {x}?,no action,4
+24089,2048,1952,passive,local,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,local,Do you know the name of the {r} of {x}?,exact,138
+24089,2048,1952,passive,matched,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,matched,Do you know the name of the {r} of {x}?,exact,138
+24089,2048,1952,passive,nl4,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,nl4,Do you know the name of the {r} of {x}?,exact,138
+24089,2048,1952,passive,nl5,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,nl5,Do you know the name of the {r} of {x}?,exact,138
+24089,2048,1952,passive,window,Could you tell me who serves as the {r} of {x}?,exact,118
+24089,2048,1952,passive,window,Do you know the name of the {r} of {x}?,exact,138
