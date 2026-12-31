@@ -1,0 +1,32 @@
+{
+  "source": "pynvml-stage",
+  "energy_power_status": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "disclaimer": "Uncontrolled laptop. Board only, excluding CPU and RAM. Energy readings are not guaranteed to be consistent due to uncontrollable variables (thermal state, ambient temperature, fan curve, and dynamic power limits).",
+  "target_hz": 100,
+  "measured_hz": 99.99958592173915,
+  "sample_count": 2528,
+  "max_sample_gap_s": 0.06126518300152384,
+  "nvml_avg_power_w": 56.607080535228846,
+  "energy_j_per_tok": 0.031047316069290953,
+  "energy_tok_per_j": 32.20890326778052,
+  "energy_wh_run": 0.3974056456869242,
+  "gpu_temp_c": 75.0,
+  "throttle_mask": 1029,
+  "unknown_bits": 0,
+  "window": "stage including setup and teardown within guard",
+  "board": "Laptop GPU, SM 86",
+  "capability": [
+    8,
+    6
+  ],
+  "total_memory": 8277196800,
+  "torch_version": "2.15.0+cu132",
+  "runtime_version": "13.2",
+  "start": 175136.722553615,
+  "end": 175161.996076131,
+  "tokens": 46080,
+  "pytorch_peak_mib": 150.78515625,
+  "nvml_peak_mib": 729.1875,
+  "cleanup_bytes": 0,
+  "success": true
+}
