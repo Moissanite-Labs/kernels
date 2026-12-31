@@ -1,0 +1,49 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Verify Inkling packed CPU kernels and O(5) crossover
+
+on:
+  pull_request:
+    paths:
+      - 'studies/inkling-cpu-packed-w4/**'
+      - '.github/workflows/verify-inkling-cpu-packed-w4.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'studies/inkling-cpu-packed-w4/**'
+      - '.github/workflows/verify-inkling-cpu-packed-w4.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      HF_HUB_OFFLINE: "1"
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Install NumPy
+        run: python3 -I -B -m pip install numpy==2.2.6
+      - name: Compare native and scalar kernels against offline references
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          study=studies/inkling-cpu-packed-w4
+          python3 -I -B "$study/verify_kernels.py" > "$tmp/normal" 2> "$tmp/normal.err"
+          python3 -I -O -B "$study/verify_kernels.py" > "$tmp/optimised" 2> "$tmp/optimised.err"
+          python3 -I -B -W error "$study/verify_kernels.py" > "$tmp/strict" 2> "$tmp/strict.err"
+          test ! -s "$tmp/normal.err"
+          test ! -s "$tmp/optimised.err"
+          test ! -s "$tmp/strict.err"
+          cmp "$tmp/normal" "$tmp/optimised"
+          cmp "$tmp/normal" "$tmp/strict"
+          cat "$tmp/normal"
+          test -z "$(git status --porcelain --untracked-files=all)"
