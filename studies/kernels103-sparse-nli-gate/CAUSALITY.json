@@ -1,0 +1,74 @@
+{
+  "T1_24017": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T1_24043": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T1_24089": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T2_24017": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T2_24043": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T2_24089": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T3_24017": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T3_24043": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  },
+  "T3_24089": {
+    "frozen": true,
+    "invariant": true,
+    "null": true,
+    "prefix": true,
+    "provenance": true,
+    "sparse": true
+  }
+}

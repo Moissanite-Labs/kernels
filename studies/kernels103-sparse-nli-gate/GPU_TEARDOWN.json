@@ -1,0 +1,13 @@
+{
+  "WEIGHTS": 0,
+  "allocated_bytes": 0,
+  "exit_code": 0,
+  "fit_peak": 5573201920,
+  "frozen": true,
+  "guard": true,
+  "initial_bytes": 0,
+  "offline": true,
+  "post_mib": 2,
+  "reserved_bytes": 0,
+  "success": true
+}

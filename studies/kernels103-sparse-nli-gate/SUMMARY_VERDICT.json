@@ -1,0 +1,12 @@
+{
+  "answer_delta": 74,
+  "baseline_answers": 466,
+  "cells": 9,
+  "false_deletions_z2": 0,
+  "filler_nli_calls": 0,
+  "qualifying": [],
+  "stage2": [],
+  "verdict": "SHORT_GATE_INFEASIBLE",
+  "z2_answers": 540,
+  "z2_cells_passing": 4
+}
