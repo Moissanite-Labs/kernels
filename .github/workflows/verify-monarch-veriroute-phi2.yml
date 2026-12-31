@@ -1,0 +1,41 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Verify dyadic Monarch and episodic KV kernels
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  CUDA_VISIBLE_DEVICES: ""
+  HF_HUB_OFFLINE: "1"
+  WEIGHTS: "0"
+
+jobs:
+  cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: monarch_veriroute_phi2
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Strict C11, AVX2 and portable ASan and UBSan
+        run: make test sanitize
+      - name: Eight quiescent readers under TSan
+        run: make tsan CC=clang-18
+      - name: Exact rational replay in three isolated modes
+        run: make exact
+      - name: Recompute spike diagnostics and evaluate the saved model results
+        run: |
+          build/bench_rotation > build/measured.json
+          python3 -I -B -W error verify_results.py results.json build/measured.json
+      - name: Check sources and tracked artifacts
+        run: |
+          python3 -I -B -W error check_tree.py
+          test -z "$(git status --porcelain --untracked-files=all)"
