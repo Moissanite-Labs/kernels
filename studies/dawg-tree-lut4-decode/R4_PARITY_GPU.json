@@ -1,0 +1,87 @@
+{
+  "parity": true,
+  "python_files": 19,
+  "bare_asserts": 0,
+  "runs": {
+    "verify_gpu_bench.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "6181b074cd4ea5a93652052e4c08a4fc0816754527643248c1ad61779fc41594"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "6181b074cd4ea5a93652052e4c08a4fc0816754527643248c1ad61779fc41594"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "6181b074cd4ea5a93652052e4c08a4fc0816754527643248c1ad61779fc41594"
+      }
+    ],
+    "mutate_gpu_bench.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "023cb5ab5e75a4a870bda07e74361658ca575471bdc4bee5eafbaeac1ce73647"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "023cb5ab5e75a4a870bda07e74361658ca575471bdc4bee5eafbaeac1ce73647"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "023cb5ab5e75a4a870bda07e74361658ca575471bdc4bee5eafbaeac1ce73647"
+      }
+    ],
+    "verify_dawg_prep.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "51228ecb8db43c64cb16c42051363f627a8477c745f01ef8c3ac32c443bac4cf"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "51228ecb8db43c64cb16c42051363f627a8477c745f01ef8c3ac32c443bac4cf"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "51228ecb8db43c64cb16c42051363f627a8477c745f01ef8c3ac32c443bac4cf"
+      }
+    ],
+    "mutate_dawg_prep.py": [
+      {
+        "flags": "-I -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      },
+      {
+        "flags": "-I -O -B",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      },
+      {
+        "flags": "-I -B -W error",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout_sha256": "cfe9878b10bf9e77ba504b92cde3f1534b77faffccca94e3c5d77d5ac71732e8"
+      }
+    ]
+  }
+}

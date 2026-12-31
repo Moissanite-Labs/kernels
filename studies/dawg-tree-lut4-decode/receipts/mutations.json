@@ -1,0 +1,949 @@
+{
+  "total": 134,
+  "killed": 134,
+  "survivors": 0,
+  "counts": {
+    "oracle": 127,
+    "runtime": 7
+  },
+  "mutations": [
+    {
+      "change": "23|len(self.tokens)|len(self.tokens)-1",
+      "sha256": "c6d2241b45184da67ca1b038b0e8adb573249bb7f974cfe271ca604b500ce1bf",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "35|= length|= 0",
+      "sha256": "ecd39b8e6095b06c0914e2e95aadea22c05a7c0e326a3f8b4063ca6771fe152c",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "class length"
+    },
+    {
+      "change": "39|= end|= None",
+      "sha256": "13ee5dcce6392f406bc2cd8a9d24cb0503a2af49997ae89ba6afa1f33b2b8943",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "52|extend(token)|extend(0)",
+      "sha256": "ec636b99c48e6d7b319d9a2678c6983c608df3ec9d9abeb6aea192855e5f4ee8",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "batch construction"
+    },
+    {
+      "change": "58|del states[old].children[child]|pass",
+      "sha256": "c4a1f43febd22930736f2a9d931d1e87fd99d9a0ad7d281d6eea79f2c5d0268e",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "59|= parent|= 0",
+      "sha256": "08418fffd6bb17f3cdf7e3baffde82f32a6b36fd150c022bac5c1dca4b7885e0",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest proper suffix class"
+    },
+    {
+      "change": "60|states[parent].children[child] = None|pass",
+      "sha256": "5de8690610989b2787912d962388b485f9a53c8ed412197484d259f084935fa7",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "KeyError"
+    },
+    {
+      "change": "63|is not int|is int",
+      "sha256": "3103eb39d3eb01eb178940ac1cf777bfb413b49efebb3a1e5a42b9c7730d2764",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "TypeError"
+    },
+    {
+      "change": "66|self.last|0",
+      "sha256": "e934bbb6b5447af126da7a18cfb825a9a674684c8b6a33a7dc678c41188e9f24",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "batch construction"
+    },
+    {
+      "change": "67|self.size + 1|self.size",
+      "sha256": "0379ec7a3401011c5f32f8d784769d5ebbf11aefce27e22d1372daf0a0a8e577",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "class length"
+    },
+    {
+      "change": "67|, self.size)|, self.size+1)",
+      "sha256": "1fbcd9257fa754dddd15ee6154b906f95c1ffc044363f36303ad9448ac557eee",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "68|p >= 0|p > 0",
+      "sha256": "4a4b4a2044f192d5753ee87671aca061eb640b7e8ef08e1042f12296dcce5b1f",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "KeyError"
+    },
+    {
+      "change": "69|= cur|= 0",
+      "sha256": "5dd1264a9ed6677d96bdc7dd37a4bb8645977c0e5cb7710c2f3676a64fa32b3f",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "70|states[p].link|-1",
+      "sha256": "c304f8f1ce6df33bc5f20d9fb754476c538ae7b0f0f6a7ab596ca4546e5e0b02",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "72|p >= 0|p > 0",
+      "sha256": "4fe89f00d39e174045146b6751cd6263bb82a7564c473bd6452cff9ab4866261",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "74|= q|= 0",
+      "sha256": "3f1ffd3976914a8280e28d44c70bc544329d102bfd43f97847a5adc02a7fcc4c",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "75|+ 1 <|+ 1 <=",
+      "sha256": "1f25e6b4d2459745836c3a9a9ddc3ae37f3c8d6fb3f255d4a6ad417188f19882",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "minimality"
+    },
+    {
+      "change": "75|+ 1 <|+ 2 <",
+      "sha256": "89fd262f7452e963b9f451a106a9c3003efe290df9d536af063f80fcaac04ac2",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "77|length + 1|length",
+      "sha256": "171fcbfd214b379ff4a242f995727d65172469b0d8d95f105b7d90c040dd2923",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "class length"
+    },
+    {
+      "change": "78|states[q].edges.copy()|{}",
+      "sha256": "89b6f138ed6d007b934bcdff75a89d582d4f32a86ce93ca29e30cee3e30ddf7d",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "78|.edges.copy()|.edges",
+      "sha256": "954f83f131b7cdb742c033a282cca64601e3fdee7ccec64167dc5400f5fb7405",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "80|states[q].link|0",
+      "sha256": "595ce42bf97ea983d95c36f860297884c56ebde8206a98906733673914ac71e1",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "81|self._attach(q, target)|pass",
+      "sha256": "0ba1ee54d65189a1054e20a363c50de42550744d50a27cc9be711fc43d703d8d",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "82|p >= 0|p > 0",
+      "sha256": "92cdedcf22793f37da955632c83aa5d7a81ffc3dd3cef18703f81809668128a3",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "83|= target|= cur",
+      "sha256": "c72ada866f773b9978801665510e160bac06692530a65a148455be6ba7980792",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "84|states[p].link|-1",
+      "sha256": "0cada167e4b269d381196f5495cc04ffa0ca0d389ccf5d1095efd2b7b75b2796",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "85|cur, target|cur, 0",
+      "sha256": "9afc3d0a76a8e9c23273b1b1260a14e5955c3bdba30653b62ef4f1cd847377aa",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "86|+= 1|+= 2",
+      "sha256": "e225f08e0553ac28de710b4c385923044c6903581489608001d8fffb7d3090dd",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "87|cur, tok_id|cur, 0",
+      "sha256": "72392af6e22cd4641bdf010000e17ec9a5d78ec6ab96e9971fe15ff0e52e9cd8",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "88|return cur|return target",
+      "sha256": "b029f55e35b67ee3476b7c7f8abef93654f8765d3d483ef781a6f26baca4c076",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "93|self.states[u]|self.states[0]",
+      "sha256": "1cd0b4901da9880b7942569b651d7bac70074aeab28a4c5d5c41b96338830e88",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "95|return None|return 0",
+      "sha256": "83378505c73a491bf394242fe49147abf7511f4c1d35ddbcb10c02f04c957e33",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "false positive"
+    },
+    {
+      "change": "96|return u|return 0",
+      "sha256": "6721101941b9414c747a7dcd6cf51c48d0134ee11f74b05fe9700a47c1503b43",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "last prefix"
+    },
+    {
+      "change": "100|self.size|self.size % 2",
+      "sha256": "d5f2081b9c362959f70822b695cab94de835b8d97e415fc65d3720aefd76cd95",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "102|version + 1|version",
+      "sha256": "85822312e0e8e93ed781e95123bc4f623266eca0a901a113015051d16b69522c",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "empty word"
+    },
+    {
+      "change": "102|version - 1|version",
+      "sha256": "d4a5e3bc5ed9f7f19e05d3d3ac932d4ffe8c859f3a4fefac21190594b5452ff2",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "empty word"
+    },
+    {
+      "change": "107|!= version|== version",
+      "sha256": "f3a7199a6620aef8ef26315a30e667dd58fae8249bcb9db0d13a20d5228e521f",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "TypeError"
+    },
+    {
+      "change": "109|reversed(order)|order",
+      "sha256": "3c9d806e816ada64266c533525e912ee020327ca22ee86b698d526ea1c6a9231",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "TypeError"
+    },
+    {
+      "change": "111|int(s.end is not None)|1",
+      "sha256": "6c82239f107772c0f1133dab2cf94c68ca43d2d20ae551fdd56f55d3e7ba58e6",
+      "suite": "automata",
+      "status": "runtime",
+      "reason": "TypeError"
+    },
+    {
+      "change": "112|s.end if count else -1|-1",
+      "sha256": "5de8290d90ea2e3afefc5cdbd042fb3fb3896d71dbc3ee1e90ee1f2a638cf471",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "115|count += n|count += 1",
+      "sha256": "8bd84566fd882fb04998260b6f779e670dd00fb2f2fa68b7e5a29e8e11efa7dd",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "115|count += n|count = n",
+      "sha256": "49953a74938dd1e82d4b5f2c2a14c10b1dfb253cbf95a190f605d7dcb050fbd2",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "116|max(last, pos)|min(last, pos)",
+      "sha256": "eb47b152e61bc199bf1e8ee55cbf1d2096e36cdb25ed8d4cefff9864fbbf3d86",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "117|(count, last)|(last, count)",
+      "sha256": "4541feb4606845973d97ee494591a13f6b59a33ed4bfa079c49a7b95d4288fad",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "118|= version|= version+1",
+      "sha256": "ad6de82e637ce42b0fd928d88f1466a1a2312481c64047074ca5f02b2f87c669",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "122|[0]|[1]",
+      "sha256": "7377f6b798e4d1bb9c97d269061127c8a9e5da7185b55ffeb82d0fe5b80bc92a",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "125|[1]|[0]",
+      "sha256": "c99c2bac5f3e8fbc12b06bc1483ebad838fadbb7e7f62186ca63a51431ef9628",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "count or recency"
+    },
+    {
+      "change": "128|endpos_count(v)|endpos_count(u)",
+      "sha256": "bc55cc1ef1f10d126f6e99a086888751cb1a9eeb33ac9daed0c7ccc0ae778813",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "128|tok:|v:",
+      "sha256": "79669d03521850152806f75583f151c325c6a697fab535c5e8d2b61cc205a3a8",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "transition frequencies"
+    },
+    {
+      "change": "134|while u and|if u and",
+      "sha256": "4f7a04cd2cfab842b3ad0faa436f294ff85f3187fa54533d6713639d677e6708",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "135|self.states[u].link|0",
+      "sha256": "7ce8bc5b62419539cd260f8f2c68f84f6aa7bed99f8c532095437ab5a53b0602",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "136|self.states[u].length|0",
+      "sha256": "520ad651a0e2e2f301d7299ca0c5a9160176cc569072651234d30359853f546c",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "137|self.states[u]|self.states[0]",
+      "sha256": "803d4774271344677d71a3bd7f38fff9f9e5bac01f404f4195e1344cc92ee084",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "138|length + 1|length",
+      "sha256": "7c1c2b51fa55125a425dd0a27ff4995ffe6ff6b5889d02e30e447319abe98b9f",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "139|u, length|u, self.states[u].length",
+      "sha256": "ad291650404c9abedd04e7fc57e0756359391541ec3c194fa991c9ffbeb5c56f",
+      "suite": "automata",
+      "status": "oracle",
+      "reason": "longest match"
+    },
+    {
+      "change": "150|min_match < 2|min_match < 1",
+      "sha256": "dd8885978e921545ef5ffa9c00e8fd103362a660a9e80c825026b3e4628820e0",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "150|max_nodes < 1|max_nodes < 0",
+      "sha256": "aed0cbea2b1bbcb5958d468ab683a88a8feb68c80bf0ac7f250a2ddc00a2b2ce",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "150|max_depth < 0|max_depth < -1",
+      "sha256": "f3003b616228c6dac7bee29a407dda79d42a76aff88359065d3193f60d9f214d",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "150|max_branch < 1|max_branch < 0",
+      "sha256": "c526785abc76d98aea8173f301ab2a04db23541476a9ec037456ccbdad35ea6b",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "153|self.token,|self.last,",
+      "sha256": "62893ec52ec495cfe335f7cb76e14cc7c0bbc66404503c1c5732211e116dc31b",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "153|self.last,|0,",
+      "sha256": "cb8898352874ffb7296228f781991d8ddd0b67f24c3008405be284babbbad216",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "157|context[-1]|context[0]",
+      "sha256": "47bd0a8656bd7048f6cc78148c82d9156983989c177e0319eca8be70bc561ee6",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "online/batch divergence"
+    },
+    {
+      "change": "158|longest_suffix(context)|longest_suffix(context[:-1])",
+      "sha256": "8bdd195ca35bf2a9eee831e209feeb6a322a7900f3f8f331ff19ca66e3b66f5c",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "online/batch divergence"
+    },
+    {
+      "change": "163|states[u].link|0",
+      "sha256": "5cdc118a9cd4d88584224b5b5c5d274cfbe6a9a1fa4af6147c3b77a3def7ea88",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "164|states[u].length|0",
+      "sha256": "eb09eeb71caaf469cc1b05c05b6c787920df4b8c845aa2109f24974941085b0f",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "165|length < min_match|length <= min_match",
+      "sha256": "3235a47857320117af762b52ce681d0119fe15e03c6c270afa62f39b9f4b3134",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "166|(-1,)|(0,)",
+      "sha256": "6363771d91b568f6f0849704ef99c98098a8be8cc4eba53c4f11a039db47bd21",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "166|((True,),)|((False,),)",
+      "sha256": "68e173719c6c9ad2be6cb0a70ff661722a5e57f7d140724a9226012d384f8057",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "exact causal ancestry"
+    },
+    {
+      "change": "169|[root]|[0]",
+      "sha256": "ec06c6cda41a41090dc5e8ecbbc08d022f1945e1964377524a1f633a7af12e2d",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "169|[-1]|[0]",
+      "sha256": "395d11120a60b68712200ea2fda0fd773b9389835b7b59b749a7fb9963c177ce",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "169|[0]|[1]",
+      "sha256": "6eebc9860c7dbb54c1886f219eb56ce8d61d9b5cdfca627f4c6f85d1860d16e8",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "position"
+    },
+    {
+      "change": "172|>= max_depth|> max_depth",
+      "sha256": "6c49bf6eb1e890f332656ac0504cf392447e187abedce227bfd99b0ed0dc6df1",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "174|matched >= min_match|matched >= min_match + 2",
+      "sha256": "ab029e5692026bad0369aecdfaedf94322eb8f4dc2745aeed967d8883b49a69f",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "175|states[state].link|0",
+      "sha256": "40a55c99f80d791cb92979129d1529314701a713b8d27044ebd874e8f1acaeda",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "176|states[state].length|0",
+      "sha256": "ce292fb20a6b4159fbf4f737c2f76c66a141577c53a0229c59d5ae8435013d19",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "177|matched < min_match|matched <= min_match",
+      "sha256": "d575a1d28ff0ac352045dfddd0d7ef45dbe43f78843a94a75a2122bd63709cdf",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "181|states[state]|states[0]",
+      "sha256": "ea5ec7a483516d3bf8e1801343076c4b5ff911fd9a3b2e064febf72fe18c7c34",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "182|stats(dest)|stats(state)",
+      "sha256": "94658bb7a0e44e66f4ff5f91bb0bd204ef20fd6cf7793985175439d2a0fa592a",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "183|-count,|count,",
+      "sha256": "80c21a1a3a470a20f0b3aba5f5f274f6db2396c495ff7b067fd01db51f84ab2e",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "183|-recent,|recent,",
+      "sha256": "685bba3e3b9712d7353c2b2c65822769ea310698b24941e684c2b2a3eec14374",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "184|+= count|+= 1",
+      "sha256": "9ae0ac1ba89872a7b6c9a50065c5644f21278f62466c15c96533a96b7d71ef1c",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "185|[:max_branch]|[:1]",
+      "sha256": "4f3ecff8b66f20349b3cc63d38f05820338e036003f0e9d16b09241d1adc5dee",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "185|[:max_branch]|[:max_branch+1]",
+      "sha256": "33a0a3f35f270360fa8ffb539afad07a260f6e353fe6f9ee7132217ec63f7e6e",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "186|mass * 0.90|1.0",
+      "sha256": "fa770d9b22ccc87d37d4630fae821c8bd3c4e1c3cd34a2e0b0d3a44a5322bfd9",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "186|0.90|0.10",
+      "sha256": "5bd1fe314752b52cbe75d5dd515561de896ccf51953551972488906b1e1dc464",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "186|(-neg / total)|1.0",
+      "sha256": "be6d3f5fcb6402266b90fe3c10ef02e83cec691e20b6bea5ecdddda973014f16",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "187|-score,|score,",
+      "sha256": "2f34150ffcfc726c6335f5f473164c7872dd09dcf4b1d8bad93fada77b8b8bbc",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "187|, stamp,|, -stamp,",
+      "sha256": "e1b8c3322ad276804aaf54d62b2f47fa2f8a669420537ba6320d1a92789544ba",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "187|token, i,|token, 0,",
+      "sha256": "aabc2cab7c0dd5a27dee094c08ca0ab52a9db79cb8ee7be178fc594300b5a9fd",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "187|i, dest,|i, state,",
+      "sha256": "1886da3c98a19aa0abc51338b7363a92af10fb798fe589126d10497a8a7c6721",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "187|matched + 1|0",
+      "sha256": "faf26c6a9d8c9a76e64c9b5eb74fba668bdc1f7e248473337ec4efdbefa57ec0",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "189|offer(0, u,|offer(0, 0,",
+      "sha256": "98bc745b5cf02c9b6b45063579baee01947c987f827652a4522255a84e8fd30c",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "190|< max_nodes|<= max_nodes",
+      "sha256": "69cb753a948c1462ce52b727739ebdffef0d03dd8e43efc277250a65af7c981b",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "192|append(p)|append(0)",
+      "sha256": "5c72f0d958ba16bd4208b1b8d52dcb0e9cadc8abab6420ec48adc2f4c4d99ab1",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "193|append(token)|append(p)",
+      "sha256": "3f65e2d88775fecf12a02f752761a1f7ce12e3b855ce0f0f2df30bd4db0fab03",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "194|depths[p]|depths[-1]",
+      "sha256": "d5966ba96a39672d1d4fffb47420996ed25661633990c3c030251a64523fd9de",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "194|+ 1|+ 2",
+      "sha256": "29bed47702114f9abae5340ee72bd63d4567817b5d8ddc3ed7fe1511f585be59",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "195|< max_nodes|< 2",
+      "sha256": "7bce824c060059fdbeaba7de5d2d59349afa65a28fde3284990fd5afd4e2cca7",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "196|length, -cost|length, cost",
+      "sha256": "00619220217654611fa3f2e8afd01d3507159bb34025e882f76b3666b6627b52",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "priority or parent"
+    },
+    {
+      "change": "199|mask[p]|mask[-1]",
+      "sha256": "3da5bd19df8966fffcd81b5c767fc4e413128ea3fc48714fb3f36bf85038961d",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "exact causal ancestry"
+    },
+    {
+      "change": "199|[False]|[True]",
+      "sha256": "c8096e63d4b40d50113500416f77a85c6a43342cc6907ff0e4aa7683882c1d6f",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "exact causal ancestry"
+    },
+    {
+      "change": "200|row[i] = True|row[i] = False",
+      "sha256": "05be6a85b1259b220f3c9dd9596d4cee1f0f53b3f2bab2f65ff7780961fb8d86",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "exact causal ancestry"
+    },
+    {
+      "change": "201|tuple(row)|tuple(reversed(row))",
+      "sha256": "72f3f8e30e706d8d15cb63ceba96b25e1b8d4531f52709c043814341ce5161f2",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "exact causal ancestry"
+    },
+    {
+      "change": "203|depth, depth|depth, tuple(range(len(depth)))",
+      "sha256": "7dc6e9d49916fc3314883fae019fdbf7d38ea2fda9ce0cdf72caaac1c542ee3b",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "position"
+    },
+    {
+      "change": "207|max_branch, min_match|max_branch, 2",
+      "sha256": "c16699e80b7291d1032436fa6620f43d77c51facac8f27e411dc48ada110eddb",
+      "suite": "drafts",
+      "status": "oracle",
+      "reason": "node count"
+    },
+    {
+      "change": "212|limit < 1|limit < 0",
+      "sha256": "3ee91bebb578853d8285d7a79045b82045e5470ef582414db2dcffb24a5c37ee",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "214|= 0,|= 1,",
+      "sha256": "596e79a844637977121261922a334d9e90848865f1f21c9082edc9c582ba6eb0",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "215|tree.tokens[i]|tree.tokens[p]",
+      "sha256": "033e73c77c3e468f9d77d28e366a651d2b75500d9c5ff939189f923add583688",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "217|append(u)|append(len(indices))",
+      "sha256": "7d465e5f93f0dac7f6a0e8e252ecfe62453d74c6265a99620611fb11ca4d4045",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "KV path"
+    },
+    {
+      "change": "218|predict(u)|predict(0)",
+      "sha256": "d195e2f75fb2c5e30852e89009b72c0d78d259d28e9055de7ea307e5206c677b",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "219|append(token)|append(tree.tokens[u])",
+      "sha256": "67186ec29a1e9000f4853fc9c98573601a94412a5cf9ec0917439e4d64807102",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "220|token in eos|False",
+      "sha256": "a59595be1064077699ddb1d2e26bb39a60e4a3df37b553872eaa3ca7a53c340a",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "220|== limit|== 1",
+      "sha256": "177251567666e398b5bcd513515f5809a32e0d1a1706b8e0f617f0100f5b38c5",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "222|children.get((u, token))|None",
+      "sha256": "3ab5d0ab47fc55621879b95956ba5d0bf32fb5a98aadecb5c374ef93f56a72b2",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "223|tuple(output)|tuple(output[:-1])",
+      "sha256": "ebf52fb63a85f7b3cf608da313e0c7742b59873cff4f7ff2667a9edee0ac6805",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "223|tuple(indices)|tuple(indices[1:])",
+      "sha256": "7c79576e94f97618e4c6176891a55cc969eee999324baf9040aeb948077fd219",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "KV path"
+    },
+    {
+      "change": "227|logits[i]|logits[0]",
+      "sha256": "ad451f4e595c8a78fc63395a37e5d64001fe07423dbc393c5fff21b7e517e96a",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "230|not all|not any",
+      "sha256": "c6a86fd05038d15f3c9cc937108f35f7462afdc4157a435abece87aeea8841e7",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "231|not isfinite(max(row))|False",
+      "sha256": "32c8680d6ce7dbe79ff914696055509dd40609d8cdafcc80e2b66c9f894cbefd",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "invalid input accepted"
+    },
+    {
+      "change": "240|row.index(max(row))|row.index(min(row))",
+      "sha256": "7b869c628bb05213de9a691d4c75a9ececd439a2a8034ac7c90a56b420ebc22f",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "240|row.index(max(row))|len(row)-1-row[::-1].index(max(row))",
+      "sha256": "68913437a315ae6154e7f1bd2a724e8997574cd3c6f74f09c9557d326eacdae2",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "242|eos, limit|(), limit",
+      "sha256": "1e6f08a5b6856834dea2832067d2c3b0b05c8e2c18777dee8512b4c969edeb76",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "242|eos, limit|eos, None",
+      "sha256": "a3a3cedd8620d96f88729f27b44ce84bc82023815182081aa7a9d625c2cd4d53",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "247|temperature <= 0|temperature < 0",
+      "sha256": "0e8f6ec9ce195ca0d7b6424825efc98383bbc63c758daef5111a61f2b4b55bf9",
+      "suite": "rollouts",
+      "status": "runtime",
+      "reason": "ZeroDivisionError"
+    },
+    {
+      "change": "253|/ temperature|* temperature",
+      "sha256": "1c1504139e9b7199c214c05c015c7af3f574157639125a7a6db31c3723421d1c",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "253|x - peak|peak - x",
+      "sha256": "b3f096d5e2f678708d173020f4b5c3835b6d0cf6e9bbfdb7374319f59e700b21",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "257|+= weight|+= 1",
+      "sha256": "22bb463f605c2ac36c07d8ca6f9e60e913ee0c57b07c9cb5c4662e54b3dd7c02",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "target stream"
+    },
+    {
+      "change": "258|append(total)|append(weight)",
+      "sha256": "58621f216e5106a59567b55837ae84bd011376985c2b7abd0a0b3a44c2dfd09c",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample draw count"
+    },
+    {
+      "change": "259|rng.random() * total|rng.random()",
+      "sha256": "8a4b98ba708e81478ef7a1b27839c31be0144ecfa3c03d076bb9f2382f7226c0",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample draw count"
+    },
+    {
+      "change": "259|rng.random()|1-rng.random()",
+      "sha256": "fbc562c12dbd63ddc4fd15227759b5338679f7b158a45642c233d581bcedf613",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample draw count"
+    },
+    {
+      "change": "261|threshold < end|threshold <= end",
+      "sha256": "b367bc1ca86bcefe40700c79c797dc44ec0eb6b81c235a7e4b4a1be662cc7ca7",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "zero mass"
+    },
+    {
+      "change": "262|return j|return 0",
+      "sha256": "e75d97e6d99cca1203002a847c7434413eb1f3b7e1875418aa5d0005b1a45959",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample draw count"
+    },
+    {
+      "change": "265|eos, limit|(), limit",
+      "sha256": "94a6e54a43dfa104b29cfca0509fc30faf276eeb8b3e3133339828af99d1ebfc",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample draw count"
+    },
+    {
+      "change": "265|eos, limit|eos, None",
+      "sha256": "5a85242445584f69e1ccb37d60e8b1673014c64853cca8459c0091f068fb7f39",
+      "suite": "rollouts",
+      "status": "oracle",
+      "reason": "sample output budget"
+    }
+  ]
+}

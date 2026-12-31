@@ -1,0 +1,14 @@
+{
+  "dry_run": true,
+  "tasks": 24,
+  "arms": [
+    "base",
+    "pld8",
+    "tree8",
+    "tree12",
+    "tree16"
+  ],
+  "runs": 120,
+  "prompt_tokens": 6374,
+  "plan_sha256": "e10833706617ac4f908cd67721978a7f5f9d03ff98e07e604386df0cb548c0cb"
+}

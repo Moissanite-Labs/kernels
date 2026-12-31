@@ -1,0 +1,70 @@
+{
+  "oracle": {
+    "source": "model.layers.0.mixer.k_proj",
+    "weights": 12288,
+    "fp32_values": 64,
+    "mismatches": 0
+  },
+  "square3072": [
+    {
+      "width": 1,
+      "dot_flops": 18874368,
+      "scalar_weight_bytes": 5013504,
+      "tile_weight_bytes": 5013504,
+      "saved": 0,
+      "weight_flop_byte": "64/17",
+      "unique_total": 5031968,
+      "requested_total": 14481408
+    },
+    {
+      "width": 2,
+      "dot_flops": 37748736,
+      "scalar_weight_bytes": 10027008,
+      "tile_weight_bytes": 5013504,
+      "saved": 5013504,
+      "weight_flop_byte": "128/17",
+      "unique_total": 5050400,
+      "requested_total": 23924736
+    },
+    {
+      "width": 4,
+      "dot_flops": 75497472,
+      "scalar_weight_bytes": 20054016,
+      "tile_weight_bytes": 5013504,
+      "saved": 15040512,
+      "weight_flop_byte": "256/17",
+      "unique_total": 5087264,
+      "requested_total": 42811392
+    },
+    {
+      "width": 8,
+      "dot_flops": 150994944,
+      "scalar_weight_bytes": 40108032,
+      "tile_weight_bytes": 5013504,
+      "saved": 35094528,
+      "weight_flop_byte": "512/17",
+      "unique_total": 5160992,
+      "requested_total": 80584704
+    },
+    {
+      "width": 12,
+      "dot_flops": 226492416,
+      "scalar_weight_bytes": 60162048,
+      "tile_weight_bytes": 5013504,
+      "saved": 55148544,
+      "weight_flop_byte": "768/17",
+      "unique_total": 5234720,
+      "requested_total": 118358016
+    },
+    {
+      "width": 16,
+      "dot_flops": 301989888,
+      "scalar_weight_bytes": 80216064,
+      "tile_weight_bytes": 5013504,
+      "saved": 75202560,
+      "weight_flop_byte": "1024/17",
+      "unique_total": 5308448,
+      "requested_total": 156131328
+    }
+  ]
+}

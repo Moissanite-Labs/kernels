@@ -1,0 +1,29 @@
+{
+  "arms": 6,
+  "bare_asserts": 0,
+  "cache_diffs": 0,
+  "cross_run_token_diffs": 0,
+  "greedy_diffs": 0,
+  "initial": {
+    "cold_pass": false,
+    "max_gap_ms": 21.03709598304704,
+    "min_hz": 199.99605004649294,
+    "samples": 248064,
+    "steps": 29718,
+    "tokens_per_arm": 7059
+  },
+  "manifest": true,
+  "metrics_sha256": "baf8daaeef2b759e7ecef2d921958387e505cb2875475c4dbae117216ee65d3c",
+  "optimized": {
+    "cold_pass": false,
+    "max_gap_ms": 25.337437982670963,
+    "min_hz": 199.99454912573697,
+    "samples": 226907,
+    "steps": 29718,
+    "tokens_per_arm": 7059
+  },
+  "script_count": 19,
+  "sequences": 288,
+  "stages": 2,
+  "tasks": 24
+}
