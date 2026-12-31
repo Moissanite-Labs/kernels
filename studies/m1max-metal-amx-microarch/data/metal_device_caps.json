@@ -1,0 +1,76 @@
+{
+  "sparseTileSizeInBytes" : 16384,
+  "maxThreadsPerThreadgroup" : {
+    "width" : 1024,
+    "depth" : 1024,
+    "height" : 1024
+  },
+  "supportsPullModelInterpolation" : true,
+  "pipelines" : {
+    "tgmem_u32" : {
+      "maxThreadsPerTG" : 1024,
+      "simdWidth" : 32,
+      "staticTGMem" : 16384
+    },
+    "pchase_alone" : {
+      "maxThreadsPerTG" : 1024,
+      "simdWidth" : 32,
+      "staticTGMem" : 0
+    },
+    "noop" : {
+      "maxThreadsPerTG" : 1024,
+      "simdWidth" : 32,
+      "staticTGMem" : 0
+    },
+    "fma_burn" : {
+      "maxThreadsPerTG" : 1024,
+      "simdWidth" : 32,
+      "staticTGMem" : 0
+    }
+  },
+  "supportsBCTextureCompression" : true,
+  "maxBufferLength" : 41747087360,
+  "argumentBuffersSupport" : 1,
+  "counterSets" : [
+    {
+      "name" : "timestamp",
+      "counters" : [
+        "GPUTimestamp"
+      ]
+    }
+  ],
+  "isLowPower" : false,
+  "registryID" : 4294970175,
+  "supportsShaderBarycentricCoordinates" : true,
+  "name" : "Apple M1 Max",
+  "recommendedMaxWorkingSetSize" : 55662788608,
+  "supports32BitFloatFiltering" : true,
+  "hasUnifiedMemory" : true,
+  "gpuFamilies" : {
+    "Apple8" : false,
+    "Apple2" : true,
+    "Common1" : true,
+    "Apple7" : true,
+    "Apple1" : true,
+    "Common3" : true,
+    "Apple6" : true,
+    "Apple5" : true,
+    "Mac2" : true,
+    "Common2" : true,
+    "Apple4" : true,
+    "Metal3" : true,
+    "Apple9" : false,
+    "Apple3" : true
+  },
+  "maxThreadgroupMemoryLength" : 32768,
+  "maxTransferRate" : 0,
+  "cntfrq_el0_hz" : 24000000,
+  "supports32BitMSAA" : true,
+  "isHeadless" : false,
+  "supportsQueryTextureLOD" : true,
+  "isRemovable" : false,
+  "supportsFunctionPointers" : true,
+  "supportsDynamicLibraries" : true,
+  "readWriteTextureSupport" : 2,
+  "supportsRaytracing" : true
+}
