@@ -1,0 +1,1 @@
+{"Z21_mul_add": [21, 71], "Zorn_mul_add": [32, 24], "basis_entries": 512, "cpu_interpreter_max_abs": {"direct_1_131": 0.0, "direct_1_192": 0.0, "direct_5_128": 0.0, "direct_5_35": 0.0, "rotate_1_192": 0.0, "rotate_5_128": 0.0, "z21_1_131": 0.0, "z21_1_192": 0.0, "z21_5_128": 0.0, "z21_5_35": 0.0}}
