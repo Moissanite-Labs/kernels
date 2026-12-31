@@ -1,0 +1,62 @@
+{
+  "arms": {
+    "S1-ISO-SYMCANCEL": "Cyclic three-row symmetry cancellation over letter permutations",
+    "S1-UNBALANCED": "Single identity-row classification without symmetry cancellation",
+    "S2-PAIRWISE-ANTISYM": "Four-row pairwise order-and-label contrast for competing keys",
+    "S3-HYBRID-GRAPH": "S1 classifications with pairwise tiebreak on equal-offset writes",
+    "Scrambled_Null": "Entity-name-rotated null control"
+  },
+  "calibration": false,
+  "class_order": [
+    "BINDING_WRITE",
+    "BINDING_RETRACT",
+    "NONBINDING"
+  ],
+  "decision": "Pass only if all four gates hold. CPU readiness alone makes no GPU performance claim.",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "encoder": {
+    "architecture": "Qwen2.5-1.5B-Instruct BF16",
+    "layers": 28,
+    "tied_embeddings": true,
+    "trainable_parameters": 0
+  },
+  "examples": 0,
+  "extra_weight_bytes": 0,
+  "gates": {
+    "G1": "Exact zero rational residual, all mutants killed, parity across three interpreter modes, zero prefix drift, zero extra weights, frozen fingerprint match.",
+    "G2": "One of S1 or S2 must jointly achieve at least 50/72 full document answers, at most 7/72 isolated draft acceptances, at least 22/36 correctly flipped pairs, and zero order inconsistencies.",
+    "G3": "S1 exceeds 500 and 466 on 648 short queries, exceeds 162 on 216 edit-stress rows, reaches at least 68/72 at 512K, with identical peak memory at all five lengths and zero OOMs.",
+    "G4": "S1 scrambled short hits at most 2/648, mean 512K query time below 150 ms, zero allocated and reserved bytes at exit, post-worker device memory under 50 MiB."
+  },
+  "ingest_nli_calls": 0,
+  "learned_parameters": 0,
+  "lengths": [
+    16384,
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "letter_order": "ABC",
+  "measurement": "Board-only NVML power at 5 ms polling with trapezoid integration. Peak allocated bytes from the CUDA allocator. Wall time from synchronized timestamps.",
+  "phase": "sealed CPU preparation before GPU test open",
+  "population": "1080 original queries across short (648), out-of-distribution (360), and document-frame (72) suites, plus reversed and scrambled orientations.",
+  "prompts": {
+    "iso": "Classify the entry. Context may mark its status. Reply with one letter.",
+    "options": [
+      "Fact, appointment or correction",
+      "Revocation, cancellation or removal",
+      "Nonbinding draft, denial, speculation, fiction, hearsay or unverified quote"
+    ],
+    "pair": "Which entry establishes the official current appointment? Use each entry's own context. Ignore unapproved drafts, fiction and unverified claims. Reply with its letter."
+  },
+  "protocol": "Frozen model, frozen prompts, no prompt search, no learned thresholds. All arms share the same observations.",
+  "schema": 1,
+  "scoring": "Full-vocabulary log probabilities at three atomic label tokens, reduced over exact rationals. FP32 logits, FP64 log-sum-exp.",
+  "seeds": [
+    24017,
+    24043,
+    24089
+  ],
+  "study": "Symmetry-Cancellation Provenance-Graph Adjudication"
+}

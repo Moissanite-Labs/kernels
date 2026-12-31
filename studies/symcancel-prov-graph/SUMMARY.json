@@ -1,0 +1,325 @@
+{
+  "doc": {
+    "S1-ISO-SYMCANCEL": {
+      "correct": 45,
+      "correct_flips": 20,
+      "draft_accepted": 0,
+      "end_to_end_decoy": 0,
+      "isolated_correct": 66,
+      "isolated_decoy": 0,
+      "isolated_flips": 30,
+      "isolated_order_flips": 0,
+      "order_flips": 0
+    },
+    "S2-PAIRWISE-ANTISYM": {
+      "correct": 50,
+      "correct_flips": 25,
+      "draft_accepted": 0,
+      "end_to_end_decoy": 0,
+      "isolated_correct": 72,
+      "isolated_decoy": 0,
+      "isolated_flips": 36,
+      "isolated_order_flips": 0,
+      "order_flips": 0
+    }
+  },
+  "groups": {
+    "S1-ISO-SYMCANCEL/DOC-FRAME-72": {
+      "correct": 45,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/OOD-131072": {
+      "correct": 52,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/OOD-16384": {
+      "correct": 58,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/OOD-262144": {
+      "correct": 56,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/OOD-524288": {
+      "correct": 56,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/OOD-58": {
+      "correct": 276,
+      "n": 360
+    },
+    "S1-ISO-SYMCANCEL/OOD-65536": {
+      "correct": 54,
+      "n": 72
+    },
+    "S1-ISO-SYMCANCEL/T1": {
+      "correct": 51,
+      "n": 216
+    },
+    "S1-ISO-SYMCANCEL/T1-T3": {
+      "correct": 193,
+      "n": 648
+    },
+    "S1-ISO-SYMCANCEL/T2": {
+      "correct": 65,
+      "n": 216
+    },
+    "S1-ISO-SYMCANCEL/T3": {
+      "correct": 77,
+      "n": 216
+    },
+    "S1-ISO-SYMCANCEL/edit_stress": {
+      "correct": 1,
+      "n": 216
+    },
+    "S1-UNBALANCED/DOC-FRAME-72": {
+      "correct": 38,
+      "n": 72
+    },
+    "S1-UNBALANCED/OOD-131072": {
+      "correct": 62,
+      "n": 72
+    },
+    "S1-UNBALANCED/OOD-16384": {
+      "correct": 67,
+      "n": 72
+    },
+    "S1-UNBALANCED/OOD-262144": {
+      "correct": 58,
+      "n": 72
+    },
+    "S1-UNBALANCED/OOD-524288": {
+      "correct": 63,
+      "n": 72
+    },
+    "S1-UNBALANCED/OOD-58": {
+      "correct": 309,
+      "n": 360
+    },
+    "S1-UNBALANCED/OOD-65536": {
+      "correct": 59,
+      "n": 72
+    },
+    "S1-UNBALANCED/T1": {
+      "correct": 59,
+      "n": 216
+    },
+    "S1-UNBALANCED/T1-T3": {
+      "correct": 199,
+      "n": 648
+    },
+    "S1-UNBALANCED/T2": {
+      "correct": 68,
+      "n": 216
+    },
+    "S1-UNBALANCED/T3": {
+      "correct": 72,
+      "n": 216
+    },
+    "S1-UNBALANCED/edit_stress": {
+      "correct": 0,
+      "n": 216
+    },
+    "S2-PAIRWISE-ANTISYM/DOC-FRAME-72": {
+      "correct": 50,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/DOC-FRAME-72": {
+      "correct": 45,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/OOD-131072": {
+      "correct": 52,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/OOD-16384": {
+      "correct": 58,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/OOD-262144": {
+      "correct": 56,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/OOD-524288": {
+      "correct": 56,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/OOD-58": {
+      "correct": 276,
+      "n": 360
+    },
+    "S3-HYBRID-GRAPH/OOD-65536": {
+      "correct": 54,
+      "n": 72
+    },
+    "S3-HYBRID-GRAPH/T1": {
+      "correct": 51,
+      "n": 216
+    },
+    "S3-HYBRID-GRAPH/T1-T3": {
+      "correct": 193,
+      "n": 648
+    },
+    "S3-HYBRID-GRAPH/T2": {
+      "correct": 65,
+      "n": 216
+    },
+    "S3-HYBRID-GRAPH/T3": {
+      "correct": 77,
+      "n": 216
+    },
+    "S3-HYBRID-GRAPH/edit_stress": {
+      "correct": 1,
+      "n": 216
+    },
+    "Scrambled_Null/DOC-FRAME-72": {
+      "correct": 0,
+      "n": 72
+    },
+    "Scrambled_Null/OOD-131072": {
+      "correct": 0,
+      "n": 72
+    },
+    "Scrambled_Null/OOD-16384": {
+      "correct": 0,
+      "n": 72
+    },
+    "Scrambled_Null/OOD-262144": {
+      "correct": 1,
+      "n": 72
+    },
+    "Scrambled_Null/OOD-524288": {
+      "correct": 0,
+      "n": 72
+    },
+    "Scrambled_Null/OOD-58": {
+      "correct": 1,
+      "n": 360
+    },
+    "Scrambled_Null/OOD-65536": {
+      "correct": 0,
+      "n": 72
+    },
+    "Scrambled_Null/T1": {
+      "correct": 0,
+      "n": 216
+    },
+    "Scrambled_Null/T1-T3": {
+      "correct": 1,
+      "n": 648
+    },
+    "Scrambled_Null/T2": {
+      "correct": 0,
+      "n": 216
+    },
+    "Scrambled_Null/T3": {
+      "correct": 1,
+      "n": 216
+    },
+    "Scrambled_Null/edit_stress": {
+      "correct": 0,
+      "n": 216
+    }
+  },
+  "mean_512k_ms": 116.93417473611112,
+  "peak_bytes": {
+    "131072": 3178189824,
+    "16384": 3178189824,
+    "262144": 3178189824,
+    "524288": 3178189824,
+    "65536": 3178189824
+  },
+  "s1_vs_fixed": {
+    "DOC-FRAME-72": {
+      "gain": 18,
+      "loss": 11,
+      "n": 72,
+      "net": 7,
+      "s3_disagreement": 0
+    },
+    "OOD-131072": {
+      "gain": 4,
+      "loss": 14,
+      "n": 72,
+      "net": -10,
+      "s3_disagreement": 0
+    },
+    "OOD-16384": {
+      "gain": 1,
+      "loss": 10,
+      "n": 72,
+      "net": -9,
+      "s3_disagreement": 0
+    },
+    "OOD-262144": {
+      "gain": 5,
+      "loss": 7,
+      "n": 72,
+      "net": -2,
+      "s3_disagreement": 0
+    },
+    "OOD-524288": {
+      "gain": 0,
+      "loss": 7,
+      "n": 72,
+      "net": -7,
+      "s3_disagreement": 0
+    },
+    "OOD-58": {
+      "gain": 14,
+      "loss": 47,
+      "n": 360,
+      "net": -33,
+      "s3_disagreement": 0
+    },
+    "OOD-65536": {
+      "gain": 4,
+      "loss": 9,
+      "n": 72,
+      "net": -5,
+      "s3_disagreement": 0
+    },
+    "T1": {
+      "gain": 4,
+      "loss": 12,
+      "n": 216,
+      "net": -8,
+      "s3_disagreement": 0
+    },
+    "T1-T3": {
+      "gain": 9,
+      "loss": 15,
+      "n": 648,
+      "net": -6,
+      "s3_disagreement": 0
+    },
+    "T2": {
+      "gain": 0,
+      "loss": 3,
+      "n": 216,
+      "net": -3,
+      "s3_disagreement": 0
+    },
+    "T3": {
+      "gain": 5,
+      "loss": 0,
+      "n": 216,
+      "net": 5,
+      "s3_disagreement": 0
+    },
+    "edit_stress": {
+      "gain": 1,
+      "loss": 0,
+      "n": 216,
+      "net": 1,
+      "s3_disagreement": 0
+    }
+  },
+  "total_ns": {
+    "131072": 8544291828,
+    "16384": 8630389074,
+    "262144": 8136260248,
+    "524288": 8419260581,
+    "65536": 8372177372
+  }
+}

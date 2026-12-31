@@ -1,0 +1,88 @@
+{
+  "byte_identical": true,
+  "runs": {
+    "mutate.py": [
+      {
+        "flags": [
+          "-I",
+          "-B"
+        ],
+        "json_bytes": 17337,
+        "json_sha256": "79efb83d2d1a244e2aad91868e87c861579c7968269933faadc3058de5e356ac",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS 78/78 killed | b36861138d63510742786406c478ea0abbeff383f468f6c042722564e39d0ab7\n",
+        "stdout_sha256": "e50973c5e456a98276976e35f4c21c926f3d216d564053e929a4fc3d28865f1d"
+      },
+      {
+        "flags": [
+          "-I",
+          "-O",
+          "-B"
+        ],
+        "json_bytes": 17337,
+        "json_sha256": "79efb83d2d1a244e2aad91868e87c861579c7968269933faadc3058de5e356ac",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS 78/78 killed | b36861138d63510742786406c478ea0abbeff383f468f6c042722564e39d0ab7\n",
+        "stdout_sha256": "e50973c5e456a98276976e35f4c21c926f3d216d564053e929a4fc3d28865f1d"
+      },
+      {
+        "flags": [
+          "-I",
+          "-B",
+          "-W",
+          "error"
+        ],
+        "json_bytes": 17337,
+        "json_sha256": "79efb83d2d1a244e2aad91868e87c861579c7968269933faadc3058de5e356ac",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS 78/78 killed | b36861138d63510742786406c478ea0abbeff383f468f6c042722564e39d0ab7\n",
+        "stdout_sha256": "e50973c5e456a98276976e35f4c21c926f3d216d564053e929a4fc3d28865f1d"
+      }
+    ],
+    "verify.py": [
+      {
+        "flags": [
+          "-I",
+          "-B"
+        ],
+        "json_bytes": 5672,
+        "json_sha256": "17f1814e1816f5248cd19d272441e121e2242af8ad01ffcfc825c778a4b9b3fd",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS exact Q | 1080 oracle rows | prefix drift 0 | 35c5884299d010a9711b9c1df5005314eabda95b3af69e1f0db36b5915226a93\n",
+        "stdout_sha256": "36366efd42ade2749b998a1d3350254211e290a8ffc80bd115f1ddcc981581f9"
+      },
+      {
+        "flags": [
+          "-I",
+          "-O",
+          "-B"
+        ],
+        "json_bytes": 5672,
+        "json_sha256": "17f1814e1816f5248cd19d272441e121e2242af8ad01ffcfc825c778a4b9b3fd",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS exact Q | 1080 oracle rows | prefix drift 0 | 35c5884299d010a9711b9c1df5005314eabda95b3af69e1f0db36b5915226a93\n",
+        "stdout_sha256": "36366efd42ade2749b998a1d3350254211e290a8ffc80bd115f1ddcc981581f9"
+      },
+      {
+        "flags": [
+          "-I",
+          "-B",
+          "-W",
+          "error"
+        ],
+        "json_bytes": 5672,
+        "json_sha256": "17f1814e1816f5248cd19d272441e121e2242af8ad01ffcfc825c778a4b9b3fd",
+        "rc": 0,
+        "stderr_bytes": 0,
+        "stdout": "PASS exact Q | 1080 oracle rows | prefix drift 0 | 35c5884299d010a9711b9c1df5005314eabda95b3af69e1f0db36b5915226a93\n",
+        "stdout_sha256": "36366efd42ade2749b998a1d3350254211e290a8ffc80bd115f1ddcc981581f9"
+      }
+    ]
+  },
+  "status": "PASS"
+}

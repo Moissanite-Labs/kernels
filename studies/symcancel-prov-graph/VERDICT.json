@@ -1,0 +1,10 @@
+{
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": false,
+    "G4": true
+  },
+  "passed": false,
+  "registration": "92fd0b7ab8efb5fe9688aa7e183f953d0051a07ff6797d91d96eb7382cd5cd0c"
+}
