@@ -58,6 +58,50 @@ def test_code():
     print('Codecs, gain plane, Python checks and stopping bound passed')
 
 
+def test_claims(root, name, rows):
+    """Validate the recorded accuracy claims, not just schema and row counts."""
+    def total(rows, key):
+        return sum(int(r[key]) for r in rows)
+    if name == 'parity':
+        check(all(int(r['mismatches']) == 0 and
+                  all(float(r[k]) == 0 for k in
+                      ('max_abs','relative_inf','max_pointwise','max_vector_l2'))
+                  for r in rows), 'ordered CPU bit parity')
+    if name == 'triad':
+        for policy in ('clock','l2'):
+            group = [r for r in rows if r['policy'] == policy]
+            check(total(group,'queries') == 71680 and
+                  all(int(r['flips']) == 0 for r in group), policy+' flips')
+        check(all(0 <= int(r['joint']) <= int(r['answers']) <= int(r['queries'])
+                  for r in rows), 'answer/joint counts')
+        if root.resolve() == (ROOT/'results').resolve():
+            expected = {'self':(10240,10240,5120),'raw':(192,0,0),
+                        'fit8':(310,0,0),'fit16':(429,46,22),
+                        'fit32':(10240,10240,5120),'shared':(10240,10240,5120),
+                        'shuffle':(251,0,0)}
+            for arm, counts in expected.items():
+                q = [r for r in rows if r['arm']==arm and r['policy']=='full']
+                cross = [r for r in q if r['composition']=='cross']
+                check((total(q,'answers'),total(q,'joint'),total(cross,'joint'))==counts and
+                      total(q,'queries')==10240 and total(cross,'queries')==5120,
+                      arm+' recorded transfer')
+            for policy, active in (('clock',1359183),('l2',2720205)):
+                q = [r for r in rows if r['policy']==policy]
+                check(total(q,'steps')==active and total(q,'budget')==3440640,
+                      policy+' recorded step count')
+    if name == 'fidelity':
+        check(all(0 <= int(r[k]) <= int(r['tokens']) for r in rows
+                  for k in ('channel_hits','logit_hits')), 'fidelity hit ranges')
+        if root.resolve() == (ROOT/'results').resolve():
+            expected = {'v3':(1437,1517),'NF4':(1418,1515),
+                        'RTN-INT4':(1413,1510),'W80':(1417,1506),
+                        'LUT-4':(1443,1516),'Mixed-4':(1420,1514)}
+            for codec, counts in expected.items():
+                q = [r for r in rows if r['codec']==codec]
+                check((total(q,'channel_hits'),total(q,'logit_hits'))==counts and
+                      total(q,'tokens')==1536, codec+' recorded fidelity')
+
+
 def test_results(root):
     stages = ['original','fast','triad','fidelity','parity','boundary']
     if (root/'initial').exists():
@@ -101,6 +145,7 @@ def test_results(root):
             check(len(rows)==1400 and len(read(root/'training.csv'))==40,name)
             check(all(int(r['rank'])==int(r['anchors']) for r in read(root/'alignment.csv')),'rank')
             check(all(int(r['steps'])<=int(r['budget']) and int(r['write_probes'])<=32 for r in rows),'budget')
+        test_claims(root, name, rows)
         print(name,'verified',len(rows))
 
 

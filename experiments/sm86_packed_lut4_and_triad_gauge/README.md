@@ -8,9 +8,9 @@ Use a Linux RTX 3080 Laptop GPU, CUDA 13.2 PyTorch, an SM 86 capable nvcc, NumPy
 
 `./reproduce.sh` runs all stages in order. Individual stage names are `original`, `fast`, `fidelity`, `triad`, `parity` and `boundary`. Each invocation prints its new output directory. Point `OUT` at an empty directory to choose its location. Set `CACHE_MODES=hot` or `CACHE_MODES=flush` for a partial sweep.
 
-The projection sweep reads a local Qwen2.5 0.5B tile. Fidelity also reads the Qwen2.5 1.5B and Dory2.0 4B BF16 snapshots listed in `weights.py`. All three remain offline. Training uses synthetic tables.
+The projection sweep reads the first available local source tile from the snapshots listed in `weights.py` (Qwen2.5 1.5B first), not a variety of full matrices. Fidelity uses the Qwen2.5 0.5B snapshot and the listed local snapshots for tile comparisons. All remain offline. Training uses synthetic tables.
 
-Run `python3 -I -B verify.py` with the same environment to check the packaged measurements, or pass the output directory of a complete run. Use `--code` to check codecs and the stopping bound alone. These checks run on the CPU.
+Run `python3 -I -B verify.py` with the same environment to check the packaged measurements, or pass the output directory of a complete run. Use `--code` to check codecs and the stopping bound alone. These checks run on the CPU. Ordered-CPU parity and zero-flip stopping are enforced; the packaged results must also reproduce the recorded transfer and fidelity counts. Fresh output directories do not pin the archived task counts.
 
 ## Projection protocol
 

@@ -60,8 +60,9 @@ def run(meter,lib):
                 out = y.cpu()
                 expected = torch.from_numpy(ref).repeat(1,n//64)
                 err = errors(out,expected)
-                rows.append(dict(n=n,k=k,batch=b,codec=name,**err,
-                                 mismatches=int((out.view(torch.int32)!=expected.view(torch.int32)).sum())))
+                mismatches = int((out.view(torch.int32)!=expected.view(torch.int32)).sum())
+                check(mismatches==0, ('ordered CPU bit parity',name,n,k,b,mismatches))
+                rows.append(dict(n=n,k=k,batch=b,codec=name,**err,mismatches=mismatches))
         print(name,len(rows),max(r['max_pointwise'] for r in rows),flush=True)
         save('parity.csv',rows)
     return sum(r['batch'] for r in rows)
