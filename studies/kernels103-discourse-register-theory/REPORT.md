@@ -7,23 +7,13 @@ reference failure. Correct prefix writes and authorization remain
 necessary. All arithmetic uses `int` and `Fraction`. No GPU, no training,
 no external data files.
 
- Frozen replay tapes from the companion GPU experiments are recorded in
-PR #105 (delayed replay intervention) and PR #106 (short-gate scope
-verdict, status `SHORT_GATE_INFEASIBLE`). They are referenced throughout
-as "the frozen tapes" without repeating the number. Those tapes are not
-bundled here; every theorem in this study re-executes in a fresh clone.
+Related work in PR #105 and PR #106 motivates the controlled reference reader. This study does not bundle, read or re-execute those companion experiment tapes, so it makes no quantitative claim about them.
 
-| Reader on the same 144 delayed inputs | Correct live edits | Answer hits | Strict paths |
+| Reader on the 144 delayed inputs | Correct live edits | Answer hits | Strict paths |
 |---|---:|---:|---:|
-| Frozen prefix and query, saved action | 0 | 0 | 0 |
-| Frozen prefix and query, second surviving mentor, rule action | 6 | 3 | 0 |
-| Frozen prefix and query, second mentioned mentor, rule action | 22 | 14 | 6 |
-| CPU grammar throughout, no register access | 0 | 0 | 0 |
 | CPU grammar throughout, register enabled | 144 | 144 | 144 |
 
-The 6/144 is a frozen intervention. Of 22 edits, 16 had a broken earlier
-link. The 144/144 is a constructive result on known syntax. Neither is a
-trained model result.
+The no-register ablation scores 0/144 strict paths by construction: the selected tails are ordinal-reference sentences, and the parser abstains when discourse access is disabled. The 144/144 result is constructive on known syntax, not a trained-model result or independent comparative benchmark.
 
 Scope tags used below:
 
@@ -37,8 +27,7 @@ Scope tags used below:
   references and control fit 12 logical bits, optimal for that contract.
   Exact rational gate-polytope certificates for this contract.
 
-- **HYPOTHESIS**: the proposed factorial run card. The local short-gate
-  verdict is `SHORT_GATE_INFEASIBLE`. No authorization from this work to
+- **HYPOTHESIS**: the proposed factorial run card. The companion short-gate study #106 reports `SHORT_GATE_INFEASIBLE`; it is not independently replayed here. No authorization from this work to
   scale or retune on out-of-distribution data.
 
 All experiments used the CPU with CUDA hidden. The three-mode receipt
@@ -244,29 +233,11 @@ small tables for 3^5 directions apiece, and checks certificates,
 inclusion and the common-maximizer test on 48 integer-seeded rational
 stress distributions.
 
-### Locked short-gate intervention (retrospective CPU evidence)
+### Companion short-gate work (context only)
 
-The adjacent short-gate verdict became available during this study. Its
-primary arm failed validation feasibility on one seed. We made no cut
-search on these data. The verifier reads only saved test scores,
-template order and locked operating points from the frozen tapes. It
-reconstructs the 72 groups x 14 controlled interventions per seed.
+The companion study #106 reports a short-gate infeasibility verdict. Its frozen test scores, template order and locked operating points are not inputs to this verifier. This report does not reconstruct that intervention panel, and it makes no quantitative assertion about guarded deletion outcomes from that panel. The exact examples above are finite synthetic certificates, not empirical replay.
 
-Decimal scores and cuts are parsed as rational numbers, with every
-relevant margin more than 10^-10 from a tie.
-
-| Seed | Non-fact R votes /576 | Wrong removals key -> object /432 | True live removals key -> object /72 |
-|---|---:|---:|---:|
-| 24017 | 7 | 4 -> 3 | 57 -> 57 |
-| 24043 | 13 | 6 -> 2 | 49 -> 49 |
-| 24089 | 21 | 11 -> 7 | 67 -> 67 |
-| Pooled | 41 | 21 -> 12 | 173 -> 173 |
-
-Of 41 non-fact R votes, 20 hit no key, nine hit a different object and 12
-matched. The last 12 remain erroneous. This is a matched single-step
-diagnostic, with no new claims about rollout, thresholds or the GPU.
-
-## 3. Discourse register and the measured recovery
+## 3. Discourse register and the controlled recovery
 
 ### Controlled service contract
 
@@ -354,18 +325,18 @@ tails.
 Strict credit requires an exact query and answer, every earlier link, and
 the final value or absence. Live updates must replace the intended old
 value. The no-register ablation disables address access while preserving
-the rest of the parser. On the original well-formed prefixes both old
+the rest of the parser. Its 0/144 strict result follows by construction
+because the delayed tails are ordinal references and the parser abstains
+when discourse access is disabled. On the original well-formed prefixes both old
 edges and second surviving ranks were correct on 144/144.
 
 | Strict delayed hits | 1 hop /36 | 2 hops /36 | 3 hops /36 | 4 hops /36 |
 |---|---:|---:|---:|---:|
-| Frozen intervention with register and rule action | 4 | 2 | 0 | 0 |
 | Controlled CPU reader | 36 | 36 | 36 | 36 |
 
-The frozen intervention recovered three strict updates and three strict
-revocations. All 22 successful edits had the right query. Sixteen had an
-earlier missing or incorrect edge. The full grammar scored 72/72 strict
-in each of nine branches, including the paired negatives.
+The full controlled grammar scored 72/72 strict in each of nine branches,
+including the paired negatives. No frozen-intervention measurement is
+reproduced or compared in this package.
 
 It passed 31 separate name substitutions and abstained without ledger
 changes on 19 specified adversarial tails. A common-window pair holds
@@ -428,15 +399,14 @@ intersections and false empty-answer credit.
 
 Reproduce from this directory with Python 3.10 or later. The full check
 is self-contained: the regenerated bank, synthetic proofs and mutation
-suite need no external files. The frozen replay tapes are not bundled
-here.
+suite need no external files. Companion experiment tapes are not bundled or read; no empirical frozen-intervention result is claimed.
 
 ```sh
 export CUDA_VISIBLE_DEVICES=""
 sha256sum -c SHA256SUMS.txt
 python3 -I -B verify_theory.py
 python3 -I -B mutate_theory.py
-python3 -I -B run_r4.py | cmp - R4.json
+python3 -I -B run_r4.py --standalone | cmp - R4.json
 printf '%s' "Maya is Ali's mentor.She later became Sam's advisor.Who is the advisor of Sam?" |
   python3 -I -B discourse_register_sim.py
 ```
@@ -445,7 +415,7 @@ printf '%s' "Maya is Ali's mentor.She later became Sam's advisor.Who is the advi
 counting bounds, support separation, rational LP duality and elementary
 masking identities. N1_provisional covers their application to the
 shared-floor gated ledger, the particular minimal register contract and
-the paired frozen interventions. No priority claim is made.
+its controlled synthetic fixtures. No priority claim is made.
 
 The trained extension, general natural-language binding, robustness to
 unseen scope, hardware budgets and longer-context gains remain
