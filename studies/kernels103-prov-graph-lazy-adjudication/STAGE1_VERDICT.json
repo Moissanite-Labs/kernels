@@ -1,0 +1,99 @@
+{
+  "K1": {
+    "0a": {
+      "deep": 0,
+      "deep_gain_pp": 0.0,
+      "ood512": 0,
+      "qualifies": false,
+      "short": 466
+    },
+    "4": {
+      "deep": 35,
+      "deep_gain_pp": 97.22222222222223,
+      "ood512": 70,
+      "qualifies": false,
+      "short": 639
+    },
+    "BM25_FlatRAG": {
+      "deep": 0,
+      "deep_gain_pp": 0.0,
+      "ood512": 5,
+      "qualifies": false,
+      "short": 162
+    },
+    "P1": {
+      "deep": 35,
+      "deep_gain_pp": 97.22222222222223,
+      "ood512": 70,
+      "qualifies": false,
+      "short": 398
+    },
+    "P2": {
+      "deep": 27,
+      "deep_gain_pp": 75.0,
+      "ood512": 62,
+      "qualifies": true,
+      "short": 500
+    }
+  },
+  "K2": {
+    "change_pct": 0.0,
+    "end_MiB": 3189.1123046875,
+    "start_MiB": 3189.1123046875
+  },
+  "K3": {
+    "clause": 32,
+    "draft_diagnostic": 31,
+    "draft_final": 23,
+    "gain_pp": -4.166666666666667,
+    "n": 72,
+    "prev": 29
+  },
+  "decision": "DO_NOT_PROMOTE",
+  "gates": {
+    "K1": true,
+    "K2": true,
+    "K3": false,
+    "K4": true
+  },
+  "null": {
+    "DOC": [
+      0,
+      72
+    ],
+    "OOD_131072": [
+      0,
+      72
+    ],
+    "OOD_16384": [
+      0,
+      72
+    ],
+    "OOD_262144": [
+      1,
+      72
+    ],
+    "OOD_524288": [
+      0,
+      72
+    ],
+    "OOD_65536": [
+      0,
+      72
+    ],
+    "T1": [
+      0,
+      216
+    ],
+    "T2": [
+      0,
+      216
+    ],
+    "T3": [
+      1,
+      216
+    ]
+  },
+  "registered": "f0d4a013b7974e4767247ba05d1b60f5b500e8bf67c390c2ddadbdcf75144caf",
+  "release_condition": "Invalid unless verify_study.py passes, including mutation, R4 and SHA256SUMS checks."
+}

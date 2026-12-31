@@ -1,0 +1,43 @@
+{
+  "WEIGHTS": 0,
+  "allocated_bytes": 0,
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "encoder_close": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "encoder_open": "fc5dcda99fd791278ca5ba1a05de8913778cfa2d4357cb392c69adaff4c8ff5e",
+  "end_ns": 1798676912744646012,
+  "exit_code": 0,
+  "guard": true,
+  "initial_bytes": 0,
+  "offline": true,
+  "ooms": 0,
+  "pointers": {
+    "24017": {
+      "identical": 384,
+      "operands": 384,
+      "reference": "0a8be849e155626a252adb6c7b9743397d82fe54ded660edfe8b34bb99dbc81e",
+      "replay": "0a8be849e155626a252adb6c7b9743397d82fe54ded660edfe8b34bb99dbc81e",
+      "sha256": "66d2dbfeae50a285254a897f2a9e329d8c4af09c90530ce74c8ea7c5e46acd00"
+    },
+    "24043": {
+      "identical": 384,
+      "operands": 384,
+      "reference": "57f80c98f9d1f1f98bdef77d6b3708549303794a1602b06b93c024b259a1a093",
+      "replay": "57f80c98f9d1f1f98bdef77d6b3708549303794a1602b06b93c024b259a1a093",
+      "sha256": "82ce8e31b58d670add08d4f283f79c0245afdff62e73ea80993e5a8d6751b9c3"
+    },
+    "24089": {
+      "identical": 384,
+      "operands": 384,
+      "reference": "66a8f2275e27c9b067ee78ddc0f6ab615b3c38d49a5ad3677154a0326937dd2f",
+      "replay": "66a8f2275e27c9b067ee78ddc0f6ab615b3c38d49a5ad3677154a0326937dd2f",
+      "sha256": "ca81ceb3e582799b20dc872baa9d216ce7393df2f80de19b83c15d974bf88ecc"
+    }
+  },
+  "post_mib": 2,
+  "post_ns": 1798676916317281330,
+  "registered": "f0d4a013b7974e4767247ba05d1b60f5b500e8bf67c390c2ddadbdcf75144caf",
+  "reserved_bytes": 0,
+  "setup_peak": 5573071360,
+  "start_ns": 1798675849271686653,
+  "success": true
+}

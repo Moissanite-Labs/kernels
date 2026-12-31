@@ -1,0 +1,44 @@
+[
+  {
+    "exit": 0,
+    "file": "mutate_study.py",
+    "mode": "-I -B",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d02e56c14d7e765d6589b2ad22ea7c4653a254ff143baddd5612d17b2c431356"
+  },
+  {
+    "exit": 0,
+    "file": "mutate_study.py",
+    "mode": "-I -O -B",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d02e56c14d7e765d6589b2ad22ea7c4653a254ff143baddd5612d17b2c431356"
+  },
+  {
+    "exit": 0,
+    "file": "mutate_study.py",
+    "mode": "-I -B -W error",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d02e56c14d7e765d6589b2ad22ea7c4653a254ff143baddd5612d17b2c431356"
+  },
+  {
+    "exit": 0,
+    "file": "verify_study.py",
+    "mode": "-I -B",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d0eabe7f492094e6fa642bd0f50ce06c0fcf959f1053d1877a61c46b09886125"
+  },
+  {
+    "exit": 0,
+    "file": "verify_study.py",
+    "mode": "-I -O -B",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d0eabe7f492094e6fa642bd0f50ce06c0fcf959f1053d1877a61c46b09886125"
+  },
+  {
+    "exit": 0,
+    "file": "verify_study.py",
+    "mode": "-I -B -W error",
+    "stderr_bytes": 0,
+    "stdout_sha256": "d0eabe7f492094e6fa642bd0f50ce06c0fcf959f1053d1877a61c46b09886125"
+  }
+]
