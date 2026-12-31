@@ -1,0 +1,25 @@
+test_contrasts (__main__.Fixture.test_contrasts) ... ok
+test_cv_and_damping (__main__.Fixture.test_cv_and_damping) ... ok
+test_folds (__main__.Fixture.test_folds) ... ok
+test_no_weights (__main__.Fixture.test_no_weights) ... ok
+test_replayed_layers (__main__.Fixture.test_replayed_layers) ... [transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ok
+test_ridge (__main__.Fixture.test_ridge) ... ok
+test_ridge_against_dense (__main__.Fixture.test_ridge_against_dense) ... ok
+test_rounded_pair (__main__.Fixture.test_rounded_pair) ... ok
+test_sources (__main__.Fixture.test_sources) ... ok
+test_thresholds (__main__.Fixture.test_thresholds) ... ok
+test_tiny_local_roundtrip (__main__.Fixture.test_tiny_local_roundtrip) ... ok
+test_transform (__main__.Fixture.test_transform) ... ok
+test_all_windows (__main__.Receipts.test_all_windows) ... ok
+test_calibration (__main__.Receipts.test_calibration) ... ok
+test_decision (__main__.Receipts.test_decision) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.638s
+
+OK
+post_exit_mib=2
+
+Verified 439 tensors, 153 packed matrices and 22910464 scales
+post_exit_mib=2

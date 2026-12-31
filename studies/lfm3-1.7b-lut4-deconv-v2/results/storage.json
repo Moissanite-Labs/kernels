@@ -1,0 +1,11 @@
+{
+  "nonfinite": 0,
+  "bytes": 1304068752,
+  "delta_bytes": 0,
+  "extra_flops": 0,
+  "packed": 153,
+  "scales_changed": 153,
+  "base_sha256": "6546b73dbdb89d01b173a90a7a273e66366b8e78cb0c30dcd13e39b823cd352d",
+  "winner_sha256": "91f2e25a829e59513b9ae7ba07040d4cd68f44c20c571e66de191a2b2ba44e1a",
+  "header_sha256": "2db4e72c117465bf2699825aaf335d5fcad771b84c8333bf41615b9d2919fc84"
+}

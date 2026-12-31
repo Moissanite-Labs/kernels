@@ -1,0 +1,22 @@
+{
+  "base": "6546b73dbdb89d01b173a90a7a273e66366b8e78cb0c30dcd13e39b823cd352d",
+  "controls": {
+    "A": "817e0d19d76d4d12656d786f559d4328d9f8287c8670ccdcab6bc587e7ac4a78",
+    "N_scale": "bfe921258fbeba5aaa3640e1939a4827fde20f202de394a3c80daa1c7964458c",
+    "S": "6f7b59fe62c038b43cff5f43a3f03993f8a96be7ef9ba7e6633a90eb572e12d9",
+    "R": "249d6924a1f27392cd373376ad099b8a448a7f993f29f101ff927988c0550f10",
+    "S+R": "c9ccfd8cc9af760e93fd01ec892bdd13c1dea13231cd9cd8357a24d72ccae9f3"
+  },
+  "source": {
+    "LICENSE": "4d28ca14dedc0b3d0fcc2b3339f0e79931faa33874f3d24f522183a8fc70068c",
+    "chat_template.jinja": "9587f19b9e5a7bff8fb919556267f33fa886c7dce6818a68fe074175b616a094",
+    "config.json": "8c6ae8b8f6d88c87cfb98cf4b5e34e943d0ee07e24215c4121b3159a46e1399d",
+    "generation_config.json": "0095ba7158e938b1e2d3082d412f00d8be85e42cbbd7608b63866f7a081cf270",
+    "model.safetensors": "135922caef64e81e52af88ede8b7c3ddaa9d6da220a9737fb3065275dbfb4330",
+    "special_tokens_map.json": "7946f864cbfb62a1b041bda937244210a1a87f4a6cab3a48b791131b2cd57f88",
+    "tokenizer.json": "7e226e34bface23ccf6e495d157bf77186c1c30a7659880e1a8994db528c3701",
+    "tokenizer_config.json": "bf028f813efc6137bc07ed045cafe71820df9a5e26a38e39954706ed1e30a457"
+  },
+  "M2": "3be69acba9ec2477dccdd2e121b87bd53a7053f3d33228b559bc809e15df050b",
+  "hidden": "d315bca7f23e46107091f5706d46a5295efa672dead4a622220ec3b70c5c6735"
+}

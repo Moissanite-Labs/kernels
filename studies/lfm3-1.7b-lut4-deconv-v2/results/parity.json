@@ -1,0 +1,85 @@
+{
+  "verdict": "PROMOTE_V2",
+  "targets": 22528,
+  "max_abs_logit_diff": 0.0,
+  "energy_power_status": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "quality_and_runtime_pass": true,
+  "paired": [
+    1.0030953057278758,
+    1.008730842913044,
+    0.9803426974988062
+  ],
+  "retention": 1.0030953057278758,
+  "speed": {
+    "A": {
+      "tok_s": 60.03205614266847,
+      "nvml_avg_power_w": 59.28885412054631,
+      "energy_j_per_tok": 0.9876199139280535,
+      "energy_tok_per_j": 1.012535273841034,
+      "energy_wh_run": 0.0351153747174419,
+      "measured_hz": 100.00498466178881,
+      "pytorch_peak_mib": 1256.9765625,
+      "nvml_peak_mib": 1813.1875,
+      "peak_vram_mib": 1813.1875,
+      "trials": [
+        59.97476068096755,
+        60.03205614266847,
+        60.517504813630865
+      ]
+    },
+    "BEST": {
+      "tok_s": 60.16040090123132,
+      "nvml_avg_power_w": 58.04581160123457,
+      "energy_j_per_tok": 0.9648508110265357,
+      "energy_tok_per_j": 1.0364296620490663,
+      "energy_wh_run": 0.034305806614276825,
+      "measured_hz": 100.00422286702737,
+      "pytorch_peak_mib": 1256.9765625,
+      "nvml_peak_mib": 1813.1875,
+      "peak_vram_mib": 1813.1875,
+      "trials": [
+        60.16040090123132,
+        60.55618659459714,
+        59.327893914891874
+      ]
+    }
+  },
+  "blocks": 176,
+  "cleanup": {
+    "reload": {
+      "cleanup_bytes": 0,
+      "seconds": 37.51299844798632,
+      "peak_mib": 1462.86962890625
+    },
+    "decode_1_A": {
+      "cleanup_bytes": 0,
+      "seconds": 21.40876461501466,
+      "peak_mib": 1256.9765625
+    },
+    "decode_2_A": {
+      "cleanup_bytes": 0,
+      "seconds": 22.359070966020226,
+      "peak_mib": 1256.9765625
+    },
+    "decode_3_A": {
+      "cleanup_bytes": 0,
+      "seconds": 21.876032417989336,
+      "peak_mib": 1256.9765625
+    },
+    "decode_1_BEST": {
+      "cleanup_bytes": 0,
+      "seconds": 21.601467547006905,
+      "peak_mib": 1256.9765625
+    },
+    "decode_2_BEST": {
+      "cleanup_bytes": 0,
+      "seconds": 21.65074473299319,
+      "peak_mib": 1256.9765625
+    },
+    "decode_3_BEST": {
+      "cleanup_bytes": 0,
+      "seconds": 21.457251384999836,
+      "peak_mib": 1256.9765625
+    }
+  }
+}

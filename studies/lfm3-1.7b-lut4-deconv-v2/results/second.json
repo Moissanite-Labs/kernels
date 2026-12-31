@@ -1,0 +1,1267 @@
+{
+  "stage": "second",
+  "seconds": 229.01259152402054,
+  "peak_mib": 2877.59326171875,
+  "cleanup_bytes": 0,
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "protocol_sha256": "c6e8b28471faa4ea85de7356549247cc6644b92f786f40f51576b724719f84ca",
+  "result": {
+    "d0": {
+      "kl": 0.08079725715110855,
+      "source": "GS1",
+      "gamma": 0.85,
+      "mode": "layer",
+      "penalties": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "trace": [
+        {
+          "layer": 0,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 5
+        },
+        {
+          "layer": 1,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 10
+        },
+        {
+          "layer": 2,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 18
+        },
+        {
+          "layer": 3,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 23
+        },
+        {
+          "layer": 4,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 31
+        },
+        {
+          "layer": 5,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 36
+        },
+        {
+          "layer": 6,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 44
+        },
+        {
+          "layer": 7,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 49
+        },
+        {
+          "layer": 8,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 57
+        },
+        {
+          "layer": 9,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 62
+        },
+        {
+          "layer": 10,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 70
+        },
+        {
+          "layer": 11,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 75
+        },
+        {
+          "layer": 12,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 83
+        },
+        {
+          "layer": 13,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 88
+        },
+        {
+          "layer": 14,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 96
+        },
+        {
+          "layer": 15,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 101
+        },
+        {
+          "layer": 16,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 109
+        },
+        {
+          "layer": 17,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 114
+        },
+        {
+          "layer": 18,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 122
+        },
+        {
+          "layer": 19,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 127
+        },
+        {
+          "layer": 20,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 135
+        },
+        {
+          "layer": 21,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 140
+        },
+        {
+          "layer": 22,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 148
+        },
+        {
+          "layer": 23,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 153
+        }
+      ],
+      "sha256": "c924542334468f8cdbb27195b6da3b88f55f19ff785e067b0d943da0fc89c1f0"
+    },
+    "d1": {
+      "kl": 0.08075570492619717,
+      "source": "GS1",
+      "gamma": 0.92,
+      "mode": "layer",
+      "penalties": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "trace": [
+        {
+          "layer": 0,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 5
+        },
+        {
+          "layer": 1,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 10
+        },
+        {
+          "layer": 2,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 18
+        },
+        {
+          "layer": 3,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 23
+        },
+        {
+          "layer": 4,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 31
+        },
+        {
+          "layer": 5,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 36
+        },
+        {
+          "layer": 6,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 44
+        },
+        {
+          "layer": 7,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 49
+        },
+        {
+          "layer": 8,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 57
+        },
+        {
+          "layer": 9,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 62
+        },
+        {
+          "layer": 10,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 70
+        },
+        {
+          "layer": 11,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 75
+        },
+        {
+          "layer": 12,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 83
+        },
+        {
+          "layer": 13,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 88
+        },
+        {
+          "layer": 14,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 96
+        },
+        {
+          "layer": 15,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 101
+        },
+        {
+          "layer": 16,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 109
+        },
+        {
+          "layer": 17,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 114
+        },
+        {
+          "layer": 18,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 122
+        },
+        {
+          "layer": 19,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 127
+        },
+        {
+          "layer": 20,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 135
+        },
+        {
+          "layer": 21,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 140
+        },
+        {
+          "layer": 22,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 148
+        },
+        {
+          "layer": 23,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 153
+        }
+      ],
+      "sha256": "1dcc9d1a9543b1612d5eb15d02b23fd2120087259ae0fd6992e5e0012c673937"
+    },
+    "GS2": {
+      "kl": 0.080798487412826,
+      "source": "GS1",
+      "gamma": 1.0,
+      "mode": "layer",
+      "penalties": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "trace": [
+        {
+          "layer": 0,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 5
+        },
+        {
+          "layer": 1,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 10
+        },
+        {
+          "layer": 2,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 18
+        },
+        {
+          "layer": 3,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 23
+        },
+        {
+          "layer": 4,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 31
+        },
+        {
+          "layer": 5,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 36
+        },
+        {
+          "layer": 6,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 44
+        },
+        {
+          "layer": 7,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 49
+        },
+        {
+          "layer": 8,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 57
+        },
+        {
+          "layer": 9,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 62
+        },
+        {
+          "layer": 10,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 70
+        },
+        {
+          "layer": 11,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 75
+        },
+        {
+          "layer": 12,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 83
+        },
+        {
+          "layer": 13,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 88
+        },
+        {
+          "layer": 14,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 96
+        },
+        {
+          "layer": 15,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 101
+        },
+        {
+          "layer": 16,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 109
+        },
+        {
+          "layer": 17,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 114
+        },
+        {
+          "layer": 18,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 122
+        },
+        {
+          "layer": 19,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 127
+        },
+        {
+          "layer": 20,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 135
+        },
+        {
+          "layer": 21,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 140
+        },
+        {
+          "layer": 22,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 148
+        },
+        {
+          "layer": 23,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 153
+        }
+      ],
+      "sha256": "a4088ed73655dca07f1f547fc1414a1c5592a4947924ebf969ae305b3030e496"
+    },
+    "GS2_damp": {
+      "kl": 0.08075570492619717,
+      "source": "GS1",
+      "gamma": 0.92,
+      "mode": "layer",
+      "penalties": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "trace": [
+        {
+          "layer": 0,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 5
+        },
+        {
+          "layer": 1,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 10
+        },
+        {
+          "layer": 2,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 18
+        },
+        {
+          "layer": 3,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 23
+        },
+        {
+          "layer": 4,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 31
+        },
+        {
+          "layer": 5,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 36
+        },
+        {
+          "layer": 6,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 44
+        },
+        {
+          "layer": 7,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 49
+        },
+        {
+          "layer": 8,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 57
+        },
+        {
+          "layer": 9,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 62
+        },
+        {
+          "layer": 10,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 70
+        },
+        {
+          "layer": 11,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 75
+        },
+        {
+          "layer": 12,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 83
+        },
+        {
+          "layer": 13,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 88
+        },
+        {
+          "layer": 14,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 96
+        },
+        {
+          "layer": 15,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 101
+        },
+        {
+          "layer": 16,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 109
+        },
+        {
+          "layer": 17,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 114
+        },
+        {
+          "layer": 18,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 122
+        },
+        {
+          "layer": 19,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 127
+        },
+        {
+          "layer": 20,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 135
+        },
+        {
+          "layer": 21,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 140
+        },
+        {
+          "layer": 22,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 148
+        },
+        {
+          "layer": 23,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 153
+        }
+      ],
+      "sha256": "1dcc9d1a9543b1612d5eb15d02b23fd2120087259ae0fd6992e5e0012c673937",
+      "selected": "d1"
+    },
+    "GS_block": {
+      "kl": 0.08048661016787356,
+      "source": "A",
+      "gamma": 1.0,
+      "mode": "block",
+      "penalties": [
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "trace": [
+        {
+          "layer": 0,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 5
+        },
+        {
+          "layer": 1,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 10
+        },
+        {
+          "layer": 2,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 18
+        },
+        {
+          "layer": 3,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 23
+        },
+        {
+          "layer": 4,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 31
+        },
+        {
+          "layer": 5,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 36
+        },
+        {
+          "layer": 6,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 44
+        },
+        {
+          "layer": 7,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 49
+        },
+        {
+          "layer": 8,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 57
+        },
+        {
+          "layer": 9,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 62
+        },
+        {
+          "layer": 10,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 70
+        },
+        {
+          "layer": 11,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 75
+        },
+        {
+          "layer": 12,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 83
+        },
+        {
+          "layer": 13,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 88
+        },
+        {
+          "layer": 14,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 96
+        },
+        {
+          "layer": 15,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 101
+        },
+        {
+          "layer": 16,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 109
+        },
+        {
+          "layer": 17,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 114
+        },
+        {
+          "layer": 18,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 122
+        },
+        {
+          "layer": 19,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 127
+        },
+        {
+          "layer": 20,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 135
+        },
+        {
+          "layer": 21,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 140
+        },
+        {
+          "layer": 22,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 148
+        },
+        {
+          "layer": 23,
+          "penalty": 0.05,
+          "cv_delta": [
+            0.0
+          ],
+          "groups": 4,
+          "committed": 153
+        }
+      ],
+      "sha256": "7eb20572de50f8c45164776121f3b0a77e0a326ba59aa7a21b5cf1e767454ef3"
+    }
+  }
+}
