@@ -6,6 +6,7 @@ Pure integer standard library implementation.
 from __future__ import annotations
 
 import math
+import operator
 
 DIGIT_BITS = 38
 REDUNDANT_BITS = 9
@@ -47,9 +48,10 @@ def choose_moduli(bits: int, complex_: bool = False) -> list[tuple[int, int]]:
 
     kind=0 real, kind=1 Gaussian-split (2 channels), kind=2 inert (3 channels).
     """
+    bits = operator.index(bits)
     if bits < 1:
         raise ValueError("bits must be positive")
-    need = (1 << (bits + REDUNDANT_BITS)) + (1 << (bits + REDUNDANT_BITS - 20))
+    need = (1 << (bits + REDUNDANT_BITS)) + (1 << max(0, bits + REDUNDANT_BITS - 20))
     if not complex_:
         for count in range(len(REAL_MODULI) + 1):
             if _prefix_product(REAL_MODULI, count) >= need:
@@ -87,17 +89,30 @@ def plan_summary(bits: int, complex_: bool = False) -> dict[str, int | bool]:
     }
 
 
+def _validate_moduli(moduli: list[int]) -> list[int]:
+    moduli = [operator.index(p) for p in moduli]
+    if not moduli:
+        raise ValueError("moduli must be nonempty")
+    prod = 1
+    for p in moduli:
+        if p <= 1 or math.gcd(prod, p) != 1:
+            raise ValueError("moduli must exceed 1 and be pairwise coprime")
+        prod *= p
+    return moduli
+
+
 def crt_signed(residues: list[int], moduli: list[int]) -> tuple[int, int]:
     """Balanced Chinese Remainder reconstruction in (-P/2, P/2]."""
     if len(residues) != len(moduli) or not moduli:
         raise ValueError("residues and moduli must have equal nonzero length")
+    moduli = _validate_moduli(moduli)
     modulus = 1
     for p in moduli:
         modulus *= p
     total = 0
     for r, p in zip(residues, moduli):
         cofactor = modulus // p
-        total += (int(r) % p) * cofactor * pow(cofactor % p, -1, p)
+        total += (operator.index(r) % p) * cofactor * pow(cofactor % p, -1, p)
     value = total % modulus
     if value > modulus // 2:
         value -= modulus
@@ -111,11 +126,12 @@ def rns_dot(xs: list[int], ys: list[int], moduli: list[int]) -> tuple[int, int]:
     """
     if len(xs) != len(ys):
         raise ValueError("vector lengths differ")
-    prod = 1
-    for p in moduli:
-        prod *= p
-    nx_sq = sum(int(a) * int(a) for a in xs)
-    ny_sq = sum(int(b) * int(b) for b in ys)
+    xs = [operator.index(a) for a in xs]
+    ys = [operator.index(b) for b in ys]
+    moduli = _validate_moduli(moduli)
+    prod = math.prod(moduli)
+    nx_sq = sum(operator.index(a) * operator.index(a) for a in xs)
+    ny_sq = sum(operator.index(b) * operator.index(b) for b in ys)
     # Exact integer check for 2 * sqrt(nx_sq * ny_sq) < prod.
     if 4 * nx_sq * ny_sq >= prod * prod:
         raise ValueError("Cauchy bound is outside (-P/2, P/2)")
@@ -123,7 +139,7 @@ def rns_dot(xs: list[int], ys: list[int], moduli: list[int]) -> tuple[int, int]:
     for p in moduli:
         acc = 0
         for a, b in zip(xs, ys):
-            acc = (acc + (int(a) % p) * (int(b) % p)) % p
+            acc = (acc + (operator.index(a) % p) * (operator.index(b) % p)) % p
         residues.append(acc)
     return crt_signed(residues, moduli)
 
@@ -150,10 +166,11 @@ def kulisch_vs_aligned_bounds(j_max: int = 1 << 24) -> dict[str, int | bool]:
 
 def dropped_bit_interval(values: list[int], grain: int) -> dict[str, int | bool]:
     """Exact center and interval radius for rounding fine-grid ints to multiples of grain."""
+    grain = operator.index(grain)
     if grain < 1:
         raise ValueError("grain must be positive")
-    quotients = [int(v) // grain for v in values]
-    true_sum = sum(int(v) for v in values)
+    quotients = [operator.index(v) // grain for v in values]
+    true_sum = sum(operator.index(v) for v in values)
     center = grain * sum(quotients)
     radius = len(values) * (grain - 1)
     return {

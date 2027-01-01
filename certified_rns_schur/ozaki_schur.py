@@ -7,6 +7,7 @@ binary64 (Python float) only to reproduce double-precision rounding failures.
 from __future__ import annotations
 
 import math
+import operator
 
 BINARY64_EXACT_INT_MAX = (1 << 53) - 1
 JOIN_ORDER_MAX = 152642
@@ -29,7 +30,7 @@ def _split_signed_slices(mat: list[list[int]], beta: int, slices: int) -> list[l
         for row in mat:
             new_row: list[float] = []
             for val in row:
-                v = int(val)
+                v = operator.index(val)
                 digit = (abs(v) >> shift) & mask
                 if v < 0:
                     digit = -digit
@@ -64,7 +65,15 @@ def _transpose(mat: list[list[float]]) -> list[list[float]]:
 
 
 def _max_abs_int(mat: list[list[int]]) -> int:
-    return max((abs(int(v)) for row in mat for v in row), default=0)
+    return max((abs(operator.index(v)) for row in mat for v in row), default=0)
+
+
+def _shape(mat: list[list[int]]) -> tuple[int, int]:
+    m = len(mat)
+    k = len(mat[0]) if m else 0
+    _check(m > 0 and k > 0 and all(len(row) == k for row in mat),
+           "matrix must be nonempty and rectangular")
+    return m, k
 
 
 def _validate_magnitude(mat: list[list[int]], beta: int, slices: int) -> None:
@@ -83,8 +92,8 @@ def ozaki_schedule_report(n: int, target_bits: int = 102) -> dict[str, int | boo
     one_slice_max = n * single_term
     concat_max = 2 * n * single_term
     sum_pair_max = n * paired_term
-    slices = math.ceil(target_bits / beta)
-    beta16_slices = math.ceil(target_bits / 16)
+    slices = (target_bits + beta - 1) // beta
+    beta16_slices = (target_bits + 15) // 16
     return {
         "n": n,
         "target_bits": target_bits,
@@ -116,17 +125,18 @@ def symmetric_gram_ozaki(
 
     Symmetrizes each off-diagonal slice pair in the exact integer accumulator.
     """
-    m = len(mat)
-    k = len(mat[0]) if m else 0
-    _check(k >= 1, "inner dimension must be positive")
+    m, k = _shape(mat)
+    target_bits = operator.index(target_bits)
+    _check(target_bits > 0, "target_bits must be positive")
     if beta is None:
         beta = (53 - (k - 1).bit_length()) // 2
+    beta = operator.index(beta)
     _check(beta >= 1, "beta must be positive")
     _check(
         k * ((1 << beta) - 1) ** 2 <= BINARY64_EXACT_INT_MAX,
         "single-slice Gram dot exceeds exact binary64 integer range",
     )
-    slices = math.ceil(target_bits / beta)
+    slices = (target_bits + beta - 1) // beta
     _validate_magnitude(mat, beta, slices)
     planes = _split_signed_slices(mat, beta, slices)
     planes_t = [_transpose(p) for p in planes]
@@ -159,18 +169,20 @@ def concat_general_ozaki(
 
     Returns (result, launches, width_k_flops).
     """
-    m = len(left)
-    k = len(left[0]) if m else 0
-    _check(k >= 1 and len(right) == k, "incompatible matrix shapes")
-    n = len(right[0]) if right else 0
+    m, k = _shape(left)
+    k2, n = _shape(right)
+    _check(k2 == k, "incompatible matrix shapes")
+    target_bits = operator.index(target_bits)
+    _check(target_bits > 0, "target_bits must be positive")
     if beta is None:
         beta = (53 - (2 * k - 1).bit_length()) // 2
+    beta = operator.index(beta)
     _check(beta >= 1, "beta must be positive")
     _check(
         2 * k * ((1 << beta) - 1) ** 2 <= BINARY64_EXACT_INT_MAX,
         "concat-fused slice dot exceeds exact binary64 integer range",
     )
-    slices = math.ceil(target_bits / beta)
+    slices = (target_bits + beta - 1) // beta
     _validate_magnitude(left, beta, slices)
     _validate_magnitude(right, beta, slices)
     ls = _split_signed_slices(left, beta, slices)
@@ -209,17 +221,19 @@ def sum_paired_ozaki(
 
     Rejects any (K, beta) where K * (2^{beta+1} - 2)^2 exceeds 2^{53} - 1.
     """
-    m = len(left)
-    k = len(left[0]) if m else 0
-    _check(k >= 1 and len(right) == k, "incompatible matrix shapes")
-    n = len(right[0]) if right else 0
+    m, k = _shape(left)
+    k2, n = _shape(right)
+    _check(k2 == k, "incompatible matrix shapes")
+    target_bits = operator.index(target_bits)
+    _check(target_bits > 0, "target_bits must be positive")
+    beta = operator.index(beta)
     _check(beta >= 1, "beta must be positive")
     bound = k * ((1 << (beta + 1)) - 2) ** 2
     _check(
         bound <= BINARY64_EXACT_INT_MAX,
         f"sum-paired bound {bound} exceeds 2^53-1 for K={k}, beta={beta}",
     )
-    slices = math.ceil(target_bits / beta)
+    slices = (target_bits + beta - 1) // beta
     _validate_magnitude(left, beta, slices)
     _validate_magnitude(right, beta, slices)
     ls = _split_signed_slices(left, beta, slices)
@@ -326,7 +340,10 @@ def surplus_round_crossing(
     complex_front: bool = False,
     delta_denom: int = DEFAULT_DELTA_DENOM,
 ) -> dict[str, int | bool]:
-    """Largest round count with 2^{-104}*rounds*10*(cx+1)*n*(1+2^{-30}) < 1/delta_denom."""
+    """Largest round count under the supplied (not derived here) budget model: 2^{-104}*rounds*10*(cx+1)*n*(1+2^{-30}) < 1/delta_denom."""
+    n = operator.index(n)
+    delta_denom = operator.index(delta_denom)
+    _check(n > 0 and delta_denom > 0, "n and delta_denom must be positive")
     cx = 1 if complex_front else 0
     rhs = 1 << (104 + 30)
 
@@ -335,13 +352,9 @@ def surplus_round_crossing(
         lhs = rounds * 10 * (cx + 1) * n * ((1 << 30) + 1) * unit * delta_denom
         return lhs < rhs
 
-    lo, hi = 0, 10**7
-    while lo < hi:
-        mid = (lo + hi + 1) // 2
-        if ok(mid, False):
-            lo = mid
-        else:
-            hi = mid - 1
+    # Largest nonnegative integer satisfying the strict inequality, without a search cap.
+    coefficient = 10 * (cx + 1) * n * ((1 << 30) + 1) * delta_denom
+    lo = (rhs - 1) // coefficient
     return {
         "n": n,
         "complex": complex_front,

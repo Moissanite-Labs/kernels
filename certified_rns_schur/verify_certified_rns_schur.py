@@ -44,6 +44,7 @@ from certified_rns_schur.quat_m2_rns import (  # noqa: E402
     phi_inverse,
     quat_gemm_int,
     quat_gemm_rns,
+    quat_mod_gemm,
 )
 
 
@@ -58,6 +59,61 @@ def expect_value_error(fn, msg: str) -> None:
     except ValueError:
         return
     raise SystemExit(f"FAIL: expected ValueError for {msg}")
+
+
+def expect_invalid(fn, msg: str) -> None:
+    try:
+        fn()
+    except (TypeError, ValueError):
+        return
+    raise SystemExit(f"FAIL: expected integer/shape refusal for {msg}")
+
+
+def check_api_boundaries() -> dict[str, int]:
+    checks = 0
+    for bits in range(1, 11):
+        for complex_ in (False, True):
+            moduli = choose_moduli(bits, complex_)
+            import math
+            need(math.prod(p for p, _ in moduli) >= (1 << (bits + 9)) + 1,
+                 "small positive modulus plan")
+            need(plan_summary(bits, complex_)["n_mod"] == len(moduli), "small plan summary")
+            checks += 1
+    q = [[(1, 0, 0, 0)]]
+    for fn, label in (
+        (lambda: rns_dot([0.5], [2], [251]), "fractional dot"),
+        (lambda: rns_dot([1], [2], [4, 2]), "noncoprime dot moduli"),
+        (lambda: symmetric_gram_ozaki([[1.9]]), "fractional Gram"),
+        (lambda: concat_general_ozaki([[1], [1, 2]], [[1]]), "ragged matrix"),
+        (lambda: sum_paired_ozaki([[1]], [[1.9]]), "fractional paired"),
+        (lambda: quat_gemm_int([[(1.9, 0, 0, 0)]], q), "fractional quaternion"),
+        (lambda: quat_mod_gemm(q, q, 7, 0, 0), "invalid witness"),
+        (lambda: quat_mod_gemm(q, q, (1 << 32) + 7, 0, 0), "modulus range"),
+        (lambda: quat_gemm_rns(q, q, [7, 7]), "duplicate moduli"),
+    ):
+        expect_invalid(fn, label)
+        checks += 1
+    # A legal modulus above the default prime pool also gives an exact result.
+    # p=65537 admits the witness x=256,y=0; the default small-modulus path is unchanged.
+    q2 = [[(-100, 1, 2, 3)]]
+    got = quat_mod_gemm(q2, q2, 65537, 256, 0)
+    need(got == [[tuple(v % 65537 for v in quat_gemm_int(q2, q2)[0][0])]], "modular exact result")
+    checks += 1
+    p_large = 2147483629
+    witness = pow(2, (p_large-1)//4, p_large)
+    need((witness*witness+1) % p_large == 0, "large prime witness")
+    expect_invalid(lambda: quat_mod_gemm([q[0]*8], q*8, p_large, witness, 0),
+                   "conservative int64 accumulator bound")
+    checks += 1
+    budget = surplus_round_crossing(n=1000, delta_denom=10**10)
+    coefficient = 10 * 1000 * ((1 << 30) + 1) * 10**10
+    passing = budget["dd_max_passing_rounds"]
+    failing = budget["dd_first_failing_rounds"]
+    need(passing > 10**7 and failing == passing+1 and
+         passing*coefficient < (1 << 134) <= failing*coefficient,
+         "uncapped strict round boundary")
+    checks += 1
+    return {"checks": checks}
 
 
 def _int_matmul(a: list[list[int]], b: list[list[int]]) -> list[list[int]]:
@@ -237,6 +293,7 @@ def check_quaternion() -> dict[str, object]:
 
 def main() -> None:
     report = {
+        "api_boundaries": check_api_boundaries(),
         "ozaki": check_ozaki(),
         "rns": check_rns(),
         "quaternion": check_quaternion(),

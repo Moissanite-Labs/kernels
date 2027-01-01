@@ -1,6 +1,6 @@
 # Certified RNS and Ozaki Schur Arithmetic
 
-Pure Python standard library modules for exact integer matrix products, safe floating-point slice schedules, and dropped-bit interval bounds. Built for numerical proof verifiers and exact kernels that need guaranteed pivot signs without uncertified library rounding.
+Pure Python standard library modules for exact integer matrix products, safe floating-point slice schedules, and dropped-bit interval bounds. These are arithmetic building blocks for numerical proof verifiers. Exponent alignment and any pivot-sign certification are the caller’s responsibility; neither is implemented here.
 
 ## Modules
 
@@ -14,7 +14,7 @@ Pure Python standard library modules for exact integer matrix products, safe flo
 
   - Includes the 8-term and 6-term binary64 inertia sign-flip witnesses (`-2` vs `+1.0`, `+2` vs `-1.0`).
 
-  - Checks double-double round budgets (passes 13,287 real rounds at `n = 152,642`, fails at 13,288; binary64 fails at round 1).
+  - Evaluates the assumed (not derived here) error-budget model below for double-double rounds (passes 13,287 real rounds at `n = 152,642`, fails at 13,288; binary64 fails at round 1).
 
 - `aligned_crt_rns.py`: Chinese Remainder Theorem (CRT, reconstructing an integer from remainders modulo pairwise coprime integers) modulus selection. Matches 25 real and 58 complex Gaussian channels at 180 bits (28 and 68 at 204 bits):
 
@@ -30,11 +30,15 @@ Pure Python standard library modules for exact integer matrix products, safe flo
 
 - `verify_certified_rns_schur.py`: Standalone deterministic verifier with zero `numpy` dependency, zero bare `assert` statements, isolated-mode (`-I`) import handling, and no wall-clock timing in stdout.
 
+The round model tested is `2^(-104) * rounds * 10 * (cx+1) * n * (1 + 2^(-30)) < 1/delta_denom`, with `cx=0` for real and 1 for complex. The package computes its exact integer crossing without a search cap; it does not establish that model as a floating-point error theorem.
+
 ## Scope limits
 
 - The `P >= 2^131` bound applies only to inputs already aligned to a common fixed-point exponent. Unaligned binary64 dot products of length `J <= 2^24` span 4,090 place values and need `P >= 2^4221` (or a dropped-bit interval bound).
 
-- The quaternion `M_2(F_p)` embedding uses `8 N^3` real multiplications, halving naive 16-multiply Hamilton cost and tying the standard 8-multiply algorithm in operation count.
+- The quaternion `M_2(F_p)` embedding uses `8 N^3` modular multiplications per prime, compared with 16 for coordinate-schoolbook Hamilton multiplication or 8 for a structured alternative. The default integer CRT routine runs all 53 primes, so its count is 53 times this per-prime figure plus conversion/CRT work. No speedup is measured. Ozaki launch and width-K counts are pure-Python emulation operation counts only.
+
+- Exact APIs refuse non-integer inputs and ragged matrices. The modular quaternion routine validates a signed-int32 odd prime and witness, and conservatively refuses any shape/modulus exceeding its int64 accumulator bound; it applies this contract even without GCC.
 
 - Elementary functions (`exp`, `log`, `sin`, `cos`) are out of scope for these matrix modules.
 

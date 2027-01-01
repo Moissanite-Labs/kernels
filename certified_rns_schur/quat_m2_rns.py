@@ -10,6 +10,7 @@ from __future__ import annotations
 import atexit
 import ctypes
 import math
+import operator
 import shutil
 import subprocess
 import tempfile
@@ -119,8 +120,40 @@ def _odd_primes_through(limit: int) -> tuple[int, ...]:
 ODD_PRIMES_251 = _odd_primes_through(251)
 
 
+def _prime(p: int) -> int:
+    p = operator.index(p)
+    if not 3 <= p <= (1 << 31) - 1 or p % 2 == 0:
+        raise ValueError("modulus must be an odd prime in signed int32 range")
+    if any(p % d == 0 for d in range(3, math.isqrt(p) + 1, 2)):
+        raise ValueError("modulus must be prime")
+    return p
+
+
+def _witness(p: int, x: int, y: int) -> tuple[int, int, int]:
+    p = _prime(p)
+    x, y = operator.index(x) % p, operator.index(y) % p
+    if (x*x + y*y + 1) % p:
+        raise ValueError("invalid Lagrange witness")
+    return p, x, y
+
+
+def _matrix_shape(mat: QuatMat) -> tuple[int, int]:
+    m = len(mat)
+    k = len(mat[0]) if m else 0
+    if not m or not k or any(len(row) != k for row in mat):
+        raise ValueError("matrix must be nonempty and rectangular")
+    for row in mat:
+        for q in row:
+            if len(q) != 4:
+                raise ValueError("quaternion must have four components")
+            for c in q:
+                operator.index(c)
+    return m, k
+
+
 def lagrange_witness(p: int) -> tuple[int, int]:
     """Return (x, y) in [0, p) with x^2 + y^2 ≡ -1 (mod p)."""
+    p = _prime(p)
     for x in range(p):
         rem = (-1 - x * x) % p
         for y in range(p):
@@ -130,8 +163,8 @@ def lagrange_witness(p: int) -> tuple[int, int]:
 
 
 def hamilton(a: Quat, b: Quat) -> Quat:
-    a0, a1, a2, a3 = a
-    b0, b1, b2, b3 = b
+    a0, a1, a2, a3 = map(operator.index, a)
+    b0, b1, b2, b3 = map(operator.index, b)
     return (
         a0 * b0 - a1 * b1 - a2 * b2 - a3 * b3,
         a0 * b1 + a1 * b0 + a2 * b3 - a3 * b2,
@@ -141,7 +174,7 @@ def hamilton(a: Quat, b: Quat) -> Quat:
 
 
 def phi_entries(q: Quat, p: int, x: int, y: int) -> Quat:
-    q0, q1, q2, q3 = (int(c) % p for c in q)
+    q0, q1, q2, q3 = (operator.index(c) % p for c in q)
     return (
         (q0 + q1 * x + q3 * y) % p,
         (q1 * y - q2 - q3 * x) % p,
@@ -151,7 +184,7 @@ def phi_entries(q: Quat, p: int, x: int, y: int) -> Quat:
 
 
 def phi_inverse(entries: Quat, p: int, x: int, y: int) -> Quat:
-    a00, a01, a10, a11 = (int(e) % p for e in entries)
+    a00, a01, a10, a11 = (operator.index(e) % p for e in entries)
     inv2 = pow(2, -1, p)
     q0 = ((a00 + a11) * inv2) % p
     q2 = ((a10 - a01) * inv2) % p
@@ -163,9 +196,10 @@ def phi_inverse(entries: Quat, p: int, x: int, y: int) -> Quat:
 
 
 def quat_gemm_int(left: QuatMat, right: QuatMat) -> QuatMat:
-    m = len(left)
-    k = len(left[0]) if m else 0
-    n = len(right[0]) if right else 0
+    m, k = _matrix_shape(left)
+    k2, n = _matrix_shape(right)
+    if k != k2:
+        raise ValueError("inner dimensions differ")
     out: QuatMat = []
     for i in range(m):
         row: list[Quat] = []
@@ -237,32 +271,37 @@ def _load_c_kernel() -> ctypes.CDLL | None:
 
 def _reduce_to_c_int32(values: list[int], p: int) -> ctypes.Array[ctypes.c_int32]:
     """Reduce every integer into [0, p) before packing into signed int32."""
-    modulus = int(p)
+    modulus = operator.index(p)
     if modulus <= 1:
         raise ValueError("modulus must exceed 1")
-    reduced = [int(v) % modulus for v in values]
+    reduced = [operator.index(v) % modulus for v in values]
     if any(v >= (1 << 31) for v in reduced):
         raise ValueError("reduced residue does not fit in signed int32")
     return (ctypes.c_int32 * len(reduced))(*reduced)
 
 
 def _flatten(mat: QuatMat) -> tuple[list[int], int, int]:
-    m = len(mat)
-    k = len(mat[0]) if m else 0
+    m, k = _matrix_shape(mat)
     comps = [0] * (4 * m * k)
     for i in range(m):
         for t in range(k):
             for c in range(4):
-                comps[(c * m + i) * k + t] = int(mat[i][t][c])
+                comps[(c * m + i) * k + t] = operator.index(mat[i][t][c])
     return comps, m, k
 
 
 def quat_mod_gemm(left: QuatMat, right: QuatMat, p: int, x: int, y: int) -> QuatMat:
     """Compute left @ right (mod p) via the M_2(F_p) embedding."""
+    p, x, y = _witness(p, x, y)
     a_flat, m, k = _flatten(left)
     b_flat, k2, n = _flatten(right)
     if k2 != k:
         raise ValueError("inner dimensions differ")
+    # All C indexing products and unreduced dot accumulators must fit.
+    if max(4*m*k, 4*k*n, 4*m*n) > (1 << 31) - 1:
+        raise ValueError("matrix dimensions exceed C indexing range")
+    if 2*k*(p-1)**2 > (1 << 63) - 1:
+        raise ValueError("modulus and inner dimension exceed int64 accumulator range")
     lib = _load_c_kernel()
     if lib is not None:
         out_buf = (ctypes.c_int32 * (4 * m * n))()
@@ -305,10 +344,14 @@ def quat_mod_gemm(left: QuatMat, right: QuatMat, p: int, x: int, y: int) -> Quat
 
 def quat_gemm_rns(left: QuatMat, right: QuatMat, primes: tuple[int, ...] | list[int] = ODD_PRIMES_251) -> QuatMat:
     """Exact integer quaternion matrix product reconstructed via CRT."""
-    m = len(left)
-    k = len(left[0]) if m else 0
-    n = len(right[0]) if right else 0
-    entry_max = max((abs(int(c)) for row in left + right for q in row for c in q), default=0)
+    m, k = _matrix_shape(left)
+    k2, n = _matrix_shape(right)
+    if k != k2:
+        raise ValueError("inner dimensions differ")
+    entry_max = max((abs(operator.index(c)) for row in left + right for q in row for c in q), default=0)
+    primes = tuple(_prime(p) for p in primes)
+    if not primes or len(set(primes)) != len(primes):
+        raise ValueError("primes must be nonempty and distinct")
     if not crt_product_ok(primes, k, entry_max):
         raise ValueError("modulus product does not cover 8*K*M^2+1")
     residues: list[list[list[list[int]]]] = [[[[ ] for _ in range(4)] for _ in range(n)] for _ in range(m)]
