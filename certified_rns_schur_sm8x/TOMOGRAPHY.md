@@ -167,7 +167,7 @@ At `1024^3`, RNS62 was 2.57x faster and RNS84 was 1.91x faster. RNS84 also had a
 
 In the `256^3` cancellation case, both RNS variants had a 7.11e29 times tighter median radius against the same a priori cuBLAS FP64 Higham bound. Their reported radii were bit-identical, so this case shows no precision separation between them. Naive FP64 remained faster in wall time.
 
-The kernel recorded upper bounds of three negative directions for the 18 by 18 tree witness in 9.8875 ms and eight negative pivots for the 512 by 512 front in 15.051 ms. Independent exact CPU checks establish equality only for the archived 18 by 18 witness. Its pivot surplus was 5.00e-14 below the 1e-8 shift, and its vector-test ratio was 0.00424.
+The kernel recorded upper bounds of three negative directions for the 18 by 18 tree witness in 9.8875 ms and eight negative pivots for the 512 by 512 front in 15.051 ms. Independent exact CPU checks establish equality only for the archived 18 by 18 witness. The 512 by 512 front's pivot surplus was 5.00e-14, below the 1e-8 shift, and its vector-test ratio was 0.00424.
 
 The adaptive cell witness certified the domain with 76 cells in 1.3123 ms. A separate batch of 65,536 cells took 0.0864 ms and reported 758.8M certified cells/s.
 
