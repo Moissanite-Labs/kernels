@@ -11,7 +11,7 @@ Ported from `certificate/nsorbit/`:
      `mul.rp.f64`, `fma.rp.f64`), ported from `arith/kernels/short_products.cuh`.
   3. `certified_tree_schur_inertia_sm8x`: Multifrontal tree Schur-complement elimination with
      quantised-grid indefinite `L Sigma L^T` factors, exact RNS residual verification, Freivalds
-     double-double `matvec_check`, and dyadic diagonal-dominance certification of Sylvester inertia
+     double-double `matvec_check`, and dyadic diagonal-dominance upper bound on
      `n_-`, ported from `elimination/factor.py` and `checks/fronts_exact.py`.
   4. `hierarchical_cell_prune_sm8x`: GPU certified 2D interval/Bernstein cell-pruning kernel with
      rigorous 3x3 symmetric minor positivity checks (`5u`/`16u` rounding margins) and hierarchical
@@ -1990,7 +1990,7 @@ def run_sm8x_benchmark(out_json_path: str) -> dict[str, Any]:
         },
     }
 
-    # 5. Adversarial Planted-Error Negative Controls (MUST catch 100%!)
+    # 5. Negative-control flags: NC3/NC5 run kernels; NC1/NC2/NC4 are illustrations.
     neg_controls: list[dict[str, Any]] = []
 
     # NC1: 1-ULP perturbation on exact integer-grid RNS product
@@ -2045,11 +2045,11 @@ def run_sm8x_benchmark(out_json_path: str) -> dict[str, Any]:
         "caught": nc3_caught,
     })
 
-    # NC4: Planted corrupted Schur-complement / Freivalds violation (perturb F_q[0,0] after quantization)
-    # Test directly that `eliminate_front_certified_sm8x`'s surplus/Freivalds check catches 1e-6 factor tampering
+    # NC4: Standalone FP64 dominance illustration after corrupting a proposed factor.
+    # The tampered factor is not passed through the kernel surplus or Freivalds checks.
     M_nc4 = leaf_blocks[0][1]
     cert_nc4 = eliminate_front_certified_sm8x(M_nc4, 6, bits=54, delta=1e-9)
-    # Corrupt F_hi[0, 0] by +1e-6 and recompute Freivalds / Gershgorin residual check
+    # Corrupt F_hi[0, 0] by +1e-6 and compute a standalone FP64 dominance margin
     F_bad = cert_nc4["F_hi"].clone()
     F_bad[0, 0] = F_bad[0, 0] + 1e-6
     scale_neg4 = exact_pow2_tensor(-cert_nc4["expo"])
@@ -2065,7 +2065,7 @@ def run_sm8x_benchmark(out_json_path: str) -> dict[str, Any]:
     nc4_caught = min_margin_bad <= 0.0
     neg_controls.append({
         "id": "NC4_FRONT_FACTOR_TAMPER_DOMINANCE_FAIL",
-        "description": "Perturb quantized Cholesky factor F[0,0] by +1e-6; dyadic diagonal dominance margin must fail (<= 0)",
+        "description": "Perturb quantized factor F[0,0] by +1e-6; standalone FP64 dominance illustration gives margin <= 0",
         "min_pivot_margin_after_tamper": min_margin_bad,
         "caught": nc4_caught,
     })

@@ -21,6 +21,7 @@ The verifiers need only Python 3 and the staged receipt. They do not import the 
 ```sh
 CUDA_VISIBLE_DEVICES="" python3 -I -B certified_rns_schur_sm8x/verify_nsorbit_kernels.py
 CUDA_VISIBLE_DEVICES="" python3 -I -B certified_rns_schur_sm8x/verify_nsorbit_kernels_independent.py
+python3 -I -B certified_rns_schur_sm8x/test_rns_guard_regressions.py
 ```
 
 Each verifier checks the GEMM enclosures, tree Schur certificates, cell certificates and VRAM teardown record. They also check the recorded negative-control flags, and the primary verifier exactly rechecks the first two perturbations. The two implementations share no verification code. Explicit checks remain active under optimisation, and neither verifier contains a bare `assert` or a float literal.

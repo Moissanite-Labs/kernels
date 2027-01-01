@@ -163,15 +163,15 @@ The supplied receipt is `RTX3080_SM86_BENCHMARK_RECEIPT.json`. Its sanitised SHA
 
 At `64^3`, two-pass DD was 1.11x faster than naive FP64. At `256^3`, naive FP64 remained fastest. RNS62 crossed over at `512^3` with a 1.08x speed ratio.
 
-At `1024^3`, RNS62 was 2.57x faster and RNS84 was 1.91x faster. RNS84 also had a 6.97e19 times tighter median certified radius.
+At `1024^3`, RNS62 was 2.57x faster and RNS84 was 1.91x faster. RNS84 also had a 6.97e19 times tighter median radius against the a priori cuBLAS FP64 Higham radius, not measured FP64 error.
 
-In the `256^3` cancellation case, both RNS variants had a 7.11e29 times tighter median radius. Their reported radii were bit-identical, so this case shows no precision separation between them. Naive FP64 remained faster in wall time.
+In the `256^3` cancellation case, both RNS variants had a 7.11e29 times tighter median radius against the same a priori cuBLAS FP64 Higham bound. Their reported radii were bit-identical, so this case shows no precision separation between them. Naive FP64 remained faster in wall time.
 
-The 18 by 18 tree witness recorded three negative directions in 9.8875 ms. The 512 by 512 front recorded eight negative pivots in 15.051 ms. Its pivot surplus was 5.00e-14 below the 1e-8 shift, and its vector-test ratio was 0.00424.
+The kernel recorded upper bounds of three negative directions for the 18 by 18 tree witness in 9.8875 ms and eight negative pivots for the 512 by 512 front in 15.051 ms. Independent exact CPU checks establish equality only for the archived 18 by 18 witness. Its pivot surplus was 5.00e-14 below the 1e-8 shift, and its vector-test ratio was 0.00424.
 
 The adaptive cell witness certified the domain with 76 cells in 1.3123 ms. A separate batch of 65,536 cells took 0.0864 ms and reported 758.8M certified cells/s.
 
-All five planted negative controls were caught. They cover a one-ULP perturbation, cross-row leakage, residue corruption, factor tampering and a tiny negative cell eigenvalue.
+All five archived flags were true. Only NC3 (residue corruption) and NC5 (tiny negative cell eigenvalue) exercise kernels with the fault; NC1 (one-ULP comparison), NC2 (illustrative cross-row leakage comparison) and NC4 (standalone FP64 dominance margin after factor tampering) do not test kernel rejection.
 
 NVML recorded 21.98 W mean power, 2.252 s wall time and 49.51 J estimated energy. Peak allocated VRAM was 206,701,056 bytes. Teardown recorded 0 B allocated and 0 B reserved. The power methodology is `UNCONTROLLED_LAPTOP_NOT_CLAIMED`.
 
