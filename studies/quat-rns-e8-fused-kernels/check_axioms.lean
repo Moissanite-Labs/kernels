@@ -1,0 +1,30 @@
+import QuatRnsE8FusedCore
+
+#print axioms QuatRnsE8FusedCore.quat_mul_assoc
+#print axioms QuatRnsE8FusedCore.phi_add
+#print axioms QuatRnsE8FusedCore.phi_mul_exact_defect
+#print axioms QuatRnsE8FusedCore.phi_mul_mod_hom
+#print axioms QuatRnsE8FusedCore.unpack_phi_exact_defect
+#print axioms QuatRnsE8FusedCore.unpack_phi_mod_recovery
+#print axioms QuatRnsE8FusedCore.tierA_specialization_eq
+#print axioms QuatRnsE8FusedCore.tierA_hom_and_recovery
+#print axioms QuatRnsE8FusedCore.quaternion_mod4_ramification_obstruction
+#print axioms QuatRnsE8FusedCore.gaussian_inert_vs_quaternion_split_251
+#print axioms QuatRnsE8FusedCore.quat_m2_mac_and_nmax_bounds
+#print axioms QuatRnsE8FusedCore.tierA_9ch_pool_valid_64bit
+#print axioms QuatRnsE8FusedCore.garnerEval_bounds
+#print axioms QuatRnsE8FusedCore.garnerEvalCentered_sub_eq
+#print axioms QuatRnsE8FusedCore.garnerEvalCentered_sharp_bounds
+#print axioms QuatRnsE8FusedCore.top_digit_centered_garner_exact
+#print axioms QuatRnsE8FusedCore.garnerEvalCentered_split
+#print axioms QuatRnsE8FusedCore.garner_horner_intermediate_bounded
+#print axioms QuatRnsE8FusedCore.garner_horner_fits_int64
+#print axioms QuatRnsE8FusedCore.typeA_upper_bound
+#print axioms QuatRnsE8FusedCore.typeA_attained
+#print axioms QuatRnsE8FusedCore.typeB_upper_bound
+#print axioms QuatRnsE8FusedCore.typeB_attained
+#print axioms QuatRnsE8FusedCore.conway_sloane_shell1_exact_240
+#print axioms QuatRnsE8FusedCore.typeB_zero_lut_shift_bijection
+#print axioms QuatRnsE8FusedCore.typeA_pair_index_bijection
+#print axioms QuatRnsE8FusedCore.null240_exchange_monotonicity
+#print axioms QuatRnsE8FusedCore.e8_conway_sloane_exact_op_and_wire_budget
