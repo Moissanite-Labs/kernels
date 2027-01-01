@@ -24,7 +24,7 @@ The modeled fused arithmetic intensity is higher if the stated traffic estimate 
 
 Thus fused `ozaki_k6` performs `21 * 4.295 = 90.19 GFLOP` over `140 MiB` HBM traffic = **`644 FLOP/Byte`**, sitting **`3.2x` above** GA104M's compute-roofline ridge point (`~200 FLOP/Byte` at `~50` to `~65 TFLOP/s` sustained laptop FP16-TC and `~250` to `~350 GB/s` GDDR6).
 
-At `50` to `65 TFLOP/s` compute-bound FP16-TC, `90.19 GFLOP` requires only `1.39` to `1.80 ms` (plus `0.36` to `0.51 ms` for the single `128 MiB` write) = **`~1.8` to `~2.3 ms` (`7.2x` to `9.2x` faster than FP64 `16.54 ms`)**, NOT the measured `6.34 ms` (`14.2 TFLOP/s`, `2.61x`).
+Under the assumed sustained `50` to `65 TFLOP/s` compute-bound FP16-TC, `90.19 GFLOP` requires only `1.39` to `1.80 ms` (plus `0.36` to `0.51 ms` for the single `128 MiB` write) = **`~1.8` to `~2.3 ms` (model prediction of `7.2x` to `9.2x` relative to FP64 `16.54 ms`)**, NOT the measured `6.34 ms` (`14.2 TFLOP/s`, `2.61x`).
 
 ### 1.2 T1 Peel (Prototype / Capacity / Bug Split): Why the Prototype Hit `14.2 TFLOP/s` Instead of `50+ TFLOP/s`
 
@@ -50,9 +50,9 @@ At `50` to `65 TFLOP/s` compute-bound FP16-TC, `90.19 GFLOP` requires only `1.39
 
 ### 1.4 T3 Peel (Topology Inversion Flip): Online Flash-Ozaki Attention
 
-Inverting the materialised `Q K^T -> HBM S -> HBM P -> HBM P_slices -> P V` dataflow into a FlashAttention-2 online register-tiled loop keeps `S_tile` (`64 x 64`, `32 KiB`) and `P_tile` in SRAM/registers, executing `glibc244`-verified binary64 `exp`/online rescaling and register-level Ozaki slicing of `P_tile` with **zero `N x N` HBM materialisation**.
+An unimplemented proposal to invert the materialised `Q K^T -> HBM S -> HBM P -> HBM P_slices -> P V` dataflow into a FlashAttention-2 online register-tiled loop would keep `S_tile` (`64 x 64`, `32 KiB`) and `P_tile` in SRAM/registers, using binary64 `exp`/online rescaling (runtime library not verified) and register-level Ozaki slicing of `P_tile` with **zero `N x N` HBM materialisation**.
 
-Total attention HBM traffic at `N = 4096, d = 128` collapses from `~1.5 GiB` to `~24 MiB` (`62x` reduction), erasing both the `4.37 ms` softmax wall and the `192 MiB` L2 thrash.
+The modeled total attention HBM traffic at `N = 4096, d = 128` would fall from `~1.5 GiB` to `~24 MiB` (`62x` reduction), if the assumptions hold; the effects on the measured softmax time and cache traffic remain untested.
 
 ### 1.5 T4 Conditional roofline estimate for G2 (`SM_86` Compute-Ratio Ceiling)
 
@@ -68,7 +68,7 @@ This gives **`~18x` to `~22x` (`k=4`), `~12x` to `~14.5x` (`k=5`), and `~8.5x` t
 
 - **T1 (pure compiler/unrolling defect, candidate explanation):** when `d = 64`, `K_pad == BK` set `SINGLE_K = True` (`ozaki_rns_attention_sm86.py:783`), executing 21 straight-line unrolled `tl.load`/`tl.dot` blocks with no scoping `for k0` loop.
 
-  Triton 3.9's scheduler hoisted live tiles across unrolled blocks, exceeding GA104's `255` 32-bit registers/thread ceiling (`65,536` regs/SM) and spilling accumulators into local memory (`3.2x` slowdown despite `2x` fewer FLOPs). At `d = 128`, `SINGLE_K = False` kept `a_blk`/`b_blk` live ranges scoped inside `for k0`, avoiding spills completely.
+  One unprofiled hypothesis is that Triton 3.9's scheduler hoisted live tiles across unrolled blocks, potentially exceeding the register budget and spilling accumulators into local memory. The scoped loop at `d = 128` may reduce such spills. No register or spill profile is committed, so the cause remains unverified.
 
 - **T2/T3/T4 check:** no physical or mathematical barrier is established at d=64; removing the `SINGLE_K` branch (or iterating `s` via a runtime loop rather than `tl.static_range`) might reduce spills; not tested.
 
@@ -86,7 +86,7 @@ This gives **`~18x` to `~22x` (`k=4`), `~12x` to `~14.5x` (`k=5`), and `~8.5x` t
 
   At `d = 64`, `72 > 64`, so **CRT alone executes MORE FP64 FMAs than the entire FP64 `Q K^T` GEMM** (operation-count ratio, not timing). At `d = 128`, `72 / 128 = 56.3%` of FP64 GEMM's FP64 op count is consumed in CRT before INT8 GEMMs or HBM traffic, an arithmetic ratio, not an independently measured timing ceiling.
 
-  Only when `K >> 72 * (1 + overhead) ~ 512` to `1024` (such as square `1024^3` GEMM) does `O(N^2)` CRT amortise below FP64. An escape hatch via T2 basis swap exists: implementing 141-bit CRT reconstruction entirely in full-rate `uint32`/`uint64` PTX multi-word integer arithmetic instead of FP64 limbs removes the `1/64` FP64 bottleneck by `32x`, unlocking `> 5x` `rns62` even at `d = 128`.
+  Only when `K >> 72 * (1 + overhead) ~ 512` to `1024` (such as square `1024^3` GEMM) does `O(N^2)` CRT amortise below FP64. A proposed basis swap using integer arithmetic in place of the FP64 limbs is unimplemented and untested; the operation count does not establish an achieved speedup.
 
 ## 4. Unexpected Result 4: `hybrid_rns62` Beating Full-Width `rns62_full` by `2.85x` to `4.09x` at `cond = 10^{10}` (`8.73e-15` vs `2.49e-14`) and `1.22e7x` Over Hardware FP64
 

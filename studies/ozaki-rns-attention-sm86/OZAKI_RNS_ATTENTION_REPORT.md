@@ -150,9 +150,9 @@ No cherry-picking: exact honest overhead when no outliers exist.
 | `ozaki_k3` (6 GEMMs) | `10^6` (`1.53e-3`, `4.1%` flips) | `10^9` (`0.34`, `99.8%` flips) | `10^6` (`4.1%` flips) |
 | `ozaki_k4` (10 GEMMs) | `10^9` (`1.37e-3`, `3.7%` flips) | `> 10^{10}` (`1.86e-2` at `10^{10}`) | `10^9` (`3.7%` flips) |
 | `ozaki_k5` (15 GEMMs) | `> 10^{10}` (`2.56e-5` at `10^{10}`) | `> 10^{10}` | `> 10^{10}` (`0.1%` at `10^{10}`) |
-| `ozaki_k6` / `hybrid_rns62` | **`> 10^{10}`** (`<= 1.25e-7` vs FP64; `<= 9.9e-15` exact) | **`> 10^{10}`** | **`> 10^{10}` (`0.0%` flips)** |
+| `ozaki_k6` / `hybrid_rns62` | **`> 10^{10}`** (`<= 1.25e-7` vs FP64; `<= 9.9e-15` vs the reference) | **`> 10^{10}`** | **`> 10^{10}` (`0.0%` flips)** |
 
-**Operational routing policy:** Use standard FP16/BF16 for `kappa <= 10`, strict FP32 (`1.60 ms`, `1.09x` FP16) for `10 < kappa <= 10^4`, `ozaki_k4` (`4.31x` faster than FP64 on `Q K^T`) for `10^4 < kappa <= 10^6`, `ozaki_k5`/`ozaki_k6` (`2.61x` to `3.26x` faster than FP64 on `Q K^T`) for `10^6 < kappa <= 10^8`, and `hybrid_rns62` when exact recovery beyond FP64 precision is needed at `kappa >= 10^9`.
+**Operational routing policy:** Use standard FP16/BF16 for `kappa <= 10`, strict FP32 (`1.60 ms`, `1.09x` FP16) for `10 < kappa <= 10^4`, `ozaki_k4` (`4.31x` faster than FP64 on `Q K^T`) for `10^4 < kappa <= 10^6`, `ozaki_k5`/`ozaki_k6` (`2.61x` to `3.26x` faster than FP64 on `Q K^T`) for `10^6 < kappa <= 10^8`, and `hybrid_rns62` for lower error than FP64 in the archived high-condition cases at `kappa >= 10^9`.
 
 ## 6. Forensics Diagnosis: Why Kill Gate G2 (`>= 5x` for `k = 4..6`) Was Falsified on `SM_86`
 
@@ -168,7 +168,7 @@ Rather than hiding or tuning away the G2 falsification, the archive suggests can
 
 4. **Triton Unrolling Register-Spill Cliff at `d = 64` (`SINGLE_K = True`):** Surprisingly, `ozaki_k6` at `N = 4096, d = 64` (`2.15 GFLOP`) took `20.23 ms` (`0.45x` FP64), **`3.2x` slower than `d = 128` (`6.34 ms`, twice the FLOPs!)**.
 
-   When `SINGLE_K = True`, Triton fully unrolled all 21 straight-line `tl.load`/`tl.dot` blocks without a scoping `for k0` loop, hoisting loads and overflowing the 255-register/thread `SM_86` budget into local memory. Keeping a runtime `k0` loop (`d = 128`) eliminated spilling completely.
+   One unprofiled explanation for the observed slowdown is that the unrolled blocks may increase register pressure and spills, while the runtime `k0` loop may reduce them. No register/spill profile establishes this causal claim.
 
 5. **`O(N^2)` CRT Amortisation Deficit for `rns62` on Shallow Attention:** In prior square-GEMM (`1024^3`) tests, `rns62` beat FP64 by `2.57x` because `O(N^2)` CRT reconstruction was amortised over `K = 1024`.
 

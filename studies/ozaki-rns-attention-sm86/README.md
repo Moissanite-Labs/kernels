@@ -32,7 +32,7 @@ The audit identifies candidate prototype bottlenecks; it does not establish thei
 | `RTX3080_OZAKI_RNS_ATTENTION_RECEIPT.json` | Original historical GPU receipt (G3 PASS was hard-coded, not a test); measurements not replayed |
 | `verify_ozaki_rns_attention.py` | Zero-shared-code independent CPU verifier (pure standard library, no GPU needed) |
 | `OZAKI_RNS_ATTENTION_REPORT.md` | Full report: architecture, oracle calibration, all benchmark tables, forensics |
-| `FALSE_BEDROCK_AUDIT.md` | Four-level false-bedrock audit of four unexpected results, with depth-2 targets |
+| `FALSE_BEDROCK_AUDIT.md` | Four-level false-bedrock audit of four unexpected results |
 | `SHA256SUMS.txt` | SHA-256 seals over every file in this directory |
 
 ## Verifying
