@@ -1,0 +1,20 @@
+import PcDagPhaseE8Core
+
+#print axioms PcDagPhaseE8Core.parity8_xor8
+#print axioms PcDagPhaseE8Core.even_sign_mask_iff
+#print axioms PcDagPhaseE8Core.even_sign_subgroup
+#print axioms PcDagPhaseE8Core.parity8_adjSwap
+#print axioms PcDagPhaseE8Core.repairEven8_is_even
+#print axioms PcDagPhaseE8Core.reorder_xor_nonclosure_witness
+#print axioms PcDagPhaseE8Core.cauchy_schwarz_sum_int
+#print axioms PcDagPhaseE8Core.paired_h64_half_energy_ceiling
+#print axioms PcDagPhaseE8Core.paired_h64_loss_and_repairs_exact
+#print axioms PcDagPhaseE8Core.pc_conservation_norm_core
+#print axioms PcDagPhaseE8Core.nilpotent_2x2_inverse
+#print axioms PcDagPhaseE8Core.sumSq1_closed_form
+#print axioms PcDagPhaseE8Core.unit_transport_pigeonhole_bound
+#print axioms PcDagPhaseE8Core.telescoping_skip_dag_same_function
+#print axioms PcDagPhaseE8Core.baoab_equals_heavy_ball_step
+#print axioms PcDagPhaseE8Core.rope_zero_gap_opposite_outputs
+#print axioms PcDagPhaseE8Core.swa_partial_truncation_support_change
+#print axioms PcDagPhaseE8Core.swa_endpoints_equal_support
