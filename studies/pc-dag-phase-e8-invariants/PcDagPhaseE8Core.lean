@@ -10,15 +10,14 @@ kernel-checked proofs, standard/empty axioms only) covering:
    one-off XOR-zero 64-label reorders.
 2. Cleared-denominator Cauchy-Schwarz least-squares energy bound, exact `1/2`
    isolated-outlier energy loss (and universal `≤ 1/2` ceiling) for paired
-   shared-scale `H64 ⊕ H64`, and exact zero-loss (`α = 1`) repair via `H128`
-   or null-code index `240`.
+   shared-scale `H64 ⊕ H64`, and constant-score saturation identities (no matrix, codec or lookup slot is formalized).
 3. Predictive Coding conservation algebraic core (`B⁻¹ = A⁻¹ P S`,
-   cleared-denominator `R * (‖A‖ * ‖A⁻¹‖) ≥ ‖F‖`), exact `2×2` nilpotent
+   conditional Nat inequality chain), exact `2×2` nilpotent
    counterexample (`J² = 0`, `(I - J)(I + J) = I`), unit-transport pigeonhole
    energy identity (`6 * ∑ k² = m(m+1)(2m+1) ≥ 2 m³`), exact telescoping
    same-function skip-DAG identity, and deterministic BAOAB = Heavy-Ball
    momentum elimination.
-4. Sequential RoPE zero-gap opposite-output witness (`Z_AB = Z_BA`, `N_AB = -N_BA`)
+4. Supplied-weight arithmetic identity (`Z_AB = Z_BA`, `N_AB = -N_BA`)
    and universal SWA partial-truncation support-change theorem
    (`∀ a b w, 0 < a → 0 < b → 0 < w → w < a + b → w - b ≠ min a w`).
 -/
@@ -242,8 +241,7 @@ theorem paired_h64_half_energy_ceiling (z : Nat → Int)
 /-- Exact `1/2` isolated-outlier energy loss for paired `H64 ⊕ H64` (8 active blocks
 of equal score `a`, 8 zero blocks, input squared energy `E = 8 a²`):
 retained fraction `α_x = (∑ z_i)² / (16 E) = 1/2` (cleared: `2 * S₁₆² = 16 * E`),
-and exact zero-loss (`α_x = 1`) repair via either `H128` (16 equal blocks `c`, `E = 16 c²`)
-or null-code index `240` (`k = 8` active subset, `S₈² = 8 * E`). -/
+and constant-score equalities for 16 equal scores or 8 active scores. These are score-level identities only: neither a transform nor a codec lookup is formalized. -/
 theorem paired_h64_loss_and_repairs_exact (a c : Int) :
     let zPaired : Nat → Int := fun i => if i < 8 then a else 0
     let zH128 : Nat → Int := fun _ => c
@@ -251,9 +249,9 @@ theorem paired_h64_loss_and_repairs_exact (a c : Int) :
     let eH128 : Int := sumInt 16 (fun i => zH128 i * zH128 i)
     -- (1) Paired H64 exact 1/2 energy retention (50% energy lost)
     2 * (sumInt 16 zPaired * sumInt 16 zPaired) = 16 * ePaired ∧
-    -- (2) H128 exact 100% energy retention (0% loss)
+    -- (2) Equal scores saturate the bound
     sumInt 16 zH128 * sumInt 16 zH128 = 16 * eH128 ∧
-    -- (3) Null-code index 240 (k=8 subset) exact 100% energy retention on paired H64
+    -- (3) Active equal-score subset saturates the bound
     sumInt 8 zPaired * sumInt 8 zPaired = 8 * ePaired := by
   dsimp only
   have hp1 : sumInt 16 (fun i => if i < 8 then a else 0) = 8 * a := by
@@ -281,7 +279,7 @@ theorem paired_h64_loss_and_repairs_exact (a c : Int) :
 /-- Cleared-denominator algebraic core of PC Conservation Theorem 1:
 for nonnegative norm bounds `normF, normBinv, normA, normAinv, normPS, R : Nat`
 satisfying `normBinv ≤ normAinv * normPS`, `normPS ≤ normA`, and `normF ≤ R * normBinv`,
-we obtain `normF ≤ R * (normA * normAinv)` (i.e., `‖F‖ ≤ R √κ(G)`). -/
+we obtain `normF ≤ R * (normA * normAinv)`. The norm hypotheses are assumed, not proved. -/
 theorem pc_conservation_norm_core
     (normF normBinv normA normAinv normPS R : Nat)
     (hsub : normBinv ≤ normAinv * normPS)
@@ -388,7 +386,7 @@ theorem baoab_equals_heavy_ball_step
 
 /-! ## Section 4: Sequential RoPE Zero-Gap Witness & Universal SWA Obstruction -/
 
-/-- Exact sequential RoPE zero-gap opposite-output witness:
+/-- Supplied-weight arithmetic zero-gap opposite-output witness (no rotations or attention are formalized):
 for any positive weights `w_pos > w_neg > 0` (representing `e^{+1} > e^{-1}`),
 the quarter-turn sequential banks `AB` and `BA` have identical body partitions
 `Z_A = Z_B = w_pos + w_neg` (zero `F_B - F_A` gap in BOTH orders!), yet strictly
@@ -412,8 +410,7 @@ for ANY two nonempty disjoint cartridge bodies of lengths `a > 0, b > 0` and
 ANY partial visible window `0 < w < a + b`, the number of visible `A` tokens
 under order `AB` (namely `(w - b)_+`, Nat truncated subtraction `w - b`) is
 STRICTLY DIFFERENT from the number of visible `A` tokens under order `BA`
-(namely `min a w`). Hence partial SWA truncation necessarily breaks universal
-attention-weight commutativity. -/
+(namely `min a w`). This is a visible-token-count statement, not a universal theorem of attention outputs. -/
 theorem swa_partial_truncation_support_change (a b w : Nat)
     (ha : 0 < a) (hb : 0 < b) (hw_pos : 0 < w) (hw_lt : w < a + b) :
     w - b ≠ min a w := by

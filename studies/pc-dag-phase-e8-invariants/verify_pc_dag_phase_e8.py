@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Standalone exact verifier for skip-DAG settling and 1.125-bit E8 codec rules.
+"""Standalone synthetic CPU checks for skip-DAG settling and 1.125-bit E8 codec rules.
 
 Pure Python standard library only (zero numpy/scipy, zero bare assert).
 Passes byte-identically under:
@@ -242,7 +242,7 @@ def suite_1_pc_conservation_and_frontiers() -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Suite 2: Skip-DAG Same-Function Identity, Pure-Stdlib Settling, & 3.56x BP
+# Suite 2: Skip-DAG Same-Function Identity and Pure-Stdlib Settling
 # ---------------------------------------------------------------------------
 
 def build_sparse_graph(n: int, mode: str) -> tuple[int, list[list[tuple[int, float]]], list[list[tuple[int, Fraction]]]]:
@@ -511,29 +511,20 @@ def suite_2_skip_dag_and_flop_accounting() -> dict:
     res_serial = settle_hb_pure(256, "sum_chain")
     res_skip = settle_hb_pure(256, "corrected_skip")
     res_unit = settle_hb_pure(256, "skip_unit")
+    res_tree = settle_hb_pure(256, "direct_mean")
+    require(res_tree["ticks"] == 30 and res_tree["edge_ops"] == 30600, "tree-only control changed")
     require(res_serial["ticks"] == 1964, f"expected 1964 serial ticks, got {res_serial['ticks']}")
     require(res_skip["ticks"] == 32, f"expected 32 corrected skip ticks, got {res_skip['ticks']}")
     require(res_unit["ticks"] == 2867, f"expected 2867 unit skip ticks, got {res_unit['ticks']}")
-
-    # 2C. Exact fixed-cost barrier check (zero-tick fixed charge > 3.5x backprop > 34.2/10)
-    bp_tf = Fraction("1.97")
-    tanpc_fixed = Fraction("0.98") + Fraction("5.16") + Fraction("0.89")
-    tanpc_total = Fraction("67.40")
-    dpc_fixed = Fraction("0.80") + Fraction("5.76") + Fraction("1.57")
-    dpc_total = Fraction("116.53")
-    require(tanpc_fixed / bp_tf > Fraction(356, 100), "TanPC fixed/BP <= 3.56")
-    require(tanpc_fixed > tanpc_total / 10, "zero-tick TanPC should block 10x speedup")
-    require(dpc_fixed / bp_tf > Fraction(412, 100), "DeltaPC fixed/BP <= 4.12")
 
     return {
         "exact_same_function_n": [16, 64, 256],
         "n256_serial": res_serial,
         "n256_corrected_skip": res_skip,
         "n256_skip_unit": res_unit,
-        "tick_speedup_ratio": str(Fraction(res_serial["ticks"], res_skip["ticks"])),
-        "fixed_tanpc_over_bp": f"{float(tanpc_fixed / bp_tf):.3f}",
-        "fixed_dpc_over_bp": f"{float(dpc_fixed / bp_tf):.3f}",
-        "zero_tick_blocks_10x_total_tanpc": True,
+        "n256_direct_mean": res_tree,
+        "serial_to_skip_tick_ratio": str(Fraction(res_serial["ticks"], res_skip["ticks"])),
+        "serial_to_skip_edge_op_ratio": str(Fraction(res_serial["edge_ops"], res_skip["edge_ops"])),
     }
 
 
@@ -746,14 +737,32 @@ def suite_4_paired_h64_defect_and_repairs() -> dict:
         alpha_h128 = (sum_z * sum_z) / Fraction(16)
         require(alpha_h128 == Fraction(1), f"H128 alpha != 1 at j={j}")
 
+    # Paired coordinates cancel in one half after H128, even though individual
+    # basis vectors spread over both halves. Use exact integer transform entries.
+    for j in range(64):
+        for sign in (-1,1):
+            transformed = [a+sign*b for a,b in zip(h128[j],h128[j+64])]
+            scores = []
+            for k in range(16):
+                chunk = tuple(transformed[8*k:8*k+8])
+                if all(v == 0 for v in chunk):
+                    scores.append(Fraction(0))
+                else:
+                    require(all(abs(v)==2 for v in chunk), "two-spike amplitude")
+                    require(tuple(v//2 for v in chunk) in type_b_set, "two-spike Type-B")
+                    scores.append(Fraction(1,2))
+            # Orthogonal H128: input norm squared 2.
+            require(sum(scores)**2 / (16*2) == Fraction(1,2), "two-spike half loss")
     return {
         "basis_vectors_checked": 128,
         "paired_H64_exact_alpha": "1/2",
         "paired_H64_exact_nmse": "1/2",
-        "H128_exact_alpha": "1",
-        "H128_exact_nmse": "0",
+        "H128_single_spike_exact_alpha": "1",
+        "H128_two_spike_exact_alpha": "1/2",
+        "H128_two_spike_inputs_checked": 128,
+        "H128_single_spike_ideal_radius_nmse": "0",
         "null_code_240_k_star": 8,
-        "null_code_240_exact_alpha": "1",
+        "ideal_zero_code_single_spike_alpha": "1",
     }
 
 
@@ -1031,9 +1040,9 @@ def suite_6_rope_swa_and_tree_valuations() -> dict:
 
     require(prime_powers_checked == 22, f"expected 22 prime powers, got {prime_powers_checked}")
     return {
-        "rope_zero_gap_opposite_outputs": True,
+        "rope_supplied_weight_witness_identity": True,
         "swa_obstruction_triples_checked": checked_triples,
-        "swa_1024_by_suffix": swa_1024,
+        "swa_supplied_formula_1024_by_suffix": swa_1024,
         "tree_prime_powers_verified": prime_powers_checked,
         "tree_priority_status": "unverified",
     }

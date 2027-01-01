@@ -1,6 +1,6 @@
 # Skip-DAG settling bounds and 1.125-bit E8 KV codec repairs
 
-This study packages exact math checks and machine-checked proofs for two kernel design problems: low-bit key-value (KV) cache compression with the 8-dimensional E8 sphere lattice, and fast local relaxation on networks with shortcut edges. It gives kernel engineers exact failure witnesses, fixed-byte repairs, and certified calibration constants that run on CPU with no model weights.
+This study packages exact math checks and machine-checked proofs for two kernel design problems: low-bit key-value (KV) cache compression with the 8-dimensional E8 sphere lattice, and fast local relaxation on networks with shortcut edges. It supplies finite arithmetic examples, isolated-spike ideal-codebook comparisons, and synthetic CPU controls, with no model weights.
 
 ## What this proves and checks
 
@@ -12,11 +12,13 @@ Averaging the shared scale across all 16 blocks drops half of the spike energy, 
 |---|---|---|
 | E8 Type-B sign stabilizer | Even-parity sign flips and coordinate swaps form the group `2^7 semidirect S_8` (order 5,160,960). Input signs break 0 of 512 chunks; output signs stay even by setting bit 7 to the XOR of bits 0 to 6. | `PcDagPhaseE8Core.lean`, `verify_pc_dag_phase_e8.py` |
 | Paired 64-wide E8 outlier loss | Sharing one radius across two 64-wide halves caps retained energy on any single-coordinate spike at 1/2 (exact 50% loss). | `paired_h64_half_energy_ceiling`, `paired_h64_loss_and_repairs_exact` |
-| Fixed-byte 1.125-bit repairs | One extra 128-wide butterfly stage (within homogeneous rotary or non-rotary segments) or reserving lookup slot 240 as a zero vector restores full energy retention (`alpha = 1`, zero squared error) at the same 18-byte footprint. | `paired_h64_loss_and_repairs_exact`, `verify_pc_dag_phase_e8.py` |
+| Isolated-spike ideal-codebook examples | H128 or an ideal reserved zero vector (slot 240 in the proposed format) retains the full energy for a single-coordinate spike, assuming an unquantized shared radius. On all 128 two-spike inputs e_j ± e_(j+64), H128 instead retains 1/2. This is not a general repair, and no rotary-segment or serialized codec implementation is tested. | Python Suite 4; Lean proves only score-level saturation identities. |
 | Certified Gaussian shrinkage | Exact rational simplex integration using Stormer's pi series brackets the 16-block Gaussian slope at `[0.68102157613605505264, 0.68102157613605505265]`, strictly above the hardcoded `0.6801` value by `0.00092158`. | `verify_pc_dag_phase_e8.py` (Suite 5) |
-| Frozen cache commutativity | Sequential rotary shifts can flip the attention output sign while keeping zero partition-energy gap (`F_B - F_A = 0`). Partial sliding-window truncation (`0 < w < a + b`) forces different visible token counts under reversal (`w - b != min(a, w)`). | `rope_zero_gap_opposite_outputs`, `swa_partial_truncation_support_change` |
-| Local relaxation conservation | Diagonal rescaling obeys `R * sqrt(kappa(G)) >= ||(I - J)^(-1)||_2`. On a matched 256-input sum, a contractive serial chain (`q = 1/2`) plus a binary mean tree settles in 32 heavy-ball steps against 1,964 for the serial chain, while the same tree on a unit-gain chain (`q = 1`) regresses to 2,867 steps. | `pc_conservation_norm_core`, `telescoping_skip_dag_same_function`, `verify_pc_dag_phase_e8.py` |
-| Fixed-cost floor for local settling | Non-relaxation work (forward pass, six-step gain estimation, and weight readout) already exceeds 3.56 times the cost of standard backpropagation, blocking a tenfold total speedup even at zero ticks unless gain estimation is cut. | `verify_pc_dag_phase_e8.py` (Suite 2) |
+| Supplied cache arithmetic witnesses | For the specified weights and values, equal partitions and opposite numerators follow algebraically. The sliding-window theorem compares visible-A token counts under order reversal. No general necessity theorem for merge rules or rotary implementation is proved. | Lean arithmetic identities; Python Suite 6 supplied formulas |
+| Local relaxation comparison | Matched 256-input mean task: serial 1,964 ticks / 1,001,640 edge-ops; corrected skip 32 / 48,960; tree-only 30 / 30,600; unit-gain skip 2,867 ticks. Serial-to-corrected-skip ratio 61.375 in ticks and about 20.46 in edge-ops; the tree alone is better. | Python Suite 2, floating-point iteration with exact same-function fixture checks |
+| Conditional arithmetic chain | The Lean conservation lemma composes three assumed Nat inequalities. Suite 1 checks a matrix inverse identity and example column norms, not a general norm-conservation theorem. | Lean conditional lemma, Python Suite 1 |
+
+The unsupported cost-floor calculation based on unprovenanced literals has been removed.
 
 ## Files
 
@@ -24,7 +26,7 @@ Averaging the shared scale across all 16 blocks drops half of the spike energy, 
 |---|---|
 | `PcDagPhaseE8Core.lean` | Standalone Lean 4.37.1 proofs importing only `Init` (18 public theorems, zero external libraries, zero warnings). |
 | `check_axioms.lean` | Prints the axiom dependencies of all 18 public theorems (standard axioms or empty only). |
-| `verify_pc_dag_phase_e8.py` | Pure Python 3 standard-library verifier covering all six suites with exact integers and fractions, zero bare `assert` nodes, and deterministic JSON output. |
+| `verify_pc_dag_phase_e8.py` | Pure Python 3 standard-library verifier covering six suites with exact integers/fractions and floating-point settling simulations, zero bare `assert` nodes, and deterministic JSON output. |
 | `SHA256SUMS.txt` | SHA-256 checksums for all tracked files in this directory. |
 
 ## Reproduction
@@ -53,6 +55,6 @@ sha256sum -c SHA256SUMS.txt
 
 ## Boundaries
 
-All Python and Lean checks run on synthetic inputs and exact rational identities on CPU, with no model weights or GPU timing claims. The lossless 1,964-to-32 step reduction holds on additive linear-telescoping tasks and does not automatically parallelize arbitrary nonlinear layers.
+All checks use synthetic CPU inputs. The exact identities, sampled floating-point iteration counts and operation-accounting fixtures are separate evidence. No wall-clock speedup, general nonlinear-layer result, deployed codec, or GPU/model-weight validation is claimed.
 
 The certified Gaussian constant `0.6810215761...` describes isotropic Gaussian vectors. Real KV distributions still need workload calibration before changing production temperature bias.
