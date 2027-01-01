@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exact Spin(6) and G2 silicon engine.
+"""Exact CPU Clifford and split-octonion arithmetic reference.
 
 Zero third-party dependencies. Integer arithmetic is the reference oracle.
 Matrix images use entries in {0, +1, -1}. Power-of-two reduction is a bitmask.
@@ -9,7 +9,7 @@ monomial basis is 8 times the identity, so the basis-change determinant is
 8^32 = 2^96. That is a unit modulo every odd prime, and unpack divides by 8.
 
 Cl(3,1) packs into 4 by 4 integer matrices. The gram matrix is 4 times the
-identity, so the determinant is 4^16 = 2^16. No square root of -1 is used.
+identity, so the determinant is 4^8 = 2^16. No square root of -1 is used.
 Unpack divides by 4. Both maps are ring homomorphisms over Z.
 
 Zorn elements are 8-tuples (a, u1, u2, u3, v1, v2, v3, b), the vector matrix
@@ -982,15 +982,14 @@ def g2_route(elem, steps):
 
 
 def s7_left(unit, payload):
-    """Left translation on the norm-1 set. This is the S^7 action, not a G2 element."""
+    """Left multiplication by a split-octonion unit (legacy function name). The real norm-one locus has signature (4,4), not S^7."""
     return zorn_mul(unit, payload)
 
 
 def discrete_router(payload, unit, word):
     """Route a payload by a normed left translation and then a G2 word.
 
-    G2 fixes the unit 1, so the left translation changes the S^7 coset and the
-    word moves inside the automorphism group. Norm multiplies by N(unit).
+    This composes left multiplication with a selected split-octonion automorphism. Norm multiplies by N(unit); no sphere or coset action is asserted.
     """
     return g2_route(s7_left(unit, payload), word)
 
@@ -1311,7 +1310,7 @@ def k_max_abs(radius: int, inner_width: int = 4) -> int:
 
     Each Zorn coordinate is a dot of length 4, so a batch of K products has
     inner width 4K. Radius 125 is the signed center of every odd prime up to
-    251. Radius 127 is full signed int8. Radius 255 is a uint8 coordinate
+    251. Radius 127 is symmetric [-127,127]; full signed int8 has radius 128. Radius 255 is a uint8 coordinate
     accumulated in signed int32 before the 0xFF mask.
     """
     require(radius >= 1 and inner_width >= 1, "bad absolute K bound")
@@ -1398,7 +1397,11 @@ def center_tuple(elem, prime: int):
 
 def rns_m8_product(left, right, prime: int):
     """One Cl(0,6) product modulo an odd prime, via an 8 by 8 matrix multiply."""
-    require(prime % 2 == 1, "M8 RNS prime must be odd")
+    require(isinstance(prime, int) and prime > 2 and prime % 2 == 1, "M8 RNS modulus must be an odd prime")
+    d = 3
+    while d * d <= prime:
+        require(prime % d != 0, "M8 RNS modulus must be an odd prime")
+        d += 2
     packed_l = mod_matrix(cl06_pack(left), prime)
     packed_r = mod_matrix(cl06_pack(right), prime)
     # Center the matrix entries so the int8 tile matches the signed accumulator.

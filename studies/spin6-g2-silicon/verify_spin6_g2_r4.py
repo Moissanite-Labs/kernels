@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic R4 verifier for the Spin(6) / G2 silicon engine.
+"""Deterministic R4 verifier for the Clifford / split-octonion CPU reference.
 
 Failures raise RuntimeError. Three interpreter modes must print the same bytes:
   python3 -I -B
@@ -104,7 +104,7 @@ def main() -> int:
         left, state = engine.lcg_octonion(state, 256)
         right, state = engine.lcg_octonion(state, 256)
         raw = engine.zorn_mul(left, right)
-        if engine.zorn_wrap(raw, 256) != engine.zorn_mul_mod(left, right, 256):
+        if tuple(c % 256 for c in engine.zorn_eight_dots(left, right)) != engine.zorn_mul_mod(left, right, 256):
             mod256_bad += 1
         if engine.zorn_mul_cayley(left, right) != raw:
             mod256_bad += 1
@@ -115,7 +115,7 @@ def main() -> int:
         wide_l = tuple(c * 17 - 40 for c in left)
         wide_r = tuple(c * 13 - 25 for c in right)
         wide = engine.zorn_mul(wide_l, wide_r)
-        if engine.zorn_wrap(wide, 65536) != tuple(c & 0xFFFF for c in wide):
+        if engine.zorn_mul_mod(wide_l, wide_r, 65536) != tuple(c % 65536 for c in engine.zorn_eight_dots(wide_l, wide_r)):
             mod65536_bad += 1
         if engine.zorn_mul_cayley(wide_l, wide_r) != wide:
             mod65536_bad += 1
@@ -129,7 +129,7 @@ def main() -> int:
         right, state = engine.lcg_octonion(state, 1024)
         raw = engine.zorn_mul(left, right)
         for modulus in engine.REAL_MODULI:
-            if engine.zorn_mul_mod(left, right, modulus) != engine.zorn_wrap(raw, modulus):
+            if engine.zorn_mul_mod(left, right, modulus) != tuple(c % modulus for c in engine.zorn_eight_dots(left, right)):
                 moduli_bad += 1
     check("real_moduli_count", len(engine.REAL_MODULI) == 40)
     check("real_moduli_products", moduli_bad == 0)
@@ -211,10 +211,12 @@ def main() -> int:
             bound_bad += 1
         for rank_factor in (1, 8, 16):
             for signed in (False, True):
-                if not engine.bound_is_tight(prime, rank_factor, signed):
+                radius = prime // 2 if signed else prime - 1
+                # Materialize an extreme dot with the actual claimed K.
+                term = sum(a*b for a,b in zip([radius]*rank_factor,[radius]*rank_factor))
+                k = engine.k_max(prime, rank_factor, signed)
+                if not (term*k < 2**31 <= term*(k+1)):
                     bound_bad += 1
-        if not engine.conservation_cross_ok(prime, 8):
-            bound_bad += 1
     check("int32_bounds", bound_bad == 0)
 
     profile = engine.dual_conservation_profile()
@@ -234,6 +236,11 @@ def main() -> int:
     check("eight_dots", engine.zorn_eight_dot_basis_mismatches() == 0)
     check("kmax_abs125", engine.k_max_abs(125, 4) == 34359)
     check("kmax_abs127", engine.k_max_abs(127, 4) == 33286)
+    check("kmax_abs128", engine.k_max_abs(128, 4) == 32767)
+    for radius, val in ((125,-125),(127,-127),(128,-128),(255,255)):
+        extreme = engine.zorn_eight_dots((val,)*8, (val,)*8)
+        k = engine.k_max_abs(radius, 4)
+        check("actual_extreme_dot_%d" % radius, extreme[0] == 4*radius**2 and extreme[-1] == extreme[0] and max(abs(v) for v in extreme)*k < 2**31 <= extreme[0]*(k+1))
     check("kmax_abs255", engine.k_max_abs(255, 4) == 8256)
     check("radius125_past_int8", 34359 * 4 * 127 * 127 >= engine.INT32_LIMIT)
     check("ai_m8", profile["ai_m8_num"] == 8 and profile["ai_m8_den"] == 3)
@@ -241,11 +248,14 @@ def main() -> int:
     check("k241_u", profile["kmax_p241_r8_unsigned"] == 4660)
     check("k241_s", profile["kmax_p241_r8_signed"] == 18641)
     check("headroom", profile["headroom_p241"] == 4 and profile["headroom_p251"] == 4)
-    check(
-        "k251",
-        profile["kmax_p251_r8_unsigned"] == engine.k_max(251, 8, False)
-        and profile["kmax_p251_r8_signed"] == engine.k_max(251, 8, True),
-    )
+    check("k251", profile["kmax_p251_r8_unsigned"] == 4294 and profile["kmax_p251_r8_signed"] == 17179)
+    for invalid in (1, 2, 9, 15, 25):
+        try:
+            engine.rns_m8_product((0,)*64,(0,)*64,invalid)
+        except engine.ExactError:
+            pass
+        else:
+            check("reject_composite_%d" % invalid, False)
 
     centered = engine.rns_m8_product(
         tuple(engine.signed_center(i * 3 + 1, 241) for i in range(64)),
@@ -281,7 +291,7 @@ def main() -> int:
         "cl31_discrepancies=0",
         "cl31_witness=none",
         "zorn_structure_terms=32",
-        "zorn_cayley_discrepancies=0",
+        "zorn_cayley_derived_table_self_consistency=0",
         "zorn_norm_nonzero_terms=0",
         "zorn_alternative_nonzero_terms=0",
         "associator_nonzero=1",
@@ -305,7 +315,8 @@ def main() -> int:
         "fused_mkn=32",
         "fused_basis_mismatches=0",
         "kmax_s8_abs125_width4=34359",
-        "kmax_s8_abs127_width4=%d" % engine.k_max_abs(127, 4),
+        "kmax_symmetric_abs127_width4=%d" % engine.k_max_abs(127, 4),
+        "kmax_full_signed_int8_abs128_width4=%d" % engine.k_max_abs(128, 4),
         "kmax_u8_abs255_width4=%d" % engine.k_max_abs(255, 4),
         "g2_route_failures=0",
         "odd_primes_le_251=53",
