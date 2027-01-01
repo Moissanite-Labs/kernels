@@ -1006,7 +1006,7 @@ def residue_matmul(algebra: str, left: list[list[tuple[int, ...]]], right: list[
 
 
 def admissible_primes(algebra: str, needed_bits: int, limit: int = 4000) -> list[int]:
-    """Smallest admissible primes whose product has more than needed_bits bits."""
+    """CPU oracle prime pool; the default limit 4000 is not an INT8 restriction."""
     pool = primes_up_to(limit)
     chosen: list[int] = []
     prod = 1
@@ -1405,6 +1405,8 @@ def check_matrix_bits(algebra: str, bits: int, n: int, rng: LCG) -> dict[str, ob
         "bits": bits,
         "N": n,
         "prime_count": len(primes),
+        "max_prime": max(primes),
+        "primes_above_251": sum(p > 251 for p in primes),
         "crt_bits": prod_bits,
         "entry_bound": bound,
         "max_result_abs": peak,

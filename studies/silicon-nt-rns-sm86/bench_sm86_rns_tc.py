@@ -354,6 +354,7 @@ def bench_case(torch, engine, algebra: str, n: int) -> dict:
         encode_ms, decode_ms = time_basis_transform(torch, engine, algebra, n, ALG_PRIME)
         report["basis_encode_ms"] = round(encode_ms, 4)
         report["basis_decode_ms"] = round(decode_ms, 4)
+        # One encode plus one decode only; not the transform cost of a product.
         report["basis_transform_ms"] = round(encode_ms + decode_ms, 4)
     return report
 
@@ -491,7 +492,7 @@ def bench_e8(torch, engine, n: int) -> dict:
             torch.mm(na, nb)
 
     naive_ms = time_cuda(torch, run_naive, warmup=0, iters=1)
-    # Low 8 bits of a few outputs must match the masked term schedule.
+    # CPU-only low-byte spot: compare two CPU computations, not GPU outputs.
     spot_gap = 0
     g = torch.Generator()
     g.manual_seed(n + 17)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline verifier for RECEIPT_GPU.json and bench_sm86_rns_tc.py.
 
-Checks the committed SM_86 tensor-core receipt without requiring CUDA or
+Checks internal fields of the archived SM_86 receipt, not the GPU measurements, without requiring CUDA or
 PyTorch: schema, zero integer and modular discrepancies, zero-byte VRAM
 teardown, uncontrolled-laptop timing labels, accumulator bounds, exact
 operation-collapse parity with algebraic_order_rns_engine.py, and absence of
@@ -85,13 +85,13 @@ def check_receipt(engine) -> list[str]:
         if acc > max_acc:
             max_acc = acc
         if alg == "e8_zorn_mod256":
-            check(row.get("mod256_spot_discrepancy") == 0, "mod256 spot discrepancy")
+            check(row.get("mod256_spot_discrepancy") == 0, "CPU-only mod256 spot discrepancy")
             check(row.get("fused_launches") == 26 and row.get("multiply_count") == 32, "e8 launch counts")
     expected_pairs = {(a, s) for a in EXPECTED_ALGEBRAS for s in EXPECTED_SIZES}
     check(seen_pairs == expected_pairs, "missing (algebra, N) benchmark pair")
 
     alg_checks = data.get("algebraic_gpu_checks", [])
-    check(len(alg_checks) == len(EXPECTED_ALGEBRAS), "expected 5 end-to-end GPU checks")
+    check(len(alg_checks) == len(EXPECTED_ALGEBRAS), "expected 5 untimed single-modulus algebra checks")
     seen_algs = set()
     for row in alg_checks:
         alg = row["algebra"]
@@ -100,7 +100,7 @@ def check_receipt(engine) -> list[str]:
         check(row.get("max_abs_integer_discrepancy") == 0, "algebraic check integer discrepancy")
         check(row.get("mod_p_mismatches") == 0, "algebraic check modular mismatch")
         check(int(row["entries"]) == int(row["N"]) * int(row["N"]), "algebraic check entry count")
-    check(seen_algs == set(EXPECTED_ALGEBRAS), "missing end-to-end algebraic GPU check")
+    check(seen_algs == set(EXPECTED_ALGEBRAS), "missing untimed single-modulus algebra check")
 
     return [
         "schema %s" % data["schema"],
