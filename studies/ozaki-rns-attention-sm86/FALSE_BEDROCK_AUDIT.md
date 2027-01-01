@@ -1,6 +1,6 @@
 # False-Bedrock Audit: Ozaki FP16-TC and RNS-CRT Attention on `SM_86`
 
-**Scope and custody:** CPU-only (`CUDA_VISIBLE_DEVICES=""`), zero additional GPU runs (preserving the 1-pass silicon budget). Every claim below cites primary artefacts in this directory (`file:line`), sieved through a mandatory four-level false-bedrock audit:
+**Scope and custody:** CPU-only (`CUDA_VISIBLE_DEVICES=""`), zero additional GPU runs (preserving the 1-pass silicon budget). Historical interpretations below reference archived artefacts in this directory (`file:line`), sieved through a mandatory four-level false-bedrock audit:
 
 - **T1 (Prototype / Capacity / Bug Split):** implementation, compiler, scheduling, or memory-layout artefact.
 
@@ -20,7 +20,7 @@
 
 Single-GEMM cuBLAS FP16 (`0.34 ms`, `12.67 TFLOP/s`) is memory-bandwidth-bound writing a `32 MiB` output (`4.295 GFLOP / 34 MiB = 126 FLOP/Byte`, below the `~200 FLOP/Byte` ridge point on GA104M). Dividing `48.8x` by `21` erroneously assumes all `21` slice-pair GEMMs pay single-GEMM HBM output-write overhead.
 
-The true fused arithmetic intensity is higher. Our fused `ozaki_k6` kernel writes `S` (`128 MiB` FP64) **once**, whilst `Q_slices` (`6 MiB`) + `K_slices` (`6 MiB`) total only `12 MiB`.
+The modeled fused arithmetic intensity is higher if the stated traffic estimate holds. Our fused `ozaki_k6` kernel writes `S` (`128 MiB` FP64) **once**, whilst `Q_slices` (`6 MiB`) + `K_slices` (`6 MiB`) total only `12 MiB`.
 
 Thus fused `ozaki_k6` performs `21 * 4.295 = 90.19 GFLOP` over `140 MiB` HBM traffic = **`644 FLOP/Byte`**, sitting **`3.2x` above** GA104M's compute-roofline ridge point (`~200 FLOP/Byte` at `~50` to `~65 TFLOP/s` sustained laptop FP16-TC and `~250` to `~350 GB/s` GDDR6).
 
@@ -54,23 +54,23 @@ Inverting the materialised `Q K^T -> HBM S -> HBM P -> HBM P_slices -> P V` data
 
 Total attention HBM traffic at `N = 4096, d = 128` collapses from `~1.5 GiB` to `~24 MiB` (`62x` reduction), erasing both the `4.37 ms` softmax wall and the `192 MiB` L2 thrash.
 
-### 1.5 T4 True-Bedrock Certificate for G2 (`SM_86` Compute-Ratio Ceiling)
+### 1.5 T4 Conditional roofline estimate for G2 (`SM_86` Compute-Ratio Ceiling)
 
-Once T1 (`3.5x` reload + `42` `F2I` stalls), T2 (wide-`K` / INT8-TC), and T3 (online Flash-Ozaki) are removed, the **true irreducible T4 hardware bound** on consumer Ampere (`SM_86`, nominal `256:1` FP16-TC:FP64 and `512:1` INT8-TC:FP64 peak; `~180` to `~220:1` sustained mobile FP16-TC:FP64) for `T = k(k+1)/2` triangular FP16-TC GEMMs is `S_max_T4(k) = R_sustained / (k(k+1)/2)`.
+Once T1 (`3.5x` reload + `42` `F2I` stalls), T2 (wide-`K` / INT8-TC), and T3 (online Flash-Ozaki) are removed, the **conditional model assuming sustained rates (not a verified bound)** on consumer Ampere (`SM_86`, nominal `256:1` FP16-TC:FP64 and `512:1` INT8-TC:FP64 peak; `~180` to `~220:1` sustained mobile FP16-TC:FP64) for `T = k(k+1)/2` triangular FP16-TC GEMMs is `S_max_T4(k) = R_sustained / (k(k+1)/2)`.
 
 This gives **`~18x` to `~22x` (`k=4`), `~12x` to `~14.5x` (`k=5`), and `~8.5x` to `~10.5x` (`k=6`)**.
 
-**Conclusion:** G2 (`>= 5x` vs FP64 for `k = 4..6`) was **falsified for our unfused `Q K^T` / softmax / `P V` prototype (T1/T3 bound)**, NOT by an impossibility theorem on `SM_86`. It remains physically achievable (`7x` to `12x` predicted) under a T2+T3 depth-2 online Flash-Ozaki INT8/FP16-TC kernel.
+**Conclusion:** G2 (`>= 5x` vs FP64 for `k = 4..6`) was **falsified for our unfused `Q K^T` / softmax / `P V` prototype (T1/T3 bound)**, NOT by an impossibility theorem on `SM_86`. The model predicts 7–12x (unmeasured) under a T2+T3 depth-2 online Flash-Ozaki INT8/FP16-TC kernel.
 
 ## 2. Unexpected Result 2: `3.2x` Speed Inversion at `d = 64` vs `d = 128` (`20.23 ms` vs `6.34 ms` for Half the FLOPs)
 
 - **Primary anchors:** `OZAKI_RNS_ATTENTION_REPORT.md` Section 6; `ozaki_rns_attention_sm86.py:668-676,775-788`; `RTX3080_OZAKI_RNS_ATTENTION_RECEIPT.json` (`N = 4096, d = 64` `ozaki_k6 qk_ms = 20.227 ms` vs `d = 128` `6.284 ms`).
 
-- **T1 (pure compiler/unrolling defect, certified `T1_BUG`):** when `d = 64`, `K_pad == BK` set `SINGLE_K = True` (`ozaki_rns_attention_sm86.py:783`), executing 21 straight-line unrolled `tl.load`/`tl.dot` blocks with no scoping `for k0` loop.
+- **T1 (pure compiler/unrolling defect, candidate explanation):** when `d = 64`, `K_pad == BK` set `SINGLE_K = True` (`ozaki_rns_attention_sm86.py:783`), executing 21 straight-line unrolled `tl.load`/`tl.dot` blocks with no scoping `for k0` loop.
 
   Triton 3.9's scheduler hoisted live tiles across unrolled blocks, exceeding GA104's `255` 32-bit registers/thread ceiling (`65,536` regs/SM) and spilling accumulators into local memory (`3.2x` slowdown despite `2x` fewer FLOPs). At `d = 128`, `SINGLE_K = False` kept `a_blk`/`b_blk` live ranges scoped inside `for k0`, avoiding spills completely.
 
-- **T2/T3/T4 check:** zero physical or mathematical barrier exists at `d = 64`; removing the `SINGLE_K` branch (or iterating `s` via a runtime loop rather than `tl.static_range`) eliminates the spill entirely.
+- **T2/T3/T4 check:** no physical or mathematical barrier is established at d=64; removing the `SINGLE_K` branch (or iterating `s` via a runtime loop rather than `tl.static_range`) might reduce spills; not tested.
 
 ## 3. Unexpected Result 3: `rns62` Slowdown (`0.57x` FP64) on Attention vs `2.57x` Speedup on Square `1024^3` GEMM
 
@@ -82,9 +82,9 @@ This gives **`~18x` to `~22x` (`k=4`), `~12x` to `~14.5x` (`k=5`), and `~8.5x` t
 
   `_crt_reconstruct_kernel` executes `N_mod * N_digits = 18 * 4 = 72` FP64 FMAs per output element in limb accumulation plus `~24` FP64 ops for quotient subtraction, carry propagation, and triple-double collapse = **`~96` FP64 ops/element (`1.61 G` FP64 ops at `N = 4096`)** independent of `d`.
 
-- **T4 certified bedrock (algebraic `O(N^2)` vs `O(N^2 K)` CRT instruction floor):** for any `rns62` implementation reconstructing `N_mod = 18` moduli across `L = 4` base-`2^{38}` FP64 limbs without changing the limb arithmetic away from FP64, CRT reconstruction alone consumes `>= 72 N^2` FP64 FMAs regardless of inner dimension `d`, versus `N^2 d` FP64 FMAs for hardware FP64 GEMM.
+- **Implementation-specific count model (algebraic `O(N^2)` vs `O(N^2 K)` CRT instruction floor):** for any `rns62` implementation reconstructing `N_mod = 18` moduli across `L = 4` base-`2^{38}` FP64 limbs without changing the limb arithmetic away from FP64, CRT reconstruction alone consumes `>= 72 N^2` FP64 FMAs regardless of inner dimension `d`, versus `N^2 d` FP64 FMAs for hardware FP64 GEMM.
 
-  At `d = 64`, `72 > 64`, so **CRT alone executes MORE FP64 FMAs than the entire FP64 `Q K^T` GEMM** (strict upper bound `< 0.89x` FP64 even with zero-cost INT8 GEMM and zero HBM traffic). At `d = 128`, `72 / 128 = 56.3%` of FP64 GEMM's FP64 op count is consumed in CRT before INT8 GEMMs or HBM traffic, a **strict T4 ceiling `< 1.78x` (practically `< 0.8x`)**.
+  At `d = 64`, `72 > 64`, so **CRT alone executes MORE FP64 FMAs than the entire FP64 `Q K^T` GEMM** (operation-count ratio, not timing). At `d = 128`, `72 / 128 = 56.3%` of FP64 GEMM's FP64 op count is consumed in CRT before INT8 GEMMs or HBM traffic, an arithmetic ratio, not an independently measured timing ceiling.
 
   Only when `K >> 72 * (1 + overhead) ~ 512` to `1024` (such as square `1024^3` GEMM) does `O(N^2)` CRT amortise below FP64. An escape hatch via T2 basis swap exists: implementing 141-bit CRT reconstruction entirely in full-rate `uint32`/`uint64` PTX multi-word integer arithmetic instead of FP64 limbs removes the `1/64` FP64 bottleneck by `32x`, unlocking `> 5x` `rns62` even at `d = 128`.
 
@@ -92,25 +92,12 @@ This gives **`~18x` to `~22x` (`k=4`), `~12x` to `~14.5x` (`k=5`), and `~8.5x` t
 
 - **Primary anchors:** `OZAKI_RNS_ATTENTION_REPORT.md` Section 4; `ozaki_rns_attention_sm86.py:1135-1140,1264-1293`; `verify_ozaki_rns_attention.py:638-643`.
 
-- **T1 check:** verified zero-bug (`gpu_vs_indep_fraction_ozaki_k6_rel = 0.0`, `fault_word = 0`, 100% reproduced across `N = 64` exact `Fraction` and `N = 1024` 168-bit `rns84`).
+- **T1 check:** archived observations (`gpu_vs_indep_fraction_ozaki_k6_rel = 0.0`, `fault_word = 0`, archived comparisons across `N = 64` exact `Fraction` and `N = 1024` 168-bit `rns84`).
 
 - **T2 basis swap (single-scale lattice vs subspace direct sum `R^d = R^{|O|} + R^{|I|}`):** in `rns_encode_matrix`, one shared row exponent `row_exp = B - ceil(log2(||Q_i||_2))` quantises all `d` channels onto a single uniform lattice `Delta = 2^{-row_exp}`. At `cond = 10^{10}` (`alpha ~ 10^5 ~ 2^{16.6}`, `||Q_i||_2 ~ 2^{17.7}`), `row_exp = 62 - 18 = 44`, so `Delta = 2^{-44} = 5.68e-14`.
 
-  Outlier channels (`~2^{17}`) have IEEE-754 binary64 LSB `2^{17 - 52} = 2^{-35} >> 2^{-44}`, giving **zero quantisation error**. Semantic inlier channels (`~2^0`) have binary64 LSB `2^{-52} << 2^{-44}`, so they **truncate their bottom 8 bits**, injecting RMS error `sqrt((d - 4)/d) * (2^{-44} / sqrt(12)) ~ 2.5e-14` (matching measured `2.49e-14` on `d = 64` and `4.06e-14` on `d = 128`).
+  Outlier channels (`~2^{17}`) have IEEE-754 binary64 LSB `2^{17 - 52} = 2^{-35} >> 2^{-44}`, giving **zero quantisation error**. Semantic inlier channels (`~2^0`) have binary64 LSB `2^{-52} << 2^{-44}`, so they **truncate their bottom 8 bits**, with a uniform independent rounding model predicting absolute per-input RMS sqrt((64−4)/64) × 2^-44 / sqrt(12) ≈ 1.59e-14 for d=64, not 2.5e-14. This absolute input quantity is not comparable to relative output Frobenius error. No match or universal lower bound follows (grid-aligned inputs can have zero rounding error). The observed hybrid/full-width comparison is restricted to the archived condition and shapes.
 
-- **T4 certified information-theoretic bedrock (single-exponent dynamic-range floor):** for *any* single-row-exponent `B`-bit fixed-grid encoder (`rns62`, `rns84`, or fixed-shift Ozaki) applied to a vector with outlier-to-inlier ratio `R = max_{r in O} |x_r| / rms(x_I)`, whenever `R > 2^{B - 53}` (for `rns62`: `R > 2^9 = 512`, corresponding to `kappa > 2.6e5`),
+## 5. Limits of the archived diagnosis
 
-  single-exponent encoding incurs an irreducible inlier rounding floor `>= (1/2) R * 2^{-B}` (and `0` error on FP64 outliers).
-
-  Partitioning `R^d = R^{|O|} (+) R^{|I|}` (`detect_outlier_channels`) assigns independent scales to `O` and `I`, reducing the inlier quantisation floor strictly by factor `R` (from `2^{-44}` down to `2^{-50}` in `hybrid_rns62` with `inlier_k = 5`, and `2^{-60}` with `inlier_k = 6`).
-
-  This certifies why `hybrid_rns62` strictly dominates `rns62_full` by `2.85x` to `4.09x` at `cond = 10^{10}` and hardware FP64 by `1.22e7x`.
-
-## 5. Summary Sieve Table and Falsifiable Depth-2 Architecture Targets
-
-| Unexpected Finding | Initial Claim | Sieve Tag | Root Mechanism | Depth-2 Falsifiable Target |
-|---|---|---|---|---|
-| **G2 falsified (`2.61x` QK, `1.64x` total at `k=6`)** | `48.8/21 = 2.3x` roofline ceiling | **`FALSE_BEDROCK_SUSPECT` -> `T1/T3` bound** | `644 FLOP/B` IS compute-bound (`T4` ceiling `~8.5` to `~10.5x`); prototype bottlenecked by `3.5x` slice reloads, `42` `F2I` stalls, `4.37 ms` softmax, `192 MiB` L2 spill | **Depth-2A (online Flash-Ozaki INT8-TC):** wide-`K` diagonal INT8-TC (`K_d=(d+1)d_head`, `0` `F2I`) + online Flash softmax; **kill gate:** `>= 6.0x` end-to-end vs FP64 at `N=4096, d=128` (`<= 6.3 ms`) with `<= 1e-9` err at `cond=10^7` |
-| **`d = 64` `3.2x` slower than `d = 128` (`20.23` vs `6.34 ms`)** | Unroll register spill | **`T1` certified bug** | `SINGLE_K=True` unrolled 21 blocks without loop scope, spilling `> 255` regs/thread | Removing `SINGLE_K` fast path restores `<= 3.5 ms` (`>= 2.6x` FP64) at `N=4096, d=64` |
-| **`rns62` `0.57x` FP64 on attention (`28.94 ms`)** | `O(N^2)` CRT amortisation deficit | **`T4` certified bedrock (for FP64-limb CRT)** | `72 N^2` FP64 FMAs in CRT exceeds `64 N^2` (`d=64`) and consumes `56%` of `128 N^2` (`d=128`) | **Depth-2B (integer-limb CRT via T2 swap):** replace 4 FP64 limbs with `uint32`/`uint64` PTX multi-word CRT (`32x` faster ALU on `SM_86`); **kill gate:** `>= 3.0x` vs FP64 at `N=4096, d=128` |
-| **`hybrid_rns62` beats `rns62_full` by `2.85x` to `4.09x` at `10^{10}`** | Cross-channel scale separation | **`T4` certified information-theoretic bedrock** | Single-exponent floor `0.5 * R * 2^{-B}` hits inliers once `R > 2^{B-53}` (`512` for `rns62`); `O (+) I` removes factor `R` | Pairing `hybrid_rns62` (`rns62` on `O` + `ozaki_k6` on `I`) hits `< 5e-16` at `cond = 10^{10}` (`> 2e8x` better than HW FP64) |
+The original 48.8/21 ceiling is rejected, but the replacement roofline estimate is conditional on assumed sustained rates. The 72 N² FMA count describes the stated CRT implementation, not an algorithm-independent performance limit. Register spill and scale-separation explanations are hypotheses, not independently profiled causal results. No further GPU execution or architectural performance is certified by this audit.

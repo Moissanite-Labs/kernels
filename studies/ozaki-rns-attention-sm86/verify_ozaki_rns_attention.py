@@ -475,7 +475,7 @@ def verify_pillar_3_glibc244_softmax() -> dict[str, Any]:
     }
     check(cuda_vals["hypot"] == F(189, 100), "P3 CUDA hypot mismatch")
 
-    # Exact rational worst-case relative error bound for max-shifted binary64 softmax
+    # Conditional rational relative error bound for max-shifted binary64 softmax
     delta_exp = exp_u_mult * U_F64
     softmax_bounds: dict[str, float] = {}
     for seq_len in (512, 1024, 2048, 4096):
@@ -665,12 +665,13 @@ def verify_pillar_5_receipt(receipt_path: str) -> dict[str, Any]:
         "teardown_vram_allocated_bytes": nvml["teardown_vram_allocated_bytes"],
         "peak_vram_mib": nvml["peak_vram_mib"],
         "negative_controls_count": len(rec["negative_controls"]),
-        "kill_gate_verdicts": {
+        "archived_gate_labels_not_recomputed": {
             "G1": rec["kill_gates"]["G1_accuracy_recovery_cond1e7"]["verdict"],
             "G2": rec["kill_gates"]["G2_ampere_speedup_vs_fp64"]["verdict"],
-            "G3": rec["kill_gates"]["G3_crossover_kappa_and_honest_null_overhead"]["verdict"],
+            "G3": "MEASUREMENT_ONLY (original archive label was not a computed verdict)",
         },
         "hex_witness_reverification": witness_checks,
+        "scope": "Two 8x8 output corners, selected receipt flags/tags only; no full benchmark, GPU replay, crossover, power or verdict verification",
     }
 
 

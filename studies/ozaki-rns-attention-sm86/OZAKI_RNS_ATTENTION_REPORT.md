@@ -2,9 +2,9 @@
 
 ## 1. Executive Summary and Kill-Gate Verdicts
 
-This report evaluates whether braiding **Ozaki FP16-Tensor-Core split matrix multiplication** (`k = 3, 4, 5, 6` mantissa slices) and **INT8-Tensor-Core Residue Number System / Chinese Remainder Theorem (`rns62`) exact accumulation** eliminates catastrophic outlier cancellation in long-context attention (`Q K^T` and `P V`).
+This report evaluates whether braiding **Ozaki FP16-Tensor-Core split matrix multiplication** (`k = 3, 4, 5, 6` mantissa slices) and **INT8-Tensor-Core Residue Number System / Chinese Remainder Theorem (`rns62`) exact accumulation of quantized integers** eliminates catastrophic outlier cancellation in long-context attention (`Q K^T` and `P V`).
 
-The braid pairs these kernels with a **`glibc244.pdf`-verified safe binary64 softmax** (`CUDA 13.3 exp <= 0.928 ULP < 1.00 ULP`).
+The braid pairs these kernels with a max-shifted binary64 softmax with a conditional error calculation using the observed CUDA 13.3 ULP table. The archived run records torch 2.15.0+cu132; actual CUDA runtime version is unknown, and the observed maximum is not a proven bound.
 
 The target hardware is a real **NVIDIA GeForce RTX 3080 Laptop GPU (`SM_86`, 8 GiB VRAM)**, whose FP64 pipeline runs at `1/64` rate, and the question includes whether the braided kernels outperform it.
 
@@ -12,9 +12,9 @@ Across 96 multi-seed main benchmark configurations (`seq_len` in `{512, 1024, 20
 
 | Kill Gate | Criterion | Verdict | Measured Silicon Evidence (`RTX 3080 SM_86`, 3 seeds) |
 |---|---|---|---|
-| **G1: Accuracy Recovery** | At `cond = 10^7`, where BF16/FP16 collapse (`rel_err > 1e-1` or `NaN` / flips `> 20%`) and FP32 loses digits, achieve `<= 1e-9` rel. err and `0%` top-5 rank flips vs FP64. | **PASS** | BF16 (`min rel_err = 0.220`, `99.1%` top-5 flips), FP16 (`min 0.220`, up to `23.0` / `99.8%` flips), TF32 (`17.9`, `99.5%` flips), FP32-strict (`0.148`, `96.5%` flips) all collapse. **`ozaki_k6` (`max 1.255e-10`), `hybrid_rns62` (`max 1.215e-10`), and `rns62_full` (`max 1.215e-10`) all clear `<= 1e-9` with `0.00%` top-1 and `0.00%` top-5 rank flips across every tested shape and seed**, and against exact rational/`rns84` oracles all three are `4.6x` to `128,713x` *more accurate than hardware FP64 itself*. |
-| **G2: Consumer Ampere Speedup vs FP64** | On `seq_len = 2048..4096`, Ozaki FP16-TC (`k = 4..6`) achieves `>= 5x` wall-clock speedup over FP64. | **FALSIFIED** | Only `ozaki_k3` (6 TC GEMMs) clears `5x` on `Q K^T` (`5.94x` mean at `N=4096, d=128`; `6.27x` peak at `N=2048, d=128`). For `k = 4, 5, 6` at `N=4096, d=128`, `Q K^T` reaches **`4.31x`, `3.26x`, and `2.61x`** (`2.47x`, `2.00x`, and `1.64x` end-to-end). Roofline analysis (Section 6) proves this is a physical silicon ceiling: raw cuBLAS FP16 is only `48.8x` faster than FP64 at `d=128`, capping 21-GEMM `k=6` at `~2.3x` to `~3.0x` despite our fused Triton kernel running `1.14x` faster per slice-pair than standalone cuBLAS FP16. |
-| **G3: Honest Crossover `kappa*` and Null Overhead** | Pinpoint exact `kappa*` where Ozaki/RNS overtakes low precision and report honest overhead on matched well-conditioned null (`kappa ~ 10`). | **PASS** | Exact `1e-3` error crossovers (`N=2048, d=128`): BF16 `10^1`, FP16/TF32 `10^2`, FP32-strict `10^5`, `ozaki_k3` `10^6`, `ozaki_k4` `10^9`, and `ozaki_k5`/`ozaki_k6`/`hybrid_rns62` never cross up to `10^{10}`. On the well-conditioned null (`N=4096, d=128`), `ozaki_k6` costs `15.83x` FP16 (`16.33x` TF32, `14.43x` FP32) whilst saving `1.64x` over FP64; `hybrid_rns62` auto-detects `0` outlier channels and runs at `13.17x` FP16 (`1.97x` faster than FP64). |
+| **G1: Accuracy Recovery** | At `cond = 10^7`, where BF16/FP16 collapse (`rel_err > 1e-1` or `NaN` / flips `> 20%`) and FP32 loses digits, achieve `<= 1e-9` rel. err and `0%` top-5 rank flips vs FP64. | **PASS** | BF16 (`min rel_err = 0.220`, `99.1%` top-5 flips), FP16 (`min 0.220`, up to `23.0` / `99.8%` flips), TF32 (`17.9`, `99.5%` flips), FP32-strict (`0.148`, `96.5%` flips) all collapse. **`ozaki_k6` (`max 1.255e-10`), `hybrid_rns62` (`max 1.215e-10`), and `rns62_full` (`max 1.215e-10`) all clear `<= 1e-9` with `0.00%` top-1 and `0.00%` top-5 rank flips across every tested shape and seed**, against FP64. See Section 4 for limited, seed-101 reference comparisons. |
+| **G2: Consumer Ampere Speedup vs FP64** | On `seq_len = 2048..4096`, Ozaki FP16-TC (`k = 4..6`) achieves `>= 5x` wall-clock speedup over FP64. | **FALSIFIED** | Only `ozaki_k3` (6 TC GEMMs) clears `5x` on `Q K^T` (`5.94x` mean at `N=4096, d=128`; `6.27x` peak at `N=2048, d=128`). For `k = 4, 5, 6` at `N=4096, d=128`, `Q K^T` reaches **`4.31x`, `3.26x`, and `2.61x`** (`2.47x`, `2.00x`, and `1.64x` end-to-end). Across the full N=2048/4096 window, mean QK speedups are 3.07x / 2.12x / 1.50x, minima 1.86x / 0.98x / 0.43x; end-to-end minima 1.35x / 0.97x / 0.59x. The original roofline ceiling was rejected by the audit; replacement estimates are conditional predictions. |
+| **G3: Honest Crossover `kappa*` and Null Overhead** | Report sampled error-threshold crossings and matched well-conditioned null overhead. | **MEASUREMENT ONLY** | Sampled first `1e-3` error crossings (`N=2048, d=128`): BF16 `10^1`, FP16/TF32 `10^2`, FP32-strict `10^5`, `ozaki_k3` `10^6`, `ozaki_k4` `10^9`, and `ozaki_k5`/`ozaki_k6`/`hybrid_rns62` never cross up to `10^{10}`. On the well-conditioned null (`N=4096, d=128`), `ozaki_k6` costs `15.83x` FP16 (`16.33x` TF32, `14.43x` FP32) whilst saving `1.64x` over FP64; `hybrid_rns62` auto-detects `0` outlier channels and runs at `13.17x` FP16 (`1.97x` faster than FP64). |
 
 ## 2. Braided Kernel Architecture
 
@@ -32,13 +32,13 @@ Our fused Triton implementation (`ozaki_rns_attention_sm86.py`) eliminates **all
 
 2. **Exact Diagonal Grouping in Full-Rate `int32` (`_ozaki_fp16_tc_gemm_kernel`):** Under fixed-shift splitting, every pair `(s, t)` on the same diagonal `d = s + t` shares the identical scale `2^(m_{A,i} + m_{B,j} - 2b - d*S)`.
 
-   Each `K_chunk` Tensor-Core FP32 dot (`<= 2^24`) casts bit-identically to full-rate `int32` and sums across all `d + 1` diagonal pairs with guaranteed non-overflow headroom (`21.3x` at `K=64`, `10.7x` at `K=128`, `1.33x` at `K=4096, k=6`).
+   Each `K_chunk` Tensor-Core FP32 dot (`<= 2^24`) casts bit-identically to full-rate `int32` and sums across all `d + 1` diagonal pairs with non-overflow headroom for the tested dimensions only (`21.3x` at `K=64`, `10.7x` at `K=128`, `1.33x` at `K=4096, k=6`).
 
 3. **Zero-Cancellation Two-Limb `int64` Collapse:** The `k <= 6` diagonals pack into two exact `int64` limbs (`H = D_0 2^{2S} + D_1 2^S + D_2`, `L = D_3 2^{2S} + D_4 2^S + D_5`, both `< 2^{50} < 2^{53}`).
 
-   Signed carry propagation (`carry = L >> 3S`, `L_rem = L - (carry << 3S)`, `H_corr = H + carry`) resolves arbitrary catastrophic cancellation up to `79` bits strictly in `int64`, emitting the final FP64 output using only **3 FP64 instructions per output element**.
+   Signed carry propagation (`carry = L >> 3S`, `L_rem = L - (carry << 3S)`, `H_corr = H + carry`) resolves arbitrary catastrophic cancellation up to `79` bits strictly in `int64`, emitting the final FP64 output using FP64 collapse operations followed by the FP64 row-scale and alpha multiplications; no claim of only three FP64 instructions per output.
 
-Across all four `64 x 64` witnesses (`cond = 10, 10^4, 10^7, 10^{10}`), the GPU kernel output matched both our CPU integer reference and the zero-shared-code pure-`Fraction` verifier with **exact `0.0` discrepancy (bit-for-bit identical)**.
+The archived run reports that across all four `64 x 64` witnesses (`cond = 10, 10^4, 10^7, 10^{10}`), the GPU kernel output matched both our CPU integer reference (two exported 8×8 corners were independently checked against Fraction) with **exact `0.0` discrepancy (bit-for-bit identical)**.
 
 ### 2.2 Hybrid Outlier-Split + `rns62` INT8-TC Exact CRT (`hybrid_rns62` & `rns62_full`)
 
@@ -54,11 +54,11 @@ Across all four `64 x 64` witnesses (`cond = 10, 10^4, 10^7, 10^{10}`), the GPU 
 
 Anchored to the canonical 192-cell `glibc244.pdf` Table 3 (binary64, SHA-256 `b9a1437e0f53d3569c42f12da6f95aad6891f03420db52484ce9464d78fb9f9f`):
 
-- **CUDA 13.3 binary64 `exp`:** `0.928 ULP` (`<= 1.00 ULP`). By Muller's inequality (`ulp(y) <= 2 u |y|`, `u = 2^{-53}`), relative error is bounded by `delta_exp = 1.856 u < 3.1 u` (Zimmermann margin `1.244 u`). Companion audited bounds: `expm1 = 1.18`, `log = 0.564`, `log1p = 1.50`, `tanh = 1.48`, `hypot = 1.89`, `sqrt = 0.500`, `rsqrt = 0.510` ULP.
+- **Reported CUDA 13.3 binary64 exp observed maximum:** 0.928 ULP. Treating it as an assumed bound for normal values, not a proven worst-case bound, By Muller's inequality (`ulp(y) <= 2 u |y|`, `u = 2^{-53}`), relative error is bounded by `delta_exp = 1.856 u < 3.1 u` (Zimmermann margin `1.244 u`). Companion audited bounds: `expm1 = 1.18`, `log = 0.564`, `log1p = 1.50`, `tanh = 1.48`, `hypot = 1.89`, `sqrt = 0.500`, `rsqrt = 0.510` ULP.
 
-- **Max-Shifted Binary64 Softmax Relative Error Bound:** Shifting `x_j = s_j - max_k s_k <= 0` maps all exponentials into `(0, 1]` with `Z = sum exp(x_j) in [1, N]`, eliminating overflow and underflow-to-zero identically.
+- **Max-Shifted Binary64 Softmax Relative Error Bound:** Shifting `x_j = s_j - max_k s_k <= 0` maps all exponentials into `(0, 1]` with `Z = sum exp(x_j) in [1, N]`, avoiding exponential overflow; sufficiently negative shifted inputs can still underflow.
 
-  For exact shifted inputs, the worst-case relative error on every non-underflowed weight is strictly `((1 + delta_exp)/(1 - delta_exp)) * ((1 + u)/(1 - gamma_{N-1})) - 1`: **`2.278e-13`** at `N = 2048` and **`4.552e-13`** at `N = 4096`.
+  Conditional on the assumed exp error bound and normal-range arithmetic with exact shifted inputs, the calculated relative-error bound is `((1 + delta_exp)/(1 - delta_exp)) * ((1 + u)/(1 - gamma_{N-1})) - 1`: **`2.278e-13`** at `N = 2048` and **`4.552e-13`** at `N = 4096`.
 
   Measured row-sum conservation error across all FP64/Ozaki/RNS runs was `<= 4.44e-16` (`4 u`).
 
@@ -72,15 +72,17 @@ All GPU measurements were collected in a **single consolidated 1-pass run** unde
 
 - **Power / Energy Methodology:** Explicitly tagged **`UNCONTROLLED_LAPTOP_NOT_CLAIMED`** (mobile chassis power envelope, dynamic boost 210 to 1,710 MHz SM / 405 to 6,001 MHz mem, 57 C to 70 C).
 
-- **Run Telemetry:** `nvml_avg_power_w = 55.185 W` (13 samples: idle `13.447 W`, active `64.4` to `78.3 W`, post-teardown `41.582 W`), `wall_seconds = 104.367 s`, `energy_j_run = 5,759.56 J` (`energy_wh_run = 1.59988 Wh`).
+- **Run Telemetry:** `nvml_avg_power_w = 55.185 W` (13 samples: idle `13.447 W`, active `64.4` to `78.3 W`, post-teardown `41.582 W`), `wall_seconds = 104.367 s`, `energy_j_run = 5,759.56 J` (`energy_wh_run = 1.59988 Wh`), estimated by multiplying the mean of 13 point samples by elapsed wall time, not integrated power.
 
-- **Derived Per-Token / Per-Op Energy (`N = 4096, d = 128`, `UNCONTROLLED_LAPTOP_NOT_CLAIMED`):** FP16 `19.8 uJ/tok` (`9.45 pJ/op`), FP64 `513.4 uJ/tok` (`244.8 pJ/op`), `ozaki_k4` `208.7 uJ/tok` (`99.5 pJ/op`), `ozaki_k5` `256.1 uJ/tok` (`122.1 pJ/op`), `ozaki_k6` `313.6 uJ/tok` (`149.6 pJ/op`), `hybrid_rns62` (null) `260.9 uJ/tok` (`124.4 pJ/op`).
+- **Run-average power × latency estimates per token / op (not pipeline measurements) (`N = 4096, d = 128`, `UNCONTROLLED_LAPTOP_NOT_CLAIMED`):** FP16 `19.8 uJ/tok` (`9.45 pJ/op`), FP64 `513.4 uJ/tok` (`244.8 pJ/op`), `ozaki_k4` `208.7 uJ/tok` (`99.5 pJ/op`), `ozaki_k5` `256.1 uJ/tok` (`122.1 pJ/op`), `ozaki_k6` `313.6 uJ/tok` (`149.6 pJ/op`), `hybrid_rns62` (null) `260.9 uJ/tok` (`124.4 pJ/op`).
 
 - **VRAM Hygiene:** `peak_vram_mib = 1,444.16 MiB` (`1,514,315,264 B` alloc / `1,642,070,016 B` reserved, strictly `< 4 GiB`); post-teardown `teardown_vram_allocated_bytes = 0`, `teardown_vram_reserved_bytes = 0`, and post-exit `nvidia-smi` confirmed **`2 MiB`** resident (`< 50 MiB`).
 
-## 4. Exact Rational (`Fraction`) & 168-Bit `rns84` Oracle Calibration
+## 4. Archived reference comparisons
 
-Because hardware FP64 itself loses `~log10(kappa)` digits under catastrophic cancellation, comparing only against FP64 masks true accuracy at `kappa >= 10^7`. Below are exact Frobenius relative errors against the `fractions.Fraction` CPU oracle (`N = 64, d = 64`, seed `101`) and against the 168-bit exact `rns84` GPU oracle (`N = 1024, d = 128`, seed `101`):
+Seed 101 only: N=64 Fraction is independent; rns84 is from the same GPU kernel family and not an independent oracle. The table reports archived full matrices, not CPU-replayed results. At cond=10^7, FP64-error / pipeline-error ratios in the four rns84 cells (N=512/1024; d=64/128) are k6 3.87–6.23x, hybrid 11,733–12,276x, rns62_full 92,650–129,348x; the corresponding N=64 Fraction witness ratios are 6.35x, 12,065x, 129,189x. At cond=10^10 the four rns84 ranges are 3.95–6.61x, 11.73–12.24 million x, and 2.96–4.25 million x respectively. The Fraction ratios are 6.77x, 11.75 million x, and 4.12 million x. At cond=10, hybrid is ~35x less accurate than FP64, so gains are not uniform.
+
+Because hardware FP64 itself loses `~log10(kappa)` digits under catastrophic cancellation, comparing only against FP64 masks true accuracy at `kappa >= 10^7`. Below are archived Frobenius relative errors against the `fractions.Fraction` CPU oracle (`N = 64, d = 64`, seed `101`) and against the related `rns84` GPU reference (`N = 1024, d = 128`, seed `101`):
 
 | Target `kappa` | Oracle | `fp64` (HW) | `ozaki_k4` | `ozaki_k5` | `ozaki_k6` | `rns62_full` | `hybrid_rns62` | Best Gain over HW FP64 |
 |---|---|---|---|---|---|---|---|---|
@@ -95,7 +97,7 @@ Because hardware FP64 itself loses `~log10(kappa)` digits under catastrophic can
 
 In `rns62_full`, the shared row exponent (`row_exp = 44`) set by `10^5` outliers quantises the `O(1)` semantic channels at step `2^{-44} = 5.68e-14` (whilst encoding the `10^5` outliers with zero quantisation error since their FP64 LSB is `2^{-35} > 2^{-44}`).
 
-By routing semantic channels to their own `O(1)` Ozaki `k=5` scale, `hybrid_rns62` eliminates that cross-channel dynamic-range tax completely.
+By routing semantic channels to their own `O(1)` Ozaki `k=5` scale, `hybrid_rns62` reduces it in the archived examples; no uniform dominance is established.
 
 ## 5. Long-Context Accuracy, Rank Preservation, and Overhead (Regimes 1, 2, 3)
 
@@ -154,13 +156,9 @@ No cherry-picking: exact honest overhead when no outliers exist.
 
 ## 6. Forensics Diagnosis: Why Kill Gate G2 (`>= 5x` for `k = 4..6`) Was Falsified on `SM_86`
 
-Rather than hiding or tuning away the G2 falsification, hardware profiling pinpoints **four quantitative physical bottlenecks** on the RTX 3080 Laptop (`SM_86`):
+Rather than hiding or tuning away the G2 falsification, the archive suggests candidate bottlenecks (not independently profiled) on the RTX 3080 Laptop (`SM_86`):
 
-1. **Shallow-`K` Roofline Ceiling on `Q K^T` (`fp64 / fp16 = 48.8x`, NOT `256x`):** At `N = 4096, d = 128` (`4.295 GFLOP`), cuBLAS FP64 reaches `259.7 GFLOP/s` (`16.54 ms`, compute-bound at 96% of 1:64 peak), whereas cuBLAS FP16 reaches `12.67 TFLOP/s` (`0.34 ms`, memory-bandwidth-bound writing `32 MiB` FP16 output with low arithmetic intensity `K = 128`).
-
-   Thus the true hardware ratio is **`48.8x`** (`29.4x` at `d = 64`), NOT the theoretical `256x` compute peak ratio. Dividing `48.8x` by `T = k(k+1)/2` triangular GEMMs yields hard roofline ceilings of `~8.1x` (`k=3`), `~4.9x` (`k=4`), `~3.3x` (`k=5`), and `~2.3x` (`k=6`).
-
-   Our fused Zero-FP64-Loop Triton kernel hits **`5.94x`, `4.31x`, `3.26x`, and `2.61x`**, actually *exceeding* `21 * cuBLAS_FP16` (`7.14 ms`) by `1.14x` (`0.302 ms`/GEMM vs `0.342 ms`) via single-write fusion, yet fundamentally unable to cross `5x` for `k >= 4` at `d <= 128`.
+1. **Shallow-K ratio:** The archived single cuBLAS FP16/FP64 ratio is 48.8x at N=4096,d=128. Dividing it by 21 assumes each fused slice pair pays standalone output traffic; the separate audit rejects this as a physical ceiling. Alternative sustained-rate estimates are predictions, not measurements. No silicon impossibility or demonstrated speedup beyond this prototype follows.
 
 2. **Amdahl Floor from Unfused Binary64 Softmax (`4.37 ms`):** On `N = 4096`, `P` occupies `128 MiB` in FP64. The multi-pass binary64 `safe_softmax_fp64` moves `~1 GiB` across GDDR6 (`4.37 ms`), alone consuming `11.5%` of FP64 total runtime and capping any end-to-end attention speedup.
 
@@ -176,7 +174,7 @@ Rather than hiding or tuning away the G2 falsification, hardware profiling pinpo
 
    On `N = 4096, d = 128`, `K` is `8x` shallower while `N^2` is `16x` larger, so 18-modulus CRT (`~72` FP64 FMAs/element + `288 MiB` residue traffic) takes `28.9 ms` (`0.57x` FP64).
 
-   This proves why Ozaki FP16-TC (`3` FP64 ops/element) is `4.6x` faster than `rns62` for attention `Q K^T` whilst `hybrid_rns62` remains indispensable only at extreme `kappa >= 10^9`.
+   This arithmetic operation count is not a universal timing bound; the archived timings are shape dependent.
 
 ## 7. Adversarial Negative Controls and Independent R4 Verification
 
@@ -193,14 +191,14 @@ Rather than hiding or tuning away the G2 falsification, hardware profiling pinpo
 
 ### 7.2 Zero-Shared-Code Independent CPU Verifier (`verify_ozaki_rns_attention.py`)
 
-Written in pure Python standard library (`int`, `fractions.Fraction`, `hashlib`, `json`, `math`; zero bare `assert`s; zero benchmark imports; `CUDA_VISIBLE_DEVICES=""`), passing `-I -B`, `-I -O -B`, and `-I -B -W error` with **byte-identical stdout** (SHA-256 `14a932231b4d2454159ca44b1e956bf01f73ca35ed47f8cd1e67e5065719d258`):
+Written in pure Python standard library (`int`, `fractions.Fraction`, `hashlib`, `json`, `math`; zero bare `assert`s; zero benchmark imports; `CUDA_VISIBLE_DEVICES=""`), passing `-I -B`, `-I -O -B`, and `-I -B -W error` with **byte-identical stdout** (SHA-256 `c55c09334c339a8435e1ad473951e10fb6959b6b1db1e3a27f63fe36d22fb6cb`):
 
 - **Pillar 1:** Proves exact FP16/FP32/INT32/INT64 Ozaki non-overflow bounds (`K = 64, 128, 4096`), 80/80 signed 2-limb carry identities, and monotone error convergence on synthetic `cond = 10^7` matrices.
 
 - **Pillar 2:** Regenerates `rns62` (18 moduli, 141 bits) and `rns84` (23 moduli, 178 bits), checks 126/126 Barrett boundary sums, and recovers a 120-bit cancelling `cond = 10^{10}` integer dot product exactly.
 
-- **Pillar 3:** Verifies the 192-cell `glibc244.pdf` Table 3 SHA-256 (`b9a1437e0f53d3569c42f12da6f95aad6891f03420db52484ce9464d78fb9f9f`), CUDA 13.3 `exp = 116/125 = 0.928 ULP`, and exact rational softmax bounds (`<= 4.55e-13` at `N = 4096`).
+- **Pillar 3:** Checks the embedded copy of the 192-cell `glibc244.pdf` Table 3 SHA-256 (`b9a1437e0f53d3569c42f12da6f95aad6891f03420db52484ce9464d78fb9f9f`), CUDA 13.3 `exp = 116/125 = 0.928 ULP`, and conditional rational softmax bounds (`<= 4.55e-13` at `N = 4096`).
 
-- **Pillar 4:** Independently kills `6/6` planted numerical/overflow bugs.
+- **Pillar 4:** Exercises six synthetic CPU fault controls; not GPU fault replay.
 
-- **Pillar 5:** Re-verifies the exported IEEE-754 hex silicon witnesses from `RTX3080_OZAKI_RNS_ATTENTION_RECEIPT.json` (`0.0` GPU-vs-Fraction Ozaki discrepancy; `ozaki_k6` beats FP64 by `4.64x` to `6.27x`; `rns62` by `1.29e5x` to `5.13e6x`; `hybrid_rns62` by up to `1.23e7x`), NVML tagging, and `teardown_vram_allocated_bytes == 0`.
+- **Pillar 5:** CPU rechecks two supplied 8×8 output corners of N=64 seed-101 witnesses against Fraction, checks selected receipt flags, tags and VRAM fields, and echoes archived G1/G2 verdicts and G3 measurement data. It does not recompute benchmark tables, gate verdicts, crossover sweeps or timing/power, and does not validate GPU fault injection. All GPU measurements remain historical.

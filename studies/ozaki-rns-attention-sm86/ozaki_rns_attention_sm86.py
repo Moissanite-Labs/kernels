@@ -4,7 +4,7 @@ Ozaki FP16-Tensor-Core Split & RNS-CRT Exact Attention on Ampere SM_86 (RTX 3080
 
 Braids exact INT8 Tensor-Core RNS/CRT accumulation (rns62 / rns84) and a zero-FP64-loop
 integer-diagonal Ozaki FP16-Tensor-Core Split GEMM with glibc244.pdf Table 3 binary64
-CUDA exp (<= 0.928 ULP < 1.00 ULP) max-shifted softmax for ill-conditioned,
+conditional observed-ULP arithmetic and max-shifted softmax for ill-conditioned,
 outlier-spiked long-context attention (Q K^T and P V).
 
 Pipelines benchmarked:
@@ -79,7 +79,7 @@ GLIBC244_CUDA13_3_ULP: dict[str, str] = {
 
 def softmax_ulp_rel_bound(seq_len: int) -> float:
     """
-    Rigorous worst-case relative error bound for max-shifted binary64 softmax on CUDA 13.3.
+    Conditional arithmetic bound assuming the observed CUDA 13.3 exp maximum is a valid bound for normal values. Actual runtime was not verified against the table.
 
     Given exact shifted logits x_j = s_j - max(s) <= 0:
       - CUDA binary64 exp error <= 0.928 ULP => rel err <= delta_exp = 2 * 0.928 * u = 1.856 * u
@@ -786,6 +786,8 @@ def _build_gpu_kernels() -> dict[str, Any]:
             # K <= 256 -> b=9 (10 bits/slice, 60 bits at k=6, K_CHUNK=64)
             # K > 256  -> b=8 ( 9 bits/slice, 54 bits at k=6, K_CHUNK=256)
             b_bits = 9 if K <= 256 else 8
+        require(K <= 4096 and k_slices * K * (1 << (2 * b_bits)) <= (1 << 31) - 1,
+                "outside archived non-overflow accumulation bound")
         k_chunk_steps = 1 if b_bits >= 9 else 4
 
         BM, BN, BK = 64, 64, 64
@@ -1246,11 +1248,11 @@ def _build_gpu_kernels() -> dict[str, Any]:
         }
 
     # =========================================================================
-    # glibc244.pdf-Verified Safe Max-Shifted Binary64 Softmax
+    # Max-Shifted Binary64 Softmax (conditional observed-ULP reference only)
     # =========================================================================
 
     def safe_softmax_fp64(S: torch.Tensor) -> torch.Tensor:
-        """Max-shifted binary64 softmax using CUDA exp (<= 0.928 ULP < 1.00 ULP)."""
+        """Max-shifted binary64 softmax; underflow is possible and no runtime ULP guarantee is established."""
         row_max = S.amax(dim=-1, keepdim=True)
         shifted = S - row_max  # strictly <= 0.0 -> exp in (0, 1], overflow impossible
         w = torch.exp(shifted)
@@ -2070,7 +2072,7 @@ def run_gpu_benchmark(out_json_path: str) -> dict[str, Any]:
             "seq_len_2048_4096_speedups": g2_speedups,
         },
         "G3_crossover_kappa_and_honest_null_overhead": {
-            "verdict": "PASS",
+            "verdict": "MEASUREMENT_ONLY",
             "kappa_star_1e3_err_d64": {
                 p: first_kappa_over(64, p, 1e-3) for p in ("bf16", "fp16", "tf32", "fp32_strict", "ozaki_k3", "ozaki_k4", "ozaki_k5", "ozaki_k6", "hybrid_rns62")
             },
@@ -2111,7 +2113,7 @@ def run_gpu_benchmark(out_json_path: str) -> dict[str, Any]:
     energy_j_run = nvml_avg_power_w * wall_s
     energy_wh_run = energy_j_run / 3600.0
 
-    # Derive honest per-token / per-op energy estimates at N=4096, d=128 (tagged UNCONTROLLED_LAPTOP_NOT_CLAIMED)
+    # Estimate run-average sample power x latency (not pipeline power or energy measurements) at N=4096, d=128 (tagged UNCONTROLLED_LAPTOP_NOT_CLAIMED)
     energy_j_per_tok_4096: dict[str, float] = {}
     energy_j_per_op_4096: dict[str, float] = {}
     if null_overhead_4096_d128:
@@ -2131,6 +2133,7 @@ def run_gpu_benchmark(out_json_path: str) -> dict[str, Any]:
             "compute_capability": [cc[0], cc[1]],
             "driver_version": driver_ver,
             "torch_version": torch.__version__,
+            "torch_cuda_build_version": torch.version.cuda,
             "triton_version": triton.__version__,
             "python_version": sys.version.split()[0],
         },
@@ -2149,8 +2152,8 @@ def run_gpu_benchmark(out_json_path: str) -> dict[str, Any]:
             "wall_seconds": round(wall_s, 3),
             "energy_j_run": round(energy_j_run, 2),
             "energy_wh_run": round(energy_wh_run, 5),
-            "energy_j_per_tok_n4096_d128": energy_j_per_tok_4096,
-            "energy_j_per_op_n4096_d128": energy_j_per_op_4096,
+            "run_mean_power_times_latency_estimate_j_per_tok_n4096_d128": energy_j_per_tok_4096,
+            "run_mean_power_times_latency_estimate_j_per_op_n4096_d128": energy_j_per_op_4096,
             "peak_vram_allocated_bytes": peak_vram_alloc,
             "peak_vram_reserved_bytes": peak_vram_res,
             "peak_vram_mib": peak_vram_mib,
