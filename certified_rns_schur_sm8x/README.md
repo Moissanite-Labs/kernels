@@ -1,6 +1,6 @@
 # Certified RNS and Schur kernels for Ampere+
 
-This folder contains four Triton kernels for GPU programmers who need checked matrix products, matrix inertia and cell classification. It ships the kernel source, an RTX 3080 Laptop receipt, two exact CPU verifiers and the supporting evidence notes.
+This folder contains four Triton kernels for GPU programmers who need checked matrix products, upper negative-inertia bounds and cell classification. It ships the kernel source, an RTX 3080 Laptop receipt, two exact CPU verifiers and the supporting evidence notes.
 
 ## Contents
 
@@ -12,7 +12,7 @@ This folder contains four Triton kernels for GPU programmers who need checked ma
 | [Independent verifier](verify_nsorbit_kernels_independent.py) | Separate scaled-integer, characteristic-polynomial and Bernstein checks |
 | [Source tomography](TOMOGRAPHY.md) | The 153-file upstream layout, kernel transfer and recorded results |
 | [Transcendental gate](TRANSCENDENTAL_ULP_GATE.md) | Binary64 safe and banned library functions with reported ULP values |
-| [Manifest](SHA256SUMS.txt) | SHA-256 hashes for the other seven files |
+| [Manifest](SHA256SUMS.txt) | SHA-256 hashes for the other eight files |
 
 ## Run the exact checks
 
@@ -53,11 +53,17 @@ The receipt records an NVIDIA GeForce RTX 3080 Laptop GPU with compute capabilit
 | `1024^3` well conditioned | RNS62 took 6.2909 ms against 16.1421 ms, or 2.57x faster. RNS84 took 8.4354 ms and had a 6.97e19 times tighter median radius. |
 | `256^3` cancellation | RNS had a 7.11e29 times tighter median radius than naive FP64. Naive FP64 remained faster in wall time. |
 | Cell batch | 65,536 cells took 0.0864 ms, reported as 758.8M certified cells/s. |
-| Negative controls | All 5 planted failures were caught. |
+| Negative controls | Five archived flags were true; only controls 3 and 5 exercised kernels. Controls 1, 2 and 4 are illustrative comparisons, not independent kernel-checker tests. |
 
-The 18 by 18 tree witness certified three negative inertia directions. The separate 512 by 512 front recorded eight negative pivots in 15.051 ms.
+Independent exact arithmetic confirms three negative directions for the archived 18 by 18 witness; the kernel API alone returns an upper bound, not equality. The separate 512 by 512 front recorded an upper-bound contribution of eight negative pivots in 15.051 ms.
 
 NVML recorded 21.98 W mean power, 49.51 J estimated energy and 0 B allocated and reserved VRAM at teardown. The receipt marks these observations `UNCONTROLLED_LAPTOP_NOT_CLAIMED`. They are not controlled energy measurements or general efficiency claims.
+
+## API limits and scope
+
+The RNS path now refuses nonzero midpoint or radius entries below 2^-511, unsupported precisions outside 24–90 bits, inner dimensions above 2^17 and alpha other than +1/-1. These conservative restrictions avoid the reviewed norm-underflow and non-dyadic scale defects without claiming a new general enclosure algorithm. CRT faults reject outside explicit test injection. `n_neg` and `total_n_neg` are retained legacy field names for upper bounds; matching lower bounds are not proved. CPU guard tests do not execute the GPU kernels.
+
+All tightness ratios use the worst-case a priori Higham radius attached to cuBLAS FP64, not measured FP64 error or a double-double baseline. The archived inputs may be exactly representable on the chosen grid. Two-pass DD is already about 1.2e14 tighter than that bound on the cancellation case, and 7.9e13 on the well-conditioned 256^3 case. No GPU replay of these code changes has occurred.
 
 ## Scope
 

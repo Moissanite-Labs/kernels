@@ -49,7 +49,7 @@ import triton.language as tl
 DIGIT_BITS = 38
 REDUNDANT_BITS = 9
 MAX_MODULI = 48
-MAX_DIGITS = 7
+MAX_DIGITS = 6
 K_BLOCK_MAX = 131056  # guarantees |sum a_k b_k| <= 16384 * K <= 2^31 - 262144
 TWO_POW_48 = float(1 << 48)
 TWO_POW_NEG48 = 2.0 ** -48
@@ -61,6 +61,21 @@ U_FP64 = 2.0 ** -53
 def require(cond: bool, msg: str) -> None:
     if not cond:
         raise RuntimeError(f"CertificationError: {msg}")
+
+
+def validate_rns_parameters(bits: int, alpha: float = 1.0) -> None:
+    """Conservative supported domain for the existing CRT reconstruction."""
+    require(type(bits) is int and 24 <= bits <= 90, "RNS bits must be in [24, 90]")
+    require(alpha in (-1.0, 1.0), "certified RNS alpha must be +1 or -1")
+
+
+def validate_norm_entries(tensor: torch.Tensor, label: str) -> None:
+    # Squares of nonzero accepted inputs are normal binary64 values. Refuse
+    # the underflow regime rather than pretending that a zero norm is exact.
+    abs_entry = tensor.abs()
+    require(bool(torch.isfinite(abs_entry).all()), label + " must be finite")
+    require(bool(((abs_entry == 0.0) | (abs_entry >= 2.0 ** -511)).all()),
+            label + " has nonzero entries below the supported norm range")
 
 
 def ceil_div(a: int, b: int) -> int:
@@ -715,13 +730,18 @@ def rns_encode_matrix(
     quantise: bool = False,
 ) -> EncodedMatrix:
     """Quantize a fp64/double-double matrix onto power-of-2 integer grids and emit int8 RNS residues."""
+    validate_rns_parameters(bits)
+    require(plan.n_digits <= MAX_DIGITS, "unsupported CRT limb count")
     require(hi.dim() == 2 and hi.dtype == torch.float64 and hi.is_cuda, "hi must be 2D CUDA float64")
+    validate_norm_entries(hi, "hi")
     hi = hi.contiguous()
     if lo is not None:
         require(lo.shape == hi.shape and lo.dtype == torch.float64 and lo.is_cuda, "lo layout mismatch")
+        validate_norm_entries(lo, "lo")
         lo = lo.contiguous()
 
     M, K = hi.shape
+    require(1 <= K <= (1 << 17), "inner dimension outside norm proof")
     cc = check_sm8x_device(hi.device)
     BM, BN, BK, _, _ = sm8x_tile_config(cc)
     row_align = max(BM, BN)
@@ -802,10 +822,13 @@ def rns_int8_gemm_sm8x(
         A_hi: (M, K) float64 CUDA tensor (midpoint high part).
         B_hi: (N, K) float64 CUDA tensor (note: computes A @ B^T, row-major friendly!).
         bits: quantization precision per factor (24..90; default 62 => 18 moduli, 141-bit exact integer product).
+        alpha: +1 or -1 only; other scaling is not covered by this radius.
+        Nonzero entries smaller than 2^-511 are refused, including uncertainty radii.
         inject_residue_corruption: optional (chan, row, col, delta_u8) adversarial fault injection.
     Returns:
         dict with 'hi', 'lo', 'rad' (all float64 CUDA tensors), 'fault_word' (int), 'n_mod', 'n_digits'.
     """
+    validate_rns_parameters(bits, alpha)
     cc = check_sm8x_device(A_hi.device)
     require(A_hi.shape[1] == B_hi.shape[1], "inner dimensions must match for A @ B^T")
     BM, BN, BK, num_warps, num_stages = sm8x_tile_config(cc)
@@ -831,7 +854,14 @@ def rns_gemm_encoded(
     cc: tuple[int, int] | None = None,
     inject_residue_corruption: tuple[int, int, int, int] | None = None,
 ) -> dict[str, Any]:
+    validate_rns_parameters(enc_a.bits, alpha)
+    validate_rns_parameters(enc_b.bits, alpha)
     plan = enc_a.plan
+    require(plan.n_digits <= MAX_DIGITS, "unsupported CRT limb count")
+    for tensor, label in ((A_rad, "A_rad"), (B_rad, "B_rad")):
+        if tensor is not None:
+            validate_norm_entries(tensor, label)
+            require(bool((tensor >= 0).all()), label + " must be nonnegative")
     require(enc_b.plan is plan and enc_a.inner_padded == enc_b.inner_padded, "mismatched RNS encodings")
     device = enc_a.residues.device
     if cc is None:
@@ -909,11 +939,15 @@ def rns_gemm_encoded(
     if C_hi is None:
         rad = torch.where(zero_mask, 0.0, rad)
 
+    fault_word = int(fault.item())
+    require(fault_word == 0 or inject_residue_corruption is not None, "CRT reconstruction fault")
+    require(bool(torch.isfinite(rad).all()) and bool(torch.isfinite(o_hi).all()) and
+            bool(torch.isfinite(o_lo).all()), "nonfinite product enclosure")
     return {
         "hi": o_hi,
         "lo": o_lo,
         "rad": rad,
-        "fault_word": int(fault.item()),
+        "fault_word": fault_word,
         "n_mod": plan.n_mod,
         "n_digits": plan.n_digits,
         "product_bits": plan.product.bit_length(),
@@ -1244,7 +1278,7 @@ def eliminate_front_certified_sm8x(
     return {
         "n": n,
         "k": k,
-        "n_neg": n_neg,
+        "n_neg": n_neg,  # upper-bound contribution, not exact inertia
         "neg": neg_cols,
         "delta": float(delta),
         "sur_piv_max": sur_piv_max,
@@ -1272,7 +1306,8 @@ def certified_tree_schur_inertia_sm8x(
     """
     2-level multifrontal tree Schur-complement inertia certification on Ampere+ GPU.
     Eliminates child fronts, adds certified lower-bound Schur complements into the root front,
-    and returns total certified `n_neg` plus full exact-dyadic per-front certificates.
+    and returns an upper bound `total_n_neg` on negative inertia plus per-front certificates.
+    No matching lower bound is established by this API; legacy field names are retained.
     """
     child_schurs: list[tuple[list[int], torch.Tensor, torch.Tensor]] = []
     front_certs: list[dict[str, Any]] = []
@@ -1348,7 +1383,7 @@ def certified_tree_schur_inertia_sm8x(
     front_certs.append({"front_id": len(elim_order) - 1, "ids": root_ids, **root_cert})
 
     return {
-        "total_n_neg": total_neg,
+        "total_n_neg": total_neg,  # upper bound, not equality
         "fronts": front_certs,
     }
 
