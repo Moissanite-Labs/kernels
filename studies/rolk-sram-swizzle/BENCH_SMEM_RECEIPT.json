@@ -1,0 +1,254 @@
+{
+  "classification": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "vram_before_mib": 4,
+  "vram_after_in_proc_mib": 169,
+  "total_verified_reads": 36864,
+  "clock_loads_per_run": 4096,
+  "bw_blocks": 192,
+  "bw_threads_per_block": 128,
+  "bw_sweeps": 512,
+  "bw_total_bytes": 1610612736,
+  "results": {
+    "none_c": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.4384,
+        "live_eff_tb_s": 3.673
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 65.477,
+        "live_bw_ms": 6.7626,
+        "live_eff_tb_s": 0.238
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.351,
+        "live_bw_ms": 0.465,
+        "live_eff_tb_s": 3.464
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.4645,
+        "live_eff_tb_s": 3.467
+      },
+      "tile_8x4": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 17.853,
+        "live_bw_ms": 1.7051,
+        "live_eff_tb_s": 0.945,
+        "cycles_per_warp_load_aligned_off0": 17.853
+      },
+      "tile_4x8": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 10.243,
+        "live_bw_ms": 0.8666,
+        "live_eff_tb_s": 1.859,
+        "cycles_per_warp_load_aligned_off0": 10.243
+      }
+    },
+    "xor_c_xor_r": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 5.696,
+        "live_bw_ms": 0.4476,
+        "live_eff_tb_s": 3.598
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.3403,
+        "live_eff_tb_s": 4.733
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 65.492,
+        "live_bw_ms": 2.0863,
+        "live_eff_tb_s": 0.772
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 65.477,
+        "live_bw_ms": 2.0203,
+        "live_eff_tb_s": 0.797
+      },
+      "tile_8x4": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 10.242,
+        "live_bw_ms": 0.6401,
+        "live_eff_tb_s": 2.516,
+        "cycles_per_warp_load_aligned_off0": 10.242
+      },
+      "tile_4x8": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 9.758,
+        "live_bw_ms": 0.6369,
+        "live_eff_tb_s": 2.529,
+        "cycles_per_warp_load_aligned_off0": 9.758
+      }
+    },
+    "affine_c_plus_3r": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 5.713,
+        "live_bw_ms": 0.3519,
+        "live_eff_tb_s": 4.577
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.3453,
+        "live_eff_tb_s": 4.665
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 10.243,
+        "live_bw_ms": 0.6316,
+        "live_eff_tb_s": 2.55
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 6.539,
+        "live_bw_ms": 0.3516,
+        "live_eff_tb_s": 4.581
+      },
+      "tile_8x4": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.337,
+        "live_bw_ms": 0.539,
+        "live_eff_tb_s": 2.988,
+        "cycles_per_warp_load_aligned_off0": 6.337
+      },
+      "tile_4x8": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 7.977,
+        "live_bw_ms": 0.5091,
+        "live_eff_tb_s": 3.164,
+        "cycles_per_warp_load_aligned_off0": 7.977
+      }
+    },
+    "rol1_c_plus_rol5_1": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 5.727,
+        "live_bw_ms": 0.4415,
+        "live_eff_tb_s": 3.648
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.3616,
+        "live_eff_tb_s": 4.454
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.539,
+        "live_bw_ms": 0.3675,
+        "live_eff_tb_s": 4.383
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 6.54,
+        "live_bw_ms": 0.363,
+        "live_eff_tb_s": 4.437
+      },
+      "tile_8x4": {
+        "worst_off": 25,
+        "cycles_per_warp_load_worst": 7.978,
+        "live_bw_ms": 0.7062,
+        "live_eff_tb_s": 2.281,
+        "cycles_per_warp_load_aligned_off0": 6.337
+      },
+      "tile_4x8": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 9.743,
+        "live_bw_ms": 0.7256,
+        "live_eff_tb_s": 2.22,
+        "cycles_per_warp_load_aligned_off0": 9.743
+      }
+    },
+    "rol2_c_plus_rol5_2": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 5.727,
+        "live_bw_ms": 0.381,
+        "live_eff_tb_s": 4.227
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.3612,
+        "live_eff_tb_s": 4.459
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.539,
+        "live_bw_ms": 0.3692,
+        "live_eff_tb_s": 4.362
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 6.539,
+        "live_bw_ms": 0.3727,
+        "live_eff_tb_s": 4.322
+      },
+      "tile_8x4": {
+        "worst_off": 1,
+        "cycles_per_warp_load_worst": 6.337,
+        "live_bw_ms": 0.7224,
+        "live_eff_tb_s": 2.23,
+        "cycles_per_warp_load_aligned_off0": 6.15
+      },
+      "tile_4x8": {
+        "worst_off": 29,
+        "cycles_per_warp_load_worst": 7.977,
+        "live_bw_ms": 0.7018,
+        "live_eff_tb_s": 2.295,
+        "cycles_per_warp_load_aligned_off0": 6.336
+      }
+    },
+    "rol3_c_plus_rol5_3": {
+      "row": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 5.727,
+        "live_bw_ms": 0.3817,
+        "live_eff_tb_s": 4.22
+      },
+      "col": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.352,
+        "live_bw_ms": 0.3676,
+        "live_eff_tb_s": 4.382
+      },
+      "diag": {
+        "worst_off": 0,
+        "cycles_per_warp_load_worst": 6.539,
+        "live_bw_ms": 0.3706,
+        "live_eff_tb_s": 4.346
+      },
+      "anti": {
+        "worst_off": 31,
+        "cycles_per_warp_load_worst": 6.54,
+        "live_bw_ms": 0.369,
+        "live_eff_tb_s": 4.365
+      },
+      "tile_8x4": {
+        "worst_off": 25,
+        "cycles_per_warp_load_worst": 7.978,
+        "live_bw_ms": 0.7175,
+        "live_eff_tb_s": 2.245,
+        "cycles_per_warp_load_aligned_off0": 6.337
+      },
+      "tile_4x8": {
+        "worst_off": 1,
+        "cycles_per_warp_load_worst": 6.336,
+        "live_bw_ms": 0.7072,
+        "live_eff_tb_s": 2.278,
+        "cycles_per_warp_load_aligned_off0": 6.149
+      }
+    }
+  }
+}
