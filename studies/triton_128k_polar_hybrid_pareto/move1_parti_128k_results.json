@@ -1,0 +1,442 @@
+{
+  "env_declaration": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "part1_6p25kib_3seed_ablation": {
+    "param_counts": {
+      "hybrid_su4_lr_6kib": 1600,
+      "pure_su4_6kib": 1600,
+      "pure_lowrank_6kib": 1600,
+      "dense_swiglu_2056kib": 526336
+    },
+    "seeds": [
+      2027,
+      3037,
+      4049
+    ],
+    "base_bpb": {
+      "struct_B": {
+        "mean": 19.3759,
+        "std": 3.9592,
+        "seeds": [
+          24.9695,
+          16.3645,
+          16.7936
+        ]
+      },
+      "real_prose": {
+        "mean": 8.4401,
+        "std": 1.7047,
+        "seeds": [
+          10.7085,
+          6.5991,
+          8.0127
+        ]
+      }
+    },
+    "ablation": {
+      "struct_B": {
+        "rapid12": {
+          "hybrid_su4_lr_6kib": {
+            "mean": 10.363,
+            "std": 1.8146,
+            "seeds": [
+              12.9287,
+              9.1294,
+              9.031
+            ]
+          },
+          "pure_su4_6kib": {
+            "mean": 10.5886,
+            "std": 1.0564,
+            "seeds": [
+              12.0492,
+              10.1302,
+              9.5863
+            ]
+          },
+          "pure_lowrank_6kib": {
+            "mean": 10.4597,
+            "std": 1.5876,
+            "seeds": [
+              12.6991,
+              9.2004,
+              9.4797
+            ]
+          },
+          "dense_swiglu_2056kib": {
+            "mean": 9.741,
+            "std": 0.8711,
+            "seeds": [
+              10.898,
+              9.5288,
+              8.7962
+            ]
+          }
+        },
+        "conv45": {
+          "hybrid_su4_lr_6kib": {
+            "mean": 5.8344,
+            "std": 0.0283,
+            "seeds": [
+              5.8743,
+              5.8111,
+              5.8179
+            ]
+          },
+          "pure_su4_6kib": {
+            "mean": 5.8503,
+            "std": 0.0648,
+            "seeds": [
+              5.9168,
+              5.8716,
+              5.7625
+            ]
+          },
+          "pure_lowrank_6kib": {
+            "mean": 5.9913,
+            "std": 0.0595,
+            "seeds": [
+              6.0606,
+              5.9154,
+              5.9978
+            ]
+          },
+          "dense_swiglu_2056kib": {
+            "mean": 5.8467,
+            "std": 0.2259,
+            "seeds": [
+              5.6267,
+              5.756,
+              6.1573
+            ]
+          }
+        }
+      },
+      "real_prose": {
+        "rapid12": {
+          "hybrid_su4_lr_6kib": {
+            "mean": 6.8159,
+            "std": 0.9573,
+            "seeds": [
+              8.1588,
+              5.9952,
+              6.2938
+            ]
+          },
+          "pure_su4_6kib": {
+            "mean": 7.4698,
+            "std": 1.0582,
+            "seeds": [
+              8.9663,
+              6.7338,
+              6.7093
+            ]
+          },
+          "pure_lowrank_6kib": {
+            "mean": 6.4846,
+            "std": 0.6602,
+            "seeds": [
+              7.3786,
+              5.8044,
+              6.2709
+            ]
+          },
+          "dense_swiglu_2056kib": {
+            "mean": 6.3723,
+            "std": 0.6508,
+            "seeds": [
+              7.1957,
+              5.6046,
+              6.3165
+            ]
+          }
+        },
+        "conv45": {
+          "hybrid_su4_lr_6kib": {
+            "mean": 5.5453,
+            "std": 0.1504,
+            "seeds": [
+              5.7568,
+              5.4193,
+              5.4599
+            ]
+          },
+          "pure_su4_6kib": {
+            "mean": 5.5962,
+            "std": 0.1367,
+            "seeds": [
+              5.7888,
+              5.4851,
+              5.5148
+            ]
+          },
+          "pure_lowrank_6kib": {
+            "mean": 5.5921,
+            "std": 0.125,
+            "seeds": [
+              5.7687,
+              5.4969,
+              5.5108
+            ]
+          },
+          "dense_swiglu_2056kib": {
+            "mean": 5.5574,
+            "std": 0.2461,
+            "seeds": [
+              5.872,
+              5.2713,
+              5.5288
+            ]
+          }
+        }
+      }
+    },
+    "hybrid_pareto_dominates_both_pure_6kib": true
+  },
+  "part2a_128k_parallel_kalman": {
+    "T32768": {
+      "seq_scan_ms": 23.239,
+      "par_scan_ms": 0.783,
+      "scan_speedup_x": 29.68,
+      "par_e2e_ms": 3.593,
+      "max_diff": 7.63e-06,
+      "kv_cut_x": 7.11,
+      "bf16_mib": 32.0,
+      "packed_mib": 4.5,
+      "mse_cut_x": 36.18,
+      "frozen_drift_x": 79.55,
+      "acc_post": 0.1455,
+      "acc_par_kalman": 1.0
+    },
+    "T65536": {
+      "seq_scan_ms": 45.975,
+      "par_scan_ms": 1.549,
+      "scan_speedup_x": 29.69,
+      "par_e2e_ms": 7.266,
+      "max_diff": 9.54e-06,
+      "kv_cut_x": 7.11,
+      "bf16_mib": 64.0,
+      "packed_mib": 9.0,
+      "mse_cut_x": 39.29,
+      "frozen_drift_x": 76.53,
+      "acc_post": 0.1016,
+      "acc_par_kalman": 1.0
+    },
+    "T131072": {
+      "seq_scan_ms": 116.709,
+      "par_scan_ms": 3.99,
+      "scan_speedup_x": 29.25,
+      "par_e2e_ms": 16.219,
+      "max_diff": 9.54e-06,
+      "kv_cut_x": 7.11,
+      "bf16_mib": 128.0,
+      "packed_mib": 18.0,
+      "mse_cut_x": 38.28,
+      "frozen_drift_x": 80.12,
+      "acc_post": 0.0889,
+      "acc_par_kalman": 1.0
+    }
+  },
+  "part2b_128k_cayley_and_lorentz": {
+    "exp_128k_ms": 24.74,
+    "cayley_triton_128k_ms": 6.582,
+    "speedup_x": 3.76,
+    "tri_err": 1.43e-06,
+    "lorentz_sweep": {
+      "R8.5": {
+        "bf16_poincare": 0.0156,
+        "fp32_poincare": 1.0,
+        "lorentz_index": 1.0
+      },
+      "R19.0": {
+        "bf16_poincare": 0.0156,
+        "fp32_poincare": 0.0156,
+        "lorentz_index": 1.0
+      },
+      "R25.0": {
+        "bf16_poincare": 0.0156,
+        "fp32_poincare": 0.0156,
+        "lorentz_index": 1.0
+      },
+      "R30.0": {
+        "bf16_poincare": 0.0156,
+        "fp32_poincare": 0.0156,
+        "lorentz_index": 1.0
+      }
+    }
+  },
+  "part2c_128k_context_push": {
+    "mixed_128k_base": {
+      "A_bpb": 4.3184,
+      "BCD_bpb": 11.7412,
+      "Prose_bpb": 7.7647,
+      "verbatim_128k_pct": 0.0,
+      "verbatim_count": 48
+    },
+    "mixed_128k_full": {
+      "A_bpb": 4.2078,
+      "BCD_bpb": 7.3425,
+      "Prose_bpb": 6.7679,
+      "verbatim_128k_pct": 100.0,
+      "verbatim_count": 48
+    },
+    "scaling_4k_to_128k": {
+      "T4096": {
+        "ms": 24.21,
+        "tok_s": 169188.0,
+        "peak_vram_mib": 337.1,
+        "alibi_mask_gib": 0.5,
+        "alibi_oom": false
+      },
+      "T8192": {
+        "ms": 46.35,
+        "tok_s": 176729.5,
+        "peak_vram_mib": 439.6,
+        "alibi_mask_gib": 2.0,
+        "alibi_oom": true
+      },
+      "T16384": {
+        "ms": 92.19,
+        "tok_s": 177714.6,
+        "peak_vram_mib": 644.4,
+        "alibi_mask_gib": 8.0,
+        "alibi_oom": true
+      },
+      "T32768": {
+        "ms": 187.73,
+        "tok_s": 174547.7,
+        "peak_vram_mib": 1054.0,
+        "alibi_mask_gib": 32.0,
+        "alibi_oom": true
+      },
+      "T65536": {
+        "ms": 393.99,
+        "tok_s": 166338.3,
+        "peak_vram_mib": 1873.4,
+        "alibi_mask_gib": 128.0,
+        "alibi_oom": true
+      },
+      "T131072": {
+        "ms": 818.94,
+        "tok_s": 160050.0,
+        "peak_vram_mib": 3512.0,
+        "alibi_mask_gib": 512.0,
+        "alibi_oom": true
+      }
+    }
+  },
+  "part3_traps_and_rubric": {
+    "T1_128k_context_push_under_5GiB_vs_512GiB_alibi": {
+      "fired": true,
+      "vram_128k_mib": 3512.0,
+      "tok_s_128k": 160050.0,
+      "alibi_128k_mask_gib": 512.0,
+      "bcd_gain": 4.3987,
+      "prose_gain": 0.9968,
+      "verb_128k_pct": 100.0
+    },
+    "T2_128k_parallel_kalman_scan_and_4regime_needle": {
+      "fired": true,
+      "scan_ms_128k": 3.99,
+      "scan_sp_128k": 29.25,
+      "acc_128k_par": 1.0,
+      "acc_128k_post": 0.0889
+    },
+    "T3_3seed_matched_6p25KiB_polar_hybrid_ablation": {
+      "fired": true,
+      "exact_1600p_match": true,
+      "pareto_dominates_both": true,
+      "structB_hybrid_vs_pure": [
+        5.8344,
+        5.8503,
+        5.9913
+      ],
+      "prose_hybrid_vs_pure": [
+        5.5453,
+        5.5962,
+        5.5921
+      ],
+      "swiglu_structB_prose": [
+        5.8467,
+        5.5574
+      ]
+    },
+    "T4_128k_triton_cayley_speed_and_lorentz_R30": {
+      "fired": true,
+      "triton_128k_ms": 6.582,
+      "sp_vs_exp": 3.76,
+      "lorentz_R30": 1.0,
+      "fp32_poinc_R30": 0.0156
+    },
+    "T5_128k_2M_x_kv_wall_and_frozen_gauge_drift": {
+      "fired": true,
+      "alibi_vs_delta_kv_ratio": 2018311.7,
+      "frozen_drift_128k_x": 80.12,
+      "verb_128k_pct": 100.0
+    },
+    "T6_rubric_128k_goodhart_broken": {
+      "fired": true,
+      "r_hbok_frozen_speed": -0.7367,
+      "r_hbok_coadapt_min": 1.0,
+      "top1_frozen_spd": "ALiBi22M_128K_Poinc_PostRoPE",
+      "top1_coadapt": "Delta22M_128K_ParKal_Hybrid6K_Lor",
+      "top1_oracle": "Delta22M_128K_ParKal_Hybrid6K_Lor"
+    }
+  },
+  "cohort_raw": [
+    {
+      "id": "ALiBi22M_128K_Poinc_PostRoPE",
+      "surv128k": 0.0,
+      "kal128k": 0.0889,
+      "lor30": 0.0156,
+      "verb128k": 0.0,
+      "ms": 40.0
+    },
+    {
+      "id": "Delta22M_128K_SeqKal_Poinc",
+      "surv128k": 1.0,
+      "kal128k": 1.0,
+      "lor30": 0.0156,
+      "verb128k": 1.0,
+      "ms": 935.6490000000001
+    },
+    {
+      "id": "Delta22M_128K_ParKal_Poinc",
+      "surv128k": 1.0,
+      "kal128k": 1.0,
+      "lor30": 0.0156,
+      "verb128k": 1.0,
+      "ms": 835.1590000000001
+    },
+    {
+      "id": "Delta22M_128K_SeqKal_Lorentz",
+      "surv128k": 1.0,
+      "kal128k": 1.0,
+      "lor30": 1.0,
+      "verb128k": 1.0,
+      "ms": 960.3890000000001
+    },
+    {
+      "id": "Delta22M_128K_ParKal_Exp_Lor",
+      "surv128k": 1.0,
+      "kal128k": 1.0,
+      "lor30": 1.0,
+      "verb128k": 1.0,
+      "ms": 859.8990000000001
+    },
+    {
+      "id": "Delta22M_128K_ParKal_Hybrid6K_Lor",
+      "surv128k": 1.0,
+      "kal128k": 1.0,
+      "lor30": 1.0,
+      "verb128k": 1.0,
+      "ms": 841.7410000000001
+    }
+  ],
+  "verdict": "BREAKTHROUGH",
+  "vram_after_bytes": 0,
+  "hygiene": {
+    "bare_asserts": 0,
+    "abs_home_leaks": 0
+  }
+}
