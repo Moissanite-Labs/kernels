@@ -1,0 +1,9 @@
+{
+  "arm": "pure_adaptive",
+  "model_bytes": 2833826496,
+  "model_sha256": "56e9824db2039778b8b8e440eba62f472e5338b4c8ddeaeb50d1a822edeef717",
+  "config_bytes": 106253,
+  "config_sha256": "963dc8bc44ac2385a861ab2c07c3a2b2216c27e26d746628ccd9d2bbf95e59d8",
+  "w8": [],
+  "tables": 231
+}
