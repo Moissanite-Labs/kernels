@@ -1,0 +1,312 @@
+{
+  "env_declaration": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "part1a_autotier_ecc_dispatcher": {
+    "b_min_tier_ladder": [
+      {
+        "T": 64,
+        "lam": 0.02,
+        "eps": 0.00390625,
+        "b_nowrap": 45,
+        "b_canary": 53,
+        "tier": "L8"
+      },
+      {
+        "T": 256,
+        "lam": 0.02,
+        "eps": 0.0009765625,
+        "b_nowrap": 60,
+        "b_canary": 68,
+        "tier": "L10"
+      },
+      {
+        "T": 512,
+        "lam": 0.02,
+        "eps": 0.000244140625,
+        "b_nowrap": 79,
+        "b_canary": 87,
+        "tier": "L12"
+      },
+      {
+        "T": 1024,
+        "lam": 0.015,
+        "eps": 6.103515625e-05,
+        "b_nowrap": 98,
+        "b_canary": 106,
+        "tier": "L16"
+      }
+    ],
+    "n_steps": 100,
+    "always_fp64_ms": 390.52,
+    "always_mw_ms": 84.34,
+    "auto_tier_ms": 20.33,
+    "speedup_vs_always_mw_x": 4.15,
+    "speedup_vs_always_fp64_x": 19.21,
+    "sdc_steps": [
+      27,
+      73
+    ],
+    "escalated_steps": [
+      27,
+      73
+    ],
+    "mw_exact_repaired": 2,
+    "old_157_163_ambig": 2
+  },
+  "part1b_dual_gram_woodbury_o8_shield": {
+    "woodbury_ms": 0.202,
+    "dense_eigh_ms": 59.923,
+    "woodbury_speedup_x": 296.95,
+    "primal_dual_err": 1.07e-05,
+    "o8_q_invar_err": 1.43e-06,
+    "raw_3x_mahalanobis_ratio": 9.0,
+    "unit_norm_scale_drift": 7.15e-07,
+    "trimmed_lev_poison_24": 0,
+    "dopt_poison_24": 24,
+    "shield_prot_drift": 1.49e-06,
+    "shield_prior_leak": 9.54e-07,
+    "hard_cap_batches": 408,
+    "batch409_blocked": true
+  },
+  "part1c_catalytic_3reg_rrns_tree": {
+    "total_evals": 229376,
+    "registers_used": 3,
+    "black_pebble_lower_bound": 4,
+    "triton_ms": 1.449,
+    "truth_exact": 229376,
+    "garbage_r1_exact": 229376,
+    "garbage_r2_exact": 229376,
+    "mw_cross_channel_agree": true,
+    "trap_npts2_errors": 14275,
+    "trap_no_uncompute_corruptions": 14265
+  },
+  "part2a_s2_baoab_h2_lorentz": {
+    "s2_baoab_32k_ms": 15.02,
+    "baoab_max_norm_drift": 0.000327,
+    "euler_max_norm_drift": 63.27,
+    "h2_precision_horizon": {
+      "bf16": {
+        "R_test": 7.5,
+        "poincare_1_minus_r2_zero": true,
+        "lorentz_err": 0.0
+      },
+      "fp16": {
+        "R_test": 10.0,
+        "poincare_1_minus_r2_zero": true,
+        "lorentz_err": 0.0
+      },
+      "fp32": {
+        "R_test": 19.0,
+        "poincare_1_minus_r2_zero": true,
+        "lorentz_err": 0.0
+      }
+    },
+    "h2_live_gpu_recall": {
+      "R8p5_bf16_poincare": 0.0156,
+      "R8p5_fp32_poincare": 1.0,
+      "R19_fp32_poincare": 0.0156,
+      "R19_fp32_lorentz": 1.0
+    }
+  },
+  "part2b_su4_3kib_and_o1_capacity_wall": {
+    "su4_params": 800,
+    "su4_kib": 3.125,
+    "dense_512_kib": 1024.0,
+    "su4_compression_x": 327.68,
+    "su4_unitary_err": 5.96e-07,
+    "su4_det_err": 4.77e-07,
+    "capacity_wall_sweep": {
+      "K16": {
+        "o1_state_acc": 1.0,
+        "trimemory_acc": 1.0,
+        "snr_d_over_k": 4.0
+      },
+      "K64": {
+        "o1_state_acc": 1.0,
+        "trimemory_acc": 1.0,
+        "snr_d_over_k": 1.0
+      },
+      "K256": {
+        "o1_state_acc": 0.7773,
+        "trimemory_acc": 1.0,
+        "snr_d_over_k": 0.25
+      },
+      "K1024": {
+        "o1_state_acc": 0.0918,
+        "trimemory_acc": 1.0,
+        "snr_d_over_k": 0.062
+      }
+    }
+  },
+  "part2c_live_22m_32k_ablation": {
+    "mlp_graft_kib_per_stage": 2056.0,
+    "su4_graft_kib_per_stage": 3.125,
+    "graft_param_compression_x": 657.9,
+    "ablation_32k": {
+      "base": {
+        "ms_32k": 156.71,
+        "A_seg_bpb": 3.5832,
+        "BCD_seg_bpb": 11.3658,
+        "verbatim_pct": 0.0
+      },
+      "trimem_dense_mlp": {
+        "ms_32k": 186.0,
+        "A_seg_bpb": 3.6062,
+        "BCD_seg_bpb": 6.6354,
+        "verbatim_pct": 100.0
+      },
+      "trimem_su4_3kib": {
+        "ms_32k": 192.93,
+        "A_seg_bpb": 3.627,
+        "BCD_seg_bpb": 5.9963,
+        "verbatim_pct": 100.0
+      },
+      "trimem_plus_s2": {
+        "ms_32k": 340.9,
+        "A_seg_bpb": 3.6333,
+        "BCD_seg_bpb": 6.6777,
+        "verbatim_pct": 100.0
+      }
+    },
+    "scaling_4k_to_32k": {
+      "T4096": {
+        "ms": 23.28,
+        "tok_s": 175922.1,
+        "peak_vram_mib": 339.3
+      },
+      "T8192": {
+        "ms": 46.15,
+        "tok_s": 177512.5,
+        "peak_vram_mib": 450.7
+      },
+      "T16384": {
+        "ms": 92.79,
+        "tok_s": 176562.1,
+        "peak_vram_mib": 656.4
+      },
+      "T32768": {
+        "ms": 182.11,
+        "tok_s": 179935.0,
+        "peak_vram_mib": 1066.0
+      }
+    }
+  },
+  "part3_traps_and_rubric": {
+    "T1_bmin_autotier_sedenion_to_mw_ecc_dispatcher": {
+      "fired": true,
+      "tiers": [
+        "L8",
+        "L10",
+        "L12",
+        "L16"
+      ],
+      "auto_vs_mw_x": 4.15,
+      "auto_vs_fp64_x": 19.21,
+      "exact_2": 2,
+      "old_ambig_2": 2
+    },
+    "T2_dual_gram_woodbury_o8_trimmed_lev_408_shield": {
+      "fired": true,
+      "woodbury_sp_x": 296.95,
+      "primal_dual_err": 1.07e-05,
+      "o8_err": 1.43e-06,
+      "trim_pois": 0,
+      "dopt_pois": 24,
+      "cap": 408
+    },
+    "T3_catalytic_3reg_rrns_reversibility_and_traps": {
+      "fired": true,
+      "exact_229376": 229376,
+      "garb_exact": true,
+      "under_errs": 14275,
+      "nounc_corrupt": 14265,
+      "ms": 1.449
+    },
+    "T4_s2_baoab_and_h2_poincare_precision_horizon": {
+      "fired": true,
+      "baoab_drift": 0.000327,
+      "euler_drift": 63.27,
+      "R8p5_bf16_vs_fp32": [
+        0.0156,
+        1.0
+      ],
+      "R19_poinc_vs_lorentz": [
+        0.0156,
+        1.0
+      ]
+    },
+    "T5_su4_3kib_unitary_and_o1_capacity_wall_vs_trimemory": {
+      "fired": true,
+      "su4_kib": 3.125,
+      "su4_unitary_err": 5.96e-07,
+      "k1024_o1_acc": 0.0918,
+      "k1024_trim_acc": 1.0,
+      "su4_graft_32k_bcd_gain": 5.37,
+      "mlp_graft_32k_bcd_gain": 4.73
+    },
+    "T6_rubric_cohort_goodhart_broken": {
+      "fired": true,
+      "r_hbok_frozen_speed": -0.43,
+      "r_hbok_coadapt_min": 1.0,
+      "top1_frozen_spd": "PureO1_Euler_Poinc",
+      "top1_coadapt": "Delta22M_AutoECC_Woodbury_Cat3_TriMem",
+      "top1_oracle": "Delta22M_AutoECC_Woodbury_Cat3_TriMem"
+    }
+  },
+  "cohort_raw": [
+    {
+      "id": "PureO1_Euler_Poinc",
+      "rec32k": 0.0918,
+      "ecc_d3": 0.0,
+      "shield": 0.0,
+      "cat3": 0.0,
+      "ms": 40.0
+    },
+    {
+      "id": "Delta22M_AlwaysFP64_DenseEigh",
+      "rec32k": 1.0,
+      "ecc_d3": 1.0,
+      "shield": 1.0,
+      "cat3": 0.0,
+      "ms": 632.5532991536459
+    },
+    {
+      "id": "Delta22M_AlwaysMW_Woodbury",
+      "rec32k": 1.0,
+      "ecc_d3": 1.0,
+      "shield": 1.0,
+      "cat3": 1.0,
+      "ms": 266.65179626146954
+    },
+    {
+      "id": "Delta22M_AutoECC_DoptPoison",
+      "rec32k": 1.0,
+      "ecc_d3": 1.0,
+      "shield": 0.0,
+      "cat3": 1.0,
+      "ms": 202.64179626146952
+    },
+    {
+      "id": "Delta22M_AutoECC_CatNoUncomp",
+      "rec32k": 1.0,
+      "ecc_d3": 1.0,
+      "shield": 1.0,
+      "cat3": 0.0,
+      "ms": 202.64179626146952
+    },
+    {
+      "id": "Delta22M_AutoECC_Woodbury_Cat3_TriMem",
+      "rec32k": 1.0,
+      "ecc_d3": 1.0,
+      "shield": 1.0,
+      "cat3": 1.0,
+      "ms": 202.64179626146952
+    }
+  ],
+  "verdict": "BREAKTHROUGH",
+  "vram_after_bytes": 0,
+  "hygiene": {
+    "bare_asserts": 0,
+    "abs_home_leaks": 0
+  }
+}
