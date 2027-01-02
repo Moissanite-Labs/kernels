@@ -1,0 +1,297 @@
+{
+  "env_declaration": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "part1_token_level_trimemory": {
+    "core_params": 10817424,
+    "kv_cache_kib": 175.5,
+    "window_w": 48,
+    "base_pureA_8k_bpb": 2.8403,
+    "SeqLevel_Gate": {
+      "pure_A_8k_bpb": 2.8403,
+      "mixed_8k_overall_bpb": 4.7338,
+      "mixed_8k_A_seg_bpb": 3.1113,
+      "mixed_8k_BCD_seg_bpb": 8.5117,
+      "verbatim_recall_pct": 1.9,
+      "peak_vram_mib": 237.0,
+      "e2e_ms": {
+        "backbone_ms": 24.449,
+        "token_router_ms": 0.935,
+        "graft_mlp_ms": 0.125,
+        "head_ms": 0.164,
+        "engram_ms": 0.005,
+        "total_ms": 25.678
+      }
+    },
+    "UnGated_TriMemory": {
+      "pure_A_8k_bpb": 39.2684,
+      "mixed_8k_overall_bpb": 33.0467,
+      "mixed_8k_A_seg_bpb": 39.2192,
+      "mixed_8k_BCD_seg_bpb": 18.5078,
+      "verbatim_recall_pct": 98.1,
+      "peak_vram_mib": 299.9,
+      "e2e_ms": {
+        "backbone_ms": 24.32,
+        "token_router_ms": 0.033,
+        "graft_mlp_ms": 1.926,
+        "head_ms": 0.164,
+        "engram_ms": 1.892,
+        "total_ms": 28.334
+      }
+    },
+    "TokenLevel_TriMemory": {
+      "pure_A_8k_bpb": 2.8685,
+      "mixed_8k_overall_bpb": 3.2123,
+      "mixed_8k_A_seg_bpb": 3.1636,
+      "mixed_8k_BCD_seg_bpb": 3.3258,
+      "verbatim_recall_pct": 100.0,
+      "peak_vram_mib": 299.9,
+      "e2e_ms": {
+        "backbone_ms": 23.976,
+        "token_router_ms": 4.185,
+        "graft_mlp_ms": 1.924,
+        "head_ms": 0.164,
+        "engram_ms": 1.783,
+        "total_ms": 32.032
+      }
+    },
+    "engram_alpha12_saturation": {
+      "alpha": 12.0,
+      "pre_rmsnorm_norm_sq_spike": 3.36,
+      "post_rmsnorm_A_bpb": 14.6975,
+      "pre_rmsnorm_laxeq_A_bpb": 2.8685
+    }
+  },
+  "part2_mw_257_263_ecc_rrns": {
+    "kappa": "1e19",
+    "fp64_ms": 3.353,
+    "fp64_rel_err": 2.3784,
+    "mw_257_263_clean_ms": 0.814,
+    "mw_speedup_vs_fp64_x": 4.12,
+    "sdc_trials": 50,
+    "old_157_163_exact_recoveries": 25,
+    "old_157_163_ambiguous_aliases": 25,
+    "mw_257_263_exact_recoveries": 50,
+    "mw_257_263_ambiguous_aliases": 0,
+    "mw_fault_decode_ms": 0.579,
+    "two_channel_wall_caught_of_20": 20
+  },
+  "part3_qdwh6_vs_ns5_gpu": {
+    "d384": {
+      "k_1e1": {
+        "NS5_bf16_ms": 0.372,
+        "NS5_bf16_sv_err": 0.32156,
+        "NS5_fp32_ms": 0.383,
+        "NS5_fp32_sv_err": 0.31814,
+        "QDWH6_ms": 28.314,
+        "QDWH6_sv_err": 5.08e-13,
+        "QDWH6_polar_rel": 2.2e-15
+      },
+      "k_1e2": {
+        "NS5_bf16_ms": 0.364,
+        "NS5_bf16_sv_err": 0.31922,
+        "NS5_fp32_ms": 0.385,
+        "NS5_fp32_sv_err": 0.31815,
+        "QDWH6_ms": 27.979,
+        "QDWH6_sv_err": 4.1e-13,
+        "QDWH6_polar_rel": 5.55e-15
+      },
+      "k_1e3": {
+        "NS5_bf16_ms": 0.375,
+        "NS5_bf16_sv_err": 0.93112,
+        "NS5_fp32_ms": 0.383,
+        "NS5_fp32_sv_err": 0.90883,
+        "QDWH6_ms": 27.897,
+        "QDWH6_sv_err": 4.59e-13,
+        "QDWH6_polar_rel": 2.83e-14
+      },
+      "k_1e4": {
+        "NS5_bf16_ms": 0.358,
+        "NS5_bf16_sv_err": 0.99881,
+        "NS5_fp32_ms": 0.384,
+        "NS5_fp32_sv_err": 0.98949,
+        "QDWH6_ms": 33.882,
+        "QDWH6_sv_err": 4.96e-13,
+        "QDWH6_polar_rel": 1.84e-13
+      },
+      "k_1e5": {
+        "NS5_bf16_ms": 0.372,
+        "NS5_bf16_sv_err": 0.99965,
+        "NS5_fp32_ms": 0.386,
+        "NS5_fp32_sv_err": 0.99883,
+        "QDWH6_ms": 34.015,
+        "QDWH6_sv_err": 5.52e-13,
+        "QDWH6_polar_rel": 1.33e-12
+      },
+      "k_1e6": {
+        "NS5_bf16_ms": 0.355,
+        "NS5_bf16_sv_err": 0.99946,
+        "NS5_fp32_ms": 0.391,
+        "NS5_fp32_sv_err": 0.99987,
+        "QDWH6_ms": 33.929,
+        "QDWH6_sv_err": 4.53e-13,
+        "QDWH6_polar_rel": 1.03e-11
+      }
+    },
+    "d512": {
+      "k_1e1": {
+        "NS5_bf16_ms": 0.349,
+        "NS5_bf16_sv_err": 0.31972,
+        "NS5_fp32_ms": 0.777,
+        "NS5_fp32_sv_err": 0.31816,
+        "QDWH6_ms": 45.587,
+        "QDWH6_sv_err": 5.89e-13,
+        "QDWH6_polar_rel": 2.4e-15
+      },
+      "k_1e2": {
+        "NS5_bf16_ms": 0.369,
+        "NS5_bf16_sv_err": 0.39636,
+        "NS5_fp32_ms": 0.799,
+        "NS5_fp32_sv_err": 0.38575,
+        "QDWH6_ms": 49.626,
+        "QDWH6_sv_err": 4.21e-13,
+        "QDWH6_polar_rel": 6.26e-15
+      },
+      "k_1e3": {
+        "NS5_bf16_ms": 0.958,
+        "NS5_bf16_sv_err": 0.94194,
+        "NS5_fp32_ms": 0.8,
+        "NS5_fp32_sv_err": 0.92087,
+        "QDWH6_ms": 48.251,
+        "QDWH6_sv_err": 6.42e-13,
+        "QDWH6_polar_rel": 3.18e-14
+      },
+      "k_1e4": {
+        "NS5_bf16_ms": 0.334,
+        "NS5_bf16_sv_err": 0.99934,
+        "NS5_fp32_ms": 0.767,
+        "NS5_fp32_sv_err": 0.99088,
+        "QDWH6_ms": 55.331,
+        "QDWH6_sv_err": 5.95e-13,
+        "QDWH6_polar_rel": 2.06e-13
+      },
+      "k_1e5": {
+        "NS5_bf16_ms": 0.393,
+        "NS5_bf16_sv_err": 0.99994,
+        "NS5_fp32_ms": 0.769,
+        "NS5_fp32_sv_err": 0.99898,
+        "QDWH6_ms": 55.177,
+        "QDWH6_sv_err": 5.92e-13,
+        "QDWH6_polar_rel": 1.44e-12
+      },
+      "k_1e6": {
+        "NS5_bf16_ms": 0.405,
+        "NS5_bf16_sv_err": 0.9998,
+        "NS5_fp32_ms": 0.782,
+        "NS5_fp32_sv_err": 0.99989,
+        "QDWH6_ms": 55.267,
+        "QDWH6_sv_err": 6.59e-13,
+        "QDWH6_polar_rel": 1.14e-11
+      }
+    }
+  },
+  "part4_traps_and_cohort_rubric": {
+    "T1_token_trimemory_cures_Amix_and_ungated_collapse": {
+      "fired": true,
+      "ungated_pureA_bpb": 39.2684,
+      "seq_gate_BCD_seg_bpb": 8.5117,
+      "token_trimem_pureA_drift": 0.0282,
+      "token_trimem_BCD_seg_bpb": 3.3258,
+      "token_trimem_BCD_gain": 5.1859,
+      "verbatim_recall_pct": 100.0
+    },
+    "T2_engram_alpha12_pre_rmsnorm_spike_guard": {
+      "fired": true,
+      "norm_sq_spike": 3.36,
+      "post_rmsnorm_A_bpb": 14.6975,
+      "pre_rmsnorm_A_bpb": 2.8685
+    },
+    "T3_mw_257_263_exact_gpu_sdc_ecc_vs_157_163_aliasing": {
+      "fired": true,
+      "mw_exact": 50,
+      "old_exact": 25,
+      "old_ambig": 25,
+      "mw_speedup_vs_fp64": 4.12
+    },
+    "T4_honest_2ch_fault_singleton_wall": {
+      "fired": true,
+      "exceeded_t1_of_20": 20
+    },
+    "T5_qdwh6_vs_ns5_gpu_k1e4_1e6_collapse": {
+      "fired": true,
+      "d512_k1e4_NS5_err": 0.99088,
+      "d512_k1e4_QDWH6_err": 5.95e-13,
+      "d512_k1e6_NS5_err": 0.99989,
+      "d512_k1e6_QDWH6_err": 6.59e-13
+    },
+    "T6_frozen_rubric_goodhart_broken": {
+      "fired": true,
+      "rank_corr_frozen_speed": -0.3281,
+      "rank_corr_coadapt_min": 1.0,
+      "top1_frozen_spd": "SeqGate_OldRRNS_NS5",
+      "top1_coadapt": "TokenTriMem_MW_QDWH6",
+      "top1_oracle": "TokenTriMem_MW_QDWH6"
+    }
+  },
+  "cohort_raw": [
+    {
+      "id": "SeqGate_OldRRNS_NS5",
+      "mix_bcd": 8.5117,
+      "a_keep": 1.0,
+      "verb": 0.0,
+      "ecc": 0.5,
+      "orth": 0.009120000000000017,
+      "ms": 25.678
+    },
+    {
+      "id": "UnGated_PostRMS_OldRRNS",
+      "mix_bcd": 18.5078,
+      "a_keep": 0.0,
+      "verb": 0.5,
+      "ecc": 0.5,
+      "orth": 0.009120000000000017,
+      "ms": 28.334
+    },
+    {
+      "id": "TokenGate_NoEngram_FP64",
+      "mix_bcd": 3.3258,
+      "a_keep": 1.0,
+      "verb": 0.0,
+      "ecc": 0.0,
+      "orth": 1.0,
+      "ms": 43.2432
+    },
+    {
+      "id": "TokenTriMem_OldRRNS_NS5",
+      "mix_bcd": 3.3258,
+      "a_keep": 1.0,
+      "verb": 1.0,
+      "ecc": 0.5,
+      "orth": 0.009120000000000017,
+      "ms": 32.032
+    },
+    {
+      "id": "TokenTriMem_MW_NS5",
+      "mix_bcd": 3.3258,
+      "a_keep": 1.0,
+      "verb": 1.0,
+      "ecc": 1.0,
+      "orth": 0.009120000000000017,
+      "ms": 32.032
+    },
+    {
+      "id": "TokenTriMem_MW_QDWH6",
+      "mix_bcd": 3.3258,
+      "a_keep": 1.0,
+      "verb": 1.0,
+      "ecc": 1.0,
+      "orth": 1.0,
+      "ms": 33.31328
+    }
+  ],
+  "verdict": "BREAKTHROUGH",
+  "vram_after_bytes": 0,
+  "hygiene": {
+    "bare_asserts": 0,
+    "abs_home_leaks": 0
+  }
+}
