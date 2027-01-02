@@ -1,0 +1,223 @@
+{
+  "all_passed": true,
+  "checks_passed": 6,
+  "checks_total": 6,
+  "oracle": "verify_ftlc_geomcomm_qgk_collision.py",
+  "payload_sha256_12": "8d84acdfedf8",
+  "results": [
+    {
+      "T1_shannon_bandwidth_wall": {
+        "CD_4_2views": {
+          "hadamard_folded_cap_bits": 0.7925,
+          "indep_shannon_cap_bits": 1.0,
+          "rate_efficiency_ratio": 0.7925,
+          "strictly_sub_shannon": true
+        },
+        "CD_5_4views": {
+          "hadamard_folded_cap_bits": 1.161,
+          "indep_shannon_cap_bits": 2.0,
+          "rate_efficiency_ratio": 0.5805,
+          "strictly_sub_shannon": true
+        },
+        "CD_6_8views": {
+          "hadamard_folded_cap_bits": 1.585,
+          "indep_shannon_cap_bits": 4.0,
+          "rate_efficiency_ratio": 0.3962,
+          "strictly_sub_shannon": true
+        }
+      },
+      "T2_ecc_localization_comparison": {
+        "geom16_dmin2_cannot_localize": true,
+        "geom16_dmin2_detects_fault": true,
+        "rrns_157_163_1fault_aliasing_ok": "48/50",
+        "rrns_257_263_1fault_exact_correct": "50/50",
+        "rrns_257_263_honest_2fault_fail": "50/50"
+      },
+      "exact_Q_16D_anyblock_exact_recovery": true,
+      "exact_Q_16D_hadamard_noise_propagation": true,
+      "exact_Q_16D_single_view_zd_blind": true,
+      "exact_Q_32D_mod5_epistemological_separation": true,
+      "id": "C01_GEOMCOMM_HADAMARD_FOLDING_VS_SHANNON_AND_RRNS_ECC",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q_AND_LAYER2_FLOAT64"
+    },
+    {
+      "T3_prefill_0p95x_amortization_crossover": {
+        "N10_prod_net_loss_s": -100.85,
+        "N1_dev_loop_net_save_s": 106.91,
+        "N_cross_100k_batches_float": 5.631,
+        "exact_Q_crossover_verified": true,
+        "net_build_save_s": "130/1"
+      },
+      "exact_Q_b200_ridge_flop_per_byte": "1125/4",
+      "exact_Q_roofline_decode_locked": true,
+      "id": "C02_FTLC_ROOFLINE_CEILING_AND_AMORTIZATION_CROSSOVER",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q_AND_LAYER2_FLOAT64",
+      "recomputed_12row_gmean_build_x": 27.48,
+      "recomputed_12row_gmean_speed_x": 1.074,
+      "reference_engine_decode_ratio_range": [
+        0.9911,
+        0.9947
+      ]
+    },
+    {
+      "T4_qgk_exponential_concentration_wall": {
+        "eta_1": {
+          "depol_p0p05_D4_survival": 0.66342,
+          "haar_kernel_std": 0.40824829,
+          "shots_for_10pct_snr": 600.0
+        },
+        "eta_12": {
+          "depol_p0p05_D4_survival": 0.007269,
+          "haar_kernel_std": 0.00024411,
+          "shots_for_10pct_snr": 1678131200.0
+        },
+        "eta_4": {
+          "depol_p0p05_D4_survival": 0.193711,
+          "haar_kernel_std": 0.06063391,
+          "shots_for_10pct_snr": 27200.0
+        },
+        "eta_8": {
+          "depol_p0p05_D4_survival": 0.037524,
+          "haar_kernel_std": 0.00389864,
+          "shots_for_10pct_snr": 6579200.0
+        }
+      },
+      "T5_tadpole_single_channel_and_crop_wall": {
+        "T5a_future_t1_cosine_antipodal": -1.0,
+        "T5a_single_channel_t0_diff": 0.0,
+        "T5b_W16_crop_boundary_jump": 0.901983,
+        "T5b_boundary_discontinuity_ratio_x": 187.3,
+        "T5b_crop_non_dc_leakage_frac": 0.1617,
+        "T5b_full_periodic_jump": 0.004815
+      },
+      "id": "C03_QGK_LIE_CONCENTRATION_AND_TADPOLE_CROP_DEGENERACY_WALLS",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q_AND_LAYER2_FLOAT64",
+      "qgk_exact_Q_capacity_scaling": {
+        "1": {
+          "ratio_exact": "3/3",
+          "state_real_dof": 3,
+          "su_generator_dof": 3
+        },
+        "2": {
+          "ratio_exact": "15/7",
+          "state_real_dof": 7,
+          "su_generator_dof": 15
+        },
+        "3": {
+          "ratio_exact": "63/15",
+          "state_real_dof": 15,
+          "su_generator_dof": 63
+        },
+        "4": {
+          "ratio_exact": "255/31",
+          "state_real_dof": 31,
+          "su_generator_dof": 255
+        }
+      },
+      "qgk_su2_sic_povm_kta": {
+        "abelian_1gen_eckart_young_cap": 0.816497,
+        "fixed_axis_Rx_kta": 0.816497,
+        "noncommuting_su2_qgk_kta": 1.0
+      },
+      "tadpole_exact_Q_io_reduction_x": "78125/1"
+    },
+    {
+      "T6_singlet_sensitivity_cliff": {
+        "0p1pct_a_shift_MW_error_float": 0.0233,
+        "1pct_a_shift_MW_error_float": 0.2572,
+        "exact_Q_cliff_verified": true,
+        "exceeds_1e4_claim_by_x": 2571.6
+      },
+      "arena_validated_cells_exact": "2/93",
+      "exact_Q_d1_kink_stable": true,
+      "exact_Q_d3_pure_scalar_always_collapses": true,
+      "exact_Q_d3_skyrme_E_double_prime": "34/1",
+      "exact_Q_d3_skyrme_I4_strict_min": true,
+      "id": "C04_DERRICK_SKYRME_AND_SINGLET_SENSITIVITY_CLIFF",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q"
+    },
+    {
+      "id": "C05_EXPLICIT_7_TRAP_ADVERSARIAL_LEDGER",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q",
+      "traps": {
+        "T1_geomcomm_hadamard_views_sub_shannon_bandwidth_wall": true,
+        "T2_geomcomm_16D_dmin2_detect_only_vs_rrns_257_263_dmin3_and_2fault_wall": true,
+        "T3_ftlc_roofline_decode_lock_and_build_jit_amortization_inversion": true,
+        "T4_qgk_exponential_haar_and_depolarizing_kernel_concentration": true,
+        "T5_tadpole_single_channel_degeneracy_and_spatial_crop_discontinuity": true,
+        "T6_derrick_collapse_vs_skyrme_escape_and_singlet_sensitivity_cliff": true,
+        "T7_frozen_build_and_prod_rubrics_goodhart_vs_conjunctive_hbok": true
+      },
+      "traps_passed": 7,
+      "traps_total": 7
+    },
+    {
+      "conjunctive_min_R_HBoK_exact": "1/1",
+      "conjunctive_min_R_HBoK_float": 1.0,
+      "conjunctive_min_top1": "6_Unified_RRNS257_HybridComp_SmallEtaQGK_SkyrmeMultiCh",
+      "frozen_build_R_HBoK_exact": "-5/13",
+      "frozen_build_R_HBoK_float": -0.3846,
+      "frozen_build_top1": "3_RRNS157_FTLC_QGK2_SingleCh",
+      "frozen_prod_R_HBoK_exact": "5/11",
+      "frozen_prod_R_HBoK_float": 0.4545,
+      "frozen_prod_top1": "2_GeomComm64D_NVCC_FixedRx_PureScalar",
+      "id": "C06_EXACT_FRACTION_COADAPTIVE_METARUBRIC",
+      "oracle_top1": "6_Unified_RRNS257_HybridComp_SmallEtaQGK_SkyrmeMultiCh",
+      "passed": true,
+      "precision_layer": "LAYER1_EXACT_INT_Q",
+      "stack_scores": {
+        "1_GeomComm16D_FTLC_NoisyQGK12_SingleCh": {
+          "a1_ecc_rate": 0.0,
+          "a2_roofline_eff": 0.95,
+          "a3_kernel_snr": 0.0073,
+          "a4_phys_stability": 0.0,
+          "min_4axis": 0.0
+        },
+        "2_GeomComm64D_NVCC_FixedRx_PureScalar": {
+          "a1_ecc_rate": 0.1981,
+          "a2_roofline_eff": 1.0,
+          "a3_kernel_snr": 0.8165,
+          "a4_phys_stability": 0.0,
+          "min_4axis": 0.0
+        },
+        "3_RRNS157_FTLC_QGK2_SingleCh": {
+          "a1_ecc_rate": 0.04,
+          "a2_roofline_eff": 0.95,
+          "a3_kernel_snr": 1.0,
+          "a4_phys_stability": 0.0,
+          "min_4axis": 0.0
+        },
+        "4_GeomComm16D_HybridComp_QGK2_SkyrmeMultiCh": {
+          "a1_ecc_rate": 0.3962,
+          "a2_roofline_eff": 1.0,
+          "a3_kernel_snr": 1.0,
+          "a4_phys_stability": 1.0,
+          "min_4axis": 0.3962
+        },
+        "5_RRNS257_FTLC_NoisyQGK12_SkyrmeMultiCh": {
+          "a1_ecc_rate": 0.9,
+          "a2_roofline_eff": 0.95,
+          "a3_kernel_snr": 0.0073,
+          "a4_phys_stability": 1.0,
+          "min_4axis": 0.0073
+        },
+        "6_Unified_RRNS257_HybridComp_SmallEtaQGK_SkyrmeMultiCh": {
+          "a1_ecc_rate": 0.9,
+          "a2_roofline_eff": 1.0,
+          "a3_kernel_snr": 1.0,
+          "a4_phys_stability": 1.0,
+          "min_4axis": 0.9
+        }
+      }
+    }
+  ],
+  "self_bare_asserts": 0,
+  "self_home_leaks": 0,
+  "traps_passed": 7,
+  "traps_total": 7
+}
