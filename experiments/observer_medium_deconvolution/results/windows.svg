@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-labelledby="title desc">
+<title id="title">Rank eight compared with the raw projection</title>
+<desc id="desc">Divergence fell on every window. Both losses rose on seven of eight windows.</desc>
+<rect width="1000" height="404" rx="14" fill="#f9faf9"/>
+<g font-family="system-ui,sans-serif" fill="#182c38" font-size="15">
+<text x="24" y="37" font-weight="bold" font-size="23">Where teacher divergence and observed loss move apart</text>
+<text x="24" y="65" >Rank eight minus raw, in thousandths of a nat per target. Each column has its own scale.</text>
+<text x="24" y="105" font-weight="bold">Window</text>
+<text x="48" y="135" >1</text>
+<text x="48" y="163" >2</text>
+<text x="48" y="191" >3</text>
+<text x="48" y="219" >4</text>
+<text x="48" y="247" >5</text>
+<text x="48" y="275" >6</text>
+<text x="48" y="303" >7</text>
+<text x="48" y="331" >8</text>
+<text x="113" y="105" font-weight="bold">Teacher KL</text>
+<path d="M205 113v222" stroke="#71909c" stroke-width="1"/>
+<rect x="145.21" y="124" width="59.79" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="136" fill="#08786d" text-anchor="end" font-family="monospace">-0.636</text>
+<rect x="173.89" y="152" width="31.11" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="164" fill="#08786d" text-anchor="end" font-family="monospace">-0.331</text>
+<rect x="168.15" y="180" width="36.85" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="192" fill="#08786d" text-anchor="end" font-family="monospace">-0.392</text>
+<rect x="157.03" y="208" width="47.97" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="220" fill="#08786d" text-anchor="end" font-family="monospace">-0.510</text>
+<rect x="191.61" y="236" width="13.39" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="248" fill="#08786d" text-anchor="end" font-family="monospace">-0.142</text>
+<rect x="185.64" y="264" width="19.36" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="276" fill="#08786d" text-anchor="end" font-family="monospace">-0.206</text>
+<rect x="181.58" y="292" width="23.42" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="304" fill="#08786d" text-anchor="end" font-family="monospace">-0.249</text>
+<rect x="117.62" y="320" width="87.38" height="13" rx="2" fill="#08786d"/>
+<text x="371" y="332" fill="#08786d" text-anchor="end" font-family="monospace">-0.930</text>
+<text x="205" y="353" text-anchor="middle" font-size="12">0</text>
+<text x="403" y="105" font-weight="bold">Raw loss</text>
+<path d="M495 113v222" stroke="#71909c" stroke-width="1"/>
+<rect x="495.00" y="124" width="89.52" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="136" fill="#b54126" text-anchor="end" font-family="monospace">+5.714</text>
+<rect x="495.00" y="152" width="66.02" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="164" fill="#b54126" text-anchor="end" font-family="monospace">+4.214</text>
+<rect x="495.00" y="180" width="22.90" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="192" fill="#b54126" text-anchor="end" font-family="monospace">+1.462</text>
+<rect x="487.65" y="208" width="7.35" height="13" rx="2" fill="#08786d"/>
+<text x="661" y="220" fill="#08786d" text-anchor="end" font-family="monospace">-0.469</text>
+<rect x="495.00" y="236" width="83.49" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="248" fill="#b54126" text-anchor="end" font-family="monospace">+5.329</text>
+<rect x="495.00" y="264" width="31.33" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="276" fill="#b54126" text-anchor="end" font-family="monospace">+2.000</text>
+<rect x="495.00" y="292" width="49.67" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="304" fill="#b54126" text-anchor="end" font-family="monospace">+3.170</text>
+<rect x="495.00" y="320" width="62.70" height="13" rx="2" fill="#b54126"/>
+<text x="661" y="332" fill="#b54126" text-anchor="end" font-family="monospace">+4.002</text>
+<text x="495" y="353" text-anchor="middle" font-size="12">0</text>
+<text x="693" y="105" font-weight="bold">Fitted loss</text>
+<path d="M785 113v222" stroke="#71909c" stroke-width="1"/>
+<rect x="785.00" y="124" width="86.43" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="136" fill="#b54126" text-anchor="end" font-family="monospace">+4.597</text>
+<rect x="785.00" y="152" width="50.29" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="164" fill="#b54126" text-anchor="end" font-family="monospace">+2.675</text>
+<rect x="785.00" y="180" width="4.01" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="192" fill="#b54126" text-anchor="end" font-family="monospace">+0.213</text>
+<rect x="772.12" y="208" width="12.88" height="13" rx="2" fill="#08786d"/>
+<text x="951" y="220" fill="#08786d" text-anchor="end" font-family="monospace">-0.685</text>
+<rect x="785.00" y="236" width="77.09" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="248" fill="#b54126" text-anchor="end" font-family="monospace">+4.101</text>
+<rect x="785.00" y="264" width="16.31" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="276" fill="#b54126" text-anchor="end" font-family="monospace">+0.868</text>
+<rect x="785.00" y="292" width="60.90" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="304" fill="#b54126" text-anchor="end" font-family="monospace">+3.240</text>
+<rect x="785.00" y="320" width="55.53" height="13" rx="2" fill="#b54126"/>
+<text x="951" y="332" fill="#b54126" text-anchor="end" font-family="monospace">+2.954</text>
+<text x="785" y="353" text-anchor="middle" font-size="12">0</text>
+<text x="24" y="382" >Left of zero means lower error. All eight windows contain 256 targets each.</text>
+</g></svg>
