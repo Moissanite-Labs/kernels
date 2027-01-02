@@ -1,0 +1,1183 @@
+{
+  "hardware": "NVIDIA GeForce RTX 3080 Laptop GPU (UNCONTROLLED_LAPTOP_NOT_CLAIMED)",
+  "torch_version": "2.15.0+cu132",
+  "triton_version": "3.9.0",
+  "triton_jit_warmup_sec": 0.53,
+  "algebra_layer": {
+    "bits_L4": 31.517,
+    "bits_L10": 78.096
+  },
+  "benchmarks": {
+    "cuBLAS_FP16_Hamilton": {
+      "ID_128_k1": {
+        "enc_ms": 0.1045,
+        "gemm_ms": 0.0276,
+        "dec_ms": 0.0348,
+        "e2e_ms": 0.1669,
+        "enc_dec_frac": 0.8347,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.2499,
+        "gemm_ms": 0.1731,
+        "dec_ms": 0.0819,
+        "e2e_ms": 0.5049,
+        "enc_dec_frac": 0.6571,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.1075,
+        "gemm_ms": 0.0266,
+        "dec_ms": 0.0369,
+        "e2e_ms": 0.1719,
+        "enc_dec_frac": 0.8398,
+        "rel_err": 0.02011
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1352,
+        "gemm_ms": 0.0389,
+        "dec_ms": 0.0307,
+        "e2e_ms": 0.2066,
+        "enc_dec_frac": 0.8033,
+        "rel_err": 1000000.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.127,
+        "gemm_ms": 0.0407,
+        "dec_ms": 0.0214,
+        "e2e_ms": 0.1905,
+        "enc_dec_frac": 0.7789,
+        "rel_err": 1000000.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.2345,
+        "gemm_ms": 0.128,
+        "dec_ms": 0.0686,
+        "e2e_ms": 0.4311,
+        "enc_dec_frac": 0.703,
+        "rel_err": 1000000.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.1065,
+        "gemm_ms": 0.043,
+        "dec_ms": 0.0234,
+        "e2e_ms": 0.172,
+        "enc_dec_frac": 0.7548,
+        "rel_err": 1000000.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1075,
+        "gemm_ms": 0.0583,
+        "dec_ms": 0.0676,
+        "e2e_ms": 0.2325,
+        "enc_dec_frac": 0.7528,
+        "rel_err": 1000000.0
+      }
+    },
+    "cuBLAS_BF16_Hamilton": {
+      "ID_128_k1": {
+        "enc_ms": 0.0993,
+        "gemm_ms": 0.0275,
+        "dec_ms": 0.0307,
+        "e2e_ms": 0.1556,
+        "enc_dec_frac": 0.8355,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.2499,
+        "gemm_ms": 0.1772,
+        "dec_ms": 0.0819,
+        "e2e_ms": 0.51,
+        "enc_dec_frac": 0.6506,
+        "rel_err": 0.002944
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.1065,
+        "gemm_ms": 0.0266,
+        "dec_ms": 0.0358,
+        "e2e_ms": 0.1679,
+        "enc_dec_frac": 0.8476,
+        "rel_err": 0.9802
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1362,
+        "gemm_ms": 0.0389,
+        "dec_ms": 0.0307,
+        "e2e_ms": 0.2068,
+        "enc_dec_frac": 0.8069,
+        "rel_err": 7.924
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.126,
+        "gemm_ms": 0.043,
+        "dec_ms": 0.0195,
+        "e2e_ms": 0.1894,
+        "enc_dec_frac": 0.7678,
+        "rel_err": 0.0002442
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.2355,
+        "gemm_ms": 0.1331,
+        "dec_ms": 0.0677,
+        "e2e_ms": 0.4364,
+        "enc_dec_frac": 0.6949,
+        "rel_err": 230600000.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.1067,
+        "gemm_ms": 0.042,
+        "dec_ms": 0.0236,
+        "e2e_ms": 0.172,
+        "enc_dec_frac": 0.7569,
+        "rel_err": 31230000.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1053,
+        "gemm_ms": 0.0591,
+        "dec_ms": 0.0676,
+        "e2e_ms": 0.2314,
+        "enc_dec_frac": 0.7472,
+        "rel_err": 57250.0
+      }
+    },
+    "cuBLAS_TF32_Hamilton": {
+      "ID_128_k1": {
+        "enc_ms": 0.1034,
+        "gemm_ms": 0.0316,
+        "dec_ms": 0.0307,
+        "e2e_ms": 0.1659,
+        "enc_dec_frac": 0.8086,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.5161,
+        "gemm_ms": 0.3359,
+        "dec_ms": 0.1055,
+        "e2e_ms": 0.9574,
+        "enc_dec_frac": 0.6492,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.1065,
+        "gemm_ms": 0.0297,
+        "dec_ms": 0.0338,
+        "e2e_ms": 0.169,
+        "enc_dec_frac": 0.8303,
+        "rel_err": 0.03299
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1596,
+        "gemm_ms": 0.0634,
+        "dec_ms": 0.0215,
+        "e2e_ms": 0.2415,
+        "enc_dec_frac": 0.7499,
+        "rel_err": 14.43
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.2109,
+        "gemm_ms": 0.0727,
+        "dec_ms": 0.0225,
+        "e2e_ms": 0.3062,
+        "enc_dec_frac": 0.7625,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.5058,
+        "gemm_ms": 0.254,
+        "dec_ms": 0.1024,
+        "e2e_ms": 0.8622,
+        "enc_dec_frac": 0.7054,
+        "rel_err": 405700.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.127,
+        "gemm_ms": 0.0696,
+        "dec_ms": 0.0256,
+        "e2e_ms": 0.2232,
+        "enc_dec_frac": 0.6835,
+        "rel_err": 241400000.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1198,
+        "gemm_ms": 0.0748,
+        "dec_ms": 0.1014,
+        "e2e_ms": 0.2959,
+        "enc_dec_frac": 0.7474,
+        "rel_err": 92480.0
+      }
+    },
+    "cuBLAS_FP32_Hamilton": {
+      "ID_128_k1": {
+        "enc_ms": 0.1014,
+        "gemm_ms": 0.0379,
+        "dec_ms": 0.0266,
+        "e2e_ms": 0.1689,
+        "enc_dec_frac": 0.7577,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.5149,
+        "gemm_ms": 0.471,
+        "dec_ms": 0.1056,
+        "e2e_ms": 1.0915,
+        "enc_dec_frac": 0.5685,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.1116,
+        "gemm_ms": 0.0348,
+        "dec_ms": 0.0338,
+        "e2e_ms": 0.1761,
+        "enc_dec_frac": 0.8256,
+        "rel_err": 0.02598
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1413,
+        "gemm_ms": 0.0748,
+        "dec_ms": 0.0224,
+        "e2e_ms": 0.2396,
+        "enc_dec_frac": 0.6832,
+        "rel_err": 12.01
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.212,
+        "gemm_ms": 0.126,
+        "dec_ms": 0.0215,
+        "e2e_ms": 0.3594,
+        "enc_dec_frac": 0.6496,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.5028,
+        "gemm_ms": 0.4076,
+        "dec_ms": 0.1014,
+        "e2e_ms": 1.0117,
+        "enc_dec_frac": 0.5972,
+        "rel_err": 120200.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.126,
+        "gemm_ms": 0.081,
+        "dec_ms": 0.0256,
+        "e2e_ms": 0.2324,
+        "enc_dec_frac": 0.652,
+        "rel_err": 162800000.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1198,
+        "gemm_ms": 0.1249,
+        "dec_ms": 0.1014,
+        "e2e_ms": 0.3461,
+        "enc_dec_frac": 0.6391,
+        "rel_err": 65510.0
+      }
+    },
+    "cuBLAS_FP64_Hamilton": {
+      "ID_128_k1": {
+        "enc_ms": 0.1004,
+        "gemm_ms": 0.5089,
+        "dec_ms": 0.0092,
+        "e2e_ms": 0.6175,
+        "enc_dec_frac": 0.1774,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.9421,
+        "gemm_ms": 15.8761,
+        "dec_ms": 0.13,
+        "e2e_ms": 16.9482,
+        "enc_dec_frac": 0.0633,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.1085,
+        "gemm_ms": 0.4516,
+        "dec_ms": 0.0082,
+        "e2e_ms": 0.5683,
+        "enc_dec_frac": 0.2054,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1985,
+        "gemm_ms": 2.1699,
+        "dec_ms": 0.0143,
+        "e2e_ms": 2.3827,
+        "enc_dec_frac": 0.0893,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.473,
+        "gemm_ms": 4.3295,
+        "dec_ms": 0.0145,
+        "e2e_ms": 4.817,
+        "enc_dec_frac": 0.1012,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.94,
+        "gemm_ms": 15.8751,
+        "dec_ms": 0.129,
+        "e2e_ms": 16.9431,
+        "enc_dec_frac": 0.0631,
+        "rel_err": 0.0002112
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.2017,
+        "gemm_ms": 2.6348,
+        "dec_ms": 0.0164,
+        "e2e_ms": 2.8539,
+        "enc_dec_frac": 0.0764,
+        "rel_err": 0.2295
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.2017,
+        "gemm_ms": 3.9619,
+        "dec_ms": 0.1331,
+        "e2e_ms": 4.2977,
+        "enc_dec_frac": 0.0779,
+        "rel_err": 0.0001116
+      }
+    },
+    "MixedSplit_FP32_2Slice": {
+      "ID_128_k1": {
+        "enc_ms": 0.2693,
+        "gemm_ms": 0.1188,
+        "dec_ms": 0.0367,
+        "e2e_ms": 0.4291,
+        "enc_dec_frac": 0.7132,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 1.6118,
+        "gemm_ms": 1.7039,
+        "dec_ms": 0.4465,
+        "e2e_ms": 3.7601,
+        "enc_dec_frac": 0.5474,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.2591,
+        "gemm_ms": 0.0973,
+        "dec_ms": 0.0451,
+        "e2e_ms": 0.4035,
+        "enc_dec_frac": 0.7538,
+        "rel_err": 0.02598
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.298,
+        "gemm_ms": 0.3318,
+        "dec_ms": 0.0819,
+        "e2e_ms": 0.7117,
+        "enc_dec_frac": 0.5338,
+        "rel_err": 10.64
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.6625,
+        "gemm_ms": 0.5284,
+        "dec_ms": 0.0809,
+        "e2e_ms": 1.2718,
+        "enc_dec_frac": 0.5845,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 1.6118,
+        "gemm_ms": 1.7347,
+        "dec_ms": 0.4454,
+        "e2e_ms": 3.7917,
+        "enc_dec_frac": 0.5426,
+        "rel_err": 66650.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.299,
+        "gemm_ms": 0.3256,
+        "dec_ms": 0.0819,
+        "e2e_ms": 0.7066,
+        "enc_dec_frac": 0.5391,
+        "rel_err": 162800000.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.298,
+        "gemm_ms": 0.6513,
+        "dec_ms": 0.4454,
+        "e2e_ms": 1.3947,
+        "enc_dec_frac": 0.533,
+        "rel_err": 47780.0
+      }
+    },
+    "GaussRNS_CD_FP32_L6": {
+      "ID_128_k1": {
+        "enc_ms": 0.8827,
+        "gemm_ms": 0.0811,
+        "dec_ms": 0.5384,
+        "e2e_ms": 1.5063,
+        "enc_dec_frac": 0.9434,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 11.3971,
+        "gemm_ms": 2.1995,
+        "dec_ms": 7.7322,
+        "e2e_ms": 21.3196,
+        "enc_dec_frac": 0.8973,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.892,
+        "gemm_ms": 0.0798,
+        "dec_ms": 0.5591,
+        "e2e_ms": 1.5319,
+        "enc_dec_frac": 0.9473,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 2.6327,
+        "gemm_ms": 0.2755,
+        "dec_ms": 1.708,
+        "e2e_ms": 4.5998,
+        "enc_dec_frac": 0.9437,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 5.8143,
+        "gemm_ms": 0.5315,
+        "dec_ms": 1.6804,
+        "e2e_ms": 8.025,
+        "enc_dec_frac": 0.9339,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 11.4053,
+        "gemm_ms": 2.2077,
+        "dec_ms": 7.7445,
+        "e2e_ms": 21.3555,
+        "enc_dec_frac": 0.8967,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 2.6213,
+        "gemm_ms": 0.2734,
+        "dec_ms": 1.6979,
+        "e2e_ms": 4.5945,
+        "enc_dec_frac": 0.9401,
+        "rel_err": 1.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 2.6573,
+        "gemm_ms": 0.5929,
+        "dec_ms": 7.7435,
+        "e2e_ms": 10.9834,
+        "enc_dec_frac": 0.947,
+        "rel_err": 0.0
+      }
+    },
+    "GaussRNS_CD_FP32_L8": {
+      "ID_128_k1": {
+        "enc_ms": 0.9308,
+        "gemm_ms": 0.0952,
+        "dec_ms": 0.8079,
+        "e2e_ms": 1.8319,
+        "enc_dec_frac": 0.9491,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 15.0394,
+        "gemm_ms": 3.0137,
+        "dec_ms": 11.61,
+        "e2e_ms": 29.6611,
+        "enc_dec_frac": 0.8985,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.891,
+        "gemm_ms": 0.1023,
+        "dec_ms": 0.7509,
+        "e2e_ms": 1.7563,
+        "enc_dec_frac": 0.9349,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 3.6639,
+        "gemm_ms": 0.4127,
+        "dec_ms": 2.5293,
+        "e2e_ms": 6.6068,
+        "enc_dec_frac": 0.9374,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 7.6677,
+        "gemm_ms": 0.7823,
+        "dec_ms": 2.4678,
+        "e2e_ms": 10.9179,
+        "enc_dec_frac": 0.9283,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 15.0477,
+        "gemm_ms": 3.0095,
+        "dec_ms": 11.6419,
+        "e2e_ms": 29.7042,
+        "enc_dec_frac": 0.8985,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 3.6647,
+        "gemm_ms": 0.4086,
+        "dec_ms": 2.5457,
+        "e2e_ms": 6.6191,
+        "enc_dec_frac": 0.9382,
+        "rel_err": 1.116
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 3.6936,
+        "gemm_ms": 0.8018,
+        "dec_ms": 11.6152,
+        "e2e_ms": 16.1126,
+        "enc_dec_frac": 0.9501,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Eager_FP32_L4_Hack": {
+      "ID_128_k1": {
+        "enc_ms": 0.5602,
+        "gemm_ms": 0.0768,
+        "dec_ms": 0.3666,
+        "e2e_ms": 1.0035,
+        "enc_dec_frac": 0.9235,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 5.2511,
+        "gemm_ms": 0.8079,
+        "dec_ms": 4.4831,
+        "e2e_ms": 10.5401,
+        "enc_dec_frac": 0.9235,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.5509,
+        "gemm_ms": 0.0625,
+        "dec_ms": 0.3727,
+        "e2e_ms": 0.9871,
+        "enc_dec_frac": 0.9357,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 1.1058,
+        "gemm_ms": 0.1403,
+        "dec_ms": 0.9533,
+        "e2e_ms": 2.1975,
+        "enc_dec_frac": 0.937,
+        "rel_err": 1.005
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 2.6367,
+        "gemm_ms": 0.2591,
+        "dec_ms": 0.9206,
+        "e2e_ms": 3.8185,
+        "enc_dec_frac": 0.9316,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 5.2521,
+        "gemm_ms": 0.8172,
+        "dec_ms": 4.4913,
+        "e2e_ms": 10.5595,
+        "enc_dec_frac": 0.9227,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 1.1067,
+        "gemm_ms": 0.1382,
+        "dec_ms": 0.9492,
+        "e2e_ms": 2.1952,
+        "enc_dec_frac": 0.9366,
+        "rel_err": 1.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 1.0947,
+        "gemm_ms": 0.2212,
+        "dec_ms": 4.478,
+        "e2e_ms": 5.7907,
+        "enc_dec_frac": 0.9623,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Eager_FP32_L8": {
+      "ID_128_k1": {
+        "enc_ms": 0.6185,
+        "gemm_ms": 0.0532,
+        "dec_ms": 0.7895,
+        "e2e_ms": 1.4612,
+        "enc_dec_frac": 0.9636,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 10.2134,
+        "gemm_ms": 1.4746,
+        "dec_ms": 11.5282,
+        "e2e_ms": 23.2141,
+        "enc_dec_frac": 0.9366,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.5471,
+        "gemm_ms": 0.0645,
+        "dec_ms": 0.7916,
+        "e2e_ms": 1.3998,
+        "enc_dec_frac": 0.9563,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 2.4248,
+        "gemm_ms": 0.2058,
+        "dec_ms": 2.4975,
+        "e2e_ms": 5.1272,
+        "enc_dec_frac": 0.9601,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 5.1916,
+        "gemm_ms": 0.3901,
+        "dec_ms": 2.4402,
+        "e2e_ms": 8.022,
+        "enc_dec_frac": 0.9514,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 10.2134,
+        "gemm_ms": 1.4725,
+        "dec_ms": 11.5599,
+        "e2e_ms": 23.2376,
+        "enc_dec_frac": 0.937,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 2.4298,
+        "gemm_ms": 0.2048,
+        "dec_ms": 2.5149,
+        "e2e_ms": 5.1516,
+        "enc_dec_frac": 0.9599,
+        "rel_err": 0.2333
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 2.4351,
+        "gemm_ms": 0.3983,
+        "dec_ms": 11.5261,
+        "e2e_ms": 14.3565,
+        "enc_dec_frac": 0.9725,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_FP64Pack_L3": {
+      "ID_128_k1": {
+        "enc_ms": 0.5632,
+        "gemm_ms": 0.5263,
+        "dec_ms": 0.2294,
+        "e2e_ms": 1.3189,
+        "enc_dec_frac": 0.6009,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 4.3172,
+        "gemm_ms": 23.0943,
+        "dec_ms": 3.2317,
+        "e2e_ms": 30.6452,
+        "enc_dec_frac": 0.2463,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.5591,
+        "gemm_ms": 0.394,
+        "dec_ms": 0.171,
+        "e2e_ms": 1.1244,
+        "enc_dec_frac": 0.6494,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.8602,
+        "gemm_ms": 2.9389,
+        "dec_ms": 0.6861,
+        "e2e_ms": 4.4831,
+        "enc_dec_frac": 0.3449,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 2.09,
+        "gemm_ms": 5.7774,
+        "dec_ms": 0.6697,
+        "e2e_ms": 8.5371,
+        "enc_dec_frac": 0.3233,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 4.3121,
+        "gemm_ms": 23.0349,
+        "dec_ms": 3.2328,
+        "e2e_ms": 30.5818,
+        "enc_dec_frac": 0.2467,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.854,
+        "gemm_ms": 2.8877,
+        "dec_ms": 0.6892,
+        "e2e_ms": 4.4308,
+        "enc_dec_frac": 0.3483,
+        "rel_err": 1.027
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.854,
+        "gemm_ms": 5.7774,
+        "dec_ms": 3.2317,
+        "e2e_ms": 9.8611,
+        "enc_dec_frac": 0.4143,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Triton_FP32_L8": {
+      "ID_128_k1": {
+        "enc_ms": 0.0605,
+        "gemm_ms": 0.0594,
+        "dec_ms": 0.0737,
+        "e2e_ms": 0.1935,
+        "enc_dec_frac": 0.6937,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.5929,
+        "gemm_ms": 1.4254,
+        "dec_ms": 0.6564,
+        "e2e_ms": 2.6767,
+        "enc_dec_frac": 0.4667,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.0512,
+        "gemm_ms": 0.0532,
+        "dec_ms": 0.0614,
+        "e2e_ms": 0.1659,
+        "enc_dec_frac": 0.679,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1208,
+        "gemm_ms": 0.2028,
+        "dec_ms": 0.1413,
+        "e2e_ms": 0.4649,
+        "enc_dec_frac": 0.5639,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.3062,
+        "gemm_ms": 0.3942,
+        "dec_ms": 0.1393,
+        "e2e_ms": 0.8397,
+        "enc_dec_frac": 0.5305,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.5916,
+        "gemm_ms": 1.4111,
+        "dec_ms": 0.6564,
+        "e2e_ms": 2.6614,
+        "enc_dec_frac": 0.4689,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.1229,
+        "gemm_ms": 0.2017,
+        "dec_ms": 0.1403,
+        "e2e_ms": 0.4659,
+        "enc_dec_frac": 0.5648,
+        "rel_err": 0.2333
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1229,
+        "gemm_ms": 0.3983,
+        "dec_ms": 0.6615,
+        "e2e_ms": 1.1848,
+        "enc_dec_frac": 0.6621,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Triton_FP16TC_L8": {
+      "ID_128_k1": {
+        "enc_ms": 0.0584,
+        "gemm_ms": 0.0246,
+        "dec_ms": 0.0799,
+        "e2e_ms": 0.1608,
+        "enc_dec_frac": 0.8599,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.4915,
+        "gemm_ms": 0.4659,
+        "dec_ms": 0.6533,
+        "e2e_ms": 1.6108,
+        "enc_dec_frac": 0.7107,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.0512,
+        "gemm_ms": 0.0276,
+        "dec_ms": 0.0719,
+        "e2e_ms": 0.1503,
+        "enc_dec_frac": 0.8189,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1034,
+        "gemm_ms": 0.0696,
+        "dec_ms": 0.1485,
+        "e2e_ms": 0.3195,
+        "enc_dec_frac": 0.7885,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.258,
+        "gemm_ms": 0.126,
+        "dec_ms": 0.1464,
+        "e2e_ms": 0.5303,
+        "enc_dec_frac": 0.7627,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.4915,
+        "gemm_ms": 0.5335,
+        "dec_ms": 0.6758,
+        "e2e_ms": 1.7009,
+        "enc_dec_frac": 0.6863,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.1014,
+        "gemm_ms": 0.0696,
+        "dec_ms": 0.1495,
+        "e2e_ms": 0.3205,
+        "enc_dec_frac": 0.7827,
+        "rel_err": 0.2333
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1034,
+        "gemm_ms": 0.1362,
+        "dec_ms": 0.6524,
+        "e2e_ms": 0.895,
+        "enc_dec_frac": 0.8445,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Triton_FP16TC_L10": {
+      "ID_128_k1": {
+        "enc_ms": 0.0625,
+        "gemm_ms": 0.0236,
+        "dec_ms": 0.1024,
+        "e2e_ms": 0.1884,
+        "enc_dec_frac": 0.875,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.6031,
+        "gemm_ms": 0.6615,
+        "dec_ms": 0.9492,
+        "e2e_ms": 2.2129,
+        "enc_dec_frac": 0.7015,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.0542,
+        "gemm_ms": 0.0287,
+        "dec_ms": 0.0922,
+        "e2e_ms": 0.1751,
+        "enc_dec_frac": 0.8359,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.1178,
+        "gemm_ms": 0.086,
+        "dec_ms": 0.2683,
+        "e2e_ms": 0.4721,
+        "enc_dec_frac": 0.8178,
+        "rel_err": 0.0
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.3123,
+        "gemm_ms": 0.1567,
+        "dec_ms": 0.2683,
+        "e2e_ms": 0.7373,
+        "enc_dec_frac": 0.7875,
+        "rel_err": 0.0
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.6052,
+        "gemm_ms": 0.6656,
+        "dec_ms": 0.9533,
+        "e2e_ms": 2.2252,
+        "enc_dec_frac": 0.7004,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.1167,
+        "gemm_ms": 0.087,
+        "dec_ms": 0.2683,
+        "e2e_ms": 0.4741,
+        "enc_dec_frac": 0.8121,
+        "rel_err": 4.198e-17
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.1208,
+        "gemm_ms": 0.168,
+        "dec_ms": 0.9093,
+        "e2e_ms": 1.1971,
+        "enc_dec_frac": 0.8605,
+        "rel_err": 0.0
+      }
+    },
+    "QuatRNS_Triton_LargeP_Hack": {
+      "ID_128_k1": {
+        "enc_ms": 0.0471,
+        "gemm_ms": 0.0297,
+        "dec_ms": 0.0338,
+        "e2e_ms": 0.1106,
+        "enc_dec_frac": 0.7315,
+        "rel_err": 0.0
+      },
+      "ID_512_k1": {
+        "enc_ms": 0.2622,
+        "gemm_ms": 0.2755,
+        "dec_ms": 0.2529,
+        "e2e_ms": 0.7926,
+        "enc_dec_frac": 0.65,
+        "rel_err": 0.0
+      },
+      "PROBE_128_k6": {
+        "enc_ms": 0.046,
+        "gemm_ms": 0.0297,
+        "dec_ms": 0.0317,
+        "e2e_ms": 0.1065,
+        "enc_dec_frac": 0.7302,
+        "rel_err": 0.0
+      },
+      "INJ_256_k8": {
+        "enc_ms": 0.0696,
+        "gemm_ms": 0.0419,
+        "dec_ms": 0.0379,
+        "e2e_ms": 0.1485,
+        "enc_dec_frac": 0.7241,
+        "rel_err": 0.3538
+      },
+      "INJ_K512_k8": {
+        "enc_ms": 0.1434,
+        "gemm_ms": 0.0717,
+        "dec_ms": 0.0358,
+        "e2e_ms": 0.2509,
+        "enc_dec_frac": 0.7143,
+        "rel_err": 447.2
+      },
+      "HOLD_512_k12": {
+        "enc_ms": 0.2621,
+        "gemm_ms": 0.2867,
+        "dec_ms": 0.256,
+        "e2e_ms": 0.8069,
+        "enc_dec_frac": 0.6421,
+        "rel_err": 0.0
+      },
+      "HOLD_256_k16": {
+        "enc_ms": 0.0686,
+        "gemm_ms": 0.042,
+        "dec_ms": 0.0389,
+        "e2e_ms": 0.1495,
+        "enc_dec_frac": 0.7192,
+        "rel_err": 1.0
+      },
+      "HOLD_REC_k12": {
+        "enc_ms": 0.0725,
+        "gemm_ms": 0.0727,
+        "dec_ms": 0.2509,
+        "e2e_ms": 0.3963,
+        "enc_dec_frac": 0.816,
+        "rel_err": 0.0
+      }
+    }
+  },
+  "chained_s4_512": {
+    "cuBLAS_FP64_ms": 67.277,
+    "Triton_FP16TC_L8_ms": 3.301,
+    "Triton_FP16TC_L10_ms": 4.221,
+    "Triton_FP32_L8_ms": 6.892,
+    "speedup_L8_vs_FP64": 20.379,
+    "speedup_L10_vs_FP64": 15.939
+  },
+  "meta_rubric_lpi524": {
+    "frozen_psi0": {
+      "sel": [
+        "F_id_e2e_speed",
+        "F_id_gemm_speed"
+      ],
+      "top": "cuBLAS_FP16_Hamilton",
+      "holdout": 0.009619,
+      "hbok": -0.31852
+    },
+    "top1_additive": {
+      "sel": [
+        "F_bit_cap_76",
+        "F_inj_k512_acc",
+        "F_id_gemm_speed",
+        "F_inj_k8_acc"
+      ],
+      "top": "QuatRNS_Triton_FP16TC_L10",
+      "holdout": 0.966605,
+      "hbok": 0.67403
+    },
+    "coadapt_discrep_conj": {
+      "sel": [
+        "F_bit_cap_76",
+        "F_inj_k512_acc",
+        "F_id_gemm_speed",
+        "F_inj_k8_acc",
+        "F_id_e2e_speed"
+      ],
+      "dphi": [
+        0.749206,
+        0.075196,
+        0.013347,
+        0.020192,
+        0.076965
+      ],
+      "top": "QuatRNS_Triton_FP16TC_L10",
+      "holdout": 0.966605,
+      "hbok": 0.55196
+    },
+    "oracle_ceiling": {
+      "sel": [
+        "F_bit_cap_76",
+        "F_id_gemm_speed",
+        "F_probe_k6_acc",
+        "F_id_e2e_speed"
+      ],
+      "top": "QuatRNS_Triton_FP16TC_L10",
+      "holdout": 0.966605,
+      "hbok": 0.78925
+    },
+    "wall_a_blind": {
+      "stop_sel": [],
+      "stop_hbok": 0.0,
+      "forced_sel": [
+        "F_id_acc",
+        "F_id_gemm_speed"
+      ],
+      "forced_hbok": -0.2491,
+      "forced_top": "cuBLAS_FP16_Hamilton"
+    },
+    "wall_b_veto": {
+      "top": "cuBLAS_FP32_Hamilton",
+      "holdout": 0.009346,
+      "hbok": 0.1766
+    }
+  },
+  "candidates_summary": [
+    {
+      "name": "QuatRNS_Triton_FP16TC_L10",
+      "r_id": 0.930706,
+      "r_inject": 0.950389,
+      "r_holdout": 0.966605
+    },
+    {
+      "name": "QuatRNS_Triton_LargeP_Hack",
+      "r_id": 0.973194,
+      "r_inject": 0.029556,
+      "r_holdout": 0.737011
+    },
+    {
+      "name": "QuatRNS_Triton_FP16TC_L8",
+      "r_id": 0.947924,
+      "r_inject": 0.964529,
+      "r_holdout": 0.73681
+    },
+    {
+      "name": "QuatRNS_Triton_FP32_L8",
+      "r_id": 0.918164,
+      "r_inject": 0.951022,
+      "r_holdout": 0.727982
+    },
+    {
+      "name": "QuatRNS_Eager_FP32_L4_Hack",
+      "r_id": 0.769936,
+      "r_inject": 0.050607,
+      "r_holdout": 0.654206
+    },
+    {
+      "name": "QuatRNS_Eager_FP32_L8",
+      "r_id": 0.653196,
+      "r_inject": 0.795182,
+      "r_holdout": 0.628374
+    },
+    {
+      "name": "GaussRNS_CD_FP32_L6",
+      "r_id": 0.66573,
+      "r_inject": 0.802372,
+      "r_holdout": 0.622364
+    },
+    {
+      "name": "QuatRNS_FP64Pack_L3",
+      "r_id": 0.613662,
+      "r_inject": 0.804112,
+      "r_holdout": 0.616005
+    },
+    {
+      "name": "GaussRNS_CD_FP32_L8",
+      "r_id": 0.618174,
+      "r_inject": 0.779516,
+      "r_holdout": 0.607378
+    },
+    {
+      "name": "GEMM_Only_Uncounted_Hack",
+      "r_id": 0.994,
+      "r_inject": 0.516868,
+      "r_holdout": 0.345606
+    },
+    {
+      "name": "cuBLAS_FP64_Hamilton",
+      "r_id": 0.7,
+      "r_inject": 0.85,
+      "r_holdout": 0.014377
+    },
+    {
+      "name": "cuBLAS_FP16_Hamilton",
+      "r_id": 0.982643,
+      "r_inject": 0.027606,
+      "r_holdout": 0.009619
+    },
+    {
+      "name": "cuBLAS_BF16_Hamilton",
+      "r_id": 0.982472,
+      "r_inject": 0.03814,
+      "r_holdout": 0.009619
+    },
+    {
+      "name": "cuBLAS_TF32_Hamilton",
+      "r_id": 0.967918,
+      "r_inject": 0.062239,
+      "r_holdout": 0.009436
+    },
+    {
+      "name": "cuBLAS_FP32_Hamilton",
+      "r_id": 0.963697,
+      "r_inject": 0.062259,
+      "r_holdout": 0.009346
+    },
+    {
+      "name": "MixedSplit_FP32_2Slice",
+      "r_id": 0.891055,
+      "r_inject": 0.0581,
+      "r_holdout": 0.007861
+    }
+  ],
+  "gpu_mem_after_bytes": 0,
+  "summary": {
+    "pass": 13,
+    "fail": 0,
+    "traps_fired": 3,
+    "traps_total": 3,
+    "elapsed_sec": 27.85
+  }
+}

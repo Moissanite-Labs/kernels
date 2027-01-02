@@ -1,0 +1,21 @@
+{
+  "label": "QuatRNS_Triton_FP16TC_L10_256_k16",
+  "primes": [
+    197,
+    199,
+    211,
+    223,
+    227,
+    229,
+    233,
+    239,
+    241,
+    251
+  ],
+  "max_abs_result": 6000000000000000000,
+  "t_encode_ms": 0.1167,
+  "t_compute_ms": 0.087,
+  "t_decode_ms": 0.2683,
+  "t_cublas_ms": 2.8539,
+  "claimed_speedup_omits_enc_dec": false
+}
