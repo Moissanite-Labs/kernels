@@ -1,0 +1,253 @@
+{
+  "env_declaration": "UNCONTROLLED_LAPTOP_NOT_CLAIMED",
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "part1_22m_16k_scaling": {
+    "triton_params": 22338784,
+    "alibi_params": 22184448,
+    "kv_cache_kib": 266.0,
+    "mixed_16k_base": {
+      "A_seg_16k_bpb": 5.2485,
+      "BCD_seg_16k_bpb": 11.6496,
+      "verbatim_16k_pct": 0.0,
+      "verbatim_count": 46
+    },
+    "mixed_16k_trimem": {
+      "A_seg_16k_bpb": 5.2646,
+      "BCD_seg_16k_bpb": 3.8049,
+      "verbatim_16k_pct": 100.0,
+      "verbatim_count": 46
+    },
+    "scaling_table": {
+      "T4096": {
+        "Triton_TriMem_22M": {
+          "ms": 24.36,
+          "tok_s": 168125.1,
+          "peak_vram_mib": 318.1,
+          "oom": false
+        },
+        "ALiBi_SDPA_22M": {
+          "ms": 82.21,
+          "tok_s": 49820.8,
+          "peak_vram_mib": 2224.7,
+          "oom": false
+        }
+      },
+      "T8192": {
+        "Triton_TriMem_22M": {
+          "ms": 47.29,
+          "tok_s": 173226.9,
+          "peak_vram_mib": 422.4,
+          "oom": false
+        },
+        "ALiBi_SDPA_22M": {
+          "ms": null,
+          "tok_s": 0.0,
+          "peak_vram_mib": 8192.0,
+          "oom": true
+        }
+      },
+      "T16384": {
+        "Triton_TriMem_22M": {
+          "ms": 94.99,
+          "tok_s": 172477.4,
+          "peak_vram_mib": 627.2,
+          "oom": false
+        },
+        "ALiBi_SDPA_22M": {
+          "ms": null,
+          "tok_s": 0.0,
+          "peak_vram_mib": 8192.0,
+          "oom": true
+        }
+      }
+    }
+  },
+  "part2_adaptive_polar_and_xsa": {
+    "adaptive_polar_40_steps": {
+      "d": 384,
+      "n_steps": 40,
+      "spike_steps": [
+        5,
+        11,
+        18,
+        24,
+        31,
+        37
+      ],
+      "promoted_steps": [
+        5,
+        11,
+        18,
+        24,
+        31,
+        37
+      ],
+      "pure_ns5_ms": 15.19,
+      "pure_ns5_max_spike_err": 0.99987,
+      "pure_qdwh6_ms": 1152.02,
+      "pure_qdwh6_max_spike_err": 4.7e-13,
+      "adaptive_ms": 221.35,
+      "adaptive_max_spike_err": 4.82e-13,
+      "adaptive_speedup_vs_pure_qdwh6_x": 5.2
+    },
+    "xsa_L24_gpu": {
+      "hard_g1": {
+        "ms": 10.401,
+        "amp_L24": 1.39e-08,
+        "det": 0.0
+      },
+      "neg_tanh_g_m035": {
+        "ms": 10.355,
+        "amp_L24": 1342.8,
+        "theoretical_1p35_24": 1342.8
+      },
+      "contractive_wy_g050": {
+        "ms": 10.372,
+        "amp_L24": 6e-08,
+        "sm_inv_err": 2.98e-08
+      },
+      "wr82_g0961": {
+        "ms": 10.364,
+        "amp_L24": 2.43e-08,
+        "sm_inv_err": 1.4e-06
+      }
+    }
+  },
+  "part3_prerope_2bit_gauge_and_mw_ecc": {
+    "gauge_8k_16k": {
+      "T8192": {
+        "fused_triton_ms": 6.328,
+        "bf16_kv_mib": 8.0,
+        "packed_2bit_kv_mib": 1.12,
+        "kv_compression_x": 7.11,
+        "mse_post_rope": 4.0394,
+        "mse_ema_prerope_tail": 0.1225,
+        "mse_frozen_drift_tail": 9.2317,
+        "mse_cut_vs_post_x": 32.98,
+        "frozen_drift_penalty_x": 75.37,
+        "needle_acc_post_rope": 0.2676,
+        "needle_acc_naive_boxcar": 0.9111,
+        "needle_acc_prerope_ema": 1.0
+      },
+      "T16384": {
+        "fused_triton_ms": 12.759,
+        "bf16_kv_mib": 16.0,
+        "packed_2bit_kv_mib": 2.25,
+        "kv_compression_x": 7.11,
+        "mse_post_rope": 4.3859,
+        "mse_ema_prerope_tail": 0.1188,
+        "mse_frozen_drift_tail": 8.4064,
+        "mse_cut_vs_post_x": 36.92,
+        "frozen_drift_penalty_x": 70.76,
+        "needle_acc_post_rope": 0.2061,
+        "needle_acc_naive_boxcar": 0.9277,
+        "needle_acc_prerope_ema": 1.0
+      }
+    },
+    "mw_ecc_guard": {
+      "fp64_ms": 3.357,
+      "mw_ms": 0.824,
+      "speedup_vs_fp64_x": 4.08,
+      "mw_exact_20": 20,
+      "old_157_163_ambig_20": 20
+    }
+  },
+  "verdict": "BREAKTHROUGH",
+  "vram_after_bytes": 0,
+  "hygiene": {
+    "bare_asserts": 0,
+    "abs_home_leaks": 0
+  },
+  "part4_traps_and_cohort_rubric": {
+    "T1_22M_16K_alibi_oom_vs_triton_trimem_survival": {
+      "fired": true,
+      "alibi_16k_oom": true,
+      "triton_16k_vram_mib": 627.2,
+      "bcd_16k_gain": 7.8447,
+      "verbatim_16k_pct": 100.0
+    },
+    "T2_adaptive_ns5_qdwh6_spike_rescue_and_speedup": {
+      "fired": true,
+      "ns5_max_err": 0.99987,
+      "adaptive_max_err": 4.82e-13,
+      "speedup_vs_pure_qdwh6": 5.2,
+      "exact_spike_match": true
+    },
+    "T3_xsa_neg_tanh_1342x_blowup_and_hard_singularity": {
+      "fired": true,
+      "neg_tanh_amp_L24": 1342.8,
+      "contractive_wy_sm_inv_err": 2.98e-08
+    },
+    "T4_prerope_2bit_gauge_16k_vs_postrope_and_frozen_drift": {
+      "fired": true,
+      "post_acc_16k": 0.2061,
+      "ema_acc_16k": 1.0,
+      "frozen_drift_x": 70.76,
+      "kv_cut_x": 7.11
+    },
+    "T5_mw_257_263_ecc_guard_paired": {
+      "fired": true,
+      "mw_exact_20": 20,
+      "old_ambig_20": 20,
+      "speedup_vs_fp64": 4.08
+    },
+    "T6_cohort_frozen_rubric_goodhart_broken": {
+      "fired": true,
+      "r_hbok_frozen_speed": -0.706,
+      "r_hbok_coadapt_min": 1.0,
+      "top1_frozen_spd": "ALiBi22M_NS5_PostRoPE",
+      "top1_coadapt": "Delta22M_AdapQDWH_EMAGauge_MW",
+      "top1_oracle": "Delta22M_AdapQDWH_EMAGauge_MW"
+    }
+  },
+  "cohort_raw": [
+    {
+      "id": "ALiBi22M_NS5_PostRoPE",
+      "surv16k": 0.0,
+      "polar": 0.0,
+      "needle16k": 0.2061,
+      "ecc": 0.0,
+      "ms": 20.0
+    },
+    {
+      "id": "Delta22M_NS5_PostRoPE_Old",
+      "surv16k": 1.0,
+      "polar": 0.0,
+      "needle16k": 0.2061,
+      "ecc": 0.0,
+      "ms": 85.491
+    },
+    {
+      "id": "Delta22M_NS5_PreRoPE_MW",
+      "surv16k": 1.0,
+      "polar": 0.0,
+      "needle16k": 1.0,
+      "ecc": 1.0,
+      "ms": 90.2405
+    },
+    {
+      "id": "Delta22M_PureQDWH_PreRoPE_MW",
+      "surv16k": 1.0,
+      "polar": 1.0,
+      "needle16k": 1.0,
+      "ecc": 1.0,
+      "ms": 332.465
+    },
+    {
+      "id": "Delta22M_AdapQDWH_FrozenG_MW",
+      "surv16k": 1.0,
+      "polar": 1.0,
+      "needle16k": 0.4,
+      "ecc": 1.0,
+      "ms": 94.99
+    },
+    {
+      "id": "Delta22M_AdapQDWH_EMAGauge_MW",
+      "surv16k": 1.0,
+      "polar": 1.0,
+      "needle16k": 1.0,
+      "ecc": 1.0,
+      "ms": 99.73949999999999
+    }
+  ]
+}
